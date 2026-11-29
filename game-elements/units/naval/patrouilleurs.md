@@ -46,10 +46,11 @@ Chaque occupant d'une petite embarcation est un soldat commandable individuellem
 ## Décisions
 
 - Les zombies franchissent les cours d'eau. Voir [ZOMBIES.md](../../zombies/ZOMBIES.md).
+- Les patrouilleurs du Pacifique **disparaissent** avec les forces du Pacifique ; ils ne rejoignent pas la flotte (2026-11-29, [G-06](../../../OPEN-PROBLEMS.md#g-06--état-initial-du-monde)).
 
 ## Questions ouvertes
 
 - Recensement partiel (2026-11-27) :
-  - **Patrouilleurs outre-mer** (POM, classe Félix Éboué, six) : Auguste Bénébig, Teriieroo a Teriierooiterai, Jean Tranape et Philippe Bernardino sont basés dans le **Pacifique, hors du jeu** ; Auguste Techer et Félix Éboué à La Réunion.
+  - **Patrouilleurs outre-mer** (POM, classe Félix Éboué, six) : Auguste Bénébig, Teriieroo a Teriierooiterai, Jean Tranape et Philippe Bernardino étaient basés dans le **Pacifique** : ils disparaissent avec les forces du Pacifique ; Auguste Techer et Félix Éboué à La Réunion.
   - **Patrouilleurs Antilles-Guyane** (PAG, trois) : La Confiance et La Résolue (Guyane), La Combattante (Martinique).
   - **Patrouilleurs hauturiers** (PH, dix d'ici 2035, premier livré vers 2026) : Trolley de Prévaux (tête de série), puis notamment D'Estienne d'Orves, Jeanne Bohec, Premier maître Nonen, Jacqueline Carsignol, Commandant Ducuing ; nombre en service en 2030 et liste complète à vérifier.

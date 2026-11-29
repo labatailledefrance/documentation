@@ -13,7 +13,7 @@ Chaque membre du personnel est commandable individuellement.
 
 ## Armement
 
-- Armement individuel du personnel militaire ; sécurité assurée par l'infanterie ou la gendarmerie.
+- Armement individuel du personnel militaire ; sécurité assurée par l'infanterie (brigade de garnison dans les zones reconquises) ou la gendarmerie.
 
 ## Équipement
 

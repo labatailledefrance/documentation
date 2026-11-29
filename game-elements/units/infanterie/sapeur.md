@@ -27,7 +27,7 @@
 
 - Travaille avec les engins du génie ([EBG](../vehicules-lourds/genie/ebg.md), [EGAME](../vehicules-lourds/genie/egame.md), [SPRAT](../vehicules-lourds/genie/sprat.md)…).
 - Construit les positions défensives tenues par l'infanterie.
-- Mêmes compétences de génie que les [équipes de génie civil](../soutien/equipes-genie-civil.md) : redémarrage des [centrales nucléaires](../../locations/cnpe.md), garnison et personnel des lieux (CTM de Rosnay, centrales, bases aériennes, gares, ports) ([LOCATIONS.md](../../locations/LOCATIONS.md#règles-communes)).
+- Mêmes compétences de génie que les [équipes de génie civil](../soutien/equipes-genie-civil.md) : redémarrage des [centrales nucléaires](../../locations/cnpe.md), garnison et personnel des lieux (CTM de Rosnay, centrales, bases aériennes ; les gares relèvent du seul régiment de chemin de fer, les ports de la seule brigade portuaire) ([LOCATIONS.md](../../locations/LOCATIONS.md#règles-communes)).
 
 ## Face aux zombies
 

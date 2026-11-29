@@ -6,17 +6,17 @@ Index des lieux d'intérêt de la carte. Ce sont des sites réels, tirés des do
 
 ## Liste
 
-| Lieu | Fiche | Ce que le lieu apporte | Garnison du génie |
+| Lieu | Fiche | Ce que le lieu apporte | Garnison (du génie, sauf mention) |
 |---|---|---|---|
 | CTM de Rosnay | [ctm-rosnay.md](ctm-rosnay.md) | Ordres de tir des M51 des SNLE. | 10 |
 | Centrales nucléaires (CNPE) | [cnpe.md](cnpe.md) | Électricité dans leur région, une fois redémarrées. | 100, pour le redémarrage seulement |
 | Barrages hydroélectriques | [barrages.md](barrages.md) | Électricité dans leur région ; destruction possible pour noyer la vallée. | 10, pour le redémarrage seulement |
 | Bases aériennes et aéroports | [bases-aeriennes.md](bases-aeriennes.md) | Stationnement d'aéronefs et logistique aérienne, selon la longueur de piste. | 100 ; 10 pour un aérodrome secondaire ; aucune pour une piste sommaire |
-| Gares | [gares.md](gares.md) | Logistique ferroviaire de gare à gare. | 10 |
-| Ports | [ports.md](ports.md) | Logistique navale et débarquement des colons, selon le tirant d'eau, les quais et la marée. | 100 (commerce, militaire) ; 10 (pêche, plaisance) |
+| Gares | [gares.md](gares.md) | Logistique ferroviaire de gare à gare. | 10, du régiment de chemin de fer |
+| Ports | [ports.md](ports.md) | Logistique navale et débarquement des colons, selon le tirant d'eau, les quais et la marée. | 100 (commerce, militaire) ; 10 (pêche, plaisance) ; de la brigade portuaire |
 | Mairies et communes | [mairies.md](mairies.md) | Affichage du territoire libéré (cosmétique) ; dépôt des ressources des colons de la commune. | — |
 | Poches de survivants | [survivants.md](survivants.md) | Civils secourus. | — |
-| Bases et dépôts militaires | [bases-militaires.md](bases-militaires.md) | Stocks partiels, logement des soldats, atelier de maintenance ; bases navales, dont l'Île Longue. | 10 (100 pour une base navale ou de l'ALAT) |
+| Bases et dépôts militaires | [bases-militaires.md](bases-militaires.md) | Stocks partiels, logement des soldats, atelier de maintenance ; bases navales, dont l'Île Longue. | 10 (100 pour une base navale, de la brigade portuaire, ou de l'ALAT) |
 | Raffineries et dépôts pétroliers | [raffineries.md](raffineries.md) | Raffinage du pétrole brut importé en carburants ; stocks de carburant. | 10 |
 | Usines d'armement | [usines-armement.md](usines-armement.md) | Production de munitions, poudres, missiles, blindés, navires, aéronefs. | 10 |
 | Hôpitaux | [hopitaux.md](hopitaux.md) | Chirurgie des blessés graves, grande capacité. | 10 |
@@ -40,7 +40,7 @@ Identité, Rôle en jeu, Prise de contrôle, Remise en service (s'il y a lieu), 
 ## Règles communes
 
 - Les lieux sont **connus dès le début** de la partie et visibles sur la carte, y compris en vue simplifiée ([C-02](../../OPEN-PROBLEMS.md#c-02--niveaux-de-vue)).
-- **Garnison du génie** : un lieu n'est utilisable que si une garnison du génie, d'un effectif minimal propre au type de lieu (tableau ci-dessus), s'y trouve. La garnison suffit : des zombies dans l'emprise n'empêchent pas l'usage. Dès que la garnison passe sous l'effectif minimal (pertes, blessés), le lieu est inutilisable. Le génie militaire ([sapeurs](../units/infanterie/sapeur.md)) et les [équipes de génie civil](../units/soutien/equipes-genie-civil.md) ont les mêmes compétences de génie ; le premier a en plus des compétences militaires. Les deux comptent pour la garnison.
+- **Garnison du génie** : un lieu n'est utilisable que si une garnison du génie, d'un effectif minimal propre au type de lieu (tableau ci-dessus), s'y trouve. La garnison suffit : des zombies dans l'emprise n'empêchent pas l'usage. Dès que la garnison passe sous l'effectif minimal (pertes, blessés), le lieu est inutilisable. Le génie militaire ([sapeurs](../units/infanterie/sapeur.md)) et les [équipes de génie civil](../units/soutien/equipes-genie-civil.md) ont les mêmes compétences de génie ; le premier a en plus des compétences militaires. Les deux comptent pour la garnison, sauf dans les gares et les ports. **Exceptions** : une gare n'est tenue que par le **régiment de chemin de fer**, un port que par la **brigade portuaire** ([G-06](../../OPEN-PROBLEMS.md#g-06--état-initial-du-monde)).
 - **Communes** : un lieu appartient à **toutes** les communes qu'il touche (Roissy, une grande base, un port).
 - **Statut des communes** : la couleur d'une commune (rouge, jaune, bleu) est **purement cosmétique**. Elle n'a aucun effet sur le jeu, et en particulier pas sur l'usage des lieux ([mairies.md](mairies.md)).
 - Chaque lieu a une **barre de vie**, comme toute construction ; endommagé mais pas détruit, il continue de fonctionner.
@@ -49,7 +49,8 @@ Identité, Rôle en jeu, Prise de contrôle, Remise en service (s'il y a lieu), 
 
 ## Décisions
 
-- Un lieu est utilisable quand une garnison du génie, militaire ou civil, de l'effectif minimal requis s'y trouve : 10 pour une gare, 100 pour un grand port (commerce, militaire), 10 pour un port de pêche ou de plaisance, 100 pour un aéroport ou une base aérienne, 100 pour une CNPE, 10 pour les autres lieux.
+- Un lieu est utilisable quand une garnison du génie, militaire ou civil, de l'effectif minimal requis s'y trouve : 10 pour une gare (régiment de chemin de fer, depuis le 2026-11-29), 100 pour un grand port (commerce, militaire), 10 pour un port de pêche ou de plaisance (brigade portuaire, depuis le 2026-11-29), 100 pour un aéroport ou une base aérienne, 100 pour une CNPE, 10 pour les autres lieux.
+- (2026-11-29) Exceptions à la garnison du génie : gares tenues par le **régiment de chemin de fer** seul, ports par la **brigade portuaire** seule, aux mêmes effectifs ; une base navale, avec son port, est tenue par la brigade portuaire. Leurs soldats ne comptent comme génie que pour ces lieux.
 - La garnison suffit, même avec des zombies dans l'emprise. Sous l'effectif minimal, le lieu est aussitôt inutilisable.
 - Centrales (CNPE, barrages) : la garnison n'est exigée que pour le redémarrage.
 - Une piste sommaire construite par le joueur n'exige aucune garnison.

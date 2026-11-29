@@ -23,7 +23,7 @@
 
 - Recrutées parmi les [civils](civils.md).
 - Font tourner les sites de production (munitions, raffineries, centrales).
-- Mêmes compétences de génie que les [sapeurs](../infanterie/sapeur.md), sans les compétences de combat : redémarrage des [centrales nucléaires](../../locations/cnpe.md), garnison et personnel des lieux (CTM de Rosnay, centrales, bases aériennes, gares, ports) ([LOCATIONS.md](../../locations/LOCATIONS.md#règles-communes)).
+- Mêmes compétences de génie que les [sapeurs](../infanterie/sapeur.md), sans les compétences de combat : redémarrage des [centrales nucléaires](../../locations/cnpe.md), garnison et personnel des lieux (CTM de Rosnay, centrales, bases aériennes ; les gares relèvent du seul régiment de chemin de fer, les ports de la seule brigade portuaire) ([LOCATIONS.md](../../locations/LOCATIONS.md#règles-communes)).
 
 ## Face aux zombies
 

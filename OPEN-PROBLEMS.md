@@ -112,8 +112,9 @@ Principe général proposé : **ne simuler finement que là où ça compte**, et
 - **Décision** : les corps sont **comptés, pas des entités** : une carte des corps par tile (un compteur par case de 10 m, environ 20 ko par tile), conservée telle quelle quand la tile redevient inerte (les rampes de corps restent en place ; A-01). À l'affichage, les corps sont générés à partir du compteur, avec une graine, comme les bâtiments. Analogie : un compteur d'occupation par bloc de disque, pas un inode par fichier.
 - **Décision** : un corps **ne se décompose pas** : il compte jusqu'à ce qu'il soit traité.
 - **Décision** : deux traitements seulement, la **fosse commune** et l'**incinération** ([CONSTRUCTIONS.md](game-elements/constructions/CONSTRUCTIONS.md#logistique-et-soutien)).
-- **Décision** : **décontamination automatique** : le joueur pose un waypoint sur une zone, une équipe évacue et traite les corps seule (D-03). Tout le monde peut décontaminer, mais seules les [équipes sanitaires](game-elements/units/soutien/equipes-sanitaires.md) le font sans risque pour leur santé physique ; les autres risquent de tomber malades (A-17).
+- **Décision** : **décontamination automatique** : le joueur pose un waypoint sur une zone, une équipe évacue et traite les corps seule (D-03). Tout le monde peut décontaminer, mais seules les [équipes sanitaires](game-elements/units/soutien/equipes-sanitaires.md) (civiles ou de la brigade d'évacuation des corps) le font sans risque pour leur santé physique ; les autres risquent de tomber malades (A-17).
 - **Décision** : manipuler et traiter les corps **baisse le moral** de ceux qui le font, différemment selon le traitement ; **personne ne s'y habitue**. Ne pas le faire cause des maladies.
+- **Décision** (2026-11-29) : **deux formations** ramassent les corps, avec les mêmes règles : les **équipes sanitaires** civiles et la **brigade d'évacuation des corps** de l'armée ([G-06](#g-06--état-initial-du-monde)), qui y ajoute ses moyens du génie (terrassement, incinérateurs).
 - **Décision** : les corps entassés au pied d'un obstacle servent de **rampe** aux zombies (A-05).
 - **Décision** : un corps est une **cargaison** (masse et volume) : porté à bras ou chargé dans un camion, vers une fosse commune ou un site d'incinération.
 - **Décision** : la **fumée de l'incinération attire les zombies**, comme le bruit ([ZOMBIES.md](game-elements/zombies/ZOMBIES.md#perception)). Sa portée dépend du **vent** et de la **météo** (A-11). Elle attire aussi les zombies des tiles inertes voisines (migration, A-01).
@@ -127,7 +128,7 @@ Principe général proposé : **ne simuler finement que là où ça compte**, et
 ### A-17 — Maladies
 
 - **Problème** : soldats, ouvriers et colons vivent dehors, dans le froid, au milieu des corps, avec une eau et une hygiène incertaines. Les maladies doivent peser sur la main-d'œuvre sans demander de simuler chaque microbe.
-- **Décision** : le **froid** rend malade ; les **corps non traités** aussi (A-16), ainsi que la décontamination faite par d'autres que les équipes sanitaires.
+- **Décision** : le **froid** rend malade ; les **corps non traités** aussi (A-16), ainsi que la décontamination faite par d'autres que les équipes sanitaires (la brigade d'évacuation des corps en fait partie).
 - **Décision** : un malade se soigne avec des **médicaments** ([RESOURCES.md](game-elements/resources/RESOURCES.md#santé)) ; sans médicaments, il a une **chance de mourir**. Un ouvrier ou un civil malade **ne peut pas travailler** ; un soldat malade est **diminué**, pas inapte.
 - **Décision** : une **carte de risque sanitaire** par tile, champ scalaire **grossier** (cases de 50 à 100 m) et **lent** (mis à jour chaque minute de jeu). Elle additionne les sources locales : corps non traités, eaux usées, eau non potable consommée, surpopulation des logements. Un léger flou fait déborder le risque autour de chaque source. Analogie : une carte de chaleur des vulnérabilités, recalculée périodiquement à partir de l'inventaire. Coût négligeable.
 - **Décision** : **pas de contagion** entre personnes ; **pas de prévention** (ni vaccins, ni constructions d'hygiène). On agit sur les causes : corps, eau, logement, froid.
@@ -462,7 +463,8 @@ Principe général proposé : **ne simuler finement que là où ça compte**, et
 - **Décision** (2026-11-27, recommandation adoptée par défaut, révisable) : les **fossés et talus** du génie modifient eux aussi le relief, par le même mécanisme.
 - **Décision** (2026-11-27, recommandation adoptée par défaut, révisable) : un cratère sur une chaussée la **coupe pour les véhicules à roues** (les chenillés passent) jusqu'à ce que le génie le comble ; la recherche de chemin le traite comme une coupure.
 - **Décision** (2026-11-27) : après un cratère, un fossé ou un talus, la **zone accessible** et le **franchissable de 2 m**, précalculés par la chaîne, sont **recalculés localement** sur la tile par le serveur, et enregistrés avec la différence du relief.
-- **Décision** (2026-11-27) : un cratère coupe aussi les **voies ferrées** et les **pistes d'aviation** jusqu'à son comblement par le génie.
+- **Décision** (2026-11-27) : un cratère coupe aussi les **voies ferrées** et les **pistes d'aviation** jusqu'à son comblement par le génie (sur une voie ferrée, par le régiment de chemin de fer : décision suivante).
+- **Décision** (2026-11-29) : sur une **voie ferrée**, cratère, obstruction ou coupure ne sont réparés que par le **régiment de chemin de fer** ([gares](game-elements/locations/gares.md)) ; le génie garde les routes et les pistes.
 - **Statut** : Décidé (2026-11-27).
 
 ### B-06 — Licences des données
@@ -583,7 +585,8 @@ Principe général proposé : **ne simuler finement que là où ça compte**, et
 - **Décision** (2026-11-27) : si le chef est tué, le **suivant dans l'ordre de commandement** prend le relais automatiquement.
 - **Décision** (2026-11-27, recommandation adoptée par défaut, révisable) : les joueurs peuvent **détacher ou rattacher** des unités (groupes ad hoc) ; c'est un ordre comme un autre.
 - **Décision** (2026-11-27) : un ordre donné par un joueur à un échelon inférieur **survit** aux passages suivants du chef ; il n'est remplacé que par un **nouvel ordre** donné au chef ou à l'unité (le dernier ordre l'emporte).
-- **Statut** : Décidé (2026-11-27).
+- **Décision** (2026-11-29) : la **brigade n'est pas un échelon commandable** : la hiérarchie en jeu s'arrête au **régiment**. Brigades, divisions et commandements ne sont que l'organigramme du scénario ([G-06](#g-06--état-initial-du-monde)).
+- **Statut** : Décidé (2026-11-27, 2026-11-29).
 
 ### D-02 — IA des unités amies
 
@@ -852,8 +855,29 @@ Principe général proposé : **ne simuler finement que là où ça compte**, et
   - les brigades sont stationnées à **La Réunion** et en **Guyane** : en **Guyane**, la division de débarquement, la brigade de garnison, la logistique, les forces spéciales et les hélicoptères ; à **La Réunion**, la division de reconquête blindée, l'artillerie, le renseignement et la maintenance ;
   - une **brigade d'évacuation des corps**, nouvelle, sous le commandement de la logistique, avec des moyens du génie (terrassement, incinérateurs) ; recommandation adoptée par défaut pour son rattachement, révisable ;
   - la **Légion** accepte **toutes les origines** (étrangers évacués, Français, volontaires d'outre-mer) ;
-  - la brigade de sapeurs-pompiers de Paris, la gendarmerie départementale et les forces de Djibouti, des Émirats et du Pacifique **disparaissent**.
-- **À décider** : les régiments de la brigade de garnison, de la brigade portuaire et de la brigade d'évacuation des corps.
+  - la brigade de sapeurs-pompiers de Paris, le bataillon de marins-pompiers de Marseille, la gendarmerie départementale et les forces de Djibouti, des Émirats et du Pacifique **disparaissent**, patrouilleurs du Pacifique compris.
+- **Décision** (2026-11-29) : au début de la partie, **toute la force d'invasion est au large de la Normandie**, brigades de Guyane et de La Réunion comprises : le stationnement est celui du temps de paix, pas une position de départ.
+- **Décision** (2026-11-29) : rôles des nouvelles formations en jeu :
+  - la **brigade de garnison** assure la **sécurité des zones reconquises**, à la place de la gendarmerie et de la police, qui gardent les points de contrôle et l'encadrement des civils ([gendarmerie et police](game-elements/units/soutien/gendarmerie-police.md)) ;
+  - la **brigade portuaire** est la **seule** à pouvoir tenir un port et le faire fonctionner ([ports](game-elements/locations/ports.md)) ;
+  - le **régiment de chemin de fer** est le **seul** à réparer les voies et à rendre une gare opérationnelle ; sa garnison seule rend une gare utilisable ([gares](game-elements/locations/gares.md)) ; tout le monde peut toujours conduire un train ;
+  - la **brigade d'évacuation des corps** ramasse les corps comme les équipes sanitaires ([A-16](#a-16--gestion-des-corps)) ;
+  - le **sauvetage des poches de survivants** est ouvert à **toute unité** ; les forces spéciales y sont orientées, sans exclusivité ;
+  - les **forces spéciales** peuvent être **formées pendant la partie** (la règle de ressource finie est abandonnée).
+- **Décision** (2026-11-29) : précisions sur ces formations :
+  - les soldats du **régiment de chemin de fer** ne comptent comme génie **que pour les gares** ; ceux de la **brigade portuaire** **que pour les ports**, base navale comprise (sa garnison de 100 vient de la brigade portuaire seule) ;
+  - le régiment de chemin de fer comble les cratères des voies avec **ses propres engins** ;
+  - **pas de fiche** pour leurs soldats : des sapeurs distingués par leur régiment dans le catalogue ;
+  - **toute unité** peut être formée pendant la partie, ces deux-là comprises : former des unités inutiles est un choix du joueur ;
+  - la **brigade d'évacuation des corps** n'a **pas d'armement** et **creuse elle-même** ses fosses communes, avec ses engins de terrassement ;
+  - la **brigade de garnison** garde les colonies et patrouille contre les zombies isolés dans les zones reconquises ; ses soldats sont des **fantassins ordinaires** (chefs de groupe, fusiliers, mitrailleurs…) ;
+  - les navires de colons et de la flotte de transport sont décrits dans le **catalogue**, avec une **ligne dans UNITS.md** ;
+  - les **forces spéciales** se forment à partir de **soldats réguliers d'expérience élevée**, dans un **camp d'entraînement** tenu, en un temps **long** (recommandation adoptée par défaut, révisable) ;
+  - dans le scénario officiel, le groupe de combat de départ doit être **au large** de la Normandie, comme le reste de la force ; en attendant les navires dans `beta1-server`, il reste à Brest comme **bouche-trou de développement**.
+- **Décision** (2026-11-29) : les **forces de souveraineté** (Antilles, Guyane, océan Indien), les **patrouilleurs d'outre-mer** et les **SNLE** restent sur leur territoire ou en patrouille au début de la partie, hors de la force d'invasion.
+- **Décision** (2026-11-29) : les unités se forment dans un **camp d'entraînement** tenu ([bases militaires](game-elements/locations/bases-militaires.md)).
+- **Décision** (2026-11-29) : **pas de fiche** pour les navires civils réquisitionnés de la flotte de transport : ce niveau de détail n'est pas retenu. Les fiches aériennes ne changent pas pour la chasse réduite.
+- **À décider** : les régiments de la brigade de garnison, de la brigade portuaire et de la brigade d'évacuation des corps ; à partir de qui se forment les unités (colons, soldats existants), et avec quelles ressources (plus tard).
 - **Statut** : Décidé (2026-11-27, 2026-11-29) ; composition détaillée de la force d'invasion et régiments des nouvelles brigades à écrire.
 
 ### G-07 — Conditions de victoire et de défaite

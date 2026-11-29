@@ -30,8 +30,15 @@
 
 ## Face aux zombies
 
-- Excellents combattants, mais peu nombreux et irremplaçables : chaque perte est définitive.
+- Excellents combattants, mais peu nombreux et longs à former : chaque perte coûte cher.
 
 ## Décisions
 
-- Ressource finie : aucune formation de forces spéciales n'est possible pendant la partie.
+- (abandonnée) Ressource finie : aucune formation de forces spéciales n'est possible pendant la partie.
+- **Formation possible pendant la partie** (2026-11-29), avec le recrutement massif ([G-06](../../../OPEN-PROBLEMS.md#g-06--état-initial-du-monde)).
+- Le sauvetage des poches de survivants est leur orientation, **pas une exclusivité** : toute unité peut secourir une poche ([survivants](../../locations/survivants.md)).
+- **Formation** : à partir de **soldats réguliers d'expérience élevée**, dans un camp d'entraînement tenu ([bases militaires](../../locations/bases-militaires.md)), en un temps **long** (2026-11-29 ; origine et durée : recommandation adoptée par défaut, révisable).
+
+## Questions ouvertes
+
+- Aucune pour l'instant.

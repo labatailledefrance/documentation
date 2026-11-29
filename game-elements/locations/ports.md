@@ -15,7 +15,7 @@
 ## Prise de contrôle
 
 - **Déminer** le port : tous les ports de métropole sont minés au début de la partie, sauf Brest ([SYSTEMES.md](../systemes/SYSTEMES.md#état-initial-de-la-partie)). Le déminage revient aux [chasseurs de mines](../units/naval/chasseurs-de-mines.md).
-- Y installer une **garnison du génie**, civil ou militaire : 100 pour un port de commerce ou militaire, 10 pour un port de pêche ou de plaisance. Sans elle, le port n'est pas utilisable (règle commune, voir [LOCATIONS.md](LOCATIONS.md#règles-communes)).
+- Y installer une **garnison de la brigade portuaire** : 100 pour un port de commerce ou militaire, 10 pour un port de pêche ou de plaisance. Sans elle, le port n'est pas utilisable. Ni le génie militaire ni le génie civil ne suffisent (exception à la règle commune, voir [LOCATIONS.md](LOCATIONS.md#règles-communes)).
 
 ## Données
 
@@ -27,7 +27,8 @@
 - Les ports permettent une logistique navale.
 - Un port reconquis est un port déminé et tenu par sa garnison.
 - Tirant d'eau, longueur des quais et marée limitent les navires qui peuvent y accoster.
-- Garnison du génie : 100 (commerce, militaire), 10 (pêche, plaisance). Un port mixte est un grand port dès qu'il a un quai de commerce ou militaire.
+- (abandonnée) Garnison du génie : 100 (commerce, militaire), 10 (pêche, plaisance).
+- Seule la **brigade portuaire** tient un port et le fait fonctionner : garnison de 100 (commerce, militaire) ou de 10 (pêche, plaisance), de ses soldats seulement, qui ne comptent comme génie que pour les ports, base navale comprise (2026-11-29, [G-06](../../OPEN-PROBLEMS.md#g-06--état-initial-du-monde)). Un port mixte est un grand port dès qu'il a un quai de commerce ou militaire.
 - Pas de grues ni de portiques à remettre en service.
 
 ## Questions ouvertes

@@ -48,7 +48,7 @@ Un véhicule est un contenant : chaque membre d'équipage et chaque passager est
 
 ### Chaîne de commandement et IA
 
-- **Échelons réels** : équipe, groupe, section, compagnie, régiment ; bâtiment, groupe naval ; patrouille aérienne. Décrits dans le catalogue ([D-01](../../OPEN-PROBLEMS.md#d-01--du-soldat-à-larmée)).
+- **Échelons réels** : équipe, groupe, section, compagnie, régiment ; bâtiment, groupe naval ; patrouille aérienne. La brigade et au-dessus ne sont pas commandables. Décrits dans le catalogue ([D-01](../../OPEN-PROBLEMS.md#d-01--du-soldat-à-larmée)).
 - Un ordre donné à un échelon est **décomposé par l'IA du chef** en ordres aux échelons inférieurs (répartition du secteur, formation). Si le chef est tué, le suivant dans l'ordre de commandement prend le relais. Un ordre donné directement à un échelon inférieur survit aux passages du chef, jusqu'au prochain ordre.
 - Les joueurs peuvent **détacher ou rattacher** des unités : c'est un ordre comme un autre (révisable).
 - **IA** : un ordre est un **état désiré**, que l'unité poursuit par une boucle de réconciliation ; ses **réflexes** (riposter, se mettre à couvert, se replier, se ravitailler) sont choisis par des scores d'utilité et suspendent l'ordre sans l'effacer. Les seuils (repli, munitions basses, pertes) sont des données du catalogue, par type d'unité ([D-02](../../OPEN-PROBLEMS.md#d-02--ia-des-unités-amies), révisable).
@@ -85,7 +85,7 @@ Les unités non combattantes sont au cœur du jeu. Toute munition tirée doit av
 
 ### Génie militaire et génie civil
 
-Le génie militaire ([sapeurs](infanterie/sapeur.md)) et le génie civil ([équipes de génie civil](soutien/equipes-genie-civil.md)) ont les mêmes compétences de génie : remise en service des infrastructures (centrales nucléaires, notamment), garnison des lieux (CTM, centrales, bases aériennes, gares, ports) ([LOCATIONS.md](../locations/LOCATIONS.md#règles-communes)). Le génie militaire a en plus des compétences de combat.
+Le génie militaire ([sapeurs](infanterie/sapeur.md)) et le génie civil ([équipes de génie civil](soutien/equipes-genie-civil.md)) ont les mêmes compétences de génie : remise en service des infrastructures (centrales nucléaires, notamment), garnison des lieux (CTM, centrales, bases aériennes) ([LOCATIONS.md](../locations/LOCATIONS.md#règles-communes)). Le génie militaire a en plus des compétences de combat. Les **gares** ne sont tenues que par le **régiment de chemin de fer**, qui seul répare les voies, et les **ports** (bases navales comprises) que par la **brigade portuaire** ; leurs soldats sont des sapeurs, sans fiche propre, qui ne comptent comme génie que pour ces lieux ([G-06](../../OPEN-PROBLEMS.md#g-06--état-initial-du-monde)).
 
 ### Pas de politique
 
@@ -161,6 +161,7 @@ La politique n'est pas simulée. L'arme nucléaire est utilisable comme une arme
 - [Engins de débarquement](naval/engins-de-debarquement.md)
 - [SNA Suffren](naval/sna-suffren.md)
 - [SNLE Triomphant](naval/snle-triomphant.md)
+- Navires civils réquisitionnés (flotte de transport, navires de colons : ferries, rouliers, porte-conteneurs, pétroliers) : sans fiche, décrits dans le catalogue seulement ([G-06](../../OPEN-PROBLEMS.md#g-06--état-initial-du-monde)).
 - [Chasseurs de mines](naval/chasseurs-de-mines.md)
 - [Patrouilleurs et vedettes](naval/patrouilleurs.md)
 
