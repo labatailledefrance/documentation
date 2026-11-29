@@ -32,7 +32,7 @@ Les lieux sont notés sur la carte du jeu, **à plat comme sur le globe**, par *
 - **Catégories** : données du mod `base` (identifiant, clé de traduction, symbole, zoom minimal, visible par défaut) ; un mod peut en ajouter.
 - **Listes géographiques** écrites à la main (identifiants BD TOPO) : entrées de la publication des tiles, dans `beta1-datachain`.
 - **Interrupteurs** propres à chaque joueur, gardés dans son navigateur ; rien côté serveur.
-- **Catégories denses** (gares, ports de plaisance, aérodromes, hôpitaux) : seuls les sites principaux quand on dézoome, comme une carte routière. Le critère vient des **données** (classe ou importance dans la BD TOPO), sans liste écrite à la main.
+- **Catégories denses** (mairies, gares, ports de plaisance, aérodromes, hôpitaux) : seuls les sites principaux quand on dézoome, comme une carte routière, sur la carte comme sur le globe. Les **mairies** sont masquées par défaut. Le critère vient des **données** (classe ou importance dans la BD TOPO), sans liste écrite à la main.
 
 ## Structure d'une fiche de lieu
 
@@ -62,7 +62,8 @@ Identité, Rôle en jeu, Prise de contrôle, Remise en service (s'il y a lieu), 
 - **Groupes électrogènes** : un hôpital, une usine, une raffinerie ou une usine d'eau potable situé dans une région éteinte peut tourner sur groupes électrogènes, alimentés en Gazole routier (2026-11-27, recommandation adoptée par défaut, révisable).
 - (2026-11-27) Chaque catégorie de lieux et chaque couche dynamique a son interrupteur sur la carte (voir *Carte et calques*).
 - (2026-11-29) Tous les lieux répertoriés sont affichés en vue carte **et sur le globe**, un bouton par catégorie. Nouveau lieu : la **FOB Ouessant**, tenue dès le début, dans sa propre catégorie.
+- (2026-11-29) Sur le globe aussi, les **catégories denses** (mairies, gares, aérodromes, ports de plaisance) n'affichent que leurs **sites principaux** au dézoom ; certaines catégories sont **masquées par défaut** : les **mairies** (environ 35 000), les autres visibles (recommandation adoptée par défaut, révisable).
 
 ## Questions ouvertes
 
-- Sur le globe, les catégories denses (mairies, gares, aérodromes, ports de plaisance) n'affichent-elles que leurs sites principaux, et certaines catégories sont-elles masquées par défaut ? (pas encore décidé, 2026-11-29)
+- Aucune pour l'instant.
