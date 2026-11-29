@@ -16,9 +16,13 @@
 
 Le jeu se déroule en France, en 2030. L'humanité est en train de perdre, mais elle peut encore gagner : non pas grâce à des super-armes ou à des batailles épiques, mais par une planification rigoureuse, une logistique solide et de lourds sacrifices.
 
+En 2020, une épidémie de virus zombie se propage depuis Moscou. La France est dépassée, dans son équipement comme dans ses doctrines de combat.
+
+Dix ans plus tard, la **6e République** s'est restructurée. Grâce à une **planification communiste de l'économie** et à un **recrutement massif** dans les forces armées, l'outre-mer est désormais capable de soutenir la projection d'une force d'invasion vers la métropole, et l'effort de guerre qui suivra. Ce contexte reste un décor : il n'y a pas de politique simulée.
+
 La métropole est entièrement perdue : sa population a été zombifiée, à l'exception de quelques rares poches isolées de survivants. L'outre-mer a survécu intact. Avant l'effondrement, une évacuation par la mer y a conduit environ 7 millions de personnes : environ 10 millions d'humains y vivent désormais.
 
-Une force d'invasion a été rassemblée. Elle doit débarquer en Normandie avec pour objectif de reprendre Brest et de reprendre le contrôle de la FOST et de sa principale base d'opérations, puis, à partir de cette tête de pont, de reconquérir le territoire national. Le jeu commence au débarquement.
+Les états-majors des armées se sont repliés à **Saint-Martin**, d'où ils commandent la reconquête (un décor : ni lieu ni cible en jeu). Une force d'invasion a été rassemblée. Elle doit débarquer en Normandie avec pour objectif de reprendre Brest et de reprendre le contrôle de la FOST et de sa principale base d'opérations, puis, à partir de cette tête de pont, de reconquérir le territoire national. Le jeu commence au débarquement.
 
 Des navires chargés de civils attendent au large de Brest. Le joueur les débarque et les installe où il veut sur le territoire reconquis, puis par tout port repris. Ces **colons** sont la main-d'œuvre de la reconquête : il faut leur reprendre des villes et des villages, les fortifier, les protéger et les approvisionner. Une colonie qui tombe est perdue, et ses habitants rejoignent les zombies.
 

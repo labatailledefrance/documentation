@@ -3,7 +3,7 @@
 ## Identité
 
 - Catégorie : infanterie — Contrôle : [O]
-- Rôle : raids, reconnaissance profonde, sauvetage, missions à fort enjeu.
+- Rôle : **reconnaissance dans la profondeur** et **sauvetage des poches de survivants** ; raids ponctuels ([G-06](../../../OPEN-PROBLEMS.md#g-06--état-initial-du-monde)).
 - Unités : commandos marine, 1er RPIMa, 13e RDP, CPA 10.
 
 ## Armement

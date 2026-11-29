@@ -4,7 +4,7 @@
 
 - Catégorie : naval — Contrôle : [A]
 - Rôle : déminage des approches maritimes et des ports.
-- Statut 2030 : six des huit chasseurs de mines tripartites (CMT) seront retirés d'ici 2030 (audition du chef d'état-major de la Marine, avril 2026) ; leurs successeurs, les bâtiments de guerre des mines du système **SLAM-F** (drones), n'entrent en service qu'après 2030. En attendant, deux navires modulaires affrétés servent de bâtiments-mères pour les drones.
+- Statut 2030 : le retrait de six des huit chasseurs de mines tripartites (CMT), prévu d'ici 2030 dans la réalité (audition du chef d'état-major de la Marine, avril 2026), est **annulé** dans le jeu : la guerre des mines est une priorité de la reconquête ([G-06](../../../OPEN-PROBLEMS.md#g-06--état-initial-du-monde)). Les bâtiments-mères affrétés pour les drones de déminage restent en service ; les bâtiments du système **SLAM-F** n'arrivent qu'après 2030.
 
 ## Postes
 
@@ -46,7 +46,9 @@ L'équipage n'est pas commandable à bord.
 ## Décisions
 
 - Au début de la partie, tous les ports sont minés, sauf Brest, déminé avant le débarquement.
+- La guerre des mines est une **priorité** de la Marine réorganisée : elle forme une force à part, la force de guerre des mines ([G-06](../../../OPEN-PROBLEMS.md#g-06--état-initial-du-monde)).
+- Le **retrait des CMT** prévu d'ici 2030 est **annulé** : les CMT en service en 2026 le sont encore au début de la partie.
 
 ## Questions ouvertes
 
-- Noms des deux CMT restant en 2030 : à vérifier (en service en 2025-2026 : Sagittaire, Andromède, Céphée, L'Aigle notamment ; le Persée a quitté le service fin 2025).
+- Liste des CMT en service en 2026, donc au début de la partie : à vérifier (en service en 2025-2026 : Sagittaire, Andromède, Céphée, L'Aigle notamment ; le Persée a quitté le service fin 2025).
