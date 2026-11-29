@@ -19,7 +19,11 @@ Une entrée par poche, sous la forme :
 | Lieu | Commune (département) | Type de site | Effectif | Ressources sur place | Notes |
 |---|---|---|---|---|---|
 
-(aucune poche pour l'instant : la liste est à écrire dans le scénario du mod `base`)
+| Mont-Saint-Michel | Le Mont-Saint-Michel (Manche) | Île fortifiée, abbaye | moyen | moyennes | Isolé par la marée ; résistance **longue** |
+| Château de Chambord | Chambord (Loir-et-Cher) | Château, domaine clos de murs | faible | faibles | Pas de remparts ; résistance **courte** |
+| Cité de Carcassonne | Carcassonne (Aude) | Cité médiévale fortifiée, château comtal | moyen | moyennes | Double enceinte ; résistance **longue** |
+
+Les douze autres poches restent à choisir. Effectifs, ressources et durées de résistance : recommandation adoptée par défaut, révisable ; quantités dans le scénario du mod `base`.
 
 ## Décisions
 
@@ -27,7 +31,8 @@ Une entrée par poche, sous la forme :
 - Une quinzaine de poches, dispersées, sur des sites plausibles ; simulées comme des colonies ; durée de résistance qualitative ; liste dans le scénario du mod `base` (2026-11-27, recommandation adoptée par défaut, révisable).
 - **Toute unité** peut secourir une poche ; les [forces spéciales](../units/infanterie/forces-speciales.md) y sont orientées, sans exclusivité (2026-11-29, [G-06](../../OPEN-PROBLEMS.md#g-06--état-initial-du-monde)).
 - Les quantités (stocks, effectifs) sont dans le mod `base`, fixées en tests de jeu ([D-06](../../OPEN-PROBLEMS.md#d-06--équilibrage)).
+- (2026-11-29) Trois premières poches : **Mont-Saint-Michel**, **château de Chambord**, **Cité de Carcassonne** (le « château de Carcassonne » : la Cité et son château comtal). Effectif, ressources et résistance de chacune : recommandation adoptée par défaut, révisable.
 
 ## Questions ouvertes
 
-- Choisir les quinze sites.
+- Choisir les douze autres sites.

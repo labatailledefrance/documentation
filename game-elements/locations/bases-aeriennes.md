@@ -39,7 +39,7 @@
 
 - Aéroports civils : tous ceux des données, sans liste écrite à la main.
 - **Aérodromes secondaires** (aéroclubs, pistes en herbe) : tous ceux des données ; ils comptent comme des pistes, limitées par leur longueur et leur revêtement.
-- Les bases et aéroports d'outre-mer sont en tiles sûres dès le début.
+- Les bases et aéroports d'outre-mer sont en tiles sûres dès le début, comme l'aérodrome de la [FOB Ouessant](fob-ouessant.md).
 
 ## Rôle en jeu
 
