@@ -4,7 +4,7 @@
 
 - Catégorie : soutien — Contrôle : [O]
 - Rôle : lutte contre l'incendie, secours, désincarcération, décontamination.
-- Statut : militaires à Paris (BSPP) et à Marseille (BMPM), civils ailleurs.
+- Statut : la brigade de sapeurs-pompiers de Paris (BSPP) n'existe plus en 2030 ([G-06](../../../OPEN-PROBLEMS.md#g-06--état-initial-du-monde)) ; sort des marins-pompiers de Marseille (BMPM) à décider ; civils ailleurs.
 
 ## Armement
 

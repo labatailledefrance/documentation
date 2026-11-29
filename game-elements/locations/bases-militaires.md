@@ -9,7 +9,7 @@
   - **dépôts de munitions** du Service interarmées des munitions (SIMu) ;
   - **camps d'entraînement** (Mailly, Mourmelon, Suippes, Canjuers, Coëtquidan…), traités comme les autres bases ;
   - **bases aériennes sans piste** : BA 101 Toulouse, BA 110 Creil, BA 921 Taverny, BA 928 Brest-Loperhet, BA 942 Lyon-Mont Verdun, écoles (BA 721 Rochefort, BA 749 Grenoble) ; à vérifier.
-- Liste : **écrite à la main** (identifiants BD TOPO), d'après les listes ci-dessous. Recensement du 2026-11-27, tiré de Wikipédia ; **à vérifier pour 2030** (dissolutions, déménagements).
+- Liste : **écrite à la main** (identifiants BD TOPO), d'après les listes ci-dessous. Recensement du 2026-11-27, tiré de Wikipédia ; emprises **à vérifier**.
 
 ### Bases navales
 
@@ -40,7 +40,7 @@ Les communes viennent d'un résumé de la page du SIMu : à vérifier une à une
 
 ### Quartiers des régiments
 
-Garnisons des régiments en activité en 2026, hors étranger et hors Pacifique. Un quartier peut accueillir plusieurs régiments : la carte en affiche un symbole par emprise.
+Garnisons des régiments en activité en 2026, hors étranger et hors Pacifique. En 2030, ces régiments sont dans les brigades stationnées à La Réunion et en Guyane ([G-06](../../OPEN-PROBLEMS.md#g-06--état-initial-du-monde)) : en métropole, ces quartiers ne sont plus que des **emprises vides**, avec leurs stocks partiels. Un quartier peut accueillir plusieurs régiments : la carte en affiche un symbole par emprise.
 
 | Arme | Régiment : garnison |
 |---|---|

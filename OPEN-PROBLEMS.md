@@ -297,7 +297,7 @@ Principe général proposé : **ne simuler finement que là où ça compte**, et
 - **Constat** (P-07, [résultats](https://github.com/labatailledefrance/prototypes/blob/main/p07-chaine-manche/README.md)) : répartition dasymétrique des carreaux de 200 m sur les bâtiments résidentiels, au prorata du plancher, par la méthode du plus fort reste : somme exacte, indépendante de l'ordre, identique pour deux départements voisins. 1 % des habitants de la Manche tombent dans un carreau sans bâtiment et sont posés sur des points. Filosofi compte 1,5 % (Manche) à 3,4 % (Paris) d'habitants de moins que la population légale (sans les communautés, à vérifier).
 - **Piste** (P-07) : la chaîne stocke les **habitants** par fragment ; le nombre de zombies (habitants moins les évacués) se calcule à la création de la partie.
 - **Décision** (P-07) : les habitants initiaux viennent des **carreaux de 200 m** de l'INSEE (Filosofi), répartis sur les bâtiments résidentiels au prorata du plancher (plus fort reste), puis **complétés, commune par commune, jusqu'à la population légale** (population des communautés absente de Filosofi), avec la même répartition. La chaîne stocke les habitants ; les zombies (habitants moins les évacués) se calculent à la création de la partie.
-- **Décision** (P-26, révisable) : **population** depuis les carreaux INSEE de **200 m** en métropole, de **1 km** en Martinique et à La Réunion, et la population **communale** ailleurs. Saint-Barthélemy et Saint-Martin sont absents de la BD TOPO ; leurs chiffres sont à vérifier.
+- **Décision** (P-26, révisable) : **population** depuis les carreaux INSEE de **200 m** en métropole, de **1 km** en Martinique et à La Réunion, et la population **communale** ailleurs. Saint-Barthélemy et Saint-Martin n'ont pas de carreaux INSEE ; leurs chiffres sont à vérifier. **Correction** (2026-11-29) : contrairement à ce qui était écrit ici, ils sont **présents dans la BD TOPO** (paquets D977 et D978 ; Saint-Martin : 16 141 bâtiments, 3 965 tronçons de route).
 - **Statut** : Décidé.
 
 ### A-11 — Météo et marées
@@ -409,6 +409,8 @@ Principe général proposé : **ne simuler finement que là où ça compte**, et
 - **Décision** : les zombies n'entrent dans un bâtiment **que s'il contient des humains**. Les humains à l'intérieur sont **perçus** (vus par les fenêtres, entendus quand ils tirent). **Tous** peuvent tirer par les fenêtres.
 - **Décision** : quand un bâtiment n'a plus d'humains (morts, zombifiés ou sortis), ses zombies en **sortent aussitôt**. À l'activation d'une tile, tous les zombies sont placés **dans les rues**.
 - **À décider** : liste des monuments modélisés fidèlement.
+- **Décision** (2026-11-29, **abandonnée** : fondée sur un constat faux) : Saint-Martin, crue absente de la BD TOPO, n'aurait eu ni bâtiments ni routes.
+- **Décision** (2026-11-29) : **Saint-Martin** est couverte par la BD TOPO (D978) : elle est traitée comme les autres territoires, bâtiments et routes compris.
 - **Constat** (P-01) : la BD TOPO ne contient ni porches, ni passages sous immeuble. Dans les tiles denses de Paris, 18 à 30 % de l'espace non bâti est une cour fermée, inaccessible depuis la rue.
 - **Décision** : la génération **perce automatiquement un passage** entre chaque cour fermée et la rue la plus proche.
 - **Décision** (P-03) : les passages de moins de 2 m de large (environ 1 % des rues, invisibles pour les flow fields de 2 m) sont **percés ou élargis** à la génération, comme les porches.
@@ -837,7 +839,22 @@ Principe général proposé : **ne simuler finement que là où ça compte**, et
 - **Décision** (2026-11-27) : la **liste des dégâts initiaux** vit dans le scénario du mod `base`, à côté de la force d'invasion.
 - **Décision** (2026-11-27, recommandation adoptée par défaut, révisable) : les **dépôts pétroliers** et les **hôpitaux** gardent eux aussi une partie de leurs stocks ([raffineries](game-elements/locations/raffineries.md), [hôpitaux](game-elements/locations/hopitaux.md)).
 - **Décision** (2026-11-27, recommandation adoptée par défaut, révisable) : une **quinzaine de poches de survivants**, dispersées, sur des sites plausibles, décrites dans le scénario du mod `base` ([survivants](game-elements/locations/survivants.md)).
-- **Statut** : Décidé (2026-11-27) ; composition de la force d'invasion à écrire.
+- **Décision** (2026-11-29) : la force d'invasion part de l'**armée actuelle**, réorganisée (ci-dessous). **Tous les commandements** au-dessus de la brigade (état-major des armées, états-majors d'armée, CFOT, corps, divisions, commandements spécialisés, services interarmées) **siègent à Saint-Martin** ; les forces de souveraineté (Antilles, Guyane, océan Indien) gardent leur état-major sur leur territoire. Ces commandements sont un **décor du scénario** : ni lieu sur la carte, ni cible, aucun effet en jeu. L'organigramme, arrêté à la brigade, est sur le site : [labatailledefrance.fr/organigramme](https://labatailledefrance.fr/organigramme/) (source : https://github.com/labatailledefrance/website/blob/main/src/organigramme/donnees.ts).
+- **Décision** (2026-11-29) : **réorganisation** de l'armée de 2026 pour la reconquête (organigramme sur le site, arrêté à la brigade) :
+  - le commandement Terre pour l'Europe, le corps européen et la brigade franco-allemande disparaissent au profit d'un **corps de reconquête** unique ;
+  - **deux divisions** : une **division de débarquement** (troupes de marine, parachutistes, brigade légère blindée), qui ouvre la tête de pont, et une **division de reconquête** blindée, qui avance ensuite ;
+  - **une brigade de garnison**, nouvelle, tient les zones reprises et protège les colons ;
+  - logistique renforcée : une **brigade portuaire** et un **régiment de chemin de fer**, recréés ;
+  - Marine : priorité à la **guerre des mines** (une **force de guerre des mines** à part ; le retrait des chasseurs de mines tripartites prévu d'ici 2030 est annulé) et à une **flotte de transport** faite de navires civils réquisitionnés ;
+  - armée de l'Air et de l'Espace : **chasse réduite** au profit du **transport** et des **drones** ;
+  - **forces spéciales** réorientées vers la reconnaissance dans la profondeur et le **sauvetage des poches de survivants** ;
+  - la **Légion étrangère** existe toujours ;
+  - les brigades sont stationnées à **La Réunion** et en **Guyane** : en **Guyane**, la division de débarquement, la brigade de garnison, la logistique, les forces spéciales et les hélicoptères ; à **La Réunion**, la division de reconquête blindée, l'artillerie, le renseignement et la maintenance ;
+  - une **brigade d'évacuation des corps**, nouvelle, sous le commandement de la logistique, avec des moyens du génie (terrassement, incinérateurs) ; recommandation adoptée par défaut pour son rattachement, révisable ;
+  - la **Légion** accepte **toutes les origines** (étrangers évacués, Français, volontaires d'outre-mer) ;
+  - la brigade de sapeurs-pompiers de Paris, la gendarmerie départementale et les forces de Djibouti, des Émirats et du Pacifique **disparaissent**.
+- **À décider** : les régiments de la brigade de garnison, de la brigade portuaire et de la brigade d'évacuation des corps.
+- **Statut** : Décidé (2026-11-27, 2026-11-29) ; composition détaillée de la force d'invasion et régiments des nouvelles brigades à écrire.
 
 ### G-07 — Conditions de victoire et de défaite
 
