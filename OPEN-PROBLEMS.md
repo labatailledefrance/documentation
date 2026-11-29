@@ -546,7 +546,8 @@ Principe général proposé : **ne simuler finement que là où ça compte**, et
 - **Constat** (P-25) : parcours et survol à 1,5 km/s : frame p99 11,1 ms, max 18,6 ms ; les pics de 50 ms venaient des allocations de mémoire graphique. Critère manqué : mémoire du client, 3,8 Go après deux tours et en hausse lente, cause non identifiée (hors du tas Rust) ; une frame de 46,8 ms sur 84 148.
 - **Constat** (P-25) : les pics de frame venaient des **allocations de mémoire graphique** : blocs wgpu de 16 à 32 Mo et dalles de maillages fixes de 64 Mo font passer de 5 à 11 frames au-dessus de 33 ms à zéro par parcours. Mémoire du client : 480 à 560 Mo vivants côté Rust, stables (allocateur compteur) ; le reste est hors du tas Rust (bibliothèques C, wgpu, pilote). mimalloc et les seuils de la glibc n'y changent presque rien. Recommandation : trouver la cause avant P-23.
 - **Constat** (P-26) : le client joue sur son cache quand le serveur est coupé (hors cache : de la mer ; sans cache : un message clair) ; un cache corrompu exprès est retéléchargé, même image.
-- **Statut** : Piste.
+- **Décision** (2026-11-29) : un **écran de chargement court au démarrage** du client, et seulement là : fichiers nationaux (index, lieux, terres du monde, liste des paquets, police), niveaux grossiers de la carte (tuiles de 32 km et plus), tiles autour de la caméra de départ ; quelques Mo, quelques secondes. Ensuite, streaming sans écran de chargement. Pas de préchargement de toute la France (122 Go de tiles, 4,4 Go de carte).
+- **Statut** : Décidé (écran de démarrage, 2026-11-29) ; Piste (streaming).
 
 ### C-05 — Rendu des foules
 
@@ -956,6 +957,7 @@ Principe général proposé : **ne simuler finement que là où ça compte**, et
 - **Constat** (P-24) : avec 26 750 zombies, un client qui voit 1,5 km reçoit **32 ko/s** (p99 40 ko/s) ; un client qui voit toute la zone de 6 km, **475 ko/s**, presque 4 fois le budget de 125 ko/s par joueur. Envoyer chaque zombie (5 octets, 10 fois par seconde) ne passe pas à l'échelle de la vue éloignée.
 - **Décision** (P-24, recommandation adoptée par défaut, révisable) : zombies **individuels jusqu'à environ 1 km** de la caméra ; au-delà, **carte de densité** par case de 50 m ; positions en différences d'un état à l'autre. Objectif : **60 ko/s par client**, quelle que soit la vue. À valider dans P-22.
 - **Constat** (P-25) : navigation à l'estime et budget d'octets : 24 ko/s (p99 30) pour 8 600 zombies suivis, écart p99 0,85 m ; 3 ko/s au p99 en vue de carte.
+- **Décision** (2026-11-29) : avec beaucoup de joueurs, l'ingress limite les abus ; sur `/tiles/` (fichiers statiques et immuables), la limite porte sur le **débit**, pas sur le nombre de requêtes ; les limites strictes par requête restent pour `/ws` et les ordres. Le client réagit à un **429** en attendant, garde le niveau grossier affiché et redemande d'abord le centre de l'écran : la caméra ne bloque jamais.
 - **Statut** : Décidé (priorités, zombies en densité au-delà de 1 km, 60 ko/s visés) ; Prototype (P-22).
 
 ### H-06 — Diffusion des tiles
@@ -969,7 +971,8 @@ Principe général proposé : **ne simuler finement que là où ça compte**, et
 - **Décision** (2026-11-26) : les tiles font partie du chart `game`, dans le **même namespace** que le jeu. Un **Job** `datachain-<hash>` remplit une PVC `tiles` ; un **serveur de tiles** (nginx, distinct du client) la sert en lecture seule, comme le serveur de jeu la lit. Le Job n'est pas un hook Helm (la première génération dure des heures) : serveur de jeu et serveur de tiles attendent, dans un `initContainer`, que la publication soit marquée complète.
 - **Décision** (2026-11-26) : la publication est **adressée par ses entrées** (hash du manifeste des sources et du digest de l'image `beta1-datachain`), comme un store Nix : le chart connaît le dossier à servir avant qu'il existe. Le Job tourne à chaque installation ou mise à jour et sort aussitôt si le dossier existe ; sinon il produit `<hash>.partiel`, puis le renomme. Le fichier mobile `actuel` de P-26 disparaît.
 - **Décision** (2026-11-26) : deux PVC, `sources` (environ 720 Go) et `tiles` (environ 100 Go), **gardées à la désinstallation** (`helm.sh/resource-policy: keep`) : régénérer les tiles ne retélécharge pas les sources. Un seul pod orchestre la chaîne (un processus par département, puis le national, puis la publication), avec reprise ; c'est le seul pod autorisé à sortir, en 443, vers l'IGN et l'INSEE. Les sources déjà téléchargées pour P-26 sont copiées une fois dans la PVC `sources`.
-- **Statut** : Décidé (à la demande, sans CDN ; intégration au chart) ; Prototype (P-22).
+- **Décision** (2026-11-29) : le client **regroupe les plages HTTP** des tiles et tuiles voisines d'un même paquet (une requête pour plusieurs), pour diviser le nombre de requêtes ; **cache persistant** du navigateur (OPFS) pour les fichiers immuables, d'une session à l'autre ; l'**aperçu lointain** par bloc reste la piste du relief de loin. Ordre de travail : écran de démarrage, plages regroupées, gestion du 429, limite par débit dans le chart, cache OPFS.
+- **Statut** : Décidé (à la demande, sans CDN ; intégration au chart ; plages regroupées, cache OPFS, 2026-11-29) ; Prototype (P-22).
 
 ### H-07 — Remise à zéro du monde
 
