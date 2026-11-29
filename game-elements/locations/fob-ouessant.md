@@ -5,7 +5,7 @@
 - Type : base opérationnelle avancée (FOB), **déjà tenue au début de la partie**. Exemplaire unique.
 - Lieu : île d'Ouessant (Finistère), à une vingtaine de kilomètres à l'ouest de la pointe Saint-Mathieu, au large de Brest.
 - Nom sur la carte : **FOB Ouessant**, dans sa propre catégorie de lieux, avec son bouton ([LOCATIONS.md](LOCATIONS.md#carte-et-calques)).
-- Les habitants de l'île ont été évacués avec ceux du reste de la métropole ([G-06](../../OPEN-PROBLEMS.md#g-06--état-initial-du-monde)). L'île a été **nettoyée et occupée** par l'armée avant le début de la partie : **aucun zombie** n'y est au départ.
+- Les habitants de l'île ont été évacués avec ceux du reste de la métropole ([G-06](../../OPEN-PROBLEMS.md#g-06--état-initial-du-monde)). Au départ, **seulement des militaires** : aucun colon. L'île a été **nettoyée et occupée** par l'armée avant le début de la partie : **aucun zombie** n'y est au départ.
 
 ## Rôle en jeu
 
@@ -22,7 +22,8 @@ Recommandation adoptée par défaut, révisable ; quantités dans le scénario d
 - **Hélicoptères** de la division de débarquement, une partie seulement (le reste est embarqué sur les PHA au large de la Normandie) : [NH90 Caïman](../units/aerien/nh90-caiman.md) et [Caracal](../units/aerien/caracal.md) (transport, évacuation sanitaire, sauvetage), [Tigre](../units/aerien/tigre.md) (appui), [Gazelle](../units/aerien/gazelle.md) (reconnaissance) ; effectif **moyen**.
 - Sur l'aérodrome : des **zones de poser hélicoptère** et un **dépôt de carburant** (F-34), avec un **dépôt de munitions** pour les hélicoptères (30×113 mm, Roquettes de 68 mm, Missiles antichars, Missiles sol-air et air-air) ([CONSTRUCTIONS](../constructions/CONSTRUCTIONS.md)).
 - **Deux [hôpitaux de campagne](../units/soutien/hopital-de-campagne.md)**, avec leur personnel, et des [équipes sanitaires](../units/soutien/equipes-sanitaires.md).
-- **Dépôt avancé** : Rations de combat, Eau potable, Matériel médical, Médicaments, Sang et produits sanguins, 5,56×45 mm OTAN, 7,62×51 mm OTAN, F-34, Gazole routier pour les groupes électrogènes ; niveau **moyen**.
+- **Dépôt avancé**, dans la **mairie d'Ouessant**, qui fait office de dépôt par défaut comme toute mairie ([mairies](mairies.md)) : Rations de combat, Eau potable, Matériel médical, Médicaments, Sang et produits sanguins, 5,56×45 mm OTAN, 7,62×51 mm OTAN, F-34, Gazole routier pour les groupes électrogènes ; niveau **moyen**.
+- **Groupe de combat de départ** : celui du scénario officiel, posé dans le bourg de Lampaul ([G-06](../../OPEN-PROBLEMS.md#g-06--état-initial-du-monde)).
 - **Garnison** : une compagnie de la **brigade de garnison** (fantassins ordinaires) ; un détachement de la **brigade portuaire** tient le port de l'île ([ports](ports.md)) ; des [sapeurs](../units/infanterie/sapeur.md) pour les constructions.
 - **Drones** : une équipe de [télépilotes](../units/infanterie/telepilote.md) et ses drones tactiques, pour reconnaître la côte et Brest.
 - **Électricité** : groupes électrogènes, au Gazole routier.
@@ -34,17 +35,17 @@ Recommandation adoptée par défaut, révisable ; quantités dans le scénario d
 
 ## Données
 
-- Emprise : la commune d'Ouessant (BD TOPO), en tiles **sûres** au départ ([SYSTEMES.md](../systemes/SYSTEMES.md#simulation-par-tiles)).
+- Emprise : la commune d'Ouessant (BD TOPO), en tiles **sûres** au départ ([SYSTEMES.md](../systemes/SYSTEMES.md#simulation-par-tiles)). Dans le scénario du mod `base`, un rectangle de tiles `sans_zombie` (Lambert-93, x de 99 à 106 km, y de 6 845 à 6 850 km) couvre l'île : le serveur n'y place aucun zombie, et le client le sait par le `Depart`.
+- **Commune** : **bleue** dès le début, bien qu'aucun colon n'habite sa mairie (exception à la règle des [mairies](mairies.md)).
 - Port, aérodrome : ceux de la BD TOPO. Longueur de la piste et tirant d'eau du port **à vérifier** (la piste d'Ouessant est courte : hélicoptères et petits avions seulement).
 
 ## Décisions
 
 - (2026-11-29) L'île d'Ouessant est **déjà colonisée** au début de la partie : une **FOB géante**, en plus des forces qui attendent au large ; nommée **FOB Ouessant** sur la carte. Les **autres îles** restent telles qu'elles sont, zombifiées comme le reste de la métropole.
 - Contenu (hélicoptères, deux hôpitaux de campagne, dépôt avancé, garnison, drones) : recommandation adoptée par défaut, révisable (2026-11-29).
+- (2026-11-29) Au départ, **seulement des militaires** sur l'île ; la commune d'Ouessant est **bleue** dès le début ; le dépôt avancé est le **stock de sa mairie** (seule mairie de métropole non vide) ; le **groupe de combat de départ** du scénario y est posé.
 - Port déminé, ouvert aux colons comme tout port reconquis ; hélicoptères en partie à Ouessant, en partie sur les PHA ; ravitaillement des hélicoptères par les constructions existantes (zone de poser, dépôt de carburant, dépôt de munitions) : recommandation adoptée par défaut, révisable (2026-11-29).
 
 ## Questions ouvertes
 
-- Y a-t-il des colons sur l'île au départ, ou seulement des militaires ?
-- La commune d'Ouessant est-elle bleue dès le début (exception à « soldats seuls : rouge »), ou rouge tant que 10 colons n'habitent pas sa mairie ?
-- Le reste du dépôt avancé (rations, eau, santé) : stock de la mairie d'Ouessant (exception à « mairies vides »), ou un nouveau type de dépôt ?
+- Aucune pour l'instant.

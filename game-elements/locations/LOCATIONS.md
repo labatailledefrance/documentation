@@ -65,4 +65,4 @@ Identité, Rôle en jeu, Prise de contrôle, Remise en service (s'il y a lieu), 
 
 ## Questions ouvertes
 
-- Aucune pour l'instant.
+- Sur le globe, les catégories denses (mairies, gares, aérodromes, ports de plaisance) n'affichent-elles que leurs sites principaux, et certaines catégories sont-elles masquées par défaut ? (pas encore décidé, 2026-11-29)
