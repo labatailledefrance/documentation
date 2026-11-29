@@ -3,7 +3,8 @@
 ## Identité
 
 - Catégorie : soutien — Contrôle : [O]
-- Rôle : points de contrôle, sécurité des zones reconquises, encadrement des civils.
+- Rôle : points de contrôle, encadrement des civils. La **sécurité des zones reconquises** (garde des colonies, patrouilles contre les zombies isolés) revient à la brigade de garnison, faite de fantassins ordinaires ([G-06](../../../OPEN-PROBLEMS.md#g-06--état-initial-du-monde)).
+- Statut : gendarmerie mobile et police ; la gendarmerie départementale n'existe plus.
 
 ## Armement
 
@@ -26,7 +27,6 @@
 ## Interactions
 
 - Gère les flux de civils.
-- Contrôle la population des zones reconquises.
 
 ## Face aux zombies
 
@@ -34,4 +34,9 @@
 
 ## Décisions
 
+- La sécurité des zones reconquises passe à la **brigade de garnison** ; gendarmerie et police gardent les points de contrôle et l'encadrement des civils (2026-11-29).
 - L'ordre public (pillages, émeutes) est hors du périmètre pour l'instant ; à revoir quand le jeu sera jouable.
+
+## Questions ouvertes
+
+- Aucune pour l'instant.

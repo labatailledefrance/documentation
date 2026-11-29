@@ -40,7 +40,7 @@ Les communes viennent d'un résumé de la page du SIMu : à vérifier une à une
 
 ### Quartiers des régiments
 
-Garnisons des régiments en activité en 2026, hors étranger et hors Pacifique. En 2030, ces régiments sont dans les brigades stationnées à La Réunion et en Guyane ([G-06](../../OPEN-PROBLEMS.md#g-06--état-initial-du-monde)) : en métropole, ces quartiers ne sont plus que des **emprises vides**, avec leurs stocks partiels. Un quartier peut accueillir plusieurs régiments : la carte en affiche un symbole par emprise.
+Garnisons des régiments en activité en 2026, hors étranger et hors Pacifique. En 2030, ces régiments sont dans les brigades stationnées à La Réunion et en Guyane, toutes au large de la Normandie au début de la partie ([G-06](../../OPEN-PROBLEMS.md#g-06--état-initial-du-monde)) : en métropole, ces quartiers ne sont plus que des **emprises vides**, avec leurs stocks partiels. Un quartier peut accueillir plusieurs régiments : la carte en affiche un symbole par emprise.
 
 | Arme | Régiment : garnison |
 |---|---|
@@ -68,7 +68,7 @@ Restent à recenser : les unités de la sécurité civile (UIISC 1, 5 et 7), les
 ## Prise de contrôle
 
 - Y installer une **garnison du génie** de 10, civil ou militaire (règle commune, voir [LOCATIONS.md](LOCATIONS.md#règles-communes)).
-- Une **base navale** et son port militaire forment **un seul lieu**, avec la garnison d'un grand port : 100.
+- Une **base navale** et son port militaire forment **un seul lieu**, avec la garnison d'un grand port : 100, de la **brigade portuaire** seule ([ports](ports.md)).
 - Une base de l'**ALAT** (Phalsbourg, Étain, Pau-Uzein) est à la fois une base militaire et une [base aérienne](bases-aeriennes.md) : **un seul lieu**, avec la garnison la plus forte, 100.
 
 ## Données
@@ -81,6 +81,8 @@ Restent à recenser : les unités de la sécurité civile (UIISC 1, 5 et 7), les
 - Trois familles : bases navales, quartiers des régiments, dépôts de munitions ; liste écrite à la main.
 - Une base apporte ses stocks partiels, du logement pour les soldats et un atelier de maintenance.
 - Garnison du génie : 10 ; une base navale (avec son port) ou une base de l'ALAT est un seul lieu, garnison 100 (2026-11-27, recommandation adoptée par défaut, révisable).
+- Garnison d'une base navale : brigade portuaire seule, comme un port (2026-11-29, [G-06](../../OPEN-PROBLEMS.md#g-06--état-initial-du-monde)).
+- Les unités, [forces spéciales](../units/infanterie/forces-speciales.md) comprises, se forment dans un **camp d'entraînement** tenu (2026-11-29).
 - Les camps d'entraînement sont des bases comme les autres (2026-11-27, recommandation adoptée par défaut, révisable).
 
 ## Questions ouvertes

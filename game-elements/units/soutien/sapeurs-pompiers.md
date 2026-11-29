@@ -4,11 +4,11 @@
 
 - Catégorie : soutien — Contrôle : [O]
 - Rôle : lutte contre l'incendie, secours, désincarcération, décontamination.
-- Statut : la brigade de sapeurs-pompiers de Paris (BSPP) n'existe plus en 2030 ([G-06](../../../OPEN-PROBLEMS.md#g-06--état-initial-du-monde)) ; sort des marins-pompiers de Marseille (BMPM) à décider ; civils ailleurs.
+- Statut : **civils** seulement. La brigade de sapeurs-pompiers de Paris (BSPP) et le bataillon de marins-pompiers de Marseille (BMPM) n'existent plus en 2030 ([G-06](../../../OPEN-PROBLEMS.md#g-06--état-initial-du-monde)).
 
 ## Armement
 
-- Aucun (pompiers civils) ; armement individuel possible pour les pompiers militaires.
+- Aucun.
 
 ## Équipement
 
@@ -30,6 +30,10 @@
 ## Face aux zombies
 
 - Aucun rôle de combat ; un incendie non maîtrisé peut détruire une ville reconquise.
+
+## Décisions
+
+- Plus de pompiers militaires : BSPP et BMPM ont disparu (2026-11-29).
 
 ## Questions ouvertes
 

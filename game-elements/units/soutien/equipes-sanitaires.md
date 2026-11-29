@@ -4,7 +4,7 @@
 
 - Catégorie : soutien — Contrôle : [O]
 - Rôle : décontamination des zones (évacuation et traitement des corps de zombies et d'humains).
-- Statut : équipes dédiées, formées et équipées pour manipuler les corps. Correspondance avec une formation réelle (armée, sécurité civile, services funéraires) : à vérifier.
+- Statut : équipes dédiées, formées et équipées pour manipuler les corps, de deux origines : **équipes civiles** et **brigade d'évacuation des corps** de l'armée, qui y ajoute ses moyens du génie (terrassement, incinérateurs) ([G-06](../../../OPEN-PROBLEMS.md#g-06--état-initial-du-monde)).
 
 ## Armement
 
@@ -25,7 +25,7 @@
 ## Interactions
 
 - Travaillent avec les sites de traitement des corps : fosses communes et incinération ([CONSTRUCTIONS.md](../../constructions/CONSTRUCTIONS.md#logistique-et-soutien)).
-- Une fosse commune est creusée par des engins du génie ([EGAME](../vehicules-lourds/genie/egame.md), [EBG](../vehicules-lourds/genie/ebg.md)).
+- Une fosse commune est creusée par des engins du génie, ou par la brigade d'évacuation des corps elle-même, avec ses engins de terrassement ([EGAME](../vehicules-lourds/genie/egame.md), [EBG](../vehicules-lourds/genie/ebg.md)).
 
 ## Face aux zombies
 
@@ -33,8 +33,10 @@
 
 ## Décisions
 
+- La brigade d'évacuation des corps n'a **pas d'armement** et creuse elle-même ses fosses communes (2026-11-29).
+- **Deux formations** ramassent les corps, avec les mêmes règles : les équipes civiles et la brigade d'évacuation des corps (2026-11-29, [A-16](../../../OPEN-PROBLEMS.md#a-16--gestion-des-corps)).
 - **Ordre de décontamination** : le joueur pose un waypoint sur la zone à décontaminer ; l'équipe s'en charge seule (évacuation des corps vers un site de traitement, puis traitement) ([A-16](../../../OPEN-PROBLEMS.md#a-16--gestion-des-corps)).
-- **Tout le monde peut décontaminer**, mais seules les équipes sanitaires le font **sans risque pour leur santé physique**. Les autres risquent de tomber malades ([A-17](../../../OPEN-PROBLEMS.md#a-17--maladies)).
+- **Tout le monde peut décontaminer**, mais seules les équipes sanitaires, civiles ou de la brigade d'évacuation des corps, le font **sans risque pour leur santé physique**. Les autres risquent de tomber malades ([A-17](../../../OPEN-PROBLEMS.md#a-17--maladies)).
 - **Moral** : manipuler les corps baisse le moral de tous, équipes sanitaires comprises, et augmente leur usure psychologique ; personne ne s'y habitue. Les équipes doivent donc être relevées comme les combattants ([A-18](../../../OPEN-PROBLEMS.md#a-18--chaîne-sanitaire--blessures-et-usure)).
 
 ## Questions ouvertes

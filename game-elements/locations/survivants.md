@@ -25,6 +25,7 @@ Une entrée par poche, sous la forme :
 
 - Stock dans le bâtiment de la poche ; à la sortie, civils simulés, sans retrait d'office (2026-11-27, recommandation adoptée par défaut, révisable).
 - Une quinzaine de poches, dispersées, sur des sites plausibles ; simulées comme des colonies ; durée de résistance qualitative ; liste dans le scénario du mod `base` (2026-11-27, recommandation adoptée par défaut, révisable).
+- **Toute unité** peut secourir une poche ; les [forces spéciales](../units/infanterie/forces-speciales.md) y sont orientées, sans exclusivité (2026-11-29, [G-06](../../OPEN-PROBLEMS.md#g-06--état-initial-du-monde)).
 - Les quantités (stocks, effectifs) sont dans le mod `base`, fixées en tests de jeu ([D-06](../../OPEN-PROBLEMS.md#d-06--équilibrage)).
 
 ## Questions ouvertes

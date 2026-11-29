@@ -38,12 +38,12 @@ Chaque occupant est un individu commandable une fois descendu.
 
 - Sur voie ferrée uniquement.
 - Traction électrique uniquement : le trajet entier doit se trouver dans des régions alimentées par une [CNPE](../../locations/cnpe.md) ou un [barrage](../../locations/barrages.md). L'électrification réelle des voies n'est pas prise en compte.
-- Voie obstruée ou coupée : infranchissable tant que le génie ne l'a pas dégagée ou réparée.
+- Voie obstruée ou coupée : infranchissable tant que le **régiment de chemin de fer** ne l'a pas dégagée ou réparée.
 - Fret : [Leclerc](leclerc.md), [LRU](lru.md), [EBG](genie/ebg.md), [SPRAT](genie/sprat.md), conteneurs et palettes. Passagers : personnes.
 
 ## Interactions
 
-- Ne charge et ne décharge que dans une gare utilisable (garnison du génie de 10).
+- Ne charge et ne décharge que dans une gare utilisable (garnison de 10 du régiment de chemin de fer).
 - Le train et chacun de ses wagons sont des véhicules : on les charge, on les décharge, on peut les détruire. On peut aussi détruire les rails (explosifs du génie).
 
 ## Face aux zombies
@@ -61,7 +61,8 @@ Chaque occupant est un individu commandable une fois descendu.
 - Le matériel trouvé est en état impeccable.
 - Deux modèles : fret et passagers ; pas de recomposition.
 - Au début de la partie, chaque gare a une chance sur cinq d'avoir un train.
-- Voie obstruée ou coupée : le génie la dégage ou la répare.
+- (abandonnée) Voie obstruée ou coupée : le génie la dégage ou la répare.
+- Voie obstruée ou coupée : seul le **régiment de chemin de fer** la dégage ou la répare (2026-11-29, [G-06](../../../OPEN-PROBLEMS.md#g-06--état-initial-du-monde)).
 
 ## Questions ouvertes
 

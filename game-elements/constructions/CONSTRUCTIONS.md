@@ -17,7 +17,7 @@ Bâtisseurs possibles : [sapeurs](../units/infanterie/sapeur.md), engins du gén
 | Mur en béton préfabriqué | Blocs de béton | Engins de levage | Élevé | Durable ; nécessite des camions et une grue. |
 | Fossé | — | EGAME, EBG, ouvriers | Moyen | Canalise les hordes ; consomme du carburant pour les engins. Modifie le relief ([B-05](../../OPEN-PROBLEMS.md#b-05--destructions-et-modifications-du-terrain)). |
 | Talus / merlon | Terre | EGAME, EBG | Moyen | Souvent combiné au fossé. Modifie le relief (B-05). |
-| Comblement de cratère | Terre | EGAME, EBG, sapeurs | Faible | Rouvre une chaussée, une voie ferrée ou une piste coupée par un cratère (B-05). |
+| Comblement de cratère | Terre | EGAME, EBG, sapeurs ; régiment de chemin de fer seul sur une voie ferrée, avec ses propres engins | Faible | Rouvre une chaussée, une voie ferrée ou une piste coupée par un cratère (B-05). |
 | Barricade d'épaves | Véhicules épaves | EBG, dépanneurs | Faible | Utilise les épaves des routes. |
 | Champ de mines / pièges | Mines et pièges, explosifs | Sapeurs | Moyen | Usage unique. |
 | Poste de tir surélevé / tour de guet | Bois ou acier | Sapeurs, ouvriers | Moyen | Améliore la vue des tireurs. |
@@ -47,8 +47,8 @@ Bâtisseurs possibles : [sapeurs](../units/infanterie/sapeur.md), engins du gén
 | Groupe électrogène | Groupe, carburant | Ouvriers (électriciens) | Moyen | Consomme du gazole. |
 | Point de contrôle | Barrières, sacs de sable | Sapeurs, gendarmerie | Faible | Filtre les entrées d'une zone. |
 | Point de traitement de l'eau | Matériel de purification | Ouvriers | Moyen | Produit de l'eau potable. |
-| Fosse commune | — | EGAME, EBG | Moyen | Reçoit les corps ; capacité limitée ; consomme du carburant pour les engins ([A-16](../../OPEN-PROBLEMS.md#a-16--gestion-des-corps)). |
-| Site d'incinération | Bois | Équipes sanitaires, ouvriers | Faible | Brûle les corps ; consomme du bois. Ne se remplit jamais, mais sa fumée attire les zombies et le moral en souffre plus qu'avec une fosse. |
+| Fosse commune | — | EGAME, EBG (génie, brigade d'évacuation des corps) | Moyen | Reçoit les corps ; capacité limitée ; consomme du carburant pour les engins ([A-16](../../OPEN-PROBLEMS.md#a-16--gestion-des-corps)). |
+| Site d'incinération | Bois | Équipes sanitaires, brigade d'évacuation des corps, ouvriers | Faible | Brûle les corps ; consomme du bois. Ne se remplit jamais, mais sa fumée attire les zombies et le moral en souffre plus qu'avec une fosse. |
 
 ## Infrastructures à remettre en service
 
@@ -60,9 +60,9 @@ Sites existants à reconquérir puis à remettre en route plutôt qu'à construi
 - Centrales électriques : [CNPE](../locations/cnpe.md) et les 10 plus gros [barrages](../locations/barrages.md) (pas de centrales thermiques).
 - Réseau d'eau potable ([usines d'eau potable](../locations/eau-potable.md)).
 - [Ports](../locations/ports.md), [bases aériennes](../locations/bases-aeriennes.md) et aéroports, [gares](../locations/gares.md).
-- Voies ferrées obstruées ou coupées : dégagées ou réparées par le génie ([trains](../units/vehicules-lourds/trains.md)).
+- Voies ferrées obstruées ou coupées : dégagées ou réparées par le seul régiment de chemin de fer ([gares](../locations/gares.md), [trains](../units/vehicules-lourds/trains.md)).
 - [CTM de Rosnay](../locations/ctm-rosnay.md), seul centre de transmissions de la Marine en état de marche.
-- Chaque lieu exige une garnison du génie pour être utilisable ([LOCATIONS.md](../locations/LOCATIONS.md#règles-communes)).
+- Chaque lieu exige une garnison du génie pour être utilisable, sauf les gares (régiment de chemin de fer) et les ports (brigade portuaire) ([LOCATIONS.md](../locations/LOCATIONS.md#règles-communes)).
 
 ----
 
