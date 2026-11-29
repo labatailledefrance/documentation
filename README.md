@@ -20,7 +20,7 @@ En 2020, une épidémie de virus zombie se propage depuis Moscou. La France est 
 
 Dix ans plus tard, la **6e République** s'est restructurée. Grâce à une **planification communiste de l'économie** et à un **recrutement massif** dans les forces armées, l'outre-mer est désormais capable de soutenir la projection d'une force d'invasion vers la métropole, et l'effort de guerre qui suivra. Ce contexte reste un décor : il n'y a pas de politique simulée.
 
-La métropole est entièrement perdue : sa population a été zombifiée, à l'exception de quelques rares poches isolées de survivants. L'outre-mer a survécu intact. Avant l'effondrement, une évacuation par la mer y a conduit environ 7 millions de personnes : environ 10 millions d'humains y vivent désormais.
+La métropole est entièrement perdue : sa population a été zombifiée, à l'exception de quelques rares poches isolées de survivants et de l'île d'Ouessant, nettoyée et tenue par l'armée (FOB Ouessant) ; les autres îles sont zombifiées. L'outre-mer a survécu intact. Avant l'effondrement, une évacuation par la mer y a conduit environ 7 millions de personnes : environ 10 millions d'humains y vivent désormais.
 
 Les états-majors des armées se sont repliés à **Saint-Martin**, d'où ils commandent la reconquête (un décor : ni lieu ni cible en jeu). Une force d'invasion a été rassemblée. Elle doit débarquer en Normandie avec pour objectif de reprendre Brest et de reprendre le contrôle de la FOST et de sa principale base d'opérations, puis, à partir de cette tête de pont, de reconquérir le territoire national. Le jeu commence au débarquement.
 

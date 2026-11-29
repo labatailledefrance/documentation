@@ -14,7 +14,7 @@
 
 ## Prise de contrôle
 
-- **Déminer** le port : tous les ports de métropole sont minés au début de la partie, sauf Brest ([SYSTEMES.md](../systemes/SYSTEMES.md#état-initial-de-la-partie)). Le déminage revient aux [chasseurs de mines](../units/naval/chasseurs-de-mines.md).
+- **Déminer** le port : tous les ports de métropole sont minés au début de la partie, sauf Brest et le port de la [FOB Ouessant](fob-ouessant.md) ([SYSTEMES.md](../systemes/SYSTEMES.md#état-initial-de-la-partie)). Le déminage revient aux [chasseurs de mines](../units/naval/chasseurs-de-mines.md).
 - Y installer une **garnison de la brigade portuaire** : 100 pour un port de commerce ou militaire, 10 pour un port de pêche ou de plaisance. Sans elle, le port n'est pas utilisable. Ni le génie militaire ni le génie civil ne suffisent (exception à la règle commune, voir [LOCATIONS.md](LOCATIONS.md#règles-communes)).
 
 ## Données

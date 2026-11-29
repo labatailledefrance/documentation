@@ -290,7 +290,7 @@ Principe général proposé : **ne simuler finement que là où ça compte**, et
 ### A-10 — Population civile
 
 - **Problème** : il faut répartir les survivants et les zombies au début de la partie, de façon crédible.
-- **Décision** : la population de métropole est **entièrement zombifiée**. Seules subsistent de rares **poches isolées** de survivants (moins de 1 000 personnes chacune) : ce sont des objectifs de jeu, **connus dès le début**. Leur liste est dans [survivants.md](game-elements/locations/survivants.md).
+- **Décision** : la population de métropole est **entièrement zombifiée**. Seules subsistent de rares **poches isolées** de survivants (moins de 1 000 personnes chacune) : ce sont des objectifs de jeu, **connus dès le début**. Leur liste est dans [survivants.md](game-elements/locations/survivants.md). Exception (2026-11-29) : l'île d'Ouessant, tenue par l'armée ([FOB Ouessant](game-elements/locations/fob-ouessant.md)).
 - **Décision** : environ **10 millions d'humains en outre-mer**, dont environ 7 millions de réfugiés évacués de métropole avant l'effondrement. Le réalisme démographique n'est pas recherché.
 - **Décision** : la population civile de métropole vient de la **colonisation** (voir A-15).
 - **Décision** : la densité de zombies est **proportionnelle à la population** : le nombre initial de zombies par tile est tiré des données INSEE carroyées (carreaux de 200 m et de 1 km, librement réutilisables), moins les évacués.
@@ -515,6 +515,7 @@ Principe général proposé : **ne simuler finement que là où ça compte**, et
 - **Décision** (2026-11-27) : la carte note les **lieux** par catégorie (une par fiche de [lieux](game-elements/locations/LOCATIONS.md#carte-et-calques)), et des **couches dynamiques** (statut des communes, densité de zombies, régions électriques, coupures, ponts à charge limitée, ports minés, constructions, alertes, météo). Chaque catégorie et chaque couche a son **interrupteur**.
 - **Décision** (2026-11-27) : les catégories (identifiant, clé de traduction, symbole, zoom minimal, visible par défaut) sont des données du mod `base` ([F-03](#f-03--modding)) ; les listes géographiques écrites à la main sont des entrées de la publication des tiles (`beta1-datachain`, [H-06](#h-06--diffusion-des-tiles)).
 - **Décision** (2026-11-27) : les interrupteurs sont gardés dans le **navigateur** de chaque joueur, sans rien côté serveur ([H-02](#h-02--identité-et-abus)). Les catégories denses n'affichent que leurs sites principaux quand on dézoome.
+- **Décision** (2026-11-29) : tous les lieux répertoriés sont affichés en vue carte **et sur le globe**, un **bouton par catégorie** ; sur le globe aussi, les catégories denses n'affichent que leurs sites principaux, et les mairies sont masquées par défaut (recommandation adoptée par défaut pour le choix des catégories masquées, révisable) ; la [FOB Ouessant](game-elements/locations/fob-ouessant.md) a sa catégorie et son nom sur la carte.
 - **Décision** (2026-11-27, recommandation adoptée par défaut, révisable) : **style** de la vue simplifiée : carte d'état-major sobre (relief ombré, bâti en texture, routes par classe, communes colorées en transparence, zombies en chaleur orange), dans la palette de la passe pixel art ([E-01](#e-01--volume-de-contenu)).
 - **Décision** (2026-11-27, recommandation adoptée par défaut, révisable) : **projection** : chaque territoire a sa carte dans sa projection (Lambert-93 en métropole, locale en outre-mer) ; pas de carte plane du monde : au-delà, le globe ([C-03](#c-03--globe)). La distance Paris–La Réunion ne se voit que sur le globe.
 - **Décision** (2026-11-27, recommandation adoptée par défaut, révisable) : le **seuil** exact de bascule entre la 3D et la vue simplifiée est fixé par la mesure de P-10.
@@ -528,7 +529,7 @@ Principe général proposé : **ne simuler finement que là où ça compte**, et
 - **Décision** (P-06) : le globe est **découpé en morceaux à origine locale**, comme les tiles ; il n'est pas affiché de près (sol des tiles, C-02).
 - **Constat** (P-26) : globe continu ; voyage Mont-Saint-Michel → globe → La Réunion à la molette et au clavier, par le réseau : à-coup de bascule de 0,6 px, frame p99 8,6 ms, max 12,8 ms. Terres du monde rastérisées en 8 192 × 4 096 depuis Natural Earth.
 - **Constat** (beta 1, 2026-11-29) : globe en 648 morceaux de 10° à origine locale, posés en f64 à chaque image ; bascule à 240 km reprise de P-26 ; masque des terres produit par la chaîne (`monde.bin`, Natural Earth 10 m v5.1.2, 1 bit par pixel, 0,12 Mo) ; carte et population drapées à partir des tuiles de 32 km. Essayé dans Chromium (WebGPU) : recul de Brest au globe entier et retour sans à-coup visible.
-- **Décision** (2026-11-27, recommandation adoptée par défaut, révisable) : au dézoom, la carte de chaque territoire est **plaquée sur le globe** ; les continents étrangers sont grisés ; les navires en mer y sont affichés en symboles.
+- **Décision** (2026-11-27, recommandation adoptée par défaut, révisable) : au dézoom, la carte de chaque territoire est **plaquée sur le globe** ; les continents étrangers sont grisés ; les navires en mer y sont affichés en symboles, et les lieux répertoriés par catégorie (2026-11-29, C-02).
 - **Statut** : Décidé (2026-11-27).
 
 ### C-04 — Streaming sans écran de chargement
@@ -836,11 +837,11 @@ Principe général proposé : **ne simuler finement que là où ça compte**, et
 ### G-06 — État initial du monde
 
 - **Problème** : que s'est-il passé entre le début de l'épidémie et 2030 ? Où sont les dépôts, les stocks, les zones détruites ? Quel est l'état des routes, des ponts, des usines ?
-- **Décidé** : évacuation d'environ 7 millions de personnes vers l'outre-mer ; métropole entièrement zombifiée, sauf de rares poches isolées de survivants (A-10).
+- **Décidé** : évacuation d'environ 7 millions de personnes vers l'outre-mer ; métropole entièrement zombifiée, sauf de rares poches isolées de survivants (A-10) et l'île d'Ouessant (FOB Ouessant, 2026-11-29).
 - **Décision** (2026-11-27) : en 2030, l'**infrastructure est intacte mais à l'arrêt** : routes et ponts praticables, centrales et usines arrêtées, à remettre en route. Les **dégâts** n'existent que là où une **liste écrite à la main** les place.
 - **Décision** (2026-11-27) : les **bases et dépôts militaires** de métropole gardent une partie de leurs stocks, à reprendre ; niveau qualitatif dans le catalogue.
 - **Décision** (2026-11-27, recommandation adoptée par défaut, révisable) : la **force d'invasion** de départ (unités, navires, stocks embarqués) est décrite dans le **scénario du mod `base`** ([F-03](#f-03--modding)) ; elle reste à écrire.
-- **Décision** (2026-11-27) : les **mairies** de métropole sont **vides** au début de la partie.
+- **Décision** (2026-11-27) : les **mairies** de métropole sont **vides** au début de la partie (sauf celle d'Ouessant, 2026-11-29).
 - **Décision** (2026-11-27) : la **liste des dégâts initiaux** vit dans le scénario du mod `base`, à côté de la force d'invasion.
 - **Décision** (2026-11-27, recommandation adoptée par défaut, révisable) : les **dépôts pétroliers** et les **hôpitaux** gardent eux aussi une partie de leurs stocks ([raffineries](game-elements/locations/raffineries.md), [hôpitaux](game-elements/locations/hopitaux.md)).
 - **Décision** (2026-11-27, recommandation adoptée par défaut, révisable) : une **quinzaine de poches de survivants**, dispersées, sur des sites plausibles, décrites dans le scénario du mod `base` ([survivants](game-elements/locations/survivants.md)).
@@ -858,7 +859,7 @@ Principe général proposé : **ne simuler finement que là où ça compte**, et
   - une **brigade d'évacuation des corps**, nouvelle, sous le commandement de la logistique, avec des moyens du génie (terrassement, incinérateurs) ; recommandation adoptée par défaut pour son rattachement, révisable ;
   - la **Légion** accepte **toutes les origines** (étrangers évacués, Français, volontaires d'outre-mer) ;
   - la brigade de sapeurs-pompiers de Paris, le bataillon de marins-pompiers de Marseille, la gendarmerie départementale et les forces de Djibouti, des Émirats et du Pacifique **disparaissent**, patrouilleurs du Pacifique compris.
-- **Décision** (2026-11-29) : au début de la partie, **toute la force d'invasion est au large de la Normandie**, brigades de Guyane et de La Réunion comprises : le stationnement est celui du temps de paix, pas une position de départ.
+- **Décision** (2026-11-29) : au début de la partie, **toute la force d'invasion est au large de la Normandie**, brigades de Guyane et de La Réunion comprises : le stationnement est celui du temps de paix, pas une position de départ. Exception : la FOB Ouessant (ci-dessous), en plus de cette force.
 - **Décision** (2026-11-29) : rôles des nouvelles formations en jeu :
   - la **brigade de garnison** assure la **sécurité des zones reconquises**, à la place de la gendarmerie et de la police, qui gardent les points de contrôle et l'encadrement des civils ([gendarmerie et police](game-elements/units/soutien/gendarmerie-police.md)) ;
   - la **brigade portuaire** est la **seule** à pouvoir tenir un port et le faire fonctionner ([ports](game-elements/locations/ports.md)) ;
@@ -875,7 +876,10 @@ Principe général proposé : **ne simuler finement que là où ça compte**, et
   - la **brigade de garnison** garde les colonies et patrouille contre les zombies isolés dans les zones reconquises ; ses soldats sont des **fantassins ordinaires** (chefs de groupe, fusiliers, mitrailleurs…) ;
   - les navires de colons et de la flotte de transport sont décrits dans le **catalogue**, avec une **ligne dans UNITS.md** ;
   - les **forces spéciales** se forment à partir de **soldats réguliers d'expérience élevée**, dans un **camp d'entraînement** tenu, en un temps **long** (recommandation adoptée par défaut, révisable) ;
-  - dans le scénario officiel, le groupe de combat de départ doit être **au large** de la Normandie, comme le reste de la force ; en attendant les navires dans `beta1-server`, il reste à Brest comme **bouche-trou de développement**.
+  - dans le scénario officiel, le groupe de combat de départ part de la **FOB Ouessant** (2026-11-29 ; il restait à Brest comme bouche-trou de développement).
+- **Décision** (2026-11-29) : l'île d'**Ouessant** est **déjà colonisée** au début de la partie : une **FOB géante**, en plus des forces qui attendent au large ; nommée **FOB Ouessant** sur la carte. Les autres îles restent zombifiées. Contenu (recommandation adoptée par défaut, révisable) : hélicoptères de la division de débarquement (NH90 Caïman, Caracal, Tigre, Gazelle) et leur zone de ravitaillement, deux hôpitaux de campagne, un dépôt avancé, une compagnie de la brigade de garnison, un détachement de la brigade portuaire, des sapeurs et des télépilotes ([FOB Ouessant](game-elements/locations/fob-ouessant.md)).
+- **Décision** (2026-11-29) : à la FOB Ouessant, **seulement des militaires** au départ ; la commune est **bleue** dès le début ; le dépôt avancé est le **stock de la mairie** d'Ouessant ; le groupe de combat de départ y est posé.
+- **Décision** (2026-11-29) : trois premières **poches de survivants** : Mont-Saint-Michel, château de Chambord, Cité de Carcassonne ([survivants](game-elements/locations/survivants.md)).
 - **Décision** (2026-11-29) : les **forces de souveraineté** (Antilles, Guyane, océan Indien), les **patrouilleurs d'outre-mer** et les **SNLE** restent sur leur territoire ou en patrouille au début de la partie, hors de la force d'invasion.
 - **Décision** (2026-11-29) : les unités se forment dans un **camp d'entraînement** tenu ([bases militaires](game-elements/locations/bases-militaires.md)).
 - **Décision** (2026-11-29) : **pas de fiche** pour les navires civils réquisitionnés de la flotte de transport : ce niveau de détail n'est pas retenu. Les fiches aériennes ne changent pas pour la chasse réduite.
