@@ -168,7 +168,7 @@ Commandes complètes : [README de beta1-helm](https://github.com/labatailledefra
 
 ### Météo
 
-Un **CronJob `meteo`** récupère les prévisions de Météo-France (seul pod qui sort vers elle, en 443 ; jeton dans un Secret) et les écrit sur une PVC ; le serveur les ingère à un tick fixé, comme un ordre, et les garde dans l'instantané. Une panne de l'API ne bloque rien : la dernière prévision reste ([A-11](../OPEN-PROBLEMS.md#a-11--météo-et-marées)).
+Un **CronJob `meteo`** récupère toutes les heures les prévisions ouvertes de Météo-France (ARPEGE 0,25°, sans jeton ; il sort en 443 comme les Jobs de données) et les écrit sur une PVC (`meteo.bin`, `chaine meteo` de `beta1-datachain`) ; le serveur les ingère à un tick fixé, comme un ordre, et les garde dans l'instantané. Une panne de l'API ne bloque rien : la dernière prévision reste ([A-11](../OPEN-PROBLEMS.md#a-11--météo-et-marées)).
 
 ## Contribuer
 
