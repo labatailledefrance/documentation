@@ -228,10 +228,10 @@ Les arbres sont placés au chargement depuis les données (B-01). Le feu est sim
 
 | Asset | Variantes à couvrir | Priorité | Statut |
 |---|---|---|---|
-| Arbre feuillu | Quelques silhouettes ; brûlé | 1 | Trouvé (silhouettes) : chêne, deux hêtres, frêne, orme, sycomore, bouleau, peuplier, poirier, pommier (« Poly by Google », Poly Pizza, CC-BY-3.0, [B-04](../../OPEN-PROBLEMS.md#b-04--végétation)) ; état brûlé à trouver |
-| Conifère | Quelques silhouettes ; brûlé | 1 | Trouvé (silhouettes) : sapin, épicéa, pin (même série) ; état brûlé à trouver |
+| Arbre feuillu | Quelques silhouettes ; brûlé | 1 | Trouvé (silhouettes) : chêne, deux hêtres, frêne, orme, sycomore, bouleau, peuplier, poirier, pommier (« Poly by Google », Poly Pizza, CC-BY-3.0, [B-04](../../OPEN-PROBLEMS.md#b-04--végétation)) ; état brûlé trouvé : arbres morts noircis (Google, Quaternius CC0), posés avec le feu |
+| Conifère | Quelques silhouettes ; brûlé | 1 | Trouvé (silhouettes) : sapin, épicéa, pin (même série) ; état brûlé : les mêmes arbres morts |
 | Haie, buisson | — | 2 | Trouvé : arbuste (même série) |
-| Végétation tropicale (outre-mer) | Palmier, etc. | 3 | À trouver |
+| Végétation tropicale (outre-mer) | Palmier, etc. | 3 | Trouvé : hévéa, noyer du Brésil, macassar, balsa, corymbia, arbre tropical, cocotier, palmier royal, bananier, palmier éventail (« Poly by Google », CC-BY-3.0) |
 
 ### Textures du monde
 
