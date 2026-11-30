@@ -21,6 +21,7 @@ Le jeu le génère lui-même à partir des données ou par le code :
 - **Relief, routes, voies ferrées, cours d'eau** : tirés de l'IGN.
 - **Gravats** des bâtiments effondrés : un relief généré sur l'emprise.
 - **Symboles militaires** (APP-6) en vue stratégique : générables par code.
+- **Détails de toit** (cheminées, lucarnes, antennes) : géométrie générée par le code (B-02).
 - **Fumée, feu, eau, traçantes** : surtout des shaders et des particules ; quelques textures de particules au plus.
 
 ## Comment lire la liste
@@ -241,7 +242,6 @@ Textures **tuilables**, ramenées autour de leur moyenne (la teinte vient du jeu
 | Murs | Pierre, granite, brique, crépi, béton, bois, tôle, colombages | 1 | À trouver |
 | Toits | Ardoise, tuile plate, tuile canal, zinc, tôle, béton | 1 | À trouver |
 | Sol | Herbe, champ, forêt, sable, asphalte, pavés, terre | 1 | À trouver |
-| Détails de toit | Cheminée, lucarne, antenne (petits modèles, ou générés par le code) | 3 | À trouver |
 
 ## 9. Sons
 
@@ -274,4 +274,4 @@ Textures **tuilables**, ramenées autour de leur moyenne (la teinte vient du jeu
 
 ## Questions ouvertes
 
-- Monuments fidèles : où trouver les modèles ? Piste : les **modéliser** en low-poly à partir des parties de bâtiments d'OpenStreetMap (Simple 3D Buildings, licence ODbL), plutôt que des scans photogrammétriques, trop détaillés pour la direction artistique. Liste à écrire ([B-02](../../OPEN-PROBLEMS.md#b-02--génération-des-bâtiments)).
+- Monuments fidèles : où trouver les modèles ? Décidé (2026-11-30) : les **modéliser** en low-poly à partir des parties de bâtiments d'OpenStreetMap (Simple 3D Buildings), acceptés dans `base` sous **ODbL** ([E-01](../../OPEN-PROBLEMS.md#e-01--volume-de-contenu)), plutôt que des scans photogrammétriques, trop détaillés pour la direction artistique. Liste à écrire ([B-02](../../OPEN-PROBLEMS.md#b-02--génération-des-bâtiments)).
