@@ -31,7 +31,7 @@ Les lieux sont notés sur la carte du jeu, **à plat comme sur le globe**, par *
 - **Couches dynamiques**, avec les mêmes interrupteurs : statut des communes, densité de zombies, régions électriques (alimentées ou dans le noir), routes coupées et ponts détruits, ponts à charge limitée, ports minés ou déminés, constructions des joueurs (dépôts, hôpitaux de campagne, sites d'incinération), alertes, météo (vent, pluie, état de la mer ; annuaire des marées au clic sur un port).
 - **Catégories** : données du mod `base` (identifiant, clé de traduction, symbole, zoom minimal, visible par défaut) ; un mod peut en ajouter.
 - **Listes géographiques** écrites à la main (identifiants BD TOPO) : entrées de la publication des tiles, dans `beta1-datachain`.
-- **Interrupteurs** propres à chaque joueur, gardés dans son navigateur ; rien côté serveur.
+- **Interrupteurs** propres à chaque joueur, gardés dans ses préférences locales ; rien côté serveur.
 - **Catégories denses** (mairies, gares, ports de plaisance, aérodromes, hôpitaux) : seuls les sites principaux quand on dézoome, comme une carte routière, sur la carte comme sur le globe. Les **mairies** sont masquées par défaut. Le critère vient des **données** (classe ou importance dans la BD TOPO), sans liste écrite à la main.
 
 ## Structure d'une fiche de lieu
