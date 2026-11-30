@@ -29,7 +29,7 @@ Le jeu le génère lui-même à partir des données ou par le code :
 - **Priorité** : **1** = nécessaire au premier prototype jouable ; **2** = cœur du jeu ; **3** = plus tard.
 - **Variantes** : les versions d'une unité partagent en général **un modèle de base** ; une variante ne change que des pièces (tourelle, armement, cabine). Il vaut mieux trouver un modèle de base propre que dix modèles disparates.
 - **Statut** : *À trouver*, *Trouvé* (candidat repéré), *Retenu*.
-- Pour chaque asset retenu, noter : **source, auteur, licence, URL, modifications**. Dans le mod `base` (vérifié en CI), seules les licences **CC0-1.0, CC-BY-4.0 et OFL-1.1** sont acceptées : le jeu déployé sert les assets aux joueurs ; tout autre asset est éliminé ([F-05](../../OPEN-PROBLEMS.md#f-05--licence)).
+- Pour chaque asset retenu, noter : **source, auteur, licence, URL, modifications**. Dans le mod `base` (vérifié en CI), seules les licences **CC0-1.0, CC-BY-3.0, CC-BY-4.0 et OFL-1.1** sont acceptées : le jeu déployé sert les assets aux joueurs ; tout autre asset est éliminé ([F-05](../../OPEN-PROBLEMS.md#f-05--licence)).
 
 ----
 
@@ -228,9 +228,9 @@ Les arbres sont placés au chargement depuis les données (B-01). Le feu est sim
 
 | Asset | Variantes à couvrir | Priorité | Statut |
 |---|---|---|---|
-| Arbre feuillu | Quelques silhouettes ; brûlé | 1 | À trouver |
-| Conifère | Quelques silhouettes ; brûlé | 1 | À trouver |
-| Haie, buisson | — | 2 | À trouver |
+| Arbre feuillu | Quelques silhouettes ; brûlé | 1 | Trouvé (silhouettes) : chêne, deux hêtres, frêne, orme, sycomore, bouleau, peuplier, poirier, pommier (« Poly by Google », Poly Pizza, CC-BY-3.0, [B-04](../../OPEN-PROBLEMS.md#b-04--végétation)) ; état brûlé à trouver |
+| Conifère | Quelques silhouettes ; brûlé | 1 | Trouvé (silhouettes) : sapin, épicéa, pin (même série) ; état brûlé à trouver |
+| Haie, buisson | — | 2 | Trouvé : arbuste (même série) |
 | Végétation tropicale (outre-mer) | Palmier, etc. | 3 | À trouver |
 
 ### Textures du monde
