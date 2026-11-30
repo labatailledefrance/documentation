@@ -290,7 +290,7 @@ Principe général proposé : **ne simuler finement que là où ça compte**, et
 ### A-10 — Population civile
 
 - **Problème** : il faut répartir les survivants et les zombies au début de la partie, de façon crédible.
-- **Décision** : la population de métropole est **entièrement zombifiée**. Seules subsistent de rares **poches isolées** de survivants (moins de 1 000 personnes chacune) : ce sont des objectifs de jeu, **connus dès le début**. Leur liste est dans [survivants.md](game-elements/locations/survivants.md).
+- **Décision** : la population de métropole est **entièrement zombifiée**. Seules subsistent de rares **poches isolées** de survivants (moins de 1 000 personnes chacune) : ce sont des objectifs de jeu, **connus dès le début**. Leur liste est dans [survivants.md](game-elements/locations/survivants.md). Exception (2026-11-29) : l'île d'Ouessant, tenue par l'armée ([FOB Ouessant](game-elements/locations/fob-ouessant.md)).
 - **Décision** : environ **10 millions d'humains en outre-mer**, dont environ 7 millions de réfugiés évacués de métropole avant l'effondrement. Le réalisme démographique n'est pas recherché.
 - **Décision** : la population civile de métropole vient de la **colonisation** (voir A-15).
 - **Décision** : la densité de zombies est **proportionnelle à la population** : le nombre initial de zombies par tile est tiré des données INSEE carroyées (carreaux de 200 m et de 1 km, librement réutilisables), moins les évacués.
@@ -520,10 +520,12 @@ Principe général proposé : **ne simuler finement que là où ça compte**, et
 - **Piste** (P-08) : pas de bâtiments en 3D dans la vue simplifiée : le bâti de 1 m, déjà recalculé au chargement (P-07), sert de texture de carte.
 - **Décision** (P-08, [décisions](https://github.com/labatailledefrance/prototypes/blob/main/p08-generation-batiments/README.md#décisions)) : bâtiments en trois niveaux : vue isométrique complète ; vue lointaine (emprise simplifiée, sans fenêtres, porches ni portes) ; **aucun bâtiment en 3D en vue simplifiée**, où le bâti de 1 m sert de texture de carte.
 - **Constat** (P-25) : zoom continu du soldat au département, fondu vers la carte entre 5,5 et 8,5 km ; style de carte à valider.
+- **Constat** (beta 1, 2026-11-29, dans le navigateur) : caméra en orbite, d'aplomb et nord en haut au-delà de 6 à 7 km ; relief des tiles sous 4 km de la caméra au point visé (4, 8, 16 m selon la distance de l'œil), carte à plat au-delà et en fond, sans fondu ni aperçu lointain pour l'instant ; la tile sous les zombies et les unités les pose sur le sol. Seuils provisoires, à fixer par P-10.
 - **Constat** (P-26) : pyramide de carte multi-zones, minicarte par zone et mappemonde ; carte de deux territoires (Manche, La Réunion) : 74,6 Mo et 13 s de calcul, contre 383 Mo pour la seule Manche dans P-25. L'estimation de P-25 pour la France (22 à 38 Go) venait surtout de l'ombrage, qui se comprime mal : il se calcule au client.
 - **Décision** (2026-11-27) : la carte note les **lieux** par catégorie (une par fiche de [lieux](game-elements/locations/LOCATIONS.md#carte-et-calques)), et des **couches dynamiques** (statut des communes, densité de zombies, régions électriques, coupures, ponts à charge limitée, ports minés, constructions, alertes, météo). Chaque catégorie et chaque couche a son **interrupteur**.
 - **Décision** (2026-11-27) : les catégories (identifiant, clé de traduction, symbole, zoom minimal, visible par défaut) sont des données du mod `base` ([F-03](#f-03--modding)) ; les listes géographiques écrites à la main sont des entrées de la publication des tiles (`beta1-datachain`, [H-06](#h-06--diffusion-des-tiles)).
 - **Décision** (2026-11-27) : les interrupteurs sont gardés dans le **navigateur** de chaque joueur, sans rien côté serveur ([H-02](#h-02--identité-et-abus)). Les catégories denses n'affichent que leurs sites principaux quand on dézoome.
+- **Décision** (2026-11-29) : tous les lieux répertoriés sont affichés en vue carte **et sur le globe**, un **bouton par catégorie** ; sur le globe aussi, les catégories denses n'affichent que leurs sites principaux, et les mairies sont masquées par défaut (recommandation adoptée par défaut pour le choix des catégories masquées, révisable) ; la [FOB Ouessant](game-elements/locations/fob-ouessant.md) a sa catégorie et son nom sur la carte.
 - **Décision** (2026-11-27, recommandation adoptée par défaut, révisable) : **style** de la vue simplifiée : carte d'état-major sobre (relief ombré, bâti en texture, routes par classe, communes colorées en transparence, zombies en chaleur orange), dans la palette de la passe pixel art ([E-01](#e-01--volume-de-contenu)).
 - **Décision** (2026-11-27, recommandation adoptée par défaut, révisable) : **projection** : chaque territoire a sa carte dans sa projection (Lambert-93 en métropole, locale en outre-mer) ; pas de carte plane du monde : au-delà, le globe ([C-03](#c-03--globe)). La distance Paris–La Réunion ne se voit que sur le globe.
 - **Décision** (2026-11-27, recommandation adoptée par défaut, révisable) : le **seuil** exact de bascule entre la 3D et la vue simplifiée est fixé par la mesure de P-10.
@@ -536,7 +538,8 @@ Principe général proposé : **ne simuler finement que là où ça compte**, et
 - **Constat** (P-06, [résultats](https://github.com/labatailledefrance/prototypes/blob/main/p06-origine-flottante/README.md#analyse)) : un globe dont les sommets sont relatifs au centre de la Terre est faux de 74 px de près et de 2 px à 1 km : il doit être découpé en morceaux, chacun avec son origine locale (comme une tile). Avec des morceaux de 625 km, il est précis au-delà de 1 à 10 km de la caméra.
 - **Décision** (P-06) : le globe est **découpé en morceaux à origine locale**, comme les tiles ; il n'est pas affiché de près (sol des tiles, C-02).
 - **Constat** (P-26) : globe continu ; voyage Mont-Saint-Michel → globe → La Réunion à la molette et au clavier, par le réseau : à-coup de bascule de 0,6 px, frame p99 8,6 ms, max 12,8 ms. Terres du monde rastérisées en 8 192 × 4 096 depuis Natural Earth.
-- **Décision** (2026-11-27, recommandation adoptée par défaut, révisable) : au dézoom, la carte de chaque territoire est **plaquée sur le globe** ; les continents étrangers sont grisés ; les navires en mer y sont affichés en symboles.
+- **Constat** (beta 1, 2026-11-29) : globe en 648 morceaux de 10° à origine locale, posés en f64 à chaque image ; bascule à 240 km reprise de P-26 ; masque des terres produit par la chaîne (`monde.bin`, Natural Earth 10 m v5.1.2, 1 bit par pixel, 0,12 Mo) ; carte et population drapées à partir des tuiles de 32 km. Essayé dans Chromium (WebGPU) : recul de Brest au globe entier et retour sans à-coup visible.
+- **Décision** (2026-11-27, recommandation adoptée par défaut, révisable) : au dézoom, la carte de chaque territoire est **plaquée sur le globe** ; les continents étrangers sont grisés ; les navires en mer y sont affichés en symboles, et les lieux répertoriés par catégorie (2026-11-29, C-02).
 - **Statut** : Décidé (2026-11-27).
 
 ### C-04 — Streaming sans écran de chargement
@@ -553,7 +556,8 @@ Principe général proposé : **ne simuler finement que là où ça compte**, et
 - **Constat** (P-25) : parcours et survol à 1,5 km/s : frame p99 11,1 ms, max 18,6 ms ; les pics de 50 ms venaient des allocations de mémoire graphique. Critère manqué : mémoire du client, 3,8 Go après deux tours et en hausse lente, cause non identifiée (hors du tas Rust) ; une frame de 46,8 ms sur 84 148.
 - **Constat** (P-25) : les pics de frame venaient des **allocations de mémoire graphique** : blocs wgpu de 16 à 32 Mo et dalles de maillages fixes de 64 Mo font passer de 5 à 11 frames au-dessus de 33 ms à zéro par parcours. Mémoire du client : 480 à 560 Mo vivants côté Rust, stables (allocateur compteur) ; le reste est hors du tas Rust (bibliothèques C, wgpu, pilote). mimalloc et les seuils de la glibc n'y changent presque rien. Recommandation : trouver la cause avant P-23.
 - **Constat** (P-26) : le client joue sur son cache quand le serveur est coupé (hors cache : de la mer ; sans cache : un message clair) ; un cache corrompu exprès est retéléchargé, même image.
-- **Statut** : Piste.
+- **Décision** (2026-11-29) : un **écran de chargement court au démarrage** du client, et seulement là : fichiers nationaux (index, lieux, terres du monde, liste des paquets, police), niveaux grossiers de la carte (tuiles de 32 km et plus), tiles autour de la caméra de départ ; quelques Mo, quelques secondes. Ensuite, streaming sans écran de chargement. Pas de préchargement de toute la France (122 Go de tiles, 4,4 Go de carte).
+- **Statut** : Décidé (écran de démarrage, 2026-11-29) ; Piste (streaming).
 
 ### C-05 — Rendu des foules
 
@@ -856,11 +860,11 @@ Principe général proposé : **ne simuler finement que là où ça compte**, et
 ### G-06 — État initial du monde
 
 - **Problème** : que s'est-il passé entre le début de l'épidémie et 2030 ? Où sont les dépôts, les stocks, les zones détruites ? Quel est l'état des routes, des ponts, des usines ?
-- **Décidé** : évacuation d'environ 7 millions de personnes vers l'outre-mer ; métropole entièrement zombifiée, sauf de rares poches isolées de survivants (A-10).
+- **Décidé** : évacuation d'environ 7 millions de personnes vers l'outre-mer ; métropole entièrement zombifiée, sauf de rares poches isolées de survivants (A-10) et l'île d'Ouessant (FOB Ouessant, 2026-11-29).
 - **Décision** (2026-11-27) : en 2030, l'**infrastructure est intacte mais à l'arrêt** : routes et ponts praticables, centrales et usines arrêtées, à remettre en route. Les **dégâts** n'existent que là où une **liste écrite à la main** les place.
 - **Décision** (2026-11-27) : les **bases et dépôts militaires** de métropole gardent une partie de leurs stocks, à reprendre ; niveau qualitatif dans le catalogue.
 - **Décision** (2026-11-27, recommandation adoptée par défaut, révisable) : la **force d'invasion** de départ (unités, navires, stocks embarqués) est décrite dans le **scénario du mod `base`** ([F-03](#f-03--modding)) ; elle reste à écrire.
-- **Décision** (2026-11-27) : les **mairies** de métropole sont **vides** au début de la partie.
+- **Décision** (2026-11-27) : les **mairies** de métropole sont **vides** au début de la partie (sauf celle d'Ouessant, 2026-11-29).
 - **Décision** (2026-11-27) : la **liste des dégâts initiaux** vit dans le scénario du mod `base`, à côté de la force d'invasion.
 - **Décision** (2026-11-30) : les dégâts initiaux s'écrivent par le **même mécanisme de surcharge** que les monuments ([B-02](#b-02--génération-des-bâtiments), [F-03](#f-03--modding)) : appliqués par le serveur au chargement d'une tile.
 - **Décision** (2026-11-27, recommandation adoptée par défaut, révisable) : les **dépôts pétroliers** et les **hôpitaux** gardent eux aussi une partie de leurs stocks ([raffineries](game-elements/locations/raffineries.md), [hôpitaux](game-elements/locations/hopitaux.md)).
@@ -879,7 +883,7 @@ Principe général proposé : **ne simuler finement que là où ça compte**, et
   - une **brigade d'évacuation des corps**, nouvelle, sous le commandement de la logistique, avec des moyens du génie (terrassement, incinérateurs) ; recommandation adoptée par défaut pour son rattachement, révisable ;
   - la **Légion** accepte **toutes les origines** (étrangers évacués, Français, volontaires d'outre-mer) ;
   - la brigade de sapeurs-pompiers de Paris, le bataillon de marins-pompiers de Marseille, la gendarmerie départementale et les forces de Djibouti, des Émirats et du Pacifique **disparaissent**, patrouilleurs du Pacifique compris.
-- **Décision** (2026-11-29) : au début de la partie, **toute la force d'invasion est au large de la Normandie**, brigades de Guyane et de La Réunion comprises : le stationnement est celui du temps de paix, pas une position de départ.
+- **Décision** (2026-11-29) : au début de la partie, **toute la force d'invasion est au large de la Normandie**, brigades de Guyane et de La Réunion comprises : le stationnement est celui du temps de paix, pas une position de départ. Exception : la FOB Ouessant (ci-dessous), en plus de cette force.
 - **Décision** (2026-11-29) : rôles des nouvelles formations en jeu :
   - la **brigade de garnison** assure la **sécurité des zones reconquises**, à la place de la gendarmerie et de la police, qui gardent les points de contrôle et l'encadrement des civils ([gendarmerie et police](game-elements/units/soutien/gendarmerie-police.md)) ;
   - la **brigade portuaire** est la **seule** à pouvoir tenir un port et le faire fonctionner ([ports](game-elements/locations/ports.md)) ;
@@ -896,7 +900,10 @@ Principe général proposé : **ne simuler finement que là où ça compte**, et
   - la **brigade de garnison** garde les colonies et patrouille contre les zombies isolés dans les zones reconquises ; ses soldats sont des **fantassins ordinaires** (chefs de groupe, fusiliers, mitrailleurs…) ;
   - les navires de colons et de la flotte de transport sont décrits dans le **catalogue**, avec une **ligne dans UNITS.md** ;
   - les **forces spéciales** se forment à partir de **soldats réguliers d'expérience élevée**, dans un **camp d'entraînement** tenu, en un temps **long** (recommandation adoptée par défaut, révisable) ;
-  - dans le scénario officiel, le groupe de combat de départ doit être **au large** de la Normandie, comme le reste de la force ; en attendant les navires dans `beta1-server`, il reste à Brest comme **bouche-trou de développement**.
+  - dans le scénario officiel, le groupe de combat de départ part de la **FOB Ouessant** (2026-11-29 ; il restait à Brest comme bouche-trou de développement).
+- **Décision** (2026-11-29) : l'île d'**Ouessant** est **déjà colonisée** au début de la partie : une **FOB géante**, en plus des forces qui attendent au large ; nommée **FOB Ouessant** sur la carte. Les autres îles restent zombifiées. Contenu (recommandation adoptée par défaut, révisable) : hélicoptères de la division de débarquement (NH90 Caïman, Caracal, Tigre, Gazelle) et leur zone de ravitaillement, deux hôpitaux de campagne, un dépôt avancé, une compagnie de la brigade de garnison, un détachement de la brigade portuaire, des sapeurs et des télépilotes ([FOB Ouessant](game-elements/locations/fob-ouessant.md)).
+- **Décision** (2026-11-29) : à la FOB Ouessant, **seulement des militaires** au départ ; la commune est **bleue** dès le début ; le dépôt avancé est le **stock de la mairie** d'Ouessant ; le groupe de combat de départ y est posé.
+- **Décision** (2026-11-29) : trois premières **poches de survivants** : Mont-Saint-Michel, château de Chambord, Cité de Carcassonne ([survivants](game-elements/locations/survivants.md)).
 - **Décision** (2026-11-29) : les **forces de souveraineté** (Antilles, Guyane, océan Indien), les **patrouilleurs d'outre-mer** et les **SNLE** restent sur leur territoire ou en patrouille au début de la partie, hors de la force d'invasion.
 - **Décision** (2026-11-29) : les unités se forment dans un **camp d'entraînement** tenu ([bases militaires](game-elements/locations/bases-militaires.md)).
 - **Décision** (2026-11-29) : **pas de fiche** pour les navires civils réquisitionnés de la flotte de transport : ce niveau de détail n'est pas retenu. Les fiches aériennes ne changent pas pour la chasse réduite.
@@ -973,6 +980,7 @@ Principe général proposé : **ne simuler finement que là où ça compte**, et
 - **Constat** (P-24) : avec 26 750 zombies, un client qui voit 1,5 km reçoit **32 ko/s** (p99 40 ko/s) ; un client qui voit toute la zone de 6 km, **475 ko/s**, presque 4 fois le budget de 125 ko/s par joueur. Envoyer chaque zombie (5 octets, 10 fois par seconde) ne passe pas à l'échelle de la vue éloignée.
 - **Décision** (P-24, recommandation adoptée par défaut, révisable) : zombies **individuels jusqu'à environ 1 km** de la caméra ; au-delà, **carte de densité** par case de 50 m ; positions en différences d'un état à l'autre. Objectif : **60 ko/s par client**, quelle que soit la vue. À valider dans P-22.
 - **Constat** (P-25) : navigation à l'estime et budget d'octets : 24 ko/s (p99 30) pour 8 600 zombies suivis, écart p99 0,85 m ; 3 ko/s au p99 en vue de carte.
+- **Décision** (2026-11-29) : avec beaucoup de joueurs, l'ingress limite les abus ; sur `/tiles/` (fichiers statiques et immuables), la limite porte sur le **débit**, pas sur le nombre de requêtes ; les limites strictes par requête restent pour `/ws` et les ordres. Le client réagit à un **429** en attendant, garde le niveau grossier affiché et redemande d'abord le centre de l'écran : la caméra ne bloque jamais.
 - **Statut** : Décidé (priorités, zombies en densité au-delà de 1 km, 60 ko/s visés) ; Prototype (P-22).
 
 ### H-06 — Diffusion des tiles
@@ -986,8 +994,9 @@ Principe général proposé : **ne simuler finement que là où ça compte**, et
 - **Décision** (2026-11-26) : les tiles font partie du chart `game`, dans le **même namespace** que le jeu. Un **Job** `datachain-<hash>` remplit une PVC `tiles` ; un **serveur de tiles** (nginx, distinct du client) la sert en lecture seule, comme le serveur de jeu la lit. Le Job n'est pas un hook Helm (la première génération dure des heures) : serveur de jeu et serveur de tiles attendent, dans un `initContainer`, que la publication soit marquée complète.
 - **Décision** (2026-11-26) : la publication est **adressée par ses entrées** (hash du manifeste des sources et du digest de l'image `beta1-datachain`), comme un store Nix : le chart connaît le dossier à servir avant qu'il existe. Le Job tourne à chaque installation ou mise à jour et sort aussitôt si le dossier existe ; sinon il produit `<hash>.partiel`, puis le renomme. Le fichier mobile `actuel` de P-26 disparaît.
 - **Décision** (2026-11-26) : deux PVC, `sources` (environ 720 Go) et `tiles` (environ 100 Go), **gardées à la désinstallation** (`helm.sh/resource-policy: keep`) : régénérer les tiles ne retélécharge pas les sources. Un seul pod orchestre la chaîne (un processus par département, puis le national, puis la publication), avec reprise ; c'est le seul pod autorisé à sortir, en 443, vers l'IGN et l'INSEE. Les sources déjà téléchargées pour P-26 sont copiées une fois dans la PVC `sources`.
+- **Décision** (2026-11-29) : le client **regroupe les plages HTTP** des tiles et tuiles voisines d'un même paquet (une requête pour plusieurs), pour diviser le nombre de requêtes ; **cache persistant** du navigateur (OPFS) pour les fichiers immuables, d'une session à l'autre ; l'**aperçu lointain** par bloc reste la piste du relief de loin. Ordre de travail : écran de démarrage, plages regroupées, gestion du 429, limite par débit dans le chart, cache OPFS.
 - **Décision** (2026-11-30) : le **nginx des tiles** sert aussi les **assets des mods** chargés, depuis un magasin adressé par hash, avec un cache immuable dans le client ([F-03](#f-03--modding)).
-- **Statut** : Décidé (à la demande, sans CDN ; intégration au chart) ; Prototype (P-22).
+- **Statut** : Décidé (à la demande, sans CDN ; intégration au chart ; plages regroupées, cache OPFS, 2026-11-29) ; Prototype (P-22).
 
 ### H-07 — Remise à zéro du monde
 

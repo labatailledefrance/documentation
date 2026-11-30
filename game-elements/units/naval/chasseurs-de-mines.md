@@ -41,11 +41,11 @@ L'équipage n'est pas commandable à bord.
 
 ## Face aux zombies
 
-- Aucun effet direct ; tous les ports sauf Brest sont minés au début de la partie et bloquent la logistique.
+- Aucun effet direct ; tous les ports sauf Brest et Ouessant sont minés au début de la partie et bloquent la logistique.
 
 ## Décisions
 
-- Au début de la partie, tous les ports sont minés, sauf Brest, déminé avant le débarquement.
+- Au début de la partie, tous les ports sont minés, sauf Brest, déminé avant le débarquement, et celui de la FOB Ouessant.
 - La guerre des mines est une **priorité** de la Marine réorganisée : elle forme une force à part, la force de guerre des mines ([G-06](../../../OPEN-PROBLEMS.md#g-06--état-initial-du-monde)).
 - Le **retrait des CMT** prévu d'ici 2030 est **annulé** : les CMT en service en 2026 le sont encore au début de la partie.
 

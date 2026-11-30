@@ -40,7 +40,7 @@ Les communes viennent d'un résumé de la page du SIMu : à vérifier une à une
 
 ### Quartiers des régiments
 
-Garnisons des régiments en activité en 2026, hors étranger et hors Pacifique. En 2030, ces régiments sont dans les brigades stationnées à La Réunion et en Guyane, toutes au large de la Normandie au début de la partie ([G-06](../../OPEN-PROBLEMS.md#g-06--état-initial-du-monde)) : en métropole, ces quartiers ne sont plus que des **emprises vides**, avec leurs stocks partiels. Un quartier peut accueillir plusieurs régiments : la carte en affiche un symbole par emprise.
+Garnisons des régiments en activité en 2026, hors étranger et hors Pacifique. En 2030, ces régiments sont dans les brigades stationnées à La Réunion et en Guyane, toutes au large de la Normandie au début de la partie, sauf les éléments installés à la [FOB Ouessant](fob-ouessant.md) ([G-06](../../OPEN-PROBLEMS.md#g-06--état-initial-du-monde)) : en métropole, ces quartiers ne sont plus que des **emprises vides**, avec leurs stocks partiels. Un quartier peut accueillir plusieurs régiments : la carte en affiche un symbole par emprise.
 
 | Arme | Régiment : garnison |
 |---|---|
