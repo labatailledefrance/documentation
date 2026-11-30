@@ -195,7 +195,7 @@ Décidé avec [P-06](https://github.com/labatailledefrance/prototypes/blob/main/
 ## Météo et marées
 
 - La météo est **lue** (Météo-France), les marées sont **calculées** ; aucune n'est générée au hasard.
-- **Météo réelle** : celle de Météo-France, lue en direct ; les prévisions officielles (environ 2 à 4 jours) sont affichées aux joueurs. Sans jeton d'API (autre serveur), météo calme.
+- **Météo réelle** : celle de Météo-France, lue en direct ; les prévisions officielles (environ 2 à 4 jours) sont affichées aux joueurs. Données ouvertes de Météo-France, sans jeton (modèle ARPEGE) ; sans fichier de prévisions, météo calme.
 - **Marées** calculées par le projet depuis FES2022, astronomiques donc prévisibles : annuaire des marées et phases de la lune en jeu. On planifie un débarquement sur les marées et la lune à plusieurs semaines, sur la météo à quelques jours ([A-11](../../OPEN-PROBLEMS.md#a-11--météo-et-marées)).
 - Les débarquements ne sont possibles que sur les plages, et seulement en conditions favorables.
 - Dans un port à marée, les navires de fort tirant d'eau n'entrent et ne sortent qu'à certaines heures ([ports](../locations/ports.md)).
