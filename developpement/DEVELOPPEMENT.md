@@ -15,7 +15,7 @@ Tous publics, dans l'organisation [`labatailledefrance`](https://github.com/laba
 | [beta1-server](https://github.com/labatailledefrance/beta1-server) | Serveur de simulation : Bevy sans rendu, 20 Hz, WebSocket ; il fait autorité |
 | [beta1-client](https://github.com/labatailledefrance/beta1-client) | Client navigateur : Bevy en WebAssembly, WebGPU seul ; il affiche et envoie des ordres |
 | [beta1-datachain](https://github.com/labatailledefrance/beta1-datachain) | Chaîne de données : IGN et INSEE vers tiles de 1 km et graphe routier ; image lancée en Job par le chart `game` (en construction) |
-| [beta1-assets](https://github.com/labatailledefrance/beta1-assets) | Manifeste et scripts des assets tiers ; aucun asset dans git (en construction) |
+| [beta1-assets](https://github.com/labatailledefrance/beta1-assets) | Manifeste et outils des assets tiers (téléchargement, vérification, conversion, scripts Blender) ; le manifeste deviendra l'`assets.toml` du mod `base`, les outils serviront aux assets de tout mod ; aucun asset dans git (en construction) |
 | [beta1-helm](https://github.com/labatailledefrance/beta1-helm) | Chart `game` : un monde sur Kubernetes (serveur, client, tiles et leur Job de production, ingress, NetworkPolicies) |
 | [documentation](https://github.com/labatailledefrance/documentation) | Conception du jeu (ce dépôt) |
 | [prototypes](https://github.com/labatailledefrance/prototypes) | Prototypes techniques jetables (P-00 à P-26), dont on porte le code |
@@ -67,8 +67,8 @@ Ce qui **décrit** le jeu est en données ; ce qui le **fait tourner** est en Ru
 - **Catalogue** : un fichier TOML par objet (unité et ses versions et postes, arme, munition, véhicule, ressource, recette, construction, lieu, paramètres des zombies, scénario et état initial), référencé par identifiant. Les textes affichés sont des clés de traduction (Fluent, français seul au début, E-05).
 - **Validation stricte au démarrage** : champs inconnus refusés, références et bornes vérifiées ; le serveur ne démarre pas sur une erreur. `beta1-server --check` en CI ; JSON Schema versionné dans le dépôt, vérifié à jour en CI, pour l'éditeur.
 - **Compilation au chargement** en une ressource `Catalogue` indexée par entiers ; son hash entre dans le hash d'état. Le client le reçoit au handshake (types dans `beta1-common`).
-- **Pas de rechargement à chaud** : une donnée changée, c'est un redémarrage, donc un monde remis à zéro.
-- **Tout est mod**, à la manière de Factorio : le contenu de base est le mod `base` (`beta1-server/mods/base/`, dans l'image), chargé comme les autres. Chaque mod a un `mod.toml` (identifiant, version, dépendances) ; l'ordre suit les dépendances, puis l'ordre déclaré. Les mods d'un opérateur arrivent par une PVC, listés dans les values du chart `game` ; la partie officielle ne charge que `base`. Pas de code de mod chargé à l'exécution ; un mod de comportement est un fork.
+- **Pas de rechargement à chaud** : une donnée changée, c'est un redémarrage, donc un monde remis à zéro. Les assets sont hors du hash : changer un pack de textures demande un redémarrage, sans remise à zéro.
+- **Tout est mod**, à la manière de Factorio : le contenu de base est le mod `base` (`beta1-server/mods/base/`, dans l'image), chargé comme les autres. Chaque mod a un `mod.toml` (identifiant, version, dépendances) ; l'ordre suit les dépendances, puis l'ordre déclaré. Les mods d'un opérateur arrivent par une PVC, listés dans les values du chart `game` ; la partie officielle ne charge que `base`. Pas de code de mod chargé à l'exécution ; un mod de comportement est un fork. Un mod est un dossier autonome, assets compris (`assets.toml` : fichier du dossier ou source externe, licence obligatoire, identifiants préfixés par le mod, surcharge par `remplace`, 10 Mo au plus par asset) ; la liste des licences permises ne s'impose qu'à `base`. Il peut aussi déclarer des surcharges de tiles (bâtiments, dégâts initiaux).
 - **Instantanés** : ils portent le hash du catalogue ; un hash différent empêche la reprise (A-13).
 
 ### Plugins et phases
@@ -87,7 +87,7 @@ beta1-server/src/
   reseau/          WebSocket, handshake, send queue, quota des ordres coûteux
   sauvegarde/
   determinisme/    hash d'état
-mods/base/         le contenu de base : mod.toml, TOML, textes Fluent
+mods/base/         le contenu de base : mod.toml, TOML, textes Fluent, assets.toml (à venir)
 ```
 
 - Un **plugin par domaine** : il possède ses composants, ses systèmes et ses messages ; il lit les composants des autres, n'écrit que les siens (règle de revue).
@@ -159,6 +159,8 @@ Job datachain-<hash> ──écrit──> PVC sources (~720 Go)   PVC tiles (~100
                                 attendent <hash>/COMPLET        cache immutable
 Traefik : /  → client, /tiles/ → tiles, /ws → server
 ```
+
+Le nginx des tiles servira aussi les assets des mods, depuis un magasin adressé par hash ([F-03](../OPEN-PROBLEMS.md#f-03--modding)).
 
 La publication est adressée par ses **entrées** (manifeste des sources, digest de l'image `beta1-datachain`) : le chart sait quel dossier servir avant qu'il existe. Le Job tourne à chaque `helm install` ou `upgrade` ; il sort aussitôt si le dossier existe, sinon il le produit à part puis le renomme. La première génération dure des heures : `helm` rend la main, le jeu attend. Les deux PVC survivent à `helm uninstall`.
 

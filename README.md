@@ -78,12 +78,12 @@ Exigences identifiées :
 - Jeu en navigateur : client en WebAssembly, rendu en WebGPU seul
 - Multijoueur seulement : une partie officielle, sur un serveur unique qui fait autorité (pile native Kubernetes)
 - Sans compte (pour le moment)
-- Jeu 100 % open source : code sous AGPL-3.0-or-later, documentation sous CC-BY-SA-4.0, contributions sous DCO ; assets tiers en CC0-1.0, CC-BY-4.0 ou OFL-1.1 ([F-05](OPEN-PROBLEMS.md#f-05--licence))
+- Jeu 100 % open source : code sous AGPL-3.0-or-later, documentation sous CC-BY-SA-4.0, contributions sous DCO ; assets tiers du jeu officiel (mod `base`) en CC0-1.0, CC-BY-4.0 ou OFL-1.1 ([F-05](OPEN-PROBLEMS.md#f-05--licence))
 - Données géographiques issues de l'IGN (BD TOPO, RGE ALTI ; Licence Ouverte Etalab), OpenStreetMap en complément (licence ODbL : attribution obligatoire)
 
 Choix de conception :
 
 - Vue isométrique ; au dézoom, carte d'état-major (une par territoire), puis le globe ([C-02](OPEN-PROBLEMS.md#c-02--niveaux-de-vue), [C-03](OPEN-PROBLEMS.md#c-03--globe))
 - Direction artistique low-poly, dans l'esprit de Project Zomboid, avec des textures peu détaillées ([E-01](OPEN-PROBLEMS.md#e-01--volume-de-contenu))
-- Jeu décrit par des fichiers de données (TOML) ; mods de données, côté serveur seulement ([E-02](OPEN-PROBLEMS.md#e-02--format-des-données), [F-03](OPEN-PROBLEMS.md#f-03--modding))
+- Jeu décrit par des fichiers de données (TOML) ; mods de données et d'assets, chargés par le serveur, sans code ([E-02](OPEN-PROBLEMS.md#e-02--format-des-données), [F-03](OPEN-PROBLEMS.md#f-03--modding))
 - Facilité de traduction

@@ -1,22 +1,23 @@
 # Assets
 
-Liste des assets (modèles 3D, animations, sons, icônes) à trouver pour le jeu, tirée des fiches de [UNITS.md](../units/UNITS.md), [CONSTRUCTIONS.md](../constructions/CONSTRUCTIONS.md), [ZOMBIES.md](../zombies/ZOMBIES.md), [LOCATIONS.md](../locations/LOCATIONS.md) et [RESOURCES.md](../resources/RESOURCES.md). Les fichiers eux-mêmes ne sont **jamais versionnés** : chaque asset est inscrit au manifeste de [beta1-assets](https://github.com/labatailledefrance/beta1-assets) (source, auteur, licence, hash), qui le télécharge ([F-05](../../OPEN-PROBLEMS.md#f-05--licence)).
+Liste des assets (modèles 3D, animations, sons, icônes) à trouver pour le jeu, tirée des fiches de [UNITS.md](../units/UNITS.md), [CONSTRUCTIONS.md](../constructions/CONSTRUCTIONS.md), [ZOMBIES.md](../zombies/ZOMBIES.md), [LOCATIONS.md](../locations/LOCATIONS.md) et [RESOURCES.md](../resources/RESOURCES.md). Les fichiers eux-mêmes ne sont **jamais versionnés** : chaque asset du mod `base` est inscrit en source externe (source, auteur, licence, hash) au manifeste de [beta1-assets](https://github.com/labatailledefrance/beta1-assets), futur `assets.toml` de `base`, dont les outils le téléchargent et le convertissent ([F-03](../../OPEN-PROBLEMS.md#f-03--modding)) ([F-05](../../OPEN-PROBLEMS.md#f-05--licence)).
 
 ----
 
 ## Décisions
 
 - **Pas de génération par IA** pour les modèles 3D : essai de TRELLIS (texte vers 3D) abandonné, résultat jugé trop laid ([E-01](../../OPEN-PROBLEMS.md#e-01--volume-de-contenu)).
-- Les assets viendront de **sources existantes**. Toute source convient si l'asset est en **CC0-1.0, CC-BY-4.0 ou OFL-1.1** (déjà utilisées : Sketchfab, poly.pizza, Poly Haven, OpenGameArt).
-- **Direction artistique** : **low-poly**, dans l'esprit de Project Zomboid (vue isométrique lisible), mais avec des **textures moins détaillées**. C'est le critère de choix de tout asset : un modèle réaliste ou très texturé ne se mélange pas aux autres. Les bâtiments générés (fenêtres dans la texture, P-08) suivent la même direction.
+- Les assets viendront de **sources existantes**. Pour le mod `base`, toute source convient si l'asset est en **CC0-1.0, CC-BY-4.0 ou OFL-1.1** (déjà utilisées : Sketchfab, poly.pizza, Poly Haven, OpenGameArt).
+- **Direction artistique** : **low-poly**, dans l'esprit de Project Zomboid (vue isométrique lisible), mais avec des **textures moins détaillées**. C'est le critère de choix de tout asset : un modèle réaliste ou très texturé ne se mélange pas aux autres. Les bâtiments générés (façades dessinées par le shader, styles régionaux, B-02) suivent la même direction.
 - **Passe pixel art** ([E-01](../../OPEN-PROBLEMS.md#e-01--volume-de-contenu)) : elle unifie les modèles à l'écran ; un modèle plus texturé est acceptable s'il est réduit et rendu mat. Premiers assets intégrés à P-24 (Charles de Gaulle, Leclerc, Rafale, VBCI, personnages de Quaternius, textures de Poly Haven) : attributions dans le manifeste de [beta1-assets](https://github.com/labatailledefrance/beta1-assets) (provisoirement `assets/README.md`, à la racine, hors dépôt).
+- **Assets dans les mods** (2026-11-30, [F-03](../../OPEN-PROBLEMS.md#f-03--modding)) : chaque mod déclare ses assets dans un `assets.toml` (fichier du dossier ou source externe), avec leur licence ; le manifeste de `beta1-assets` deviendra l'`assets.toml` du mod `base`, en sources externes seulement (le projet ne redistribue rien), et `beta1-assets` gardera les outils de conversion. Les crédits du client sont générés depuis ces manifestes. La liste ci-dessous reste celle du mod `base`.
 - **Navires civils** : il en faut, pour transporter les colons (navires de colons, unités simulées, [A-15](../../OPEN-PROBLEMS.md#a-15--civils-en-métropole--colonies)) et les importations.
 
 ## Ce qui n'est pas à chercher
 
 Le jeu le génère lui-même à partir des données ou par le code :
 
-- **Bâtiments** : générés au chargement depuis la BD TOPO (B-02, P-08). Seuls les **monuments** fidèles (liste écrite à la main) demanderont des modèles, plus tard.
+- **Bâtiments** : générés au chargement depuis la BD TOPO (B-02, P-08), avec des styles régionaux et des façades dessinées par le shader. Seuls les **monuments** fidèles (liste écrite à la main, déclarés en surcharge dans le mod `base`) demanderont des modèles, plus tard. Les **textures tuilables** de murs, de toits et du sol, elles, sont à trouver (voir la liste).
 - **Relief, routes, voies ferrées, cours d'eau** : tirés de l'IGN.
 - **Gravats** des bâtiments effondrés : un relief généré sur l'emprise.
 - **Symboles militaires** (APP-6) en vue stratégique : générables par code.
@@ -27,7 +28,7 @@ Le jeu le génère lui-même à partir des données ou par le code :
 - **Priorité** : **1** = nécessaire au premier prototype jouable ; **2** = cœur du jeu ; **3** = plus tard.
 - **Variantes** : les versions d'une unité partagent en général **un modèle de base** ; une variante ne change que des pièces (tourelle, armement, cabine). Il vaut mieux trouver un modèle de base propre que dix modèles disparates.
 - **Statut** : *À trouver*, *Trouvé* (candidat repéré), *Retenu*.
-- Pour chaque asset retenu, noter : **source, auteur, licence, URL, modifications**. Seules les licences **CC0-1.0, CC-BY-4.0 et OFL-1.1** sont acceptées : le jeu déployé sert les assets aux joueurs ; tout autre asset est éliminé ([F-05](../../OPEN-PROBLEMS.md#f-05--licence)).
+- Pour chaque asset retenu, noter : **source, auteur, licence, URL, modifications**. Dans le mod `base` (vérifié en CI), seules les licences **CC0-1.0, CC-BY-4.0 et OFL-1.1** sont acceptées : le jeu déployé sert les assets aux joueurs ; tout autre asset est éliminé ([F-05](../../OPEN-PROBLEMS.md#f-05--licence)).
 
 ----
 
@@ -230,6 +231,17 @@ Les arbres sont placés au chargement depuis les données (B-01). Le feu est sim
 | Conifère | Quelques silhouettes ; brûlé | 1 | À trouver |
 | Haie, buisson | — | 2 | À trouver |
 | Végétation tropicale (outre-mer) | Palmier, etc. | 3 | À trouver |
+
+### Textures du monde
+
+Textures **tuilables**, ramenées autour de leur moyenne (la teinte vient du jeu, E-01) : les façades sont dessinées par le shader, les styles régionaux choisissent les textures (B-02).
+
+| Asset | Variantes à couvrir | Priorité | Statut |
+|---|---|---|---|
+| Murs | Pierre, granite, brique, crépi, béton, bois, tôle, colombages | 1 | À trouver |
+| Toits | Ardoise, tuile plate, tuile canal, zinc, tôle, béton | 1 | À trouver |
+| Sol | Herbe, champ, forêt, sable, asphalte, pavés, terre | 1 | À trouver |
+| Détails de toit | Cheminée, lucarne, antenne (petits modèles, ou générés par le code) | 3 | À trouver |
 
 ## 9. Sons
 
