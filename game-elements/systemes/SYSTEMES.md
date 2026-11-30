@@ -8,7 +8,7 @@ Règles transverses décidées en concevant les unités. Elles s'appliquent à t
 
 Décidé avec [H-01 à H-07](../../OPEN-PROBLEMS.md#h-multijoueur-et-serveur).
 
-- **Une seule partie officielle**, multijoueur seulement, sur un serveur unique qui fait autorité ; les joueurs y accèdent depuis leur navigateur ([H-01](../../OPEN-PROBLEMS.md#h-01--architecture--serveur-unique-faisant-autorité)).
+- **Une seule partie officielle**, multijoueur seulement, sur un serveur unique qui fait autorité ; les joueurs y accèdent avec le client natif Linux ([H-01](../../OPEN-PROBLEMS.md#h-01--architecture--serveur-unique-faisant-autorité)).
 - **Anonymat** : aucun compte, pour le moment ; n'importe qui peut rejoindre la partie et l'influencer ([H-02](../../OPEN-PROBLEMS.md#h-02--identité-et-abus)).
 - **Tout le monde commande tout** : toute unité, tout lieu et tout stock appartiennent à tous les joueurs. Aucun verrou : le dernier ordre l'emporte. **Aucune unité n'est pilotée manuellement** : le joueur donne des ordres, même à une unité seule, que l'unité exécute d'elle-même, en choisissant seule ses cibles ; **un seul ordre à la fois** ([D-02](../../OPEN-PROBLEMS.md#d-02--ia-des-unités-amies)). Dans les fiches, « le joueur » désigne n'importe quel joueur ([H-03](../../OPEN-PROBLEMS.md#h-03--commandement-partagé)).
 - **Vote** : les actions irréversibles (frappe nucléaire, frappe sur un barrage, liste close) sont soumises au vote des joueurs connectés : majorité des voix exprimées, une voix par adresse IP, 2 minutes, égalité = refus ([H-04](../../OPEN-PROBLEMS.md#h-04--vote-sur-les-actions-irréversibles)).

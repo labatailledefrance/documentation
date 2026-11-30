@@ -13,10 +13,10 @@ Tous publics, dans l'organisation [`labatailledefrance`](https://github.com/laba
 | [.github](https://github.com/labatailledefrance/.github) | CONTRIBUTING, SECURITY, modèles d'issues et de PR ; **workflows réutilisables** appelés par les autres dépôts |
 | [beta1-common](https://github.com/labatailledefrance/beta1-common) | Bibliothèque partagée : positions (`geo`), `Reader` et `Writer` binaires (`codec`), messages et handshake (`protocol`), aléatoire déterministe (`rng`) ; bientôt le format des tiles |
 | [beta1-server](https://github.com/labatailledefrance/beta1-server) | Serveur de simulation : Bevy sans rendu, 20 Hz, WebSocket ; il fait autorité |
-| [beta1-client](https://github.com/labatailledefrance/beta1-client) | Client navigateur : Bevy en WebAssembly, WebGPU seul ; il affiche et envoie des ordres |
+| [beta1-client](https://github.com/labatailledefrance/beta1-client) | Client natif Linux : Bevy, Vulkan, plusieurs threads ; il affiche et envoie des ordres ; distribué en releases signées et attestées |
 | [beta1-datachain](https://github.com/labatailledefrance/beta1-datachain) | Chaîne de données : IGN et INSEE vers tiles de 1 km et graphe routier ; image lancée en Job par le chart `game` (en construction) |
 | [beta1-assets](https://github.com/labatailledefrance/beta1-assets) | Manifeste et outils des assets tiers (téléchargement, vérification, conversion, scripts Blender) ; le manifeste deviendra l'`assets.toml` du mod `base`, les outils serviront aux assets de tout mod ; aucun asset dans git (en construction) |
-| [beta1-helm](https://github.com/labatailledefrance/beta1-helm) | Chart `game` : un monde sur Kubernetes (serveur, client, tiles et leur Job de production, ingress, NetworkPolicies) |
+| [beta1-helm](https://github.com/labatailledefrance/beta1-helm) | Chart `game` : un monde sur Kubernetes (serveur, tiles et assets avec leurs Jobs de production, serveur de données, ingress, NetworkPolicies) |
 | [documentation](https://github.com/labatailledefrance/documentation) | Conception du jeu (ce dépôt) |
 | [prototypes](https://github.com/labatailledefrance/prototypes) | Prototypes techniques jetables (P-00 à P-26), dont on porte le code |
 | [agent](https://github.com/labatailledefrance/agent) | Configuration de Claude Code (instructions, skills, agents) |
@@ -27,10 +27,10 @@ Dépendances entre dépôts :
                  beta1-common (tag vX.Y.Z)
                /        |          \
    beta1-server   beta1-client   beta1-datachain ──> tiles
-         \              /                              |
-          images ghcr.io            beta1-assets ──> assets
-                \                                      |
-                 beta1-helm (chart game) <─────────────┘
+         |              |                              |
+   image ghcr.io   release GitHub     beta1-assets ──> assets
+         |        (binaire signé)                      |
+         └──> beta1-helm (chart game, image donnees) <─┘
 ```
 
 `server`, `client` et `datachain` épinglent `beta1-common` sur **le même tag** (`version = "=0.2.0", git = …, tag = "v0.2.0"`). Le protocole porte un **fingerprint** (hash BLAKE3 de ses sources, calculé par `build.rs`) que client et serveur comparent au handshake : un client d'une autre version est refusé. Monter `beta1-common`, c'est donc livrer client et serveur ensemble, ce qui est déjà la règle : toute mise à jour du serveur remet le monde à zéro ([H-01](../OPEN-PROBLEMS.md#h-01--architecture--serveur-unique-faisant-autorité)).
@@ -110,7 +110,7 @@ app.configure_sets(FixedUpdate, (Phase::Entrees, Phase::Tiles, /* … */ Phase::
 
 | Workflow | Contrôles |
 |---|---|
-| `rust` | format, clippy, tests (`nextest`), `cargo deny`, test de déterminisme ; pour le client, clippy et construction en `wasm32` |
+| `rust` | format, clippy, tests (`nextest`), `cargo deny`, test de déterminisme |
 | `securite` | zizmor (workflows), gitleaks (secrets, tout l'historique), Semgrep CE (SAST), hadolint et trivy (Dockerfiles, configuration) |
 | `codeql` | CodeQL (Rust, Actions) |
 | `dco` | `Signed-off-by` de l'auteur sur chaque commit |
@@ -127,7 +127,8 @@ Chaque dépôt appelle ceux qui le concernent, et son ruleset sur `main` les **e
 
 ### Après fusion ou sur un tag
 
-- **Images** (`image`) : construites sur une base `dhi.io` (Docker Hardened Images), publiées sur `ghcr.io/labatailledefrance/<dépôt>` avec SBOM et provenance, scannées par trivy (les vulnérabilités critiques ou élevées corrigeables bloquent), **signées** par cosign sans clé (identité OIDC du workflow) et attestées (SLSA v1). Les PR n'en construisent pas : celles des forks n'ont pas les secrets de dhi.io.
+- **Images** (`image`) : construites sur une base `dhi.io` (Docker Hardened Images), publiées sur `ghcr.io/labatailledefrance/<dépôt>` (sauf `donnees`, le nginx des données, construite par `beta1-helm`) avec SBOM et provenance, scannées par trivy (les vulnérabilités critiques ou élevées corrigeables bloquent), **signées** par cosign sans clé (identité OIDC du workflow) et attestées (SLSA v1). Les PR n'en construisent pas : celles des forks n'ont pas les secrets de dhi.io.
+- **Binaire du client** (`binaire`, sur un tag `v*` de `beta1-client`) : archive Linux x86_64 **signée** par cosign sans clé (bundle Sigstore) et attestée (SLSA), publiée en release GitHub ; les joueurs la vérifient avant de la lancer (`cosign verify-blob`, `gh attestation verify`).
 - **Chart** (`chart`) : publié en OCI sur `ghcr.io/labatailledefrance/charts/game` et signé de la même façon.
 
 La signature tient lieu d'approbation : l'image a été produite par **notre** workflow, depuis **notre** dépôt. Elle est vérifiée au déploiement.
@@ -143,9 +144,10 @@ La signature tient lieu d'approbation : l'image a été produite par **notre** w
 
 Le monde officiel tourne sur `srv.labatailledefrance.fr` (k3s, ingress Traefik), namespace `labatailledefrance`. Le cluster n'a pas de contrôle d'admission : la vérification se fait **avant** l'installation, à la main.
 
-1. Relever les digests des images publiées par la CI de `beta1-server`, `beta1-client` et `beta1-datachain`.
-2. Vérifier les signatures du chart et des trois images avec **cosign ≥ 3** (la version des distributions ne lit pas les signatures en bundle OCI).
+1. Relever les digests des images publiées par la CI de `beta1-server`, `beta1-datachain`, `beta1-assets` et `beta1-helm` (image `donnees`, le nginx des données).
+2. Vérifier les signatures du chart et des quatre images avec **cosign ≥ 3** (la version des distributions ne lit pas les signatures en bundle OCI).
 3. Sur srv : `KUBECONFIG=/etc/rancher/k3s/k3s.yaml helm upgrade game oci://ghcr.io/labatailledefrance/charts/game …`, images **par digest**.
+4. Si le protocole a changé (fingerprint de `beta1-common`), publier en même temps une **release du client** (tag `v*` de `beta1-client`) : les anciens clients affichent « Nouvelle version du jeu » et ne se connectent plus.
 
 ### Tiles
 
@@ -155,12 +157,12 @@ Tout le jeu tient dans un namespace ([H-06](../OPEN-PROBLEMS.md#h-06--diffusion-
 Job datachain-<hash> ──écrit──> PVC sources (~720 Go)   PVC tiles (~100 Go)
   (seul pod qui sort, en 443)                              │ lecture seule
                                            ┌───────────────┴──────────────┐
-                                     server (jeu)                  tiles (nginx)
+                                     server (jeu)                  données (nginx)
                                 attendent <hash>/COMPLET        cache immutable
-Traefik : /  → client, /tiles/ → tiles, /ws → server
+Traefik : /tiles/, /assets/ → données, /ws → server, le reste → le site
 ```
 
-Le nginx des tiles servira aussi les assets des mods, depuis un magasin adressé par hash ([F-03](../OPEN-PROBLEMS.md#f-03--modding)).
+Le nginx des données (image `donnees`) sert aussi les assets des mods, depuis un magasin adressé par hash ([F-03](../OPEN-PROBLEMS.md#f-03--modding)).
 
 La publication est adressée par ses **entrées** (manifeste des sources, digest de l'image `beta1-datachain`) : le chart sait quel dossier servir avant qu'il existe. Le Job tourne à chaque `helm install` ou `upgrade` ; il sort aussitôt si le dossier existe, sinon il le produit à part puis le renomme. La première génération dure des heures : `helm` rend la main, le jeu attend. Les deux PVC survivent à `helm uninstall`.
 
