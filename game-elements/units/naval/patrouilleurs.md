@@ -8,7 +8,7 @@
 
 ## Postes
 
-Chaque occupant d'une petite embarcation est un soldat commandable individuellement.
+Chaque occupant d'une petite embarcation est un soldat individuel, commandable une fois débarqué (à bord, ni vu ni commandable : [SYSTEMES](../../systemes/SYSTEMES.md#véhicules)).
 
 - Pilote, équipage, éventuels passagers.
 

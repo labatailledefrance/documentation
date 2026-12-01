@@ -28,7 +28,8 @@ Principe général proposé : **ne simuler finement que là où ça compte**, et
   - **Bord réfléchissant** : un zombie **sans cible** ne sort pas vers une tile non active (inerte ou en cours d'activation) ; un zombie en poursuite traverse (P-04).
   - **Capacité** : une tile active compte au plus **65 000 zombies** ; au-delà, un passage de frontière vers elle est refusé et les zombies attendent au bord, dans leur tile, comme devant une case pleine (A-05, P-04).
   - **Activation loin des humains** : les zombies d'une tile qui s'active hors de portée de tout humain naissent directement en **veille profonde**.
-  - **Aéronefs** : en vol, ils n'activent aucune tile, sauf à leurs points d'action (frappe, largage, poser).
+  - **Aéronefs** : en vol, ils n'activent aucune tile, sauf à leurs points d'action (frappe, largage, poser, poser forcé d'une panne sèche), dès qu'ils y vont, jamais celles qu'ils survolent.
+  - **Constat** (beta 1, 2026-12-01) : premier temps de l'activation par les unités : une fois par seconde, chaque unité au sol fait activer sa tile et ses 8 voisines ; un hélicoptère, celles de son point de poser. Pas encore de désactivation (elle viendra avec la sauvegarde des tiles, A-13).
   - **Feu** : il continue dans les tiles inertes, de façon agrégée (« X % de la tile brûlé »).
   - **Tirs à longue portée** : un tir observé ou une frappe d'artillerie sur une tile inerte l'active, comme pour les aéronefs.
 - **Contraintes** : la distance de vue maximale d'un zombie doit rester inférieure à la largeur de la couronne (environ 1 km). Une tile de centre-ville dense peut contenir plus de 20 000 zombies : c'est le cas de Paris, pire cas à mesurer pour la reconquête d'une grande ville.
@@ -634,6 +635,7 @@ Principe général proposé : **ne simuler finement que là où ça compte**, et
 - **Décision** (2026-11-27, recommandation adoptée par défaut, révisable) : un **ordre est un état désiré** ; l'IA de l'unité est une **boucle de réconciliation** qui y tend, comme un controller Kubernetes. Les **réflexes** (riposter, se mettre à couvert, se replier, se ravitailler) sont choisis par des **scores d'utilité** ; ils peuvent suspendre l'ordre sans l'effacer, et l'unité y revient quand le réflexe n'a plus lieu d'être.
 - **Décision** (2026-11-27, recommandation adoptée par défaut, révisable) : les **seuils de comportement** (repli, munitions basses, pertes) sont des données du catalogue, par type d'unité ([E-02](#e-02--format-des-données)).
 - **Décision** (2026-11-27) : une unité **sans ordre tient sa position et se défend**.
+- **Décision** (2026-12-01, recommandation adoptée par défaut, révisable) : ordres des hélicoptères : **aller se poser** au plus près d'un point (zone dégagée, sinon vol stationnaire), **vol stationnaire**, **débarquer** ; ordre **embarquer** pour les soldats ; à bord, ils ne sont ni vus ni commandables, et débarqués, ils tiennent leur position ([NH90](game-elements/units/aerien/nh90-caiman.md#décisions), [SYSTEMES](game-elements/systemes/SYSTEMES.md#véhicules)).
 - **Statut** : Décidé (2026-11-27).
 
 ### D-03 — Logistique automatisée
@@ -928,6 +930,7 @@ Principe général proposé : **ne simuler finement que là où ça compte**, et
   - les navires de colons et de la flotte de transport sont décrits dans le **catalogue**, avec une **ligne dans UNITS.md** ;
   - les **forces spéciales** se forment à partir de **soldats réguliers d'expérience élevée**, dans un **camp d'entraînement** tenu, en un temps **long** (recommandation adoptée par défaut, révisable) ;
   - dans le scénario officiel, le groupe de combat de départ part de la **FOB Ouessant** (2026-11-29 ; il restait à Brest comme bouche-trou de développement).
+  - un premier **NH90 Caïman** est posé sur l'aérodrome de la FOB Ouessant, à côté du dépôt de F-34 ; les autres hélicoptères viendront quand le catalogue les aura (2026-12-01, recommandation adoptée par défaut, révisable).
 - **Décision** (2026-11-29) : l'île d'**Ouessant** est **déjà colonisée** au début de la partie : une **FOB géante**, en plus des forces qui attendent au large ; nommée **FOB Ouessant** sur la carte. Les autres îles restent zombifiées. Contenu (recommandation adoptée par défaut, révisable) : hélicoptères de la division de débarquement (NH90 Caïman, Caracal, Tigre, Gazelle) et leur zone de ravitaillement, deux hôpitaux de campagne, un dépôt avancé, une compagnie de la brigade de garnison, un détachement de la brigade portuaire, des sapeurs et des télépilotes ([FOB Ouessant](game-elements/locations/fob-ouessant.md)).
 - **Décision** (2026-11-29) : à la FOB Ouessant, **seulement des militaires** au départ ; la commune est **bleue** dès le début ; le dépôt avancé est le **stock de la mairie** d'Ouessant ; le groupe de combat de départ y est posé.
 - **Décision** (2026-11-29) : trois premières **poches de survivants** : Mont-Saint-Michel, château de Chambord, Cité de Carcassonne ([survivants](game-elements/locations/survivants.md)).

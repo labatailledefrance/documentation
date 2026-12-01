@@ -58,7 +58,7 @@
 ## Décisions
 
 - Les bases aériennes permettent de stationner des aéronefs et d'établir une logistique aérienne.
-- Chaque aéronef a une longueur de piste minimale ; il ne peut se poser que sur une piste assez longue.
+- Chaque avion a une longueur de piste minimale ; il ne peut se poser que sur une piste assez longue. Les hélicoptères se posent sans piste, sur toute zone dégagée assez large pour leur rotor ([NH90](../units/aerien/nh90-caiman.md#décisions)).
 - Les aéroports civils comptent comme des bases aériennes.
 - Garnison du génie : 100. Une piste sommaire construite par le joueur n'en exige aucune ; elle ouvre la même logistique aérienne, limitée aux avions adaptés (A400M, C-130).
 - Pas d'électricité nécessaire. Un cratère coupe une piste jusqu'à son comblement par le génie ([B-05](../../OPEN-PROBLEMS.md#b-05--destructions-et-modifications-du-terrain)).

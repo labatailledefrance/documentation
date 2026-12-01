@@ -12,7 +12,7 @@
 
 ## Postes
 
-Chaque occupant est un soldat ou un civil commandable individuellement.
+Chaque occupant est un soldat ou un civil individuel, commandable une fois descendu (à bord, ni vu ni commandable : [SYSTEMES](../../systemes/SYSTEMES.md#véhicules)).
 
 - Conducteur.
 - Passagers, selon le véhicule.

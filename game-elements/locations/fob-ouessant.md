@@ -45,6 +45,7 @@ Recommandation adoptée par défaut, révisable ; quantités dans le scénario d
 - Contenu (hélicoptères, deux hôpitaux de campagne, dépôt avancé, garnison, drones) : recommandation adoptée par défaut, révisable (2026-11-29).
 - (2026-11-29) Au départ, **seulement des militaires** sur l'île ; la commune d'Ouessant est **bleue** dès le début ; le dépôt avancé est le **stock de sa mairie** (seule mairie de métropole non vide) ; le **groupe de combat de départ** du scénario y est posé.
 - Port déminé, ouvert aux colons comme tout port reconquis ; hélicoptères en partie à Ouessant, en partie sur les PHA ; ravitaillement des hélicoptères par les constructions existantes (zone de poser, dépôt de carburant, dépôt de munitions) : recommandation adoptée par défaut, révisable (2026-11-29).
+- (2026-12-01) Dans le scénario du mod `base`, un premier **[NH90 Caïman](../units/aerien/nh90-caiman.md)** est posé sur l'aérodrome, à côté du **dépôt de F-34** ; les aéronefs posés à sa portée y font le plein seuls. Les autres hélicoptères viendront quand le catalogue les aura. Recommandation adoptée par défaut, révisable.
 
 ## Questions ouvertes
 
