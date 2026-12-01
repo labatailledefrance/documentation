@@ -26,6 +26,7 @@ Recommandation adoptée par défaut, révisable ; quantités dans le scénario d
 - **Groupe de combat de départ** : celui du scénario officiel, posé dans le bourg de Lampaul ([G-06](../../OPEN-PROBLEMS.md#g-06--état-initial-du-monde)).
 - **Garnison** : une compagnie de la **brigade de garnison** (fantassins ordinaires) ; un détachement de la **brigade portuaire** tient le port de l'île ([ports](ports.md)) ; des [sapeurs](../units/infanterie/sapeur.md) pour les constructions.
 - **Drones** : une équipe de [télépilotes](../units/infanterie/telepilote.md) et ses drones tactiques, pour reconnaître la côte et Brest ; un drone [Spy'Ranger](../units/aerien/spyranger.md), unité aérienne.
+- **Avions** (2026-12-01, demande de l'utilisateur) : deux [Rafale C](../units/aerien/rafale.md) en bout de la piste en dur de l'aérodrome, l'un avec six AASM Hammer, l'autre avec six AASM Hammer incendiaires (arme fictive) ; le dépôt de l'aérodrome tient des bombes de rechange des deux sortes.
 - **Électricité** : groupes électrogènes, au Gazole routier.
 
 ## Prise de contrôle

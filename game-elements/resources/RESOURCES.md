@@ -74,7 +74,7 @@ Les quantités et les taux de consommation seront définis dans le mod `base`, e
 
 ### Bombes
 
-- **Bombes guidées** : AASM Hammer, GBU.
+- **Bombes guidées** : AASM Hammer, AASM Hammer incendiaire (arme **fictive**, propre au jeu : allume la végétation, [Rafale](../units/aerien/rafale.md)), GBU.
 
 ### Armes nucléaires
 

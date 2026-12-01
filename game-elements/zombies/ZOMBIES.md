@@ -57,6 +57,9 @@ Comportement des zombies, tel que décidé jusqu'ici. Document à compléter.
 
 - **Arme nucléaire** : la boule de feu tue tous les zombies ; le rayonnement thermique les enflamme ; le souffle les laisse intacts, sur place ([G-05](../../OPEN-PROBLEMS.md#g-05--effets-des-armes-nucléaires)).
 - Un zombie en feu continue d'avancer et propage l'incendie, jusqu'à ce que le feu détruise sa tête et le tue.
+- (2026-12-01, beta 1) Un zombie s'**enflamme** dans une case en feu ; il continue d'avancer, sans rien sentir, et allume la végétation des cases où il passe ; il meurt quand le feu a détruit sa tête, au bout de quelques minutes (durée du type de zombie, dans le mod `base`).
+- La **fumée** d'un incendie attire les zombies, comme un bruit : ils y vont, et beaucoup s'y enflamment.
+- **Souffle** d'une bombe : il tue tous les zombies près du point d'impact, puis de moins en moins jusqu'à son rayon de souffle ; le bruit de l'explosion attire ceux de loin.
 
 ## Comportement de horde
 
