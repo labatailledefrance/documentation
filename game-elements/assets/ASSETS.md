@@ -7,7 +7,7 @@ Liste des assets (modèles 3D, animations, sons, icônes) à trouver pour le jeu
 ## Décisions
 
 - **Pas de génération par IA** pour les modèles 3D : essai de TRELLIS (texte vers 3D) abandonné, résultat jugé trop laid ([E-01](../../OPEN-PROBLEMS.md#e-01--volume-de-contenu)).
-- Les assets viendront de **sources existantes**. Pour le mod `base`, toute source convient si l'asset est en **CC0-1.0, CC-BY-3.0, CC-BY-4.0 ou OFL-1.1** (déjà utilisées : Sketchfab, poly.pizza, Poly Haven, OpenGameArt).
+- Les assets viendront de **sources existantes**. Pour le mod `base`, toute source convient si l'asset est en **CC0-1.0, CC-BY-3.0, CC-BY-4.0, CC-BY-NC-4.0 ou OFL-1.1** (déjà utilisées : Sketchfab, poly.pizza, Poly Haven, OpenGameArt).
 - **Direction artistique** : **low-poly**, dans l'esprit de Project Zomboid (vue isométrique lisible), mais avec des **textures moins détaillées**. C'est le critère de choix de tout asset : un modèle réaliste ou très texturé ne se mélange pas aux autres. Les bâtiments générés (façades dessinées par le shader, styles régionaux, B-02) suivent la même direction.
 - **Passe pixel art** ([E-01](../../OPEN-PROBLEMS.md#e-01--volume-de-contenu)) : elle unifie les modèles à l'écran ; un modèle plus texturé est acceptable s'il est réduit et rendu mat. Premiers assets intégrés à P-24 (Charles de Gaulle, Leclerc, Rafale, VBCI, personnages de Quaternius, textures de Poly Haven) : attributions dans le manifeste de [beta1-assets](https://github.com/labatailledefrance/beta1-assets) (provisoirement `assets/README.md`, à la racine, hors dépôt).
 - **Assets dans les mods** (2026-11-30, [F-03](../../OPEN-PROBLEMS.md#f-03--modding)) : chaque mod déclare ses assets dans un `assets.toml` (fichier du dossier ou source externe), avec leur licence ; le manifeste de `beta1-assets` deviendra l'`assets.toml` du mod `base`, en sources externes seulement (le projet ne redistribue rien), et `beta1-assets` gardera les outils de conversion. Les crédits du client sont générés depuis ces manifestes. La liste ci-dessous reste celle du mod `base`.
@@ -29,7 +29,7 @@ Le jeu le génère lui-même à partir des données ou par le code :
 - **Priorité** : **1** = nécessaire au premier prototype jouable ; **2** = cœur du jeu ; **3** = plus tard.
 - **Variantes** : les versions d'une unité partagent en général **un modèle de base** ; une variante ne change que des pièces (tourelle, armement, cabine). Il vaut mieux trouver un modèle de base propre que dix modèles disparates.
 - **Statut** : *À trouver*, *Trouvé* (candidat repéré), *Retenu*.
-- Pour chaque asset retenu, noter : **source, auteur, licence, URL, modifications**. Dans le mod `base` (vérifié en CI), seules les licences **CC0-1.0, CC-BY-3.0, CC-BY-4.0 et OFL-1.1** sont acceptées : le jeu déployé sert les assets aux joueurs ; tout autre asset est éliminé ([F-05](../../OPEN-PROBLEMS.md#f-05--licence)).
+- Pour chaque asset retenu, noter : **source, auteur, licence, URL, modifications**. Dans le mod `base` (vérifié en CI), seules les licences **CC0-1.0, CC-BY-3.0, CC-BY-4.0, CC-BY-NC-4.0 et OFL-1.1** sont acceptées (CC-BY-NC-4.0 : le projet n'a aucun usage commercial, un fork commercial devrait remplacer ces assets) : le jeu déployé sert les assets aux joueurs ; tout autre asset est éliminé ([F-05](../../OPEN-PROBLEMS.md#f-05--licence)).
 
 ----
 
@@ -195,8 +195,8 @@ Chaque construction a une barre de vie : prévoir un état **endommagé** si le 
 | Réseau de barbelés | 1 | À trouver |
 | Mur de sacs de sable | 1 | À trouver |
 | Chevaux de frise | 2 | À trouver |
-| Bastion de gabions (type HESCO) | 2 | À trouver |
-| Mur en béton préfabriqué | 2 | À trouver |
+| Bastion de gabions (type HESCO) | 2 | Trouvé : HESCO de KIDosn (Sketchfab, CC-BY-NC-4.0) |
+| Mur en béton préfabriqué | 2 | Trouvé : mur en T « Bremer » de endbored (Sketchfab, CC-BY-4.0) |
 | Fossé, talus / merlon, cratère | 2 | Généré (modification du relief, B-05) |
 | Champ de mines / pièges (signalisation) | 3 | À trouver |
 | Poste de tir surélevé / tour de guet | 2 | À trouver |
@@ -204,7 +204,7 @@ Chaque construction a une barre de vie : prévoir un état **endommagé** si le 
 | Point de contrôle (barrière, guérite) | 2 | À trouver |
 | Zone de poser hélicoptère (balisage) | 3 | À trouver |
 | Dépôt de carburant (citernes souples ou fixes) | 2 | À trouver |
-| Dépôt de munitions (abris) | 2 | À trouver |
+| Dépôt de munitions (abris) | 2 | À composer : conteneurs maritimes dans un merlon de gabions (voir ci-dessus et section 7) |
 | Atelier de maintenance (hangar) | 3 | À trouver |
 | Hôpital de campagne (tentes, modules) | 2 | À trouver |
 | Cuisine / cantine (tente) | 3 | À trouver |
@@ -222,7 +222,7 @@ Le modèle de données emballe les ressources : conteneurs, palettes, caisses, l
 |---|---|---|
 | Caisse de munitions | 1 | À trouver |
 | Palette (vide, chargée) | 1 | À trouver |
-| Conteneur maritime (20 et 40 pieds) | 2 | À trouver |
+| Conteneur maritime (20 et 40 pieds) | 2 | Trouvé : pack de conteneurs de drcrazzie (Sketchfab, CC-BY-4.0) ; lourd (environ 12 000 triangles par conteneur), à simplifier |
 | Fût, jerrican | 2 | À trouver |
 | Citerne souple | 3 | À trouver |
 | Sacs (vivres, sable) | 2 | À trouver |

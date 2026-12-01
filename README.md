@@ -78,7 +78,7 @@ Exigences identifiées :
 - Client natif Linux (Bevy, Vulkan), distribué en releases signées ; le navigateur (WebAssembly, WebGPU) est abandonné ([F-04](OPEN-PROBLEMS.md#f-04--plateformes-cibles))
 - Multijoueur seulement : une partie officielle, sur un serveur unique qui fait autorité (pile native Kubernetes)
 - Sans compte (pour le moment)
-- Jeu 100 % open source : code sous AGPL-3.0-or-later, documentation sous CC-BY-SA-4.0, contributions sous DCO ; assets tiers du jeu officiel (mod `base`) en CC0-1.0, CC-BY-3.0, CC-BY-4.0 ou OFL-1.1 ([F-05](OPEN-PROBLEMS.md#f-05--licence))
+- Jeu 100 % open source : code sous AGPL-3.0-or-later, documentation sous CC-BY-SA-4.0, contributions sous DCO ; assets tiers du jeu officiel (mod `base`) en CC0-1.0, CC-BY-3.0, CC-BY-4.0, CC-BY-NC-4.0 ou OFL-1.1 ([F-05](OPEN-PROBLEMS.md#f-05--licence))
 - Données géographiques issues de l'IGN (BD TOPO, RGE ALTI ; Licence Ouverte Etalab), OpenStreetMap en complément (licence ODbL : attribution obligatoire)
 
 Choix de conception :
