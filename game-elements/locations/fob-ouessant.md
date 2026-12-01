@@ -25,7 +25,7 @@ Recommandation adoptée par défaut, révisable ; quantités dans le scénario d
 - **Dépôt avancé**, dans la **mairie d'Ouessant**, qui fait office de dépôt par défaut comme toute mairie ([mairies](mairies.md)) : Rations de combat, Eau potable, Matériel médical, Médicaments, Sang et produits sanguins, 5,56×45 mm OTAN, 7,62×51 mm OTAN, F-34, Gazole routier pour les groupes électrogènes ; niveau **moyen**.
 - **Groupe de combat de départ** : celui du scénario officiel, posé dans le bourg de Lampaul ([G-06](../../OPEN-PROBLEMS.md#g-06--état-initial-du-monde)).
 - **Garnison** : une compagnie de la **brigade de garnison** (fantassins ordinaires) ; un détachement de la **brigade portuaire** tient le port de l'île ([ports](ports.md)) ; des [sapeurs](../units/infanterie/sapeur.md) pour les constructions.
-- **Drones** : une équipe de [télépilotes](../units/infanterie/telepilote.md) et ses drones tactiques, pour reconnaître la côte et Brest.
+- **Drones** : une équipe de [télépilotes](../units/infanterie/telepilote.md) et ses drones tactiques, pour reconnaître la côte et Brest ; un drone [Spy'Ranger](../units/aerien/spyranger.md), unité aérienne.
 - **Électricité** : groupes électrogènes, au Gazole routier.
 
 ## Prise de contrôle
@@ -45,7 +45,7 @@ Recommandation adoptée par défaut, révisable ; quantités dans le scénario d
 - Contenu (hélicoptères, deux hôpitaux de campagne, dépôt avancé, garnison, drones) : recommandation adoptée par défaut, révisable (2026-11-29).
 - (2026-11-29) Au départ, **seulement des militaires** sur l'île ; la commune d'Ouessant est **bleue** dès le début ; le dépôt avancé est le **stock de sa mairie** (seule mairie de métropole non vide) ; le **groupe de combat de départ** du scénario y est posé.
 - Port déminé, ouvert aux colons comme tout port reconquis ; hélicoptères en partie à Ouessant, en partie sur les PHA ; ravitaillement des hélicoptères par les constructions existantes (zone de poser, dépôt de carburant, dépôt de munitions) : recommandation adoptée par défaut, révisable (2026-11-29).
-- (2026-12-01) Dans le scénario du mod `base`, un premier **[NH90 Caïman](../units/aerien/nh90-caiman.md)** est posé sur l'aérodrome, à côté du **dépôt de F-34** ; les aéronefs posés à sa portée y font le plein seuls. Les autres hélicoptères viendront quand le catalogue les aura. Recommandation adoptée par défaut, révisable.
+- (2026-12-01) Dans le scénario du mod `base`, un premier **[NH90 Caïman](../units/aerien/nh90-caiman.md)** est posé sur l'aérodrome, à côté du **dépôt de F-34** ; les aéronefs posés à sa portée y font le plein seuls. Trois [Tigre](../units/aerien/tigre.md) (HAP, HAD antichar, HAD Mistral) et un drone [Spy'Ranger](../units/aerien/spyranger.md) y sont posés à côté de lui ; le dépôt de l'aérodrome a du F-34 et des Batteries et piles (pour le Spy'Ranger). Le Caracal et la Gazelle viendront avec leur modèle 3D. Recommandation adoptée par défaut, révisable.
 
 ## Questions ouvertes
 

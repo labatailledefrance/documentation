@@ -39,7 +39,7 @@ Chaque occupant est un soldat individuel, commandable une fois descendu (à bord
 
 - 6×6, rapide.
 - Transportable par : A400M.
-- Classe d'itinéraire : camion ([classes d'itinéraire](../UNITS.md#classes-ditinéraire)).
+- Classe d'itinéraire : blindé à roues ([classes d'itinéraire](../UNITS.md#classes-ditinéraire)).
 
 ## Interactions
 

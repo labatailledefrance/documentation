@@ -24,7 +24,7 @@
 
 ## Interactions
 
-- Les drones sont un **équipement** du télépilote, pas des unités : il les emploie de lui-même, dans un rayon limité. Le joueur ne leur donne pas d'ordres et ne les pilote pas.
+- Les drones sont un **équipement** du télépilote, pas des unités : il les emploie de lui-même, dans un rayon limité. Le joueur ne leur donne pas d'ordres et ne les pilote pas. Exception : le [Spy'Ranger](../aerien/spyranger.md), système plus lourd, est une unité aérienne.
 - Fournit du renseignement aux groupes voisins.
 
 ## Face aux zombies

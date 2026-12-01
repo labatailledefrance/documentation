@@ -12,7 +12,7 @@
 - PPLD (porteur polyvalent logistique).
 - TRM 10000 et GBC 180 (anciens, en stock).
 - Camions-citernes.
-- VLTP-NP (pick-up tactique).
+- VLTP-NP (pick-up tactique) : fiche propre, [VT4](vt4.md).
 - Liste à vérifier et compléter.
 
 ## Postes
@@ -43,7 +43,7 @@ Chaque occupant est un soldat individuel, commandable une fois descendu (à bord
 
 - Routier et tout-terrain moyen.
 - Transportable par : A400M (certaines versions).
-- Classe d'itinéraire : camion (VLTP-NP : véhicule léger) ([classes d'itinéraire](../UNITS.md#classes-ditinéraire)).
+- Classe d'itinéraire : camion ([classes d'itinéraire](../UNITS.md#classes-ditinéraire)).
 
 ## Interactions
 

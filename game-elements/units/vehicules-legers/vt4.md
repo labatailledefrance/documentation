@@ -1,0 +1,60 @@
+# VT4 (VLTP-NP)
+
+## Identité
+
+- Catégorie : véhicule léger — Contrôle : [O]
+- Rôle : liaison, transport léger de personnel, commandement des petites unités ; non protégé.
+
+## Versions
+
+- VT4 (Ford Ranger militarisé), désigné VLTP-NP (véhicule léger tactique polyvalent non protégé).
+- Variantes (porte-tourelleau, ambulance légère) : à vérifier.
+
+## Postes
+
+Chaque occupant est un soldat individuel, commandable une fois descendu (à bord, ni vu ni commandable : [SYSTEMES](../../systemes/SYSTEMES.md#véhicules)).
+
+- Conducteur.
+- Trois passagers (places à vérifier).
+
+## Ordres possibles
+
+- Débarquer ses passagers (à l'arrêt).
+
+## Armement
+
+- Aucun en propre ; armes individuelles des occupants.
+
+## Équipement
+
+- Radio.
+
+## Besoins logistiques
+
+- Carburant : F-34 (gazole routier en dépannage) — consommation : faible.
+- Maintenance : pièces civiles courantes, pneus.
+
+## Mobilité
+
+- 4×4, rapide sur route, tout-terrain moyen.
+- Transportable par : hélicoptère lourd (à vérifier), A400M, C-130.
+- Classe d'itinéraire : véhicule léger ([classes d'itinéraire](../UNITS.md#classes-ditinéraire)).
+
+## Interactions
+
+- Emporte un petit groupe : chef de groupe, opérateur radio, binôme.
+- Ravitaillé par : [camions logistiques](camions-logistiques.md).
+
+## Face aux zombies
+
+- Aucune protection : une cabine de pick-up et une benne ouverte. Rapide pour fuir, pas pour tenir.
+- Le bruit du moteur attire les zombies, moins que celui d'un blindé.
+
+## Décisions
+
+- Fiche propre, sortie de la liste des [camions logistiques](camions-logistiques.md), où il figurait comme VLTP-NP : c'est un véhicule de liaison, pas un porteur.
+- Beta 1 : un véhicule n'est pas mordu (l'équipage est supposé à l'abri) ; pour un véhicule ouvert comme le VT4, c'est une simplification, à revoir avec les dégâts.
+
+## Questions ouvertes
+
+- Places exactes et nombre en service en 2030 (à vérifier).
