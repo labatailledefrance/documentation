@@ -40,7 +40,7 @@ Chaque occupant est un soldat individuel, commandable une fois descendu (à bord
 
 - 8×8, tout-terrain.
 - Transportable par : A400M (à la limite de sa capacité).
-- Classe d'itinéraire : camion ([classes d'itinéraire](../UNITS.md#classes-ditinéraire)).
+- Classe d'itinéraire : blindé à roues ([classes d'itinéraire](../UNITS.md#classes-ditinéraire)).
 
 ## Interactions
 

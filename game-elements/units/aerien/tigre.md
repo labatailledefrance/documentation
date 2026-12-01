@@ -1,4 +1,4 @@
-# Tigre HAD
+# Tigre
 
 ## Identité
 
@@ -8,7 +8,7 @@
 ## Versions
 
 - Tigre HAP (canon et roquettes ; retrait en cours, en stock).
-- Tigre HAD (appui-destruction).
+- Tigre HAD (appui-destruction), en deux configurations d'emport : antichar (missiles, Hellfire à vérifier) ou air-air (Mistral).
 
 ## Postes
 
@@ -55,6 +55,12 @@
 
 - Le canon et les roquettes sont efficaces ; les missiles antichars sont un gaspillage.
 - Aucun danger direct pour l'appareil, sauf en cas de panne ou de ravitaillement en zone non sécurisée.
+
+## Décisions
+
+- Dans le catalogue, une configuration d'emport est un type d'aéronef (2026-12-01).
+- Scénario officiel : trois Tigre (HAP, HAD antichar, HAD Mistral) à la [FOB Ouessant](../../locations/fob-ouessant.md) (2026-12-01).
+- Beta 1 : sans armes pour l'instant (armes de bord à venir).
 
 ## Questions ouvertes
 

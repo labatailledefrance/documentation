@@ -93,16 +93,21 @@ Petits modèles accrochés à la main du personnage.
 
 | Asset | Variantes à couvrir | Priorité | Statut |
 |---|---|---|---|
-| Griffon (6×6) | VTT, EPC, VOA, VSS, MEPAC, génie | 1 | À trouver |
-| VBCI (8×8) | VCI, VPC | 1 | À trouver |
-| Camion logistique | PPT, PPLD ; TRM 10000, GBC 180 ; citerne | 1 | À trouver |
+| Griffon (6×6) | VTT, EPC, VOA, VSS, MEPAC, génie | 1 | Retenu : VTT, EPC, VOA, MEPAC ; VSS et génie à trouver |
+| VBCI (8×8) | VCI, VPC | 1 | Retenu : VCI ; VPC à trouver |
+| Camion logistique | PPT, PPLD ; TRM 10000, GBC 180 ; citerne | 1 | Retenu : GBC 180 ; les autres à trouver |
 | Serval (4×4) | VPB, MCT, LAD, sol-air Mistral, génie, NRBC, guerre électronique | 2 | À trouver |
 | VBL | Base, Ultima, porte-missiles, VB2L | 2 | À trouver |
-| Jaguar (6×6) | Version unique | 2 | À trouver |
-| Leclerc | XLR, non rénové | 2 | À trouver |
-| CAESAR | Mk I, Mk II | 2 | À trouver |
+| Jaguar (6×6) | Version unique | 2 | Retenu |
+| Leclerc | XLR, non rénové | 2 | Retenu |
+| CAESAR | Mk I, Mk II | 2 | Retenu : une version (à vérifier) |
 | LRU | Version unique | 3 | À trouver |
-| VLTP-NP (pick-up tactique) | — | 2 | À trouver |
+| VLTP-NP (pick-up tactique) | VT4 | 2 | Retenu |
+| PVP | — | 3 | Retenu |
+| VPS (forces spéciales) | — | 3 | Retenu |
+| VCP (commandement, à vérifier) | — | 3 | Retenu |
+| Crotale NG | — | 3 | Retenu |
+| SAMP/T Mamba | Lanceur | 3 | Retenu |
 | Fardier, quad, moto | À recenser | 3 | À trouver |
 | Dépanneurs et porte-chars | DCL (sur base Leclerc), dépanneur à roues, tracteur porte-char | 3 | À trouver |
 | EBG VT | — | 2 | À trouver |
@@ -137,15 +142,17 @@ Avec le train rentré et sorti, et les rotors animés pour les hélicoptères.
 
 | Asset | Variantes à couvrir | Priorité | Statut |
 |---|---|---|---|
-| Rafale | B (biplace), C, M (crosse d'appontage) | 2 | À trouver |
-| Tigre | HAP, HAD | 2 | À trouver |
-| NH90 Caïman | TTH (Terre), NFH (Marine) | 1 | À trouver (beta 1 : dessiné en traits en attendant) |
+| Rafale | B (biplace), C, M (crosse d'appontage) | 2 | Retenu : C (cinq configurations d'emport) ; B et M à trouver |
+| Mirage 2000 | 2000D, 2000-5F | 3 | Retenu |
+| Tigre | HAP, HAD | 2 | Retenu : HAP, HAD (antichar, Mistral) |
+| NH90 Caïman | TTH (Terre), NFH (Marine) | 1 | Retenu : TTH ; NFH à trouver |
 | Caracal (H225M) | — | 3 | À trouver |
 | Gazelle | Canon, HOT, Viviane, Mistral | 3 | À trouver |
 | Guépard (H160M) | Terre, Air, Marine | 3 | À trouver |
 | A400M | — | 2 | À trouver |
 | C-130 | H, J, KC-130J | 3 | À trouver |
 | Drones MALE | MQ-9 Reaper, Patroller | 3 | À trouver |
+| Spy'Ranger | — | 3 | Retenu |
 | Canadair CL-415 | — | 3 | À trouver |
 | Dash 8 Q400 MR | — | 3 | À trouver |
 
@@ -159,9 +166,9 @@ Les navires de la Marine sont nommés individuellement, mais un modèle par **cl
 | Engins de débarquement | EDA-R, EDA-S, CTM | 2 | À trouver |
 | FREMM | ASM, DA | 2 | À trouver |
 | FDI | — | 3 | À trouver |
-| Porte-avions Charles de Gaulle | — | 3 | À trouver |
+| Porte-avions Charles de Gaulle | — | 3 | Retenu |
 | BRF (classe Jacques Chevallier) | — | 3 | À trouver |
-| SNA classe Suffren | — | 3 | À trouver |
+| SNA classe Suffren | — | 3 | Retenu : coque seule |
 | Chasseurs de mines | Tripartite, drones SLAM-F | 3 | À trouver |
 | Patrouilleurs et vedettes | Océanique, côtière, gendarmerie maritime, fluviale | 2 | À trouver |
 | SNLE classe Triomphant | Invisibles en jeu : pas de modèle | — | — |

@@ -1,0 +1,61 @@
+# VPS
+
+## Identité
+
+- Catégorie : véhicule léger — Contrôle : [O]
+- Rôle : véhicule de patrouille spéciale des [forces spéciales](../infanterie/forces-speciales.md) : raids, reconnaissance profonde.
+
+## Versions
+
+- VPS (véhicule de patrouille spéciale, ouvert, très armé).
+- Remplacé par le VLFS (véhicule léger des forces spéciales) : à vérifier ; le modèle du jeu est celui du VPS.
+
+## Postes
+
+Chaque occupant est un soldat individuel, commandable une fois descendu (à bord, ni vu ni commandable : [SYSTEMES](../../systemes/SYSTEMES.md#véhicules)).
+
+- Conducteur.
+- Chef de bord.
+- Tireurs (places à vérifier).
+
+## Ordres possibles
+
+- Débarquer ses passagers (à l'arrêt).
+
+## Armement
+
+- Mitrailleuses de 12,7×99 mm et de 7,62×51 mm OTAN sur affûts (à vérifier).
+- Lance-grenades automatique (à vérifier).
+
+## Équipement
+
+- Radio, moyens de navigation, autonomie en eau et en vivres pour plusieurs jours.
+
+## Besoins logistiques
+
+- Carburant : F-34 — consommation : faible ; grand rayon d'action (réservoirs supplémentaires).
+- Munitions : 12,7×99 mm, 7,62×51 mm OTAN.
+- Maintenance : pièces détachées, pneus.
+
+## Mobilité
+
+- 4×4, rapide, bon tout-terrain.
+- Transportable par : hélicoptère lourd (à vérifier), A400M, C-130.
+- Classe d'itinéraire : véhicule léger ([classes d'itinéraire](../UNITS.md#classes-ditinéraire)).
+
+## Interactions
+
+- Réservé aux [forces spéciales](../infanterie/forces-speciales.md).
+
+## Face aux zombies
+
+- Véhicule ouvert : aucune protection contre les morsures dès qu'il s'arrête au contact.
+- Ses mitrailleuses font un appui mobile très efficace contre une horde clairsemée.
+
+## Décisions
+
+- Beta 1 : un véhicule n'est pas mordu ; pour un véhicule ouvert, c'est une simplification, à revoir avec les dégâts.
+
+## Questions ouvertes
+
+- VPS ou VLFS en 2030 (à vérifier).

@@ -1,0 +1,53 @@
+# Spy'Ranger
+
+## Identité
+
+- Catégorie : aérien — Contrôle : [A]
+- Rôle : mini-drone de renseignement de contact, mis en œuvre par un [télépilote](../infanterie/telepilote.md).
+
+## Versions
+
+- Spy'Ranger 330 (à vérifier).
+
+## Postes
+
+- Aucun : piloté à distance par le [télépilote](../infanterie/telepilote.md).
+
+## Ordres possibles
+
+- Aller observer un point et y tourner.
+- Rentrer.
+
+## Armement
+
+- Aucun.
+
+## Équipement
+
+- Caméras jour et nuit (infrarouge).
+
+## Besoins logistiques
+
+- Énergie : batteries et piles (électrique) — consommation : faible ; jeux de batteries changés au sol.
+- Maintenance : faible.
+
+## Mobilité
+
+- Voilure fixe, lancé par catapulte, récupéré sous parachute (à vérifier) ; endurance de quelques heures, portée de quelques dizaines de kilomètres (à vérifier).
+
+## Interactions
+
+- Donne de la vue au loin, sans s'exposer.
+
+## Face aux zombies
+
+- Très utile pour repérer les hordes avant qu'elles arrivent ; presque silencieux à sa hauteur.
+
+## Décisions
+
+- Contrairement aux micro-drones du [télépilote](../infanterie/telepilote.md), qui sont son équipement, le Spy'Ranger, système plus lourd (catapulte, station sol), est une **unité aérienne** commandée par ordres.
+- Beta 1 : simulé comme un aéronef qui se pose et qui tient en vol stationnaire (son orbite) ; le lancement par catapulte et le parachute viendront plus tard. Il fait le plein de batteries posé, à un dépôt qui en a.
+
+## Questions ouvertes
+
+- Faut-il un télépilote à portée pour qu'il vole ? (Beta 1 : il vole seul.)

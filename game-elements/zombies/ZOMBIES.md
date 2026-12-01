@@ -7,7 +7,7 @@ Comportement des zombies, tel que décidé jusqu'ici. Document à compléter.
 ## Infection
 
 - **Exposition** : tout contact entre un zombie et un humain.
-- **10 secondes** séparent l'exposition de la zombification. Exception : un soldat mordu monté à bord d'un véhicule ne se change qu'une fois redescendu ([SYSTEMES](../systemes/SYSTEMES.md#véhicules)).
+- **10 secondes** séparent l'exposition de la zombification. Exception : un soldat mordu monté à bord d'un véhicule ne se change qu'une fois redescendu ([SYSTEMES](../systemes/SYSTEMES.md#véhicules)). Beta 1 : un véhicule n'est pas mordu ; les zombies l'entourent sans effet.
 - Un soldat ou un civil exposé est donc perdu : aucun soin n'est possible.
 - Un humain à l'intérieur d'un véhicule blindé fermé est à l'abri de tout contact (mais pas des effets d'une arme nucléaire).
 - Un humain mort **sans contact** avec un zombie (blessure, accident, maladie) **ne se relève pas** ([A-18](../../OPEN-PROBLEMS.md#a-18--chaîne-sanitaire--blessures-et-usure)).
@@ -17,11 +17,11 @@ Comportement des zombies, tel que décidé jusqu'ici. Document à compléter.
 - Chaque zombie a un **rayon de détection** (sons).
 - Chaque zombie a un **angle de vue** et une **distance de vue maximale**. Elle est d'environ **400 m en ville** et va jusqu'à **800 m en terrain découvert** ; elle est **fixée par tile**, selon la part de bâti de la tile, calculée à la préparation de la carte ; elle reste toujours inférieure à la largeur de la couronne de tiles actives, environ 1 km ([A-01](../../OPEN-PROBLEMS.md#a-01--nombre-de-zombies--simulation-par-tiles)). En ville, les bâtiments coupent la plupart des vues bien avant. Le coût de la recherche ne dépend plus de la distance (P-02) ; le surcoût vient des zombies qui ne dorment plus et de ceux qui courent plus tôt.
 - **Météo et nuit** : pluie, brouillard et nuit réduisent leur distance de vue ; leur ouïe est inchangée. Les éclairages de périmètre et les obus éclairants les attirent comme un bruit ; les lumières des communes alimentées, non. Le seuil de veille profonde reste calculé sur la vue de base (révisable) ([A-11](../../OPEN-PROBLEMS.md#a-11--météo-et-marées)).
-- Le bruit attire les zombies : par exemple, les tirs d'une batterie d'artillerie attirent les hordes vers elle. Le **rotor d'un hélicoptère en vol** aussi : un poser se prépare (2026-12-01, portée à régler en tests de jeu).
+- Le bruit attire les zombies : par exemple, les tirs d'une batterie d'artillerie attirent les hordes vers elle. Le **rotor d'un hélicoptère en vol** aussi : un poser se prépare ; et le **moteur d'un véhicule en marche** (2026-12-01, portées à régler en tests de jeu).
 - Un humain dans un bâtiment est **perçu** : vu par les fenêtres, entendu quand il tire. Pour les zombies, un bâtiment occupé est **un seul point, à sa porte**, qui porte le nombre de ses tireurs ; ses occupants n'y sont pas des points séparés ([A-15](../../OPEN-PROBLEMS.md#a-15--civils-en-métropole--colonies), [B-02](../../OPEN-PROBLEMS.md#b-02--génération-des-bâtiments)).
 - Les **tirs par les fenêtres** font du bruit comme des tirs dehors, **avec la même portée** (le bâtiment ne l'atténue pas) : ils alimentent le champ « bruits » et attirent les zombies.
 - La **fumée** de l'incinération des corps attire aussi les zombies, d'autant plus loin que le vent et la météo la portent ; elle attire aussi ceux des tiles inertes voisines ([A-16](../../OPEN-PROBLEMS.md#a-16--gestion-des-corps)).
-- Les drones n'attirent pas les zombies.
+- Les drones n'attirent pas les zombies ([Spy'Ranger](../units/aerien/spyranger.md) compris).
 - Un zombie perd la trace d'une cible dès qu'elle sort de ses zones de détection (ouïe et vue), à la fréquence de perception près. Il ne s'arrête pas pour autant : voir *Dernière position connue*.
 - **Propagation de l'alerte** : un zombie qui poursuit une cible la transmet à ses voisins proches, qui la transmettent à leur tour. L'alerte traverse ainsi une foule de proche en proche, comme une onde. L'alerte passe d'un zombie à ses voisins **à chaque tick** (environ 20 fois par seconde) : une vague porte ainsi jusqu'à environ 150 m d'une source pendant la fraîcheur de l'alerte (P-02 : à la fréquence de perception, elle ne porterait plus qu'à environ 36 m).
 - Un zombie qui suit une alerte transmise ne perçoit pas lui-même la cible. Il la perd **dès que la source la perd** : quand plus aucun zombie ne la perçoit directement. Une alerte relayée reste valable **3 secondes** après la dernière observation directe.
@@ -63,7 +63,7 @@ Comportement des zombies, tel que décidé jusqu'ici. Document à compléter.
 - **Hordes émergentes** : une horde n'est pas un objet du jeu. C'est simplement un ensemble de zombies voisins qui se transmettent l'alerte (voir *Perception*). Pas de meneur, pas de périmètre à calculer, rien à maintenir quand une horde se divise ou fusionne.
 - Les zombies d'une horde suivent le flow field de leur cible ([A-07](../../OPEN-PROBLEMS.md#a-07--recherche-de-chemin)). Chaque tile active (et sa couronne) a deux champs, partagés par tous ses zombies :
   - **proies** : vers les humains observés par au moins un zombie depuis moins d'une minute, à la position où ils ont été vus. C'est la règle de la dernière position connue : la horde suit ce qu'elle sait, pas la vérité. Un zombie va vers l'humain observé le plus proche à pied. Recalculé une fois par seconde ;
-  - **bruits** : vers les bruits (tirs, y compris par les fenêtres d'un bâtiment ; rotor d'un hélicoptère en vol) et les fumées ; recalculé quand ils changent.
+  - **bruits** : vers les bruits (tirs, y compris par les fenêtres d'un bâtiment ; rotor d'un hélicoptère en vol, moteur d'un véhicule en marche) et les fumées ; recalculé quand ils changent.
 
 ## Hors simulation
 

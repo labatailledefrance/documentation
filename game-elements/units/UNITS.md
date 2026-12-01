@@ -30,7 +30,7 @@ Chaque version de chaque véhicule est incluse. Les bâtiments de la Marine sont
 
 ### Granularité
 
-Un véhicule est un contenant : chaque membre d'équipage et chaque passager est un soldat individuel, commandable une fois descendu. Un Griffon, c'est un pilote, un chef d'engin et 8 fantassins, chacun avec sa propre fiche d'infanterie.
+Un véhicule est un contenant : chaque membre d'équipage et chaque passager est un soldat individuel, commandable une fois descendu. Un Griffon, c'est un pilote, un chef d'engin et 8 fantassins, chacun avec sa propre fiche d'infanterie. Beta 1 : l'équipage est implicite, seuls les passagers sont des soldats ([SYSTEMES](../systemes/SYSTEMES.md#véhicules)). Chaque véhicule qui a un modèle 3D entre dans le jeu ; un véhicule terrestre est un type d'unité avec une motorisation (2026-12-01).
 
 ### Pas de pilotage manuel
 
@@ -83,7 +83,7 @@ Les unités non combattantes sont au cœur du jeu. Toute munition tirée doit av
 
 ### Classes d'itinéraire
 
-- Chaque véhicule terrestre appartient à une **classe d'itinéraire** : véhicule léger, camion, porte-char chargé, chenillé lourd ([P-09](https://github.com/labatailledefrance/prototypes/blob/main/p09-chemin-routier/README.md), [SYSTEMES](../systemes/SYSTEMES.md#véhicules)). Une classe regroupe les véhicules de masse, de gabarit et de motricité voisins ; on ne crée pas une classe par modèle (chaque classe coûte une métrique en mémoire). Liste révisable.
+- Chaque véhicule terrestre appartient à une **classe d'itinéraire** : véhicule léger, blindé à roues, camion, porte-char chargé, chenillé lourd ([P-09](https://github.com/labatailledefrance/prototypes/blob/main/p09-chemin-routier/README.md), [SYSTEMES](../systemes/SYSTEMES.md#véhicules)). Une classe regroupe les véhicules de masse, de gabarit et de motricité voisins ; on ne crée pas une classe par modèle (chaque classe coûte une métrique en mémoire). Liste révisable.
 - Les fiches indiquent la classe dans **Mobilité**.
 
 ### Génie militaire et génie civil
@@ -119,6 +119,10 @@ La politique n'est pas simulée. L'arme nucléaire est utilisable comme une arme
 - [Griffon](vehicules-legers/griffon.md)
 - [VBCI](vehicules-legers/vbci.md)
 - [Jaguar](vehicules-legers/jaguar.md)
+- [VCP](vehicules-legers/vcp.md)
+- [PVP](vehicules-legers/pvp.md)
+- [VT4 (VLTP-NP)](vehicules-legers/vt4.md)
+- [VPS](vehicules-legers/vps.md)
 - [Fardier, quad et moto](vehicules-legers/fardier-quad-moto.md)
 - [Camions logistiques](vehicules-legers/camions-logistiques.md)
 - [Véhicules civils récupérés](vehicules-legers/vehicules-civils.md)
@@ -128,6 +132,8 @@ La politique n'est pas simulée. L'arme nucléaire est utilisable comme une arme
 - [Leclerc XLR](vehicules-lourds/leclerc.md)
 - [CAESAR](vehicules-lourds/caesar.md)
 - [LRU](vehicules-lourds/lru.md)
+- [Crotale NG](vehicules-lourds/crotale-ng.md)
+- [SAMP/T Mamba](vehicules-lourds/samp-t-mamba.md)
 - [Dépanneurs et porte-chars](vehicules-lourds/depanneurs-porte-chars.md)
 - [Trains](vehicules-lourds/trains.md)
 
@@ -148,9 +154,11 @@ La politique n'est pas simulée. L'arme nucléaire est utilisable comme une arme
 - [Gazelle](aerien/gazelle.md)
 - [Guépard](aerien/guepard.md)
 - [Rafale](aerien/rafale.md)
+- [Mirage 2000](aerien/mirage-2000.md)
 - [A400M](aerien/a400m.md)
 - [C-130](aerien/c130.md)
 - [Drones MALE (Reaper, Patroller)](aerien/drones-male.md)
+- [Spy'Ranger](aerien/spyranger.md)
 - [Canadair](aerien/canadair.md)
 - [Dash 8 bombardier d'eau](aerien/dash8.md)
 
