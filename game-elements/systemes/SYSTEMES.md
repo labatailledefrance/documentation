@@ -191,10 +191,14 @@ Décidé avec [P-06](https://github.com/labatailledefrance/prototypes/blob/main/
 
 ## Feu
 
-- Le feu est simulé objet par objet : chaque arbre, chaque objet peut brûler.
+- Le feu est simulé finement là où il brûle : la **végétation** par cases de 2 m (les arbres d'une case brûlent avec elle) ; bâtiments et objets un par un, à venir.
 - La simulation doit tenir des incendies de la taille des plus grands feux français (de l'ordre de la superficie de Bordeaux).
 - Les zombies en feu continuent d'avancer et propagent l'incendie, jusqu'à ce que le feu détruise leur tête et les tue.
 - Le **vent réel** oriente et accélère le feu et la fumée ([A-11](../../OPEN-PROBLEMS.md#a-11--météo-et-marées)).
+- **Végétation** (2026-12-01, beta 1) : chaque case de 2 m de végétation (forêts, bois, haies, landes, vergers, vignes, peupleraies, forêt ouverte) est **intacte**, **en feu**, puis **brûlée** pour toujours ; seules les cases en feu coûtent. Chaque classe de végétation a son **combustible** (vitesse du feu, durée de combustion, sensibilité au vent et à l'humidité), décrit dans le mod `base`.
+- **Propagation** : une case qui s'allume calcule quand le feu atteindra chacune de ses voisines, d'après le combustible, le **vent** (le feu court sous le vent et recule à peine contre lui), l'**humidité** de l'air (au-delà d'un seuil propre au combustible, il ne se propage plus) et la **pluie** ; une **forte pluie** éteint les cases en feu. Eau, routes, bâti et champs sans végétation l'arrêtent : une rivière est un coupe-feu. Le relief n'est pas encore pris en compte.
+- Le feu passe d'une tile à l'autre (il active la tile voisine) ; il dégage une **fumée** qui attire les zombies ; les **zombies** pris dans une case en feu s'enflamment ([ZOMBIES](../zombies/ZOMBIES.md#feu)).
+- Ce qui l'allume : les **bombes incendiaires** ([Rafale](../units/aerien/rafale.md)) et les zombies en feu ; viendront le rayonnement thermique d'une arme nucléaire, le [spécialiste incendiaire](../units/infanterie/specialiste-incendiaire.md), les bâtiments et les objets.
 
 ## Météo et marées
 
@@ -213,7 +217,7 @@ Décidé avec [P-06](https://github.com/labatailledefrance/prototypes/blob/main/
 - **Précisions** (révisables) :
   - le **plafond** limite l'appui aérien, l'artillerie observée par drone, les **largages** (A400M, C-130) et les **bombardiers d'eau** (Canadair, Dash 8) ; pas l'artillerie sur coordonnées ni l'appui naval ;
   - l'**état de la mer** limite aussi l'appontage des Rafale M sur le Charles de Gaulle, à un seuil plus haut que pour les hélicoptères ; les **petites embarcations** sont les vedettes, les embarcations de gendarmerie, les engins de débarquement et les embarcations des forces spéciales ;
-  - la **pluie** ralentit le feu, une forte pluie l'éteint ;
+  - la **pluie** ralentit le feu, une forte pluie l'éteint ; un air humide l'empêche de se propager ;
   - la **lune** compte : une nuit de pleine lune pénalise moins la vue ;
   - les équipages des véhicules à optiques jour/nuit (Leclerc, VBCI, Jaguar…) ont la vision nocturne tant qu'ils sont à bord ; la **vision nocturne** consomme des **Batteries et piles** ;
   - l'**éclairage de périmètre** et les **obus éclairants** rendent la vue de jour dans leur zone et attirent les zombies comme un bruit ; les lumières des communes alimentées ne les attirent pas ;

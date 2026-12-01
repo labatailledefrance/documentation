@@ -7,9 +7,9 @@ Liste des assets (modèles 3D, animations, sons, icônes) à trouver pour le jeu
 ## Décisions
 
 - **Pas de génération par IA** pour les modèles 3D : essai de TRELLIS (texte vers 3D) abandonné, résultat jugé trop laid ([E-01](../../OPEN-PROBLEMS.md#e-01--volume-de-contenu)).
-- Les assets viendront de **sources existantes**. Pour le mod `base`, toute source convient si l'asset est en **CC0-1.0, CC-BY-3.0, CC-BY-4.0, CC-BY-NC-4.0 ou OFL-1.1** (déjà utilisées : Sketchfab, poly.pizza, Poly Haven, OpenGameArt).
-- **Direction artistique** : **low-poly**, dans l'esprit de Project Zomboid (vue isométrique lisible), mais avec des **textures moins détaillées**. C'est le critère de choix de tout asset : un modèle réaliste ou très texturé ne se mélange pas aux autres. Les bâtiments générés (façades dessinées par le shader, styles régionaux, B-02) suivent la même direction.
-- **Passe pixel art** ([E-01](../../OPEN-PROBLEMS.md#e-01--volume-de-contenu)) : elle unifie les modèles à l'écran ; un modèle plus texturé est acceptable s'il est réduit et rendu mat. Premiers assets intégrés à P-24 (Charles de Gaulle, Leclerc, Rafale, VBCI, personnages de Quaternius, textures de Poly Haven) : attributions dans le manifeste de [beta1-assets](https://github.com/labatailledefrance/beta1-assets) (provisoirement `assets/README.md`, à la racine, hors dépôt).
+- Les assets viendront de **sources existantes**, ou seront **modélisés et rendus par le projet** dans Blender (arbres procéduraux, planches d'effets), sans IA, sous **CC-BY-SA-4.0** ; rendus par le Job `assets` à l'installation du chart, et refaits seulement quand leurs entrées changent ([F-03](../../OPEN-PROBLEMS.md#f-03--modding), 2026-12-01). Pour le mod `base`, toute source convient si l'asset est en **CC0-1.0, CC-BY-3.0, CC-BY-4.0, CC-BY-NC-4.0 ou OFL-1.1** (déjà utilisées : Sketchfab, poly.pizza, Poly Haven, OpenGameArt).
+- **Direction artistique** (2026-12-01) : le **niveau de Project Zomboid** : modèles et arbres détaillés, textures peintes, proportions réalistes ; **pas de formes à facettes** ni de géométrie pauvre ; effets (feu, fumée, explosions) en planches animées, au niveau de Factorio. C'est le critère de choix de tout asset : il doit se mélanger aux autres sans détonner. Les bâtiments générés (façades dessinées par le shader, styles régionaux, B-02) suivent la même direction.
+- **Passe pixel art** ([E-01](../../OPEN-PROBLEMS.md#e-01--volume-de-contenu)) : **à revoir** (garder, adoucir ou retirer, 2026-12-01). Premiers assets intégrés à P-24 (Charles de Gaulle, Leclerc, Rafale, VBCI, personnages de Quaternius, textures de Poly Haven) : attributions dans le manifeste de [beta1-assets](https://github.com/labatailledefrance/beta1-assets) (provisoirement `assets/README.md`, à la racine, hors dépôt).
 - **Assets dans les mods** (2026-11-30, [F-03](../../OPEN-PROBLEMS.md#f-03--modding)) : chaque mod déclare ses assets dans un `assets.toml` (fichier du dossier ou source externe), avec leur licence ; le manifeste de `beta1-assets` deviendra l'`assets.toml` du mod `base`, en sources externes seulement (le projet ne redistribue rien), et `beta1-assets` gardera les outils de conversion. Les crédits du client sont générés depuis ces manifestes. La liste ci-dessous reste celle du mod `base`.
 - **Navires civils** : il en faut, pour transporter les colons (navires de colons, unités simulées, [A-15](../../OPEN-PROBLEMS.md#a-15--civils-en-métropole--colonies)) et les importations.
 
@@ -22,7 +22,7 @@ Le jeu le génère lui-même à partir des données ou par le code :
 - **Gravats** des bâtiments effondrés : un relief généré sur l'emprise.
 - **Symboles militaires** (APP-6) en vue stratégique : générables par code.
 - **Détails de toit** (cheminées, lucarnes, antennes) : géométrie générée par le code (B-02).
-- **Fumée, feu, eau, traçantes** : surtout des shaders et des particules ; quelques textures de particules au plus.
+- **Eau, traçantes** : surtout des shaders et des particules. Le **feu**, la **fumée**, les **braises** et les **explosions** sont des planches animées rendues par le projet dans Blender (voir *Effets*, [A-06](../../OPEN-PROBLEMS.md#a-06--feu)).
 
 ## Comment lire la liste
 
@@ -231,14 +231,14 @@ Le modèle de données emballe les ressources : conteneurs, palettes, caisses, l
 
 ## 8. Végétation
 
-Les arbres sont placés au chargement depuis les données (B-01). Le feu est simulé arbre par arbre : il faut un état **brûlé**.
+Les arbres sont placés au chargement depuis les données ([B-04](../../OPEN-PROBLEMS.md#b-04--végétation)). Le feu brûle la végétation par cases de 2 m : les arbres d'une case qui a brûlé prennent un état **brûlé**.
 
 | Asset | Variantes à couvrir | Priorité | Statut |
 |---|---|---|---|
-| Arbre feuillu | Quelques silhouettes ; brûlé | 1 | Trouvé (silhouettes) : chêne, deux hêtres, frêne, orme, sycomore, bouleau, peuplier, poirier, pommier (« Poly by Google », Poly Pizza, CC-BY-3.0, [B-04](../../OPEN-PROBLEMS.md#b-04--végétation)) ; état brûlé trouvé : arbres morts noircis (Google, Quaternius CC0), posés avec le feu |
-| Conifère | Quelques silhouettes ; brûlé | 1 | Trouvé (silhouettes) : sapin, épicéa, pin (même série) ; état brûlé : les mêmes arbres morts |
-| Haie, buisson | — | 2 | Trouvé : arbuste (même série) |
-| Végétation tropicale (outre-mer) | Palmier, etc. | 3 | Trouvé : hévéa, noyer du Brésil, macassar, balsa, corymbia, arbre tropical, cocotier, palmier royal, bananier, palmier éventail (« Poly by Google », CC-BY-3.0) |
+| Arbre feuillu | Quelques silhouettes ; brûlé | 1 | À trouver ou à modéliser : arbres détaillés (B-04, 2026-12-01) ; en place provisoirement, à facettes : trouvé (silhouettes) : chêne, deux hêtres, frêne, orme, sycomore, bouleau, peuplier, poirier, pommier (« Poly by Google », Poly Pizza, CC-BY-3.0, [B-04](../../OPEN-PROBLEMS.md#b-04--végétation)) ; état brûlé trouvé : arbres morts noircis (Google, Quaternius CC0), posés avec le feu |
+| Conifère | Quelques silhouettes ; brûlé | 1 | À trouver ou à modéliser : arbres détaillés (B-04, 2026-12-01) ; en place provisoirement, à facettes : trouvé (silhouettes) : sapin, épicéa, pin (même série) ; état brûlé : les mêmes arbres morts |
+| Haie, buisson | — | 2 | À trouver ou à modéliser : arbres détaillés (B-04, 2026-12-01) ; en place provisoirement, à facettes : trouvé : arbuste (même série) |
+| Végétation tropicale (outre-mer) | Palmier, etc. | 3 | À trouver ou à modéliser : arbres détaillés (B-04, 2026-12-01) ; en place provisoirement, à facettes : trouvé : hévéa, noyer du Brésil, macassar, balsa, corymbia, arbre tropical, cocotier, palmier royal, bananier, palmier éventail (« Poly by Google », CC-BY-3.0) |
 
 ### Textures du monde
 
@@ -249,6 +249,19 @@ Textures **tuilables**, ramenées autour de leur moyenne (la teinte vient du jeu
 | Murs | Pierre, granite, brique, crépi, béton, bois, tôle, colombages | 1 | À trouver |
 | Toits | Ardoise, tuile plate, tuile canal, zinc, tôle, béton | 1 | À trouver |
 | Sol | Herbe, champ, forêt, sable, asphalte, pavés, terre | 1 | À trouver |
+
+
+## Effets
+
+Planches animées (flipbooks) rendues par le projet dans Blender, depuis des simulations Mantaflow de feu et de fumée ([A-06](../../OPEN-PROBLEMS.md#a-06--feu), [E-01](../../OPEN-PROBLEMS.md#e-01--volume-de-contenu)) : niveau de Factorio.
+
+| Effet | Usage | Priorité | Statut |
+|---|---|---|---|
+| Flammes au sol | cases de végétation en feu | 1 | À rendre (Blender, Mantaflow) |
+| Flammes de cime | sommet des arbres des cases en feu | 1 | À rendre |
+| Fumée | panache des incendies, poussé par le vent | 1 | À rendre |
+| Braises | étincelles au vent | 1 | Calculées par le GPU, texture à rendre |
+| Explosion | bombe, bombe incendiaire, obus | 2 | À rendre |
 
 ## 9. Sons
 
@@ -281,4 +294,4 @@ Textures **tuilables**, ramenées autour de leur moyenne (la teinte vient du jeu
 
 ## Questions ouvertes
 
-- Monuments fidèles : où trouver les modèles ? Décidé (2026-11-30) : les **modéliser** en low-poly à partir des parties de bâtiments d'OpenStreetMap (Simple 3D Buildings), acceptés dans `base` sous **ODbL** ([E-01](../../OPEN-PROBLEMS.md#e-01--volume-de-contenu)), plutôt que des scans photogrammétriques, trop détaillés pour la direction artistique. Liste à écrire ([B-02](../../OPEN-PROBLEMS.md#b-02--génération-des-bâtiments)).
+- Monuments fidèles : où trouver les modèles ? Décidé (2026-11-30) : les **modéliser** au niveau de détail de Project Zomboid à partir des parties de bâtiments d'OpenStreetMap (Simple 3D Buildings), acceptés dans `base` sous **ODbL** ([E-01](../../OPEN-PROBLEMS.md#e-01--volume-de-contenu)), plutôt que des scans photogrammétriques, trop lourds et non éditables. Liste à écrire ([B-02](../../OPEN-PROBLEMS.md#b-02--génération-des-bâtiments)).

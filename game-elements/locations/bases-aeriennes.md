@@ -44,7 +44,7 @@
 ## Rôle en jeu
 
 - On peut y **transférer des aéronefs** et y établir une **logistique aérienne** (ravitaillement, entretien, transport de fret).
-- La **longueur de piste** est déterminante : les gros avions ne se posent pas partout. L'[A400M](../units/aerien/a400m.md) et le [C-130](../units/aerien/c130.md) acceptent des pistes courtes et sommaires ; le [Rafale](../units/aerien/rafale.md) exige une base aérienne.
+- La **longueur de piste** est déterminante : les gros avions ne se posent pas partout. L'[A400M](../units/aerien/a400m.md) et le [C-130](../units/aerien/c130.md) acceptent des pistes courtes et sommaires ; le [Rafale](../units/aerien/rafale.md) exige une piste en dur (base aérienne, aéroport ; la piste d'Ouessant lui suffit dans le jeu, à vérifier).
 - Les aéroports civils ont de longues pistes et des stocks de **Jet A-1**.
 
 ## Prise de contrôle
@@ -58,7 +58,7 @@
 ## Décisions
 
 - Les bases aériennes permettent de stationner des aéronefs et d'établir une logistique aérienne.
-- Chaque avion a une longueur de piste minimale ; il ne peut se poser que sur une piste assez longue. Les hélicoptères se posent sans piste, sur toute zone dégagée assez large pour leur rotor ([NH90](../units/aerien/nh90-caiman.md#décisions)).
+- Chaque avion a une longueur de piste minimale ; il ne peut se poser que sur une piste assez longue. Dans la beta 1 (2026-12-01) : les **pistes en dur** de la BD TOPO, au moins aussi longues que le roulage de l'avion plus une marge ; il décolle et atterrit **face au vent** réel. Les hélicoptères se posent sans piste, sur toute zone dégagée assez large pour leur rotor ([NH90](../units/aerien/nh90-caiman.md#décisions)).
 - Les aéroports civils comptent comme des bases aériennes.
 - Garnison du génie : 100. Une piste sommaire construite par le joueur n'en exige aucune ; elle ouvre la même logistique aérienne, limitée aux avions adaptés (A400M, C-130).
 - Pas d'électricité nécessaire. Un cratère coupe une piste jusqu'à son comblement par le génie ([B-05](../../OPEN-PROBLEMS.md#b-05--destructions-et-modifications-du-terrain)).

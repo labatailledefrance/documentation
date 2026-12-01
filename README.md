@@ -84,6 +84,6 @@ Exigences identifiées :
 Choix de conception :
 
 - Vue isométrique ; au dézoom, carte d'état-major (une par territoire), puis le globe ([C-02](OPEN-PROBLEMS.md#c-02--niveaux-de-vue), [C-03](OPEN-PROBLEMS.md#c-03--globe))
-- Direction artistique low-poly, dans l'esprit de Project Zomboid, avec des textures peu détaillées ([E-01](OPEN-PROBLEMS.md#e-01--volume-de-contenu))
+- Direction artistique au niveau de **Project Zomboid** (modèles et arbres détaillés, textures peintes, pas de formes à facettes), effets au niveau de Factorio ([E-01](OPEN-PROBLEMS.md#e-01--volume-de-contenu))
 - Jeu décrit par des fichiers de données (TOML) ; mods de données et d'assets, chargés par le serveur, sans code ([E-02](OPEN-PROBLEMS.md#e-02--format-des-données), [F-03](OPEN-PROBLEMS.md#f-03--modding))
 - Facilité de traduction

@@ -68,6 +68,7 @@ Le joueur ne pilote pas les aéronefs. Il leur donne des ordres :
 
 - **Aller se poser** au plus près d'un point (hélicoptères) : sur la zone dégagée la plus proche, assez large pour le rotor ; à défaut, vol stationnaire au-dessus. Posé, l'ordre est rempli (2026-12-01, [NH90](aerien/nh90-caiman.md#décisions)).
 - **Vol stationnaire** : un hélicoptère qui tient, en vol.
+- **Avions** (2026-12-01, [Rafale](aerien/rafale.md#décisions)) : ils décollent et se posent sur une **piste en dur** assez longue, face au vent, et ne tiennent pas en l'air sur place (attente en cercle). **Axe de frappe** : le joueur trace une droite ; l'avion y largue toutes ses bombes, réparties régulièrement, puis rentre se poser d'où il est parti.
 - **Embarquer et débarquer** : clic droit sur un aéronef posé, les soldats choisis y montent ; posé, il débarque tous ses passagers à côté de lui ([SYSTEMES](../systemes/SYSTEMES.md#véhicules)).
 - **Waypoints** : trajet point par point.
 - **Patrouilles stationnaires** : trajectoire précise au-dessus d'une zone (cercle, huit, hippodrome…).
