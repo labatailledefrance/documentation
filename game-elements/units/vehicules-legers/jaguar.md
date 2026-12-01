@@ -54,3 +54,4 @@ Chaque occupant est un soldat individuel, commandable une fois descendu (à bord
 ## Décisions
 
 - La munition de 40 mm CTA est fabricable en France pendant la partie.
+- Beta 1 (2026-12-01) : armes de bord simulées : canon de 40 mm CTA en tourelle (obus explosif) et tourelleau de 7,62 ; les missiles Akeron MP viendront plus tard. Dotations à vérifier, dans le catalogue.

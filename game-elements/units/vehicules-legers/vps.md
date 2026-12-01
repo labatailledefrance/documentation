@@ -55,6 +55,7 @@ Chaque occupant est un soldat individuel, commandable une fois descendu (à bord
 ## Décisions
 
 - Beta 1 : un véhicule n'est pas mordu ; pour un véhicule ouvert, c'est une simplification, à revoir avec les dégâts.
+- Beta 1 (2026-12-01) : armes de bord simulées : mitrailleuses de 12,7 et de 7,62 sur affûts, qui tirent tout autour ; le lance-grenades automatique viendra plus tard. Dotations à vérifier, dans le catalogue.
 
 ## Questions ouvertes
 

@@ -55,3 +55,4 @@ Chaque occupant est un soldat individuel, commandable une fois descendu (à bord
 ## Décisions
 
 - Le bruit des tirs attire les zombies vers la batterie. Voir [ZOMBIES.md](../../zombies/ZOMBIES.md).
+- Beta 1 (2026-12-01) : arme d'autodéfense simulée, une mitrailleuse de 7,62 (à vérifier) ; le canon de 155 mm viendra avec les tirs indirects.

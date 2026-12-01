@@ -60,3 +60,4 @@ Chaque occupant est un soldat individuel, commandable une fois descendu (à bord
 ## Décisions
 
 - Un char immobilisé (par exemple faute de carburant) peut servir de fortin.
+- Beta 1 (2026-12-01) : armes de bord simulées : canon de 120 mm en tourelle (obus explosif seulement), coaxiale de 12,7, tourelleau de 7,62 qui tire tout autour ; pas d'obus près des fantassins amis. Dotations à vérifier, dans le catalogue.
