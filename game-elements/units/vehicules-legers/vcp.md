@@ -52,6 +52,7 @@ Chaque occupant est un soldat individuel, commandable une fois descendu (à bord
 ## Décisions
 
 - Gardé parce que son modèle 3D existe ; son rôle sera précisé quand sa désignation réelle sera connue.
+- Beta 1 (2026-12-01) : tourelleau simulé avec une mitrailleuse de 7,62 (calibre à vérifier).
 
 ## Questions ouvertes
 

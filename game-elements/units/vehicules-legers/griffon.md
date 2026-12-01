@@ -59,3 +59,4 @@ Chaque occupant est un soldat individuel, commandable une fois descendu (à bord
 ## Décisions
 
 - Les passagers peuvent tirer depuis l'intérieur, par les trappes.
+- Beta 1 (2026-12-01) : tourelleau simulé : mitrailleuse de 12,7 pour la version VTT, de 7,62 pour les autres ; le mortier de la version MEPAC viendra avec les tirs indirects. Dotations à vérifier, dans le catalogue.

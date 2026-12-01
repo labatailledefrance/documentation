@@ -51,6 +51,10 @@ Chaque occupant est un soldat individuel, commandable une fois descendu (à bord
 
 - Les obus explosifs de 25 mm sont efficaces, mais les stocks d'obus perforants le sont beaucoup moins.
 
+## Décisions
+
+- Beta 1 (2026-12-01) : armes de bord simulées : canon de 25 mm en tourelle (obus explosif) et coaxiale de 7,62 ; la tourelle se pointe avant de tirer. Dotations à vérifier, dans le catalogue.
+
 ## Questions ouvertes
 
 - Aucune pour l'instant.
