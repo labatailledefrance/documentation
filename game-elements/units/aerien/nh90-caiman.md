@@ -20,6 +20,9 @@
 
 ## Ordres possibles
 
+- **Aller se poser** au plus près d'un point : sur une zone dégagée assez large pour le rotor ; à défaut, vol stationnaire au-dessus.
+- **Vol stationnaire** (tenir, en vol).
+- **Débarquer** ses passagers, posé.
 - Trajet par waypoints, avec point de poser ou d'hélitreuillage.
 - Patrouille stationnaire (cercle, huit, hippodrome).
 - Évacuation sanitaire.
@@ -51,8 +54,19 @@
 
 ## Face aux zombies
 
-- Permet d'éviter les routes infestées, mais les zones de poser doivent être sécurisées.
+- Permet d'éviter les routes infestées. Posé, l'appareil est pour l'instant un refuge ; ce qui impose de sécuriser la zone de poser, c'est le **débarquement** et le **rotor**, qui attire les zombies vers elle.
+
+## Décisions
+
+Recommandations adoptées par défaut, révisables (2026-12-01, premier aéronef de la beta 1) :
+
+- **Aller se poser** : il monte à sa hauteur de croisière, vole en ligne droite au-dessus du point, s'y pose sur la **zone dégagée la plus proche** (assez large pour le rotor, sans eau ni bâti, à l'écart des autres aéronefs, à faible distance du point) ; sans zone dégagée, **vol stationnaire** au-dessus. Posé, l'ordre est rempli : il tient. Waypoints et patrouilles viendront ensuite.
+- **Transport** : les soldats à qui l'on ordonne d'**embarquer** (clic droit sur l'appareil posé) le rejoignent puis montent à bord ; **débarquer**, posé, fait descendre tous les passagers à côté de lui. Règles communes des véhicules : [SYSTEMES](../../systemes/SYSTEMES.md#véhicules).
+- **Carburant** : consommé en vol, vol stationnaire compris ; posé à portée d'un **dépôt** qui a du F-34, il fait le plein seul, sans ordre. **Panne sèche** en vol : il descend en autorotation là où il est ; sur terre, il reste au sol, à sec ; en mer, il est perdu avec ses passagers.
+- **Bruit** : en vol, son rotor attire les zombies, comme un tir ([ZOMBIES](../../zombies/ZOMBIES.md)).
+- **Équipage** : pas encore simulé en individus (survie au crash, voir *Postes*) ; il le sera avec les crashs.
+- **Scénario officiel** : un premier NH90 est posé sur l'aérodrome de la [FOB Ouessant](../../locations/fob-ouessant.md), à côté du dépôt de F-34.
 
 ## Questions ouvertes
 
-- Aucune pour l'instant.
+- Un hélicoptère posé peut-il être **envahi** par les zombies (passagers et équipage exposés) ? Pour l'instant, ils l'ignorent : posé, c'est un refuge. Même question pour les cabines des camions ([A-04](../../../OPEN-PROBLEMS.md#a-04--combat-et-blessures)).

@@ -139,7 +139,7 @@ Avec le train rentré et sorti, et les rotors animés pour les hélicoptères.
 |---|---|---|---|
 | Rafale | B (biplace), C, M (crosse d'appontage) | 2 | À trouver |
 | Tigre | HAP, HAD | 2 | À trouver |
-| NH90 Caïman | TTH (Terre), NFH (Marine) | 2 | À trouver |
+| NH90 Caïman | TTH (Terre), NFH (Marine) | 1 | À trouver (beta 1 : dessiné en traits en attendant) |
 | Caracal (H225M) | — | 3 | À trouver |
 | Gazelle | Canon, HOT, Viviane, Mistral | 3 | À trouver |
 | Guépard (H160M) | Terre, Air, Marine | 3 | À trouver |
@@ -264,7 +264,7 @@ Textures **tuilables**, ramenées autour de leur moyenne (la teinte vient du jeu
 | Asset | Priorité | Statut |
 |---|---|---|
 | Police de caractères (OFL-1.1 ou CC0-1.0, accents français) | 1 | À trouver |
-| Icônes des ordres (déplacer, attaquer, patrouille, axe de frappe, construire, charger, décharger…) | 1 | À trouver |
+| Icônes des ordres (déplacer, attaquer, patrouille, axe de frappe, se poser, vol stationnaire, embarquer, débarquer, construire, charger, décharger…) | 1 | À trouver |
 | Icônes des ressources (une par ressource de [RESOURCES.md](../resources/RESOURCES.md)) | 2 | À trouver |
 | Icônes des lieux (CTM, FOB, CNPE, barrage, base aérienne, aérodrome, gare, port, mairie, survivants, base et dépôt militaires, raffinerie et dépôt pétrolier, usine d'armement, hôpital, eau potable) | 2 | À trouver |
 | Symboles des couches dynamiques (coupures, ponts à charge limitée, ports minés, alertes, météo, régions électriques) | 2 | À trouver |

@@ -38,7 +38,7 @@ Bâtisseurs possibles : [sapeurs](../units/infanterie/sapeur.md), engins du gén
 
 | Construction | Matériaux | Bâtisseurs | Coût | Notes |
 |---|---|---|---|---|
-| Dépôt de carburant | Citernes souples ou fixes | Sapeurs, ouvriers | Moyen | Cible sensible (incendie). |
+| Dépôt de carburant | Citernes souples ou fixes | Sapeurs, ouvriers | Moyen | Cible sensible (incendie). Les aéronefs posés à sa portée y font le plein seuls ([SYSTEMES](../systemes/SYSTEMES.md#véhicules)). |
 | Dépôt de munitions | Abris, merlons | Sapeurs, ouvriers | Moyen | Doit être protégé et éloigné. |
 | Atelier de maintenance | Hangar, outillage, pièces détachées | Ouvriers | Élevé | Répare les véhicules, comme une [base militaire](../locations/bases-militaires.md) reprise. |
 | Hôpital de campagne | Tentes ou modules, matériel médical | Personnel de santé, ouvriers | Élevé | Voir [hôpital de campagne](../units/soutien/hopital-de-campagne.md). |

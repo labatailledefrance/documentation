@@ -80,9 +80,10 @@ beta1-server/src/
   catalogue/       chargement des mods, fusion et validation
   tiles/           actives, inertes, sûres ; terrain
   zombies/         perception, relais, champs, déplacement
-  unites/          ordres, IA (D-02), déplacement
+  unites/          ordres, IA (D-02), déplacement, embarquement
+  aeronefs.rs      vol, poser, carburant, soute
   combat/
-  logistique/
+  logistique.rs    dépôts, demandes et livraisons
   routes/          CCH, tâches de fond à tick fixé
   reseau/          WebSocket, handshake, send queue, quota des ordres coûteux
   sauvegarde/

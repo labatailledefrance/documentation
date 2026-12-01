@@ -18,7 +18,7 @@ Les statistiques chiffrées seront définies plus tard, dans le catalogue TOML d
 Aucune unité n'est pilotée manuellement (voir [Pas de pilotage manuel](#pas-de-pilotage-manuel)). La légende indique le type d'ordres :
 
 - **[O]** : ordres d'unité : le joueur donne une destination ou une mission ; l'unité, même seule, choisit son chemin et ses cibles.
-- **[A]** : ordres de trajectoire (aéronefs, navires) : waypoints, patrouilles, axes de frappe (voir ci-dessous).
+- **[A]** : ordres de trajectoire (aéronefs, navires) : waypoints, patrouilles, axes de frappe ; pour les hélicoptères, aller se poser, vol stationnaire, débarquer (voir ci-dessous).
 
 ----
 
@@ -66,6 +66,9 @@ Règles transverses, valables pour toutes les fiches ([SYSTEMES](../systemes/SYS
 
 Le joueur ne pilote pas les aéronefs. Il leur donne des ordres :
 
+- **Aller se poser** au plus près d'un point (hélicoptères) : sur la zone dégagée la plus proche, assez large pour le rotor ; à défaut, vol stationnaire au-dessus. Posé, l'ordre est rempli (2026-12-01, [NH90](aerien/nh90-caiman.md#décisions)).
+- **Vol stationnaire** : un hélicoptère qui tient, en vol.
+- **Embarquer et débarquer** : clic droit sur un aéronef posé, les soldats choisis y montent ; posé, il débarque tous ses passagers à côté de lui ([SYSTEMES](../systemes/SYSTEMES.md#véhicules)).
 - **Waypoints** : trajet point par point.
 - **Patrouilles stationnaires** : trajectoire précise au-dessus d'une zone (cercle, huit, hippodrome…).
 - **Axes de frappe** : droite de longueur arbitraire le long de laquelle l'appareil tire, bombarde ou largue (parachutistes, matériel, eau).

@@ -15,7 +15,7 @@
 
 ## Postes
 
-Chaque occupant est un soldat commandable individuellement.
+Chaque occupant est un soldat individuel, commandable une fois descendu (à bord, ni vu ni commandable : [SYSTEMES](../../systemes/SYSTEMES.md#véhicules)).
 
 - Pilote / conducteur.
 - Chef d'engin.
