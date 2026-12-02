@@ -20,7 +20,7 @@
 Recommandation adoptée par défaut, révisable ; quantités dans le scénario du mod `base` ([D-06](../../OPEN-PROBLEMS.md#d-06--équilibrage)).
 
 - **Hélicoptères** de la division de débarquement, une partie seulement (le reste est embarqué sur les PHA au large de la Normandie) : [NH90 Caïman](../units/aerien/nh90-caiman.md) et [Caracal](../units/aerien/caracal.md) (transport, évacuation sanitaire, sauvetage), [Tigre](../units/aerien/tigre.md) (appui), [Gazelle](../units/aerien/gazelle.md) (reconnaissance) ; effectif **moyen**.
-- Sur l'aérodrome : des **zones de poser hélicoptère** et un **dépôt de carburant** (F-34), avec un **dépôt de munitions** pour les hélicoptères (30×113 mm, Roquettes de 68 mm, Missiles antichars, Missiles sol-air et air-air) ([CONSTRUCTIONS](../constructions/CONSTRUCTIONS.md)).
+- Sur l'aérodrome : des **zones de poser hélicoptère** et un **dépôt de carburant** (F-34), avec un **dépôt de munitions** pour les hélicoptères (30×113 mm, Roquettes de 68 mm, Hellfire, Mistral) ([CONSTRUCTIONS](../constructions/CONSTRUCTIONS.md)).
 - **Deux [hôpitaux de campagne](../units/soutien/hopital-de-campagne.md)**, avec leur personnel, et des [équipes sanitaires](../units/soutien/equipes-sanitaires.md).
 - **Dépôt avancé**, dans la **mairie d'Ouessant**, qui fait office de dépôt par défaut comme toute mairie ([mairies](mairies.md)) : Rations de combat, Eau potable, Matériel médical, Médicaments, Sang et produits sanguins, 5,56×45 mm OTAN, 7,62×51 mm OTAN, F-34, Gazole routier pour les groupes électrogènes ; niveau **moyen**.
 - **Groupe de combat de départ** : celui du scénario officiel, posé dans le bourg de Lampaul ([G-06](../../OPEN-PROBLEMS.md#g-06--état-initial-du-monde)).

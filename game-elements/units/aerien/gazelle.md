@@ -38,7 +38,7 @@
 ## Besoins logistiques
 
 - Carburant : F-34 — consommation : moyenne.
-- Munitions : 20 mm, missiles antichars (HOT), Mistral.
+- Munitions : 20 mm, HOT, Mistral.
 - Maintenance : moyenne ; pièces détachées en voie d'épuisement.
 
 ## Mobilité

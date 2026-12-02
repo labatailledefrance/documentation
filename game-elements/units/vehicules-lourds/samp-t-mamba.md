@@ -32,7 +32,7 @@ Chaque occupant est un soldat individuel, commandable une fois descendu (à bord
 ## Besoins logistiques
 
 - Carburant : F-34 — consommation : moyenne.
-- Munitions : missiles Aster 30 (rares).
+- Munitions : Aster 30 (rares).
 - Maintenance : très exigeante.
 
 ## Mobilité

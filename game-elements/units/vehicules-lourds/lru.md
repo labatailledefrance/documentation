@@ -30,7 +30,7 @@ Chaque occupant est un soldat individuel, commandable une fois descendu (à bord
 ## Besoins logistiques
 
 - Carburant : F-34 — consommation : élevée.
-- Munitions : roquettes de 227 mm (GMLRS) ; quasiment impossibles à produire en France.
+- Munitions : Roquettes de 227 mm ; quasiment impossibles à produire en France.
 - Maintenance : chenilles, pièces détachées.
 - Vivres de l'équipage.
 

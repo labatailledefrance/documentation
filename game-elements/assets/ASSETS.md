@@ -216,14 +216,14 @@ Chaque construction a une barre de vie : prévoir un état **endommagé** si le 
 
 ## 7. Cargaisons et objets
 
-Le modèle de données emballe les ressources : conteneurs, palettes, caisses, lots (P-20).
+Le modèle de données emballe les ressources : conteneurs, palettes, caisses, lots (P-20), **après la beta 1** ; en beta 1, des lots seulement ; fûts et jerricans servent dès la beta aux liquides sur un plateau ([D-05](../../OPEN-PROBLEMS.md#d-05--inspection-de-la-cargaison)).
 
 | Asset | Priorité | Statut |
 |---|---|---|
-| Caisse de munitions | 1 | À trouver |
-| Palette (vide, chargée) | 1 | À trouver |
+| Caisse de munitions | 2 | À trouver |
+| Palette (vide, chargée) | 2 | À trouver |
 | Conteneur maritime (20 et 40 pieds) | 2 | Retenu : pack de conteneurs de drcrazzie (Sketchfab, CC-BY-4.0), réduit à environ 1 500 triangles, `modeles/constructions.p24v` |
-| Fût, jerrican | 2 | À trouver |
+| Fût, jerrican | 1 | À trouver |
 | Citerne souple | 3 | À trouver |
 | Sacs (vivres, sable) | 2 | À trouver |
 | Sac mortuaire | 2 | À trouver |

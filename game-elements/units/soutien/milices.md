@@ -15,7 +15,7 @@
 
 ## Besoins logistiques
 
-- Munitions : calibre 12 (chasse) ou munitions de l'armée.
+- Munitions : Calibre 12 (chasse) ou munitions de l'armée.
 - Vivres et eau potable.
 
 ## Interactions

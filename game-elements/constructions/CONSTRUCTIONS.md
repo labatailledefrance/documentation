@@ -38,8 +38,8 @@ Bâtisseurs possibles : [sapeurs](../units/infanterie/sapeur.md), engins du gén
 
 | Construction | Matériaux | Bâtisseurs | Coût | Notes |
 |---|---|---|---|---|
-| Dépôt de carburant | Citernes souples ou fixes | Sapeurs, ouvriers | Moyen | Cible sensible (incendie). Les aéronefs posés et les véhicules à l'arrêt à sa portée y font le plein seuls ([SYSTEMES](../systemes/SYSTEMES.md#véhicules)). |
-| Dépôt de munitions | Abris, merlons | Sapeurs, ouvriers | Moyen | Doit être protégé et éloigné. |
+| Dépôt de carburant | Citernes souples ou fixes | Sapeurs, ouvriers | Moyen | Cible sensible (incendie). Les aéronefs posés et les véhicules à l'arrêt à sa portée y font le plein seuls ([SYSTEMES](../systemes/SYSTEMES.md#véhicules)). Capacité après la beta 1. |
+| Dépôt de munitions | Abris, merlons | Sapeurs, ouvriers | Moyen | Doit être protégé et éloigné. Les unités à l'arrêt à sa portée y refont seules leurs munitions jusqu'à leur dotation ([SYSTEMES](../systemes/SYSTEMES.md#cargaison-et-logistique)). Capacité après la beta 1. |
 | Atelier de maintenance | Hangar, outillage, pièces détachées | Ouvriers | Élevé | Répare les véhicules, comme une [base militaire](../locations/bases-militaires.md) reprise. |
 | Hôpital de campagne | Tentes ou modules, matériel médical | Personnel de santé, ouvriers | Élevé | Voir [hôpital de campagne](../units/soutien/hopital-de-campagne.md). |
 | Cuisine / cantine | Matériel de cuisine, vivres | Ouvriers | Faible | Nourrit soldats et ouvriers. |

@@ -32,7 +32,7 @@ Chaque occupant est un soldat individuel, commandable une fois descendu (à bord
 ## Besoins logistiques
 
 - Carburant : F-34 — consommation : moyenne.
-- Munitions : selon l'armement (à vérifier).
+- Munitions : 7,62×51 mm OTAN (armement à vérifier).
 - Maintenance : pièces détachées, pneus.
 
 ## Mobilité

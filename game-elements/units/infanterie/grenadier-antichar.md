@@ -18,7 +18,7 @@
 
 ## Besoins logistiques
 
-- Munitions : roquettes de 84 mm, missiles antichars (Akeron MP), 5,56×45 mm OTAN.
+- Munitions : Roquettes de 84 mm, Akeron MP, 5,56×45 mm OTAN.
 - Énergie : batteries et piles (poste de tir).
 - Vivres : rations de combat, eau potable.
 

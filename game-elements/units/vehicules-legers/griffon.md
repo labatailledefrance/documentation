@@ -36,7 +36,7 @@ Chaque occupant est un soldat individuel, commandable une fois descendu (à bord
 ## Besoins logistiques
 
 - Carburant : F-34 — consommation : moyenne.
-- Munitions : 7,62×51 mm OTAN, 12,7×99 mm ou 40 mm ; obus de mortier de 120 mm (MEPAC).
+- Munitions : 7,62×51 mm OTAN, 12,7×99 mm ou Grenades de 40 mm ; Obus de mortier de 120 mm explosif, Obus de mortier de 120 mm fumigène, Obus de mortier de 120 mm éclairant (MEPAC).
 - Maintenance : pièces détachées, pneus.
 - Vivres de l'équipage et des passagers.
 

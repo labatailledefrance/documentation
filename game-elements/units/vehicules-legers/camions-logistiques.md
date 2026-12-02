@@ -23,6 +23,12 @@ Chaque occupant est un soldat individuel, commandable une fois descendu (à bord
 - Chef de bord / convoyeur.
 - Passagers : selon la version (benne de transport de troupes).
 
+## Ordres possibles
+
+- **Charger en A, décharger en B** : ressource et quantité, ou « plein » ; A est un dépôt ; B un dépôt, un point ou une unité ; un seul ordre ([D-05](../../../OPEN-PROBLEMS.md#d-05--inspection-de-la-cargaison)).
+- **Tenir ce groupe ravitaillé** (ordre permanent) : suivre le groupe à distance, s'arrêter près de lui quand il en a besoin, retourner au dépôt une fois vide ([D-03](../../../OPEN-PROBLEMS.md#d-03--logistique-automatisée)).
+- **Vider les corps de ce secteur vers ce site** (ordre permanent, [A-16](../../../OPEN-PROBLEMS.md#a-16--gestion-des-corps)).
+
 ## Armement
 
 - Version protégée : tourelleau ou support de mitrailleuse (7,62×51 mm OTAN ou 12,7×99 mm).
@@ -47,6 +53,7 @@ Chaque occupant est un soldat individuel, commandable une fois descendu (à bord
 
 ## Interactions
 
+- **Dépôt mobile** : arrêté près d'une unité, le camion la ravitaille seul, dans un rayon court (munitions jusqu'à la dotation, carburant) ; seuls les véhicules qui ont une charge utile au catalogue, dont le GBC 180, emportent du fret (beta 1, D-05).
 - Ravitaille : toutes les unités terrestres.
 - Les convois doivent être escortés.
 
@@ -57,4 +64,4 @@ Chaque occupant est un soldat individuel, commandable une fois descendu (à bord
 ## Décisions
 
 - **Ordres permanents** : un camion peut recevoir un ordre durable (« tenir ce groupe ravitaillé », « vider les corps de ce secteur vers ce site ») et enchaîner seul trajets et chargements (P-24, révisable). Voir [SYSTEMES.md](../../systemes/SYSTEMES.md).
-- La cargaison est gérée au détail : chaque objet est visible, avec une masse et un volume. Palettes et conteneurs peuvent être inspectés. Voir [SYSTEMES.md](../../systemes/SYSTEMES.md).
+- La cargaison est gérée au détail : chaque objet est visible, avec une masse et un volume. Palettes et conteneurs peuvent être inspectés (après la beta 1 ; en beta 1, des lots seulement, une charge utile limitée en masse et en volume, une citerne à part pour les liquides, et le camion arrêté près d'une unité la ravitaille seul). Voir [SYSTEMES.md](../../systemes/SYSTEMES.md#cargaison-et-logistique).

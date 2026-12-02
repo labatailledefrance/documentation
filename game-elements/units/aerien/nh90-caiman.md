@@ -40,7 +40,7 @@
 ## Besoins logistiques
 
 - Carburant : F-34 (F-44 s'il est embarqué) — consommation : élevée.
-- Munitions : 7,62×51 mm OTAN ou 12,7×99 mm ; torpilles MU90 (version marine).
+- Munitions : 7,62×51 mm OTAN ou 12,7×99 mm ; MU90 (version marine).
 - Maintenance : exigeante.
 
 ## Mobilité
