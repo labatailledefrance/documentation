@@ -29,7 +29,7 @@ Le jeu le génère lui-même à partir des données ou par le code :
 - **Priorité** : **1** = nécessaire au premier prototype jouable ; **2** = cœur du jeu ; **3** = plus tard.
 - **Variantes** : les versions d'une unité partagent en général **un modèle de base** ; une variante ne change que des pièces (tourelle, armement, cabine). Il vaut mieux trouver un modèle de base propre que dix modèles disparates.
 - **Statut** : *À trouver*, *Trouvé* (candidat repéré), *Retenu*.
-- Pour chaque asset retenu, noter : **source, auteur, licence, URL, modifications**. Dans le mod `base` (vérifié en CI), seules les licences **CC0-1.0, CC-BY-3.0, CC-BY-4.0, CC-BY-NC-4.0 et OFL-1.1** sont acceptées (CC-BY-NC-4.0 : le projet n'a aucun usage commercial, un fork commercial devrait remplacer ces assets) : le jeu déployé sert les assets aux joueurs ; tout autre asset est éliminé ([F-05](../../OPEN-PROBLEMS.md#f-05--licence)).
+- Pour chaque asset retenu, noter : **source, auteur, licence, URL, modifications**. Dans le mod `base` (vérifié en CI), seules les licences **CC0-1.0, CC-BY-3.0, CC-BY-4.0, CC-BY-NC-4.0 et OFL-1.1** sont acceptées (CC-BY-NC-4.0 : le projet n'a aucun usage commercial, un fork commercial devrait remplacer ces assets) : le jeu déployé sert les assets aux joueurs ; tout autre asset est éliminé, sauf **autorisation de son auteur** (`LicenseRef-autorisation-auteur` au manifeste, licence d'origine notée : cas des modèles militaires de rran81, Sketchfab) ([F-05](../../OPEN-PROBLEMS.md#f-05--licence)).
 
 ----
 
@@ -40,7 +40,7 @@ Un seul squelette humain partagé par tous les personnages permet de réutiliser
 | Asset | Variantes à couvrir | Priorité | Statut |
 |---|---|---|---|
 | Soldat | Tenue de combat, casque, gilet ; sac ; Légion étrangère (képi blanc hors combat, à vérifier) ; forces spéciales | 1 | À trouver |
-| Zombie | Plusieurs silhouettes (homme, femme, tenues civiles déchirées) ; zombie en feu | 1 | À trouver |
+| Zombie | Plusieurs silhouettes (homme, femme, tenues civiles déchirées) ; zombie en feu | 1 | Trouvé : quatre tenues d'homme de Quaternius (Casual, Worker, Farmer, Adventurer ; poly.pizza, CC0-1.0), en jeu dans le client (animations précalculées en textures) ; femmes et zombie en feu à trouver ; à confronter au niveau de Project Zomboid |
 | Civil (colon) | Hommes, femmes ; tenue civile, vêtements chauds | 2 | À trouver |
 | Ouvrier du génie civil | Gilet de chantier, casque | 2 | À trouver |
 | Gendarme, policier | Uniformes | 2 | À trouver |
@@ -83,7 +83,7 @@ Petits modèles accrochés à la main du personnage.
 | Fusil de précision SCAR-H PR ou HK417 | 2 | À trouver |
 | Fusil anti-matériel PGM Hécate II | 2 | À trouver |
 | Lance-roquettes AT4 CS | 2 | À trouver |
-| Poste de tir Akeron MP | 3 | À trouver |
+| Poste de tir Akeron MP | 3 | Retenu |
 | Lance-flammes (fabriqué) | 3 | À trouver |
 | Grenade à main | 3 | À trouver |
 | Drone léger (télépilote) | 3 | À trouver |
@@ -171,7 +171,7 @@ Les navires de la Marine sont nommés individuellement, mais un modèle par **cl
 | SNA classe Suffren | — | 3 | Retenu : coque seule |
 | Chasseurs de mines | Tripartite, drones SLAM-F | 3 | À trouver |
 | Patrouilleurs et vedettes | Océanique, côtière, gendarmerie maritime, fluviale | 2 | À trouver |
-| SNLE classe Triomphant | Invisibles en jeu : pas de modèle | — | — |
+| SNLE classe Triomphant | Invisibles en jeu | — | Au manifeste (Le Triomphant de MaTte0, Sketchfab, CC-BY-4.0), sans usage tant que les SNLE restent invisibles |
 
 ### Navires civils
 
