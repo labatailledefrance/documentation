@@ -195,8 +195,8 @@ Chaque construction a une barre de vie : prévoir un état **endommagé** si le 
 | Réseau de barbelés | 1 | À trouver |
 | Mur de sacs de sable | 1 | À trouver |
 | Chevaux de frise | 2 | À trouver |
-| Bastion de gabions (type HESCO) | 2 | Trouvé : HESCO de KIDosn (Sketchfab, CC-BY-NC-4.0) |
-| Mur en béton préfabriqué | 2 | Trouvé : mur en T « Bremer » de endbored (Sketchfab, CC-BY-4.0) |
+| Bastion de gabions (type HESCO) | 2 | Retenu : HESCO de KIDosn (Sketchfab, CC-BY-NC-4.0), `modeles/constructions.p24v` |
+| Mur en béton préfabriqué | 2 | Retenu : mur en T « Bremer » de endbored (Sketchfab, CC-BY-4.0), `modeles/constructions.p24v` |
 | Fossé, talus / merlon, cratère | 2 | Généré (modification du relief, B-05) |
 | Champ de mines / pièges (signalisation) | 3 | À trouver |
 | Poste de tir surélevé / tour de guet | 2 | À trouver |
@@ -222,7 +222,7 @@ Le modèle de données emballe les ressources : conteneurs, palettes, caisses, l
 |---|---|---|
 | Caisse de munitions | 1 | À trouver |
 | Palette (vide, chargée) | 1 | À trouver |
-| Conteneur maritime (20 et 40 pieds) | 2 | Trouvé : pack de conteneurs de drcrazzie (Sketchfab, CC-BY-4.0) ; lourd (environ 12 000 triangles par conteneur), à simplifier |
+| Conteneur maritime (20 et 40 pieds) | 2 | Retenu : pack de conteneurs de drcrazzie (Sketchfab, CC-BY-4.0), réduit à environ 1 500 triangles, `modeles/constructions.p24v` |
 | Fût, jerrican | 2 | À trouver |
 | Citerne souple | 3 | À trouver |
 | Sacs (vivres, sable) | 2 | À trouver |

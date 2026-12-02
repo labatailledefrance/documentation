@@ -161,6 +161,8 @@ Décidé avec [P-06](https://github.com/labatailledefrance/prototypes/blob/main/
 - On ne construit ni sur des zombies, ni sur des corps, ni sur des gravats : la place doit d'abord être dégagée.
 - **Aucune restriction de lieu** : le joueur peut envoyer construire ou évacuer des corps n'importe où, y compris sous le feu et au contact des zombies, à ses risques.
 - Chaque obstacle a un coût de franchissement propre dans le chemin des zombies (A-05).
+- **Chantiers** (2026-12-02, recommandation adoptée par défaut, révisable) : on pose un élément à la fois, en chantier, accroché aux voisins ou empilé ; les bâtisseurs envoyés bâtir une zone y choisissent eux-mêmes leur chantier ; le chantier prend ses matériaux au dépôt à portée et avance tant qu'il a son minimum de bâtisseurs, ses matériaux et une emprise libre ([CONSTRUCTIONS.md](../constructions/CONSTRUCTIONS.md#décisions)).
+- **Cases fermées** : bâtie, une construction ferme le passage (humains, véhicules, zombies) des cases de 2 m que touche son emprise ; plus haute que l'œil (1,8 m), elle coupe aussi la vue. Le terrain de la tile est remplacé par une copie modifiée ; les itinéraires proches sont recalculés ([B-05](../../OPEN-PROBLEMS.md#b-05--destructions-et-modifications-du-terrain)).
 
 ## Cargaison et logistique
 
