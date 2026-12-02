@@ -673,7 +673,22 @@ Principe général proposé : **ne simuler finement que là où ça compte**, et
 - **Décision** (2026-11-27, recommandation adoptée par défaut, révisable) : **recherche par ressource** dans tout le monde (« où reste-t-il du F-34 ? »), commune à tous les joueurs.
 - **Décision** (2026-11-27, recommandation adoptée par défaut, révisable) : emballer, déballer et transborder sont des **ordres** donnés à une unité, pas des actions instantanées ([D-02](#d-02--ia-des-unités-amies)).
 - **Décision** (2026-11-27, recommandation adoptée par défaut, révisable) : l'inspection est **libre**, sans déballer ; emballer, déballer et transborder sont faits par les unités de logistique, le génie civil et les équipages des navires et des véhicules de transport.
-- **Statut** : Décidé (2026-11-27).
+- **Modèle des ressources** (2026-12-02, beta 1, première étape du code de la chaîne 1) : une ressource par fichier du mod `base`, nommée exactement comme dans [RESOURCES](game-elements/resources/RESOURCES.md) ; une unité de compte (litre, kilogramme ou pièce ; une munition se compte au coup, un carburant au litre), une masse et un volume par unité ; toutes les ressources transportables (ni l'électricité, ni la main-d'œuvre, ni la terre, prise sur place).
+- **Questions ouvertes** (2026-12-02, à trancher avant les étapes suivantes : cargaison des véhicules et des dépôts, réapprovisionnement, ordre « charger en A, décharger en B », alerte « munitions basses » ; recommandation entre parenthèses) :
+  - Emballer et déballer (caisses, palettes, conteneurs) dès la beta 1, ou seulement des lots ? (Lots seulement, emballage compris dans le volume ; l'arbre du panneau commence à « véhicule → lots » ; caisses, palettes et conteneurs après la beta.)
+  - Grain des ressources quand une ligne de RESOURCES regroupe des variantes (obus de 155 mm explosif, fumigène, éclairant ; Mistral, MICA, Aster ; grenades) ? (Une ressource par variante dès qu'elle s'emploie différemment ; RESOURCES complété en conséquence.)
+  - Inventaire individuel et sac à dos dès la beta 1 ? (Non : le soldat porte la dotation de ses armes ; le sac à dos vient avec les vivres et l'eau, chaîne 2.)
+  - Quels véhicules emportent du fret ? (Ceux qui ont une charge utile au catalogue : camions logistiques, GBC 180, porteurs ; les blindés n'emportent que la dotation de leurs armes et leurs passagers ; masse et volume limitent tous deux ; les passagers comptent à part, en places.)
+  - Les liquides ont-ils une contenance à part ? (Oui : citerne en litres, un seul liquide à la fois ; un liquide sur un plateau voyage en jerricans ou en fûts, emballage compris dans le volume.)
+  - Qu'est-ce qu'un dépôt en beta 1 ? (Un point, un rayon et des stocks en lots, sans limite de capacité, comme les dépôts du scénario ; les constructions « dépôt de carburant » et « dépôt de munitions » et la mairie en seront des cas, avec une capacité.)
+  - Peut-on décharger hors d'un dépôt ? (Oui : cela crée un dépôt au sol, de rayon court, commun à tous, qui disparaît une fois vide.)
+  - Durée du chargement et du déchargement ? (Proportionnelle à la masse, débit propre au type de véhicule (grue, hayon) ; équipage implicite, sans unité de manutention en beta 1.)
+  - Réapprovisionnement des munitions au dépôt ? (Comme le carburant : à l'arrêt à portée d'un dépôt, seul, sans ordre, jusqu'à la dotation ; armes de bord et fantassins.)
+  - Un véhicule logistique arrêté près d'une unité la ravitaille-t-il seul ? (Oui, en dépôt mobile de rayon court ; « tenir ce groupe ravitaillé » = suivre le groupe à distance, s'arrêter près de lui quand il en a besoin, retourner au dépôt une fois vide.)
+  - Que précise l'ordre « charger en A, décharger en B » ? (Ressource et quantité, ou « plein » ; A est un dépôt ; B un dépôt, un point ou une unité.)
+  - Seuil de l'alerte « munitions basses » ? (Une arme sous un quart de sa dotation, seuil réglable dans le catalogue ; même alerte pour le carburant sous un quart du réservoir.)
+  - Les corps sont-ils une ressource du catalogue, transportée comme les autres ([A-16](#a-16--gestion-des-corps)) ? (Oui : ressource « Corps », ajoutée à RESOURCES ; les sacs mortuaires consommés au ramassage plus tard.)
+- **Statut** : Décidé (2026-11-27) ; questions de la chaîne 1 ouvertes (2026-12-02).
 
 ### D-06 — Équilibrage
 
