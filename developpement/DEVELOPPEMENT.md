@@ -45,7 +45,7 @@ Les règles sont dans CONTRIBUTING ; voici ce qui les fait respecter.
 | Aucun avertissement | `cargo clippy --all-targets -- -D warnings`, `RUSTFLAGS=-D warnings` |
 | Pas d'`unsafe` | `unsafe_code = "forbid"` dans `Cargo.toml`, dont la CI contrôle la présence |
 | Dépendances : licence compatible AGPL, pas de vulnérabilité connue, sources autorisées | `cargo deny check` |
-| Dépendances publiées depuis au moins deux semaines | revue de la PR ; Dependabot attend 14 jours (`cooldown`) |
+| Dépendances à leur dernière version (sans délai d'attente depuis le 2026-12-02) | revue de la PR ; Dependabot chaque semaine, sans `cooldown` |
 | Actions GitHub épinglées par SHA | zizmor |
 | Déterminisme (même hash d'état à 1 et 16 threads) | `--determinism` du serveur, en CI |
 | Le décodeur ne panique sur aucune entrée | fuzzing (`cargo fuzz`) de `beta1-common` |
