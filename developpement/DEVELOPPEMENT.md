@@ -11,11 +11,11 @@ Tous publics, dans l'organisation [`labatailledefrance`](https://github.com/laba
 | Dépôt | Rôle |
 |---|---|
 | [.github](https://github.com/labatailledefrance/.github) | CONTRIBUTING, SECURITY, modèles d'issues et de PR ; **workflows réutilisables** appelés par les autres dépôts |
-| [beta1-common](https://github.com/labatailledefrance/beta1-common) | Bibliothèque partagée : positions (`geo`), `Reader` et `Writer` binaires (`codec`), messages et handshake (`protocol`), aléatoire déterministe (`rng`) ; bientôt le format des tiles |
+| [beta1-common](https://github.com/labatailledefrance/beta1-common) | Bibliothèque partagée : positions (`geo`), `Reader` et `Writer` binaires (`codec`), messages et handshake (`protocol`), aléatoire déterministe (`rng`), formats des tiles, du graphe routier, de la carte et des lieux, catalogue et affichage envoyés au handshake, emprise des constructions |
 | [beta1-server](https://github.com/labatailledefrance/beta1-server) | Serveur de simulation : Bevy sans rendu, 20 Hz, WebSocket ; il fait autorité |
 | [beta1-client](https://github.com/labatailledefrance/beta1-client) | Client natif Linux : Bevy, Vulkan, plusieurs threads ; il affiche et envoie des ordres ; distribué en releases signées et attestées |
-| [beta1-datachain](https://github.com/labatailledefrance/beta1-datachain) | Chaîne de données : IGN et INSEE vers tiles de 1 km et graphe routier ; image lancée en Job par le chart `game` (en construction) |
-| [beta1-assets](https://github.com/labatailledefrance/beta1-assets) | Manifeste et outils des assets tiers (téléchargement, vérification, conversion, scripts Blender) ; le manifeste deviendra l'`assets.toml` du mod `base`, les outils serviront aux assets de tout mod ; aucun asset dans git (en construction) |
+| [beta1-datachain](https://github.com/labatailledefrance/beta1-datachain) | Chaîne de données, portée de P-07 et P-26 : IGN et INSEE vers tiles de 1 km, graphe routier, carte et lieux ; prévisions de Météo-France ; image lancée par le chart `game` (Job `datachain`, CronJob `meteo`) |
+| [beta1-assets](https://github.com/labatailledefrance/beta1-assets) | Manifeste des assets tiers (lockfile : URL, taille, SHA-256, licence) et outil `assets` (téléchargement, vérification, conversion : Blender pour les maillages, Rust pour les textures et les sons), portés de P-24 à P-26 ; image lancée en Job `assets` par le chart `game` ; aucun asset dans git. Le manifeste deviendra l'`assets.toml` du mod `base`, l'outil servira aux assets de tout mod |
 | [beta1-helm](https://github.com/labatailledefrance/beta1-helm) | Chart `game` : un monde sur Kubernetes (serveur, tiles et assets avec leurs Jobs de production, serveur de données, ingress, NetworkPolicies) |
 | [documentation](https://github.com/labatailledefrance/documentation) | Conception du jeu (ce dépôt) |
 | [prototypes](https://github.com/labatailledefrance/prototypes) | Prototypes techniques jetables (P-00 à P-26), dont on porte le code |
@@ -150,22 +150,27 @@ Le monde officiel tourne sur `srv.labatailledefrance.fr` (k3s, ingress Traefik),
 3. Sur srv : `KUBECONFIG=/etc/rancher/k3s/k3s.yaml helm upgrade game oci://ghcr.io/labatailledefrance/charts/game …`, images **par digest**.
 4. Si le protocole a changé (fingerprint de `beta1-common`), publier en même temps une **release du client** (tag `v*` de `beta1-client`) : les anciens clients affichent « Nouvelle version du jeu » et ne se connectent plus.
 
-### Tiles
+### Tiles et assets
 
 Tout le jeu tient dans un namespace ([H-06](../OPEN-PROBLEMS.md#h-06--diffusion-des-tiles)) :
 
 ```
-Job datachain-<hash> ──écrit──> PVC sources (~720 Go)   PVC tiles (~100 Go)
-  (seul pod qui sort, en 443)                              │ lecture seule
-                                           ┌───────────────┴──────────────┐
-                                     server (jeu)                  données (nginx)
-                                attendent <hash>/COMPLET        cache immutable
-Traefik : /tiles/, /assets/ → données, /ws → server, le reste → le site
+Job datachain-<hash> : PVC sources (~720 Go) ──écrit──> PVC tiles (~100 Go)
+Job assets-<hash>    : PVC assets, sources/  ──écrit──> publications/
+  (avec le CronJob meteo, seuls pods qui sortent, en 443)  │ lecture seule
+                     ┌────────────────────────────┴───────────────┐
+               server (jeu) : tiles                données (nginx) : tiles, assets
+                          attendent <id>/COMPLET, cache immutable
+Traefik : /tiles/, /assets/, /publications.json → données ; /ws → server ; le reste → le site
 ```
 
-Le nginx des données (image `donnees`) sert aussi les assets des mods, depuis un magasin adressé par hash ([F-03](../OPEN-PROBLEMS.md#f-03--modding)).
+Chaque publication est adressée par ses **entrées** (digest de l'image `beta1-datachain` et zones pour les tiles, digest de l'image `beta1-assets` pour les assets ; le digest fixe le manifeste des sources et le code) : le chart sait quel dossier servir avant qu'il existe, et `/publications.json` en donne les deux chemins au client. Chaque Job tourne à chaque `helm install` ou `upgrade` ; il sort aussitôt si le dossier existe, sinon il le produit à part (`<id>.partiel`) puis le renomme. La première génération des tiles dure des heures : `helm` rend la main, le jeu attend. Les PVC survivent à `helm uninstall`. Pour remplir les PVC à la main avant les Jobs (sources déjà présentes, modèles qu'on ne peut télécharger depuis srv) : `stockage.noeud` et Jobs suspendus, voir « Première installation » du README de `beta1-helm`.
 
-La publication est adressée par ses **entrées** (manifeste des sources, digest de l'image `beta1-datachain`) : le chart sait quel dossier servir avant qu'il existe. Le Job tourne à chaque `helm install` ou `upgrade` ; il sort aussitôt si le dossier existe, sinon il le produit à part puis le renomme. La première génération dure des heures : `helm` rend la main, le jeu attend. Les deux PVC survivent à `helm uninstall`.
+Les NetworkPolicies (tout fermé, sauf l'entrée depuis Traefik et la sortie en 443 des Jobs et de la météo) ne filtrent un pod neuf qu'après quelques secondes (course de kube-router, piste ouverte dans H-06).
+
+Les mods d'un opérateur (`mods.liste` des values) sont des dossiers de la PVC `mods`, montés à côté de `base` ([F-03](../OPEN-PROBLEMS.md#f-03--modding)).
+
+À venir ([F-03](../OPEN-PROBLEMS.md#f-03--modding)) : le Job `assets` lira les `assets.toml` des mods chargés et le nginx des données servira leurs assets depuis un magasin adressé par hash.
 
 Commandes complètes : [README de beta1-helm](https://github.com/labatailledefrance/beta1-helm/blob/main/README.md). Une mise à jour du serveur remet le monde à zéro (H-01).
 
