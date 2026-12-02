@@ -129,6 +129,16 @@ Munitions absentes ou rares dans les stocks réels, que le joueur peut produire 
 - **Tubes de canon** : ils s'usent à chaque tir et doivent être remplacés.
 - **Lubrifiants et liquides techniques**.
 
+## Matériaux de construction
+
+Pris au dépôt par les chantiers ([CONSTRUCTIONS.md](../constructions/CONSTRUCTIONS.md)). La **terre** de remplissage et de remblai se prend sur place : elle n'est jamais transportée.
+
+- **Gabions HESCO** : cellules repliées, remplies de terre sur place.
+- **Éléments en béton préfabriqués** : murs en T (type Bremer), blocs.
+- **Conteneurs maritimes 20 pieds** et **Conteneurs maritimes 40 pieds** : vides, posés en abri, en stockage, en logement ou en mur.
+- **Barbelés et piquets**, **Sacs de sable** (vides, remplis sur place).
+- **Matériaux de construction** : bois, tôles, ciment, quincaillerie (réparations, abris légers).
+
 ## Matières premières et production
 
 Chaînes de production à détailler plus tard. Premières briques :

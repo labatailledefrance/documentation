@@ -502,6 +502,7 @@ Principe général proposé : **ne simuler finement que là où ça compte**, et
 - **Décision** (2026-11-27) : après un cratère, un fossé ou un talus, la **zone accessible** et le **franchissable de 2 m**, précalculés par la chaîne, sont **recalculés localement** sur la tile par le serveur, et enregistrés avec la différence du relief.
 - **Décision** (2026-11-27) : un cratère coupe aussi les **voies ferrées** et les **pistes d'aviation** jusqu'à son comblement par le génie (sur une voie ferrée, par le régiment de chemin de fer : décision suivante).
 - **Décision** (2026-11-29) : sur une **voie ferrée**, cratère, obstruction ou coupure ne sont réparés que par le **régiment de chemin de fer** ([gares](game-elements/locations/gares.md)) ; le génie garde les routes et les pistes.
+- **Constat** (beta 1, 2026-12-02) : une construction bâtie ferme les cases de 2 m que touche son emprise dans le terrain de sa tile, remplacé par une copie modifiée (les calculs en cours gardent leur instantané) ; les itinéraires proches sont recalculés. La différence n'est pas encore enregistrée dans le fichier de la tile (A-13, avec la sauvegarde). Utah Beach, sonde sans fenêtre : sept sapeurs bâtissent une ligne de quatre HESCO en 30,6 min de jeu (deux vagues de 15 min), 14 cases fermées, 3,2 ms par tick ([CONSTRUCTIONS](game-elements/constructions/CONSTRUCTIONS.md#décisions)).
 - **Statut** : Décidé (2026-11-27).
 
 ### B-06 — Licences des données

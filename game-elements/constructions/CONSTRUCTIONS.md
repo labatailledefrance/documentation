@@ -45,6 +45,7 @@ Bâtisseurs possibles : [sapeurs](../units/infanterie/sapeur.md), engins du gén
 | Cuisine / cantine | Matériel de cuisine, vivres | Ouvriers | Faible | Nourrit soldats et ouvriers. |
 | Logements / abris | Tentes, modules, bâtiments réhabilités | Ouvriers | Moyen | Civils et ouvriers. |
 | Groupe électrogène | Groupe, carburant | Ouvriers (électriciens) | Moyen | Consomme du gazole. |
+| Conteneur maritime posé | Conteneurs maritimes 20 pieds ou 40 pieds | Sapeurs, engin de levage | Faible | Abri, stockage, logement, élément de mur ; empilable sur deux niveaux. |
 | Point de contrôle | Barrières, sacs de sable | Sapeurs, gendarmerie | Faible | Filtre les entrées d'une zone. |
 | Point de traitement de l'eau | Matériel de purification | Ouvriers | Moyen | Produit de l'eau potable. |
 | Fosse commune | — | EGAME, EBG (génie, brigade d'évacuation des corps) | Moyen | Reçoit les corps ; capacité limitée ; consomme du carburant pour les engins ([A-16](../../OPEN-PROBLEMS.md#a-16--gestion-des-corps)). |
@@ -76,3 +77,16 @@ Sites existants à reconquérir puis à remettre en route plutôt qu'à construi
 - Un bâtiment effondré laisse des **gravats** : infranchissables pour les humains et les véhicules, ils doivent être dégagés par le génie avant de construire ou de passer. Les zombies les franchissent en s'entassant, comme un mur (coût de franchissement élevé).
 - On peut construire **n'importe où**, y compris sous le feu et au contact des zombies, à ses risques. Mais on ne construit **ni sur des zombies, ni sur des corps** : la place doit d'abord être dégagée ([A-16](../../OPEN-PROBLEMS.md#a-16--gestion-des-corps)).
 - Chaque obstacle a un **coût de franchissement** propre dans le chemin des zombies : faible pour des barbelés, élevé pour un mur ([A-05](../../OPEN-PROBLEMS.md#a-05--entassement-et-franchissement-dobstacles)). Valeurs à fixer à l'équilibrage.
+- **Un élément à la fois** (2026-12-02, maquette validée le 2026-12-01) : on pose un élément (une cellule HESCO, un mur Bremer, un conteneur), pas une ligne. Le fantôme s'**accroche** au côté d'un élément voisin (bout à bout ou flanc contre flanc, au même cap) ou **dessus** s'il s'empile (HESCO et conteneurs : deux niveaux) ; Alt le pose librement, R le fait pivoter d'un seizième de tour. Le coût est détaillé en quantités, avec le stock des dépôts à portée.
+- **Chantier** (2026-12-02, recommandation adoptée par défaut, révisable) : poser un élément crée un chantier, avec ou sans unité choisie (le seul ordre possible sans unité). Le serveur le refuse hors des terres où l'on marche, dans l'eau, sur une autre construction du même niveau, ou sans l'élément du dessous. Les unités choisies qui savent le bâtir vont **bâtir** sa zone.
+- **Bâtir une zone** (2026-12-02, même recommandation) : l'ordre Bâtir (clic droit sur un chantier) est un état désiré : la zone (60 m autour du point) bâtie. Chaque bâtisseur y choisit lui-même un chantier ouvert, d'abord ceux qui n'ont pas encore leur minimum de bâtisseurs, puis le plus proche, et travaille au bord de son emprise ; le chantier fini, il passe au suivant. Un chantier posé plus tard dans la zone est repris sans nouvel ordre.
+- **Matériaux et travail** (2026-12-02, même recommandation) : quand ses bâtisseurs sont là, le chantier prend ses matériaux au dépôt à portée ; sinon, il attend une livraison. Le travail avance tant qu'il a son minimum de bâtisseurs à pied d'œuvre, tous ses matériaux, une emprise libre (ni zombie ni unité) et l'élément du dessous bâti.
+- **Bâtie** (2026-12-02, même recommandation) : une construction ferme le passage des humains, des véhicules et des zombies sur les cases de 2 m que touche son emprise ([B-05](../../OPEN-PROBLEMS.md#b-05--destructions-et-modifications-du-terrain)). Plus haute que l'œil (1,8 m), elle coupe aussi la vue : on tire par-dessus un mur de HESCO, pas par-dessus un conteneur ni deux HESCO empilés.
+- **Remblai** (2026-12-02, même recommandation) : sur une pente, l'élément repose sur un remblai de terre, de son coin le plus haut au sol ; la terre se prend sur place. Le volume est montré au joueur ; il ne coûte pas encore de temps (le serveur ne connaît pas encore le relief).
+- **Beta 1, simplifications** : les sapeurs bâtissent seuls HESCO, murs Bremer et conteneurs, sans engin du génie ni engin de levage, qui viendront avec leurs véhicules ; pas encore de barre de vie, de franchissement par entassement ni de démontage.
+
+## Questions ouvertes
+
+- Les engins (EBG, EGAME, engin de levage) sont-ils exigés, ou seulement plus rapides ? (Recommandation : exigés pour le Bremer et les conteneurs, plus rapides pour le HESCO.)
+- Le remblai doit-il allonger le chantier (et consommer du carburant d'engin) selon son volume ?
+- Durées (HESCO 15 min, Bremer et conteneurs 10 min) et quantités des dépôts : à régler en tests de jeu (D-06).
