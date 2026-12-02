@@ -52,10 +52,11 @@ Les quantités et les taux de consommation seront définis dans le mod `base`, e
 ### Canons
 
 - **20 mm** : canons d'appoint (navires, anciens hélicoptères).
-- **25×137 mm** : VBCI.
+- **25×137 mm explosif** et **25×137 mm perforant** : VBCI.
 - **30×113 mm** : Tigre.
 - **30×150 mm** : Rafale.
 - **40 mm CTA** : Jaguar (munition télescopée ; fabricable en France).
+- **Obus de 40 mm** : patrouilleurs (modèle à vérifier).
 - **76 mm** : frégates.
 
 ### Artillerie et chars
@@ -101,7 +102,7 @@ Munitions absentes ou rares dans les stocks réels, que le joueur peut produire 
 - Obus de 155 mm à fragmentation optimisée contre les hordes.
 - Cartouches de calibre 12 à chevrotine.
 - Munitions et grenades incendiaires.
-- Carburant épaissi pour lance-flammes.
+- **Carburant épaissi pour lance-flammes** : produit à partir d'Essence ou de Gazole routier ([spécialiste incendiaire](../units/infanterie/specialiste-incendiaire.md)).
 
 ## Vivres et eau
 
