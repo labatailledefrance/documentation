@@ -37,7 +37,7 @@ L'équipage n'est pas commandable à bord.
 ## Besoins logistiques
 
 - Carburant : F-76 (navire), F-44 (hélicoptère) — consommation : élevée.
-- Munitions : 76 mm, Aster, Exocet, MU90.
+- Munitions : 76 mm, Aster 15, Aster 30, Exocet, MU90.
 - Vivres et eau potable.
 
 ## Mobilité

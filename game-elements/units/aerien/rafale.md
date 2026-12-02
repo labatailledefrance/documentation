@@ -46,7 +46,7 @@
 ## Besoins logistiques
 
 - Carburant : F-34 (F-44 pour le Rafale M embarqué) — consommation : très élevée.
-- Munitions : 30×150 mm, Bombes guidées (AASM Hammer, AASM Hammer incendiaire), missiles ; réarmé posé à portée d'un dépôt qui en a, une bombe à la fois, comme le plein.
+- Munitions : 30×150 mm, AASM Hammer, AASM Hammer incendiaire, MICA, Meteor ; réarmé posé à portée d'un dépôt qui en a, une bombe à la fois, comme le plein.
 - Maintenance : très exigeante.
 - Infrastructure : base aérienne ou [Charles de Gaulle](../naval/charles-de-gaulle.md).
 

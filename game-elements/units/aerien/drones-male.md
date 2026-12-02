@@ -34,7 +34,7 @@
 ## Besoins logistiques
 
 - Carburant : F-34 (Reaper) ; consommation : faible.
-- Munitions : bombes guidées, missiles antichars (Hellfire).
+- Munitions : GBU, Hellfire.
 - Maintenance : Reaper — pièces américaines importées ([G-03](../../../OPEN-PROBLEMS.md#g-03--importations)) ; Patroller — pièces produites en France.
 - Infrastructure : piste et station sol.
 

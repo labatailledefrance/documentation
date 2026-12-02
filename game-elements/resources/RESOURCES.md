@@ -13,7 +13,9 @@ Les quantités et les taux de consommation seront définis dans le mod `base`, e
 - **Les stocks existants sont présents dans le jeu.** Au début de la partie, le joueur dispose des stocks réels de l'arsenal français (dépôts, soutes, navires), en quantités réduites par la guerre.
 - **L'efficacité est fidèle à la réalité.** Une munition conçue contre des blindés reste peu efficace contre des zombies. C'est au joueur de s'adapter, en fabriquant des munitions adaptées et en les livrant sur place.
 - **La main-d'œuvre est une ressource.** Les soldats, les ouvriers et les civils doivent être nourris, soignés et logés. Sacrifier des civils a un coût réel : la perte de main-d'œuvre.
-- **Chaque objet a une masse et un volume.** La cargaison est gérée au détail (voir [SYSTEMES.md](../systemes/SYSTEMES.md)).
+- **Chaque objet a une masse et un volume.** La cargaison est gérée au détail, par lots (voir [SYSTEMES.md](../systemes/SYSTEMES.md#cargaison-et-logistique)).
+- **Une ressource par variante** (2026-12-02, recommandation adoptée) : dès qu'une munition s'emploie différemment (explosif, fumigène, éclairant ; missile sol-air ou antichar), chaque variante est une ressource à part, sous son propre nom ci-dessous ([D-05](../../OPEN-PROBLEMS.md#d-05--inspection-de-la-cargaison)).
+- **Unité de compte** : chaque ressource se compte en litres, en kilogrammes ou en pièces ; une munition se compte **au coup** (cartouche, obus, roquette, missile, bombe), un carburant **au litre**. Masse et volume sont donnés par unité, emballage compris (beta 1 : pas de caisses ni de palettes, [D-05](../../OPEN-PROBLEMS.md#d-05--inspection-de-la-cargaison)). Ni l'électricité, ni la main-d'œuvre, ni la terre (prise sur place) ne sont des ressources transportables.
 
 ----
 
@@ -44,8 +46,8 @@ Les quantités et les taux de consommation seront définis dans le mod `base`, e
 - **7,62×51 mm OTAN** : HK417, MAG 58, mitrailleuses de tourelleau.
 - **12,7×99 mm** : mitrailleuses lourdes, Hécate II.
 - **Calibre 12** : fusils à pompe (dotation limitée ; candidat sérieux pour la production adaptée).
-- **40 mm (grenades)** : lance-grenades individuels et automatiques.
-- **Grenades à main** : à fragmentation, fumigènes, lacrymogènes, incendiaires.
+- **Grenades de 40 mm** : lance-grenades individuels et automatiques.
+- **Grenades à fragmentation**, **Grenades fumigènes**, **Grenades lacrymogènes**, **Grenades incendiaires** : grenades à main.
 
 ### Canons
 
@@ -58,23 +60,25 @@ Les quantités et les taux de consommation seront définis dans le mod `base`, e
 
 ### Artillerie et chars
 
-- **Obus de mortier de 81 et 120 mm**.
-- **Obus de 155 mm** : explosifs, fumigènes, éclairants, antichars à sous-munitions (BONUS), guidés.
-- **Obus de 120 mm pour char** : flèche (APFSDS, « sabot ») et explosif.
+- **Obus de mortier de 81 mm explosif**, **Obus de mortier de 81 mm fumigène**, **Obus de mortier de 81 mm éclairant**.
+- **Obus de mortier de 120 mm explosif**, **Obus de mortier de 120 mm fumigène**, **Obus de mortier de 120 mm éclairant**.
+- **Obus de 155 mm explosif**, **Obus de 155 mm fumigène**, **Obus de 155 mm éclairant**, **Obus de 155 mm BONUS** (antichar à sous-munitions), **Obus de 155 mm guidé** (modèle à vérifier).
+- **Obus de 120 mm explosif** et **Obus de 120 mm flèche** (APFSDS, « sabot ») : chars Leclerc.
 - **Charges propulsives** : modulaires pour le 155 mm.
 
 ### Roquettes et missiles
 
-- **Roquettes de 68 mm** : hélicoptères.
-- **Roquettes de 227 mm (GMLRS)** : LRU.
-- **Missiles antichars** : Akeron MP, Hellfire.
-- **Missiles sol-air et air-air** : Mistral, MICA, Meteor, Aster.
-- **Missiles antinavires et de croisière** : Exocet, MdCN, SCALP.
-- **Torpilles** : MU90, F21.
+- **Roquettes de 68 mm** : hélicoptères (variantes à vérifier).
+- **Roquettes de 227 mm** (GMLRS) : LRU.
+- Missiles antichars : **Akeron MP**, **Hellfire**, **HOT** (Gazelle, à vérifier en 2030).
+- **Roquettes de 84 mm** : lance-roquettes antichars de l'infanterie (modèle à vérifier).
+- Missiles sol-air et air-air : **Mistral**, **VT1** (Crotale NG, à vérifier), **MICA**, **Meteor**, **Aster 15**, **Aster 30**.
+- Missiles antinavires et de croisière : **Exocet**, **MdCN**, **SCALP**.
+- Torpilles : **MU90**, **F21**.
 
 ### Bombes
 
-- **Bombes guidées** : AASM Hammer, AASM Hammer incendiaire (arme **fictive**, propre au jeu : allume la végétation, [Rafale](../units/aerien/rafale.md)), GBU.
+- Bombes guidées : **AASM Hammer**, **AASM Hammer incendiaire** (arme **fictive**, propre au jeu : allume la végétation, [Rafale](../units/aerien/rafale.md)), **GBU**.
 
 ### Armes nucléaires
 
@@ -115,7 +119,8 @@ Munitions absentes ou rares dans les stocks réels, que le joueur peut produire 
 
 ## Hygiène et traitement des corps
 
-- **Sacs mortuaires** : évacuation des corps ([A-16](../../OPEN-PROBLEMS.md#a-16--gestion-des-corps)).
+- **Corps** (2026-12-02, recommandation adoptée) : corps de zombies et d'humains, ressource du catalogue comptée à la pièce ; ramassés, transportés et déchargés comme toute cargaison, puis traités en fosse commune ou par incinération ([A-16](../../OPEN-PROBLEMS.md#a-16--gestion-des-corps)).
+- **Sacs mortuaires** : évacuation des corps ([A-16](../../OPEN-PROBLEMS.md#a-16--gestion-des-corps)) ; consommés au ramassage plus tard (pas en beta 1).
 
 ## Habillement
 

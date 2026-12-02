@@ -19,7 +19,7 @@
 
 ## Besoins logistiques
 
-- Munitions : carburant épaissi pour lance-flammes (à fabriquer), grenades incendiaires, 5,56×45 mm OTAN.
+- Munitions : carburant épaissi pour lance-flammes (à fabriquer), Grenades incendiaires, 5,56×45 mm OTAN.
 - Le carburant épaissi est produit à partir d'essence ou de gazole routier.
 - Vivres : rations de combat, eau potable.
 

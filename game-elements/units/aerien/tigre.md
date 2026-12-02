@@ -38,7 +38,7 @@
 ## Besoins logistiques
 
 - Carburant : F-34 (F-44 s'il est embarqué) — consommation : élevée.
-- Munitions : 30×113 mm, roquettes de 68 mm, missiles antichars (Hellfire), Mistral.
+- Munitions : 30×113 mm, Roquettes de 68 mm, Hellfire, Mistral.
 - Maintenance : très exigeante (heures de vol, pièces détachées).
 - Infrastructure : base ou point de ravitaillement avancé, ou navire (PHA).
 

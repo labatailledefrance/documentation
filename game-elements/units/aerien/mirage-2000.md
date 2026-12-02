@@ -34,7 +34,7 @@
 ## Besoins logistiques
 
 - Carburant : F-34 — consommation : très élevée.
-- Munitions : 30 mm, bombes guidées, missiles.
+- Munitions : 30 mm (calibre à vérifier), AASM Hammer, GBU, MICA.
 - Maintenance : exigeante.
 - Infrastructure : base aérienne.
 

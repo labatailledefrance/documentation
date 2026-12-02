@@ -17,7 +17,7 @@
 
 ## Besoins logistiques
 
-- Munitions : 5,56×45 mm OTAN, 9×19 mm, grenades à main.
+- Munitions : 5,56×45 mm OTAN, 9×19 mm, Grenades à fragmentation, Grenades fumigènes.
 - Vivres : rations de combat, eau potable.
 - Énergie : batteries et piles.
 

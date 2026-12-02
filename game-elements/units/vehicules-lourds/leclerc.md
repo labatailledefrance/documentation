@@ -35,7 +35,7 @@ Chaque occupant est un soldat individuel, commandable une fois descendu (à bord
 ## Besoins logistiques
 
 - Carburant : F-34 — consommation : très élevée.
-- Munitions : obus de 120 mm pour char (flèche et explosif), 12,7×99 mm, 7,62×51 mm OTAN.
+- Munitions : Obus de 120 mm explosif, Obus de 120 mm flèche, 12,7×99 mm, 7,62×51 mm OTAN.
 - Maintenance : chenilles, pièces détachées, tube de canon ; très exigeant.
 - Vivres de l'équipage.
 

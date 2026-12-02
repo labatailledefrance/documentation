@@ -20,7 +20,7 @@
 
 ## Besoins logistiques
 
-- Munitions : 5,56×45 mm OTAN, 7,62×51 mm OTAN, 9×19 mm, explosifs du génie.
+- Munitions : 5,56×45 mm OTAN, 7,62×51 mm OTAN, 9×19 mm, Explosifs de démolition, Détonateurs et cordeau.
 - Énergie : batteries et piles.
 - Vivres : rations de combat, eau potable.
 

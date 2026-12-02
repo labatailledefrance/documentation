@@ -117,7 +117,7 @@ Principe général proposé : **ne simuler finement que là où ça compte**, et
 - **Décision** : manipuler et traiter les corps **baisse le moral** de ceux qui le font, différemment selon le traitement ; **personne ne s'y habitue**. Ne pas le faire cause des maladies.
 - **Décision** (2026-11-29) : **deux formations** ramassent les corps, avec les mêmes règles : les **équipes sanitaires** civiles et la **brigade d'évacuation des corps** de l'armée ([G-06](#g-06--état-initial-du-monde)), qui y ajoute ses moyens du génie (terrassement, incinérateurs).
 - **Décision** : les corps entassés au pied d'un obstacle servent de **rampe** aux zombies (A-05).
-- **Décision** : un corps est une **cargaison** (masse et volume) : porté à bras ou chargé dans un camion, vers une fosse commune ou un site d'incinération.
+- **Décision** : un corps est une **cargaison** (masse et volume ; ressource **Corps** du catalogue, [D-05](#d-05--inspection-de-la-cargaison)) : porté à bras ou chargé dans un camion, vers une fosse commune ou un site d'incinération.
 - **Décision** : la **fumée de l'incinération attire les zombies**, comme le bruit ([ZOMBIES.md](game-elements/zombies/ZOMBIES.md#perception)). Sa portée dépend du **vent** et de la **météo** (A-11). Elle attire aussi les zombies des tiles inertes voisines (migration, A-01).
 - **Décision** : **aucune restriction de lieu** : le joueur peut envoyer n'importe qui évacuer des corps (ou construire) n'importe où, y compris sous les balles et au contact des zombies, à ses risques.
 - **Décision** : la fosse commune et l'incinération ne diffèrent que par trois points. L'**incinération** pèse plus lourd sur le moral et fait de la fumée, mais ne se remplit jamais. La **fosse commune** pèse moins sur le moral et ne fait pas de fumée, mais se remplit.
@@ -290,7 +290,7 @@ Principe général proposé : **ne simuler finement que là où ça compte**, et
 
 - **Problème** : chaque objet a une masse et un volume, et les palettes et conteneurs sont inspectables. Toute la chaîne (matières premières → production → transport → consommation) est simulée.
 - **Pistes** : regrouper les objets identiques en lots (une caisse de 1 000 cartouches, pas 1 000 objets) ; détailler à l'inspection seulement.
-- **Décision** : objets identiques regroupés en lots, avec une mécanique « emballer / déballer » : on emballe des objets en caisses, palettes ou conteneurs pour le transport, et on les déballe à l'arrivée ou pour les distribuer ; l'inspection se fait dans le panneau de cargaison ([D-05](#d-05--inspection-de-la-cargaison)).
+- **Décision** : objets identiques regroupés en lots, avec une mécanique « emballer / déballer » : on emballe des objets en caisses, palettes ou conteneurs pour le transport, et on les déballe à l'arrivée ou pour les distribuer ; l'inspection se fait dans le panneau de cargaison ([D-05](#d-05--inspection-de-la-cargaison)). Après la beta 1 : en beta 1, lots seulement, emballage compris dans le volume ([D-05](#d-05--inspection-de-la-cargaison)).
 - **Statut** : Décidé.
 
 ### A-10 — Population civile
@@ -641,7 +641,7 @@ Principe général proposé : **ne simuler finement que là où ça compte**, et
 - **Conséquence** : cette IA porte **toutes** les unités, pas seulement aéronefs et navires, et choisit seule ses cibles.
 - **Conséquence** (temps réel, monde persistant) : le monde tourne sans personne de connecté ; une unité doit pouvoir tenir des heures, voire des jours, sans qu'aucun joueur ne la regarde (A-02).
 - **Décision** (2026-11-27, recommandation adoptée par défaut, révisable) : un **ordre est un état désiré** ; l'IA de l'unité est une **boucle de réconciliation** qui y tend, comme un controller Kubernetes. Les **réflexes** (riposter, se mettre à couvert, se replier, se ravitailler) sont choisis par des **scores d'utilité** ; ils peuvent suspendre l'ordre sans l'effacer, et l'unité y revient quand le réflexe n'a plus lieu d'être.
-- **Décision** (2026-11-27, recommandation adoptée par défaut, révisable) : les **seuils de comportement** (repli, munitions basses, pertes) sont des données du catalogue, par type d'unité ([E-02](#e-02--format-des-données)).
+- **Décision** (2026-11-27, recommandation adoptée par défaut, révisable) : les **seuils de comportement** (repli, munitions basses, pertes) sont des données du catalogue, par type d'unité ([E-02](#e-02--format-des-données)) ; le seuil « munitions basses » est une part de la dotation, comparée arme par arme ([D-05](#d-05--inspection-de-la-cargaison)).
 - **Décision** (2026-11-27) : une unité **sans ordre tient sa position et se défend**.
 - **Décision** (2026-12-01, recommandation adoptée par défaut, révisable) : ordres des hélicoptères : **aller se poser** au plus près d'un point (zone dégagée, sinon vol stationnaire), **vol stationnaire**, **débarquer** ; ordre **embarquer** pour les soldats ; à bord, ils ne sont ni vus ni commandables, et débarqués, ils tiennent leur position ([NH90](game-elements/units/aerien/nh90-caiman.md#décisions), [SYSTEMES](game-elements/systemes/SYSTEMES.md#véhicules)).
 - **Statut** : Décidé (2026-11-27).
@@ -652,7 +652,7 @@ Principe général proposé : **ne simuler finement que là où ça compte**, et
 - **Pistes** : lignes de ravitaillement automatiques entre dépôts et unités, que le joueur configure (priorités, escortes, itinéraires).
 - **Pistes** : les lieux contrôlés ouvrent des lignes à grande capacité : de [gare](game-elements/locations/gares.md) à gare, de [port](game-elements/locations/ports.md) à port, de [base aérienne](game-elements/locations/bases-aeriennes.md) à base.
 - **Conséquence** (temps réel, monde persistant) : une traversée dure des semaines réelles et aucun joueur ne suit un convoi de bout en bout. Les lignes automatiques deviennent le mode normal de la logistique, pas un confort (A-02).
-- **Décision** (P-24, recommandation adoptée par défaut, révisable) : les véhicules logistiques reçoivent des **ordres permanents** (« tenir ce groupe ravitaillé », « vider les corps de ce secteur vers ce site ») ; ils enchaînent seuls trajets et chargements.
+- **Décision** (P-24, recommandation adoptée par défaut, révisable) : les véhicules logistiques reçoivent des **ordres permanents** (« tenir ce groupe ravitaillé », « vider les corps de ce secteur vers ce site ») ; ils enchaînent seuls trajets et chargements. « Tenir ce groupe ravitaillé » : suivre le groupe à distance, s'arrêter près de lui quand il en a besoin (dépôt mobile), retourner au dépôt une fois vide (2026-12-02, [D-05](#d-05--inspection-de-la-cargaison)).
 - **Décision** (2026-11-27, recommandation adoptée par défaut, révisable) : pas de mécanisme à part pour les **lignes à grande capacité** : un train, un navire ou un avion reçoit un **ordre permanent de navette** entre deux lieux contrôlés. Un seul mécanisme, les ordres permanents.
 - **Décision** (2026-11-27) : les navires de **colons** et d'**importations** peuvent eux aussi recevoir un ordre permanent de navette ; le chargement et le déchargement à la main restent possibles.
 - **Statut** : Décidé (2026-11-27).
@@ -661,7 +661,7 @@ Principe général proposé : **ne simuler finement que là où ça compte**, et
 
 - **Problème** : avec tout le territoire en jeu, le joueur doit savoir ce qui se passe ailleurs (convoi attaqué, unité à court de munitions, incendie).
 - **Conséquence** (multijoueur) : les alertes sont **communes** à tous les joueurs ; un joueur qui arrive doit comprendre en quelques instants où l'on a besoin de lui.
-- **Décision** (2026-11-27) : les alertes sont **produites par la simulation** (unité attaquée, munitions basses, colonie menacée, pont détruit), **communes à tous** les joueurs, avec une position et une priorité.
+- **Décision** (2026-11-27) : les alertes sont **produites par la simulation** (unité attaquée, munitions basses, carburant bas, colonie menacée, pont détruit), **communes à tous** les joueurs, avec une position et une priorité.
 - **Décision** (2026-11-27) : **pas de résumé** de l'état du front à la connexion : le joueur qui arrive lit les alertes en cours.
 - **Décision** (2026-11-27) : les alertes passent en **priorité 1** des envois, avec les accusés d'ordres et les votes ([H-05](#h-05--débit-réseau-et-gestion-dintérêt)).
 - **Statut** : Décidé (2026-11-27).
@@ -669,26 +669,26 @@ Principe général proposé : **ne simuler finement que là où ça compte**, et
 ### D-05 — Inspection de la cargaison
 
 - **Problème** : interface pour inspecter palettes, conteneurs, soutes de navires et inventaires des soldats sans noyer le joueur.
-- **Décision** (2026-11-27, recommandation adoptée par défaut, révisable) : panneau de cargaison **en arbre repliable** (navire → conteneurs → palettes → caisses → lots), avec en tête le **total par ressource** (noms de RESOURCES).
+- **Décision** (2026-11-27, recommandation adoptée par défaut, révisable) : panneau de cargaison **en arbre repliable** (navire → conteneurs → palettes → caisses → lots ; en beta 1, véhicule → lots), avec en tête le **total par ressource** (noms de RESOURCES).
 - **Décision** (2026-11-27, recommandation adoptée par défaut, révisable) : **recherche par ressource** dans tout le monde (« où reste-t-il du F-34 ? »), commune à tous les joueurs.
-- **Décision** (2026-11-27, recommandation adoptée par défaut, révisable) : emballer, déballer et transborder sont des **ordres** donnés à une unité, pas des actions instantanées ([D-02](#d-02--ia-des-unités-amies)).
-- **Décision** (2026-11-27, recommandation adoptée par défaut, révisable) : l'inspection est **libre**, sans déballer ; emballer, déballer et transborder sont faits par les unités de logistique, le génie civil et les équipages des navires et des véhicules de transport.
+- **Décision** (2026-11-27, recommandation adoptée par défaut, révisable ; après la beta 1) : emballer, déballer et transborder sont des **ordres** donnés à une unité, pas des actions instantanées ([D-02](#d-02--ia-des-unités-amies)).
+- **Décision** (2026-11-27, recommandation adoptée par défaut, révisable) : l'inspection est **libre**, sans déballer ; après la beta 1, emballer, déballer et transborder sont faits par les unités de logistique, le génie civil et les équipages des navires et des véhicules de transport.
 - **Modèle des ressources** (2026-12-02, beta 1, première étape du code de la chaîne 1) : une ressource par fichier du mod `base`, nommée exactement comme dans [RESOURCES](game-elements/resources/RESOURCES.md) ; une unité de compte (litre, kilogramme ou pièce ; une munition se compte au coup, un carburant au litre), une masse et un volume par unité ; toutes les ressources transportables (ni l'électricité, ni la main-d'œuvre, ni la terre, prise sur place).
-- **Questions ouvertes** (2026-12-02, à trancher avant les étapes suivantes : cargaison des véhicules et des dépôts, réapprovisionnement, ordre « charger en A, décharger en B », alerte « munitions basses » ; recommandation entre parenthèses) :
-  - Emballer et déballer (caisses, palettes, conteneurs) dès la beta 1, ou seulement des lots ? (Lots seulement, emballage compris dans le volume ; l'arbre du panneau commence à « véhicule → lots » ; caisses, palettes et conteneurs après la beta.)
-  - Grain des ressources quand une ligne de RESOURCES regroupe des variantes (obus de 155 mm explosif, fumigène, éclairant ; Mistral, MICA, Aster ; grenades) ? (Une ressource par variante dès qu'elle s'emploie différemment ; RESOURCES complété en conséquence.)
-  - Inventaire individuel et sac à dos dès la beta 1 ? (Non : le soldat porte la dotation de ses armes ; le sac à dos vient avec les vivres et l'eau, chaîne 2.)
-  - Quels véhicules emportent du fret ? (Ceux qui ont une charge utile au catalogue : camions logistiques, GBC 180, porteurs ; les blindés n'emportent que la dotation de leurs armes et leurs passagers ; masse et volume limitent tous deux ; les passagers comptent à part, en places.)
-  - Les liquides ont-ils une contenance à part ? (Oui : citerne en litres, un seul liquide à la fois ; un liquide sur un plateau voyage en jerricans ou en fûts, emballage compris dans le volume.)
-  - Qu'est-ce qu'un dépôt en beta 1 ? (Un point, un rayon et des stocks en lots, sans limite de capacité, comme les dépôts du scénario ; les constructions « dépôt de carburant » et « dépôt de munitions » et la mairie en seront des cas, avec une capacité.)
-  - Peut-on décharger hors d'un dépôt ? (Oui : cela crée un dépôt au sol, de rayon court, commun à tous, qui disparaît une fois vide.)
-  - Durée du chargement et du déchargement ? (Proportionnelle à la masse, débit propre au type de véhicule (grue, hayon) ; équipage implicite, sans unité de manutention en beta 1.)
-  - Réapprovisionnement des munitions au dépôt ? (Comme le carburant : à l'arrêt à portée d'un dépôt, seul, sans ordre, jusqu'à la dotation ; armes de bord et fantassins.)
-  - Un véhicule logistique arrêté près d'une unité la ravitaille-t-il seul ? (Oui, en dépôt mobile de rayon court ; « tenir ce groupe ravitaillé » = suivre le groupe à distance, s'arrêter près de lui quand il en a besoin, retourner au dépôt une fois vide.)
-  - Que précise l'ordre « charger en A, décharger en B » ? (Ressource et quantité, ou « plein » ; A est un dépôt ; B un dépôt, un point ou une unité.)
-  - Seuil de l'alerte « munitions basses » ? (Une arme sous un quart de sa dotation, seuil réglable dans le catalogue ; même alerte pour le carburant sous un quart du réservoir.)
-  - Les corps sont-ils une ressource du catalogue, transportée comme les autres ([A-16](#a-16--gestion-des-corps)) ? (Oui : ressource « Corps », ajoutée à RESOURCES ; les sacs mortuaires consommés au ramassage plus tard.)
-- **Statut** : Décidé (2026-11-27) ; questions de la chaîne 1 ouvertes (2026-12-02).
+- **Décisions de la chaîne 1** (2026-12-02, recommandations adoptées, révisables) :
+  - **Lots seulement** en beta 1 : pas de caisses, de palettes ni de conteneurs à emballer ou déballer ; l'emballage est compris dans le volume ; l'arbre du panneau commence à « véhicule → lots ». Caisses, palettes et conteneurs après la beta.
+  - **Une ressource par variante** dès qu'elle s'emploie différemment (obus explosif, fumigène, éclairant ; Mistral, Aster 15, Aster 30 ; grenades) : [RESOURCES](game-elements/resources/RESOURCES.md) complété.
+  - **Pas d'inventaire individuel** en beta 1 : le soldat porte la dotation de ses armes ; le sac à dos viendra avec les vivres et l'eau (chaîne 2).
+  - **Fret** : seuls les véhicules qui ont une **charge utile** au catalogue emportent de la cargaison (camions logistiques, GBC 180) ; les blindés n'emportent que la dotation de leurs armes et leurs passagers. Masse et volume limitent tous deux ; les passagers comptent à part, en places.
+  - **Citerne** : contenance à part, en litres, un seul liquide à la fois ; un liquide sur un plateau voyage en jerricans ou en fûts, emballage compris dans le volume.
+  - **Dépôt** en beta 1 : un point, un rayon et des stocks en lots, **sans limite de capacité** (comme les dépôts du scénario) ; les constructions « dépôt de carburant » et « dépôt de munitions » et la mairie en seront des cas, avec une capacité.
+  - **Décharger hors d'un dépôt** crée un **dépôt au sol**, de rayon court, commun à tous, qui disparaît une fois vide.
+  - **Durée** du chargement et du déchargement : proportionnelle à la masse, débit propre au type de véhicule (grue, hayon) ; équipage implicite, sans unité de manutention en beta 1.
+  - **Réapprovisionnement des munitions** comme le carburant : à l'arrêt à portée d'un dépôt, seul, sans ordre, jusqu'à la dotation ; armes de bord et fantassins.
+  - **Dépôt mobile** : un véhicule logistique arrêté près d'une unité la ravitaille seul (rayon court) ; « tenir ce groupe ravitaillé » = suivre le groupe à distance, s'arrêter près de lui quand il en a besoin, retourner au dépôt une fois vide.
+  - **Ordre « charger en A, décharger en B »** : ressource et quantité, ou « plein » ; A est un dépôt ; B un dépôt, un point ou une unité.
+  - **Alerte « munitions basses »** : une arme sous un seuil de sa dotation (un quart par défaut, réglable au catalogue) ; même alerte pour le carburant sous un quart du réservoir ([D-04](#d-04--alertes-et-information)).
+  - **Corps** : ressource du catalogue, transportée comme les autres ([A-16](#a-16--gestion-des-corps)) ; les Sacs mortuaires consommés au ramassage viendront plus tard.
+- **Statut** : Décidé (2026-12-02).
 
 ### D-06 — Équilibrage
 

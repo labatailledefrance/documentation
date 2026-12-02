@@ -20,7 +20,7 @@
 
 ## Besoins logistiques
 
-- Munitions : 9×19 mm, 5,56×45 mm OTAN, grenades à main (lacrymogènes).
+- Munitions : 9×19 mm, 5,56×45 mm OTAN, Grenades lacrymogènes.
 - Carburant : gazole routier ou F-34 (véhicules) — consommation : faible.
 - Vivres : rations de combat, eau potable.
 

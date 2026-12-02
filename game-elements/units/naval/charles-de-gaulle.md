@@ -31,7 +31,7 @@ L'équipage n'est pas commandable à bord.
 
 - Combustible nucléaire (navire) : rechargement hors du cadre de la partie.
 - Carburant : F-44 (aéronefs embarqués) — consommation : très élevée.
-- Munitions : Aster, Mistral, 20 mm ; munitions du groupe aérien.
+- Munitions : Aster 15, Mistral, 20 mm ; munitions du groupe aérien.
 - Vivres et eau potable pour un équipage très nombreux.
 - Ravitaillement à la mer par les [BRF](brf.md).
 

@@ -37,7 +37,7 @@
 ## Besoins logistiques
 
 - Carburant : F-34 (F-44 s'il est embarqué) — consommation : moyenne.
-- Munitions : 7,62×51 mm OTAN ou 12,7×99 mm, roquettes de 68 mm.
+- Munitions : 7,62×51 mm OTAN ou 12,7×99 mm, Roquettes de 68 mm.
 - Maintenance : moyenne.
 
 ## Mobilité

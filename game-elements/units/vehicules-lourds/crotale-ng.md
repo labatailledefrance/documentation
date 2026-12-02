@@ -33,7 +33,7 @@ Chaque occupant est un soldat individuel, commandable une fois descendu (à bord
 ## Besoins logistiques
 
 - Carburant : F-34 — consommation : moyenne.
-- Munitions : missiles sol-air (rares, non fabriqués en France au départ : à vérifier).
+- Munitions : VT1 (rares, non fabriqués en France au départ : à vérifier).
 - Maintenance : exigeante (électronique, radar).
 - Électricité : groupe électrogène intégré.
 
