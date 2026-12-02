@@ -117,7 +117,7 @@ Principe général proposé : **ne simuler finement que là où ça compte**, et
 - **Décision** : manipuler et traiter les corps **baisse le moral** de ceux qui le font, différemment selon le traitement ; **personne ne s'y habitue**. Ne pas le faire cause des maladies.
 - **Décision** (2026-11-29) : **deux formations** ramassent les corps, avec les mêmes règles : les **équipes sanitaires** civiles et la **brigade d'évacuation des corps** de l'armée ([G-06](#g-06--état-initial-du-monde)), qui y ajoute ses moyens du génie (terrassement, incinérateurs).
 - **Décision** : les corps entassés au pied d'un obstacle servent de **rampe** aux zombies (A-05).
-- **Décision** : un corps est une **cargaison** (masse et volume ; ressource **Corps** du catalogue, [D-05](#d-05--inspection-de-la-cargaison)) : porté à bras ou chargé dans un camion, vers une fosse commune ou un site d'incinération.
+- **Décision** : un corps est une **cargaison** (masse et volume ; ressource **Corps** du catalogue, [D-05](#d-05--inspection-de-la-cargaison)) : porté à bras (après la beta 1 ; en beta 1, chargé dans un véhicule à charge utile seulement, faute d'inventaire individuel, décision du 2026-12-02) ou chargé dans un camion, vers une fosse commune ou un site d'incinération.
 - **Décision** : la **fumée de l'incinération attire les zombies**, comme le bruit ([ZOMBIES.md](game-elements/zombies/ZOMBIES.md#perception)). Sa portée dépend du **vent** et de la **météo** (A-11). Elle attire aussi les zombies des tiles inertes voisines (migration, A-01).
 - **Décision** : **aucune restriction de lieu** : le joueur peut envoyer n'importe qui évacuer des corps (ou construire) n'importe où, y compris sous les balles et au contact des zombies, à ses risques.
 - **Décision** : la fosse commune et l'incinération ne diffèrent que par trois points. L'**incinération** pèse plus lourd sur le moral et fait de la fumée, mais ne se remplit jamais. La **fosse commune** pèse moins sur le moral et ne fait pas de fumée, mais se remplit.
@@ -687,7 +687,8 @@ Principe général proposé : **ne simuler finement que là où ça compte**, et
   - **Dépôt mobile** : un véhicule logistique arrêté près d'une unité la ravitaille seul (rayon court) ; « tenir ce groupe ravitaillé » = suivre le groupe à distance, s'arrêter près de lui quand il en a besoin, retourner au dépôt une fois vide.
   - **Ordre « charger en A, décharger en B »** : ressource et quantité, ou « plein » ; A est un dépôt ; B un dépôt, un point ou une unité.
   - **Alerte « munitions basses »** : une arme sous un seuil de sa dotation (un quart par défaut, réglable au catalogue) ; même alerte pour le carburant sous un quart du réservoir ([D-04](#d-04--alertes-et-information)).
-  - **Corps** : ressource du catalogue, transportée comme les autres ([A-16](#a-16--gestion-des-corps)) ; les Sacs mortuaires consommés au ramassage viendront plus tard.
+  - **Corps** : ressource du catalogue, transportée comme les autres ([A-16](#a-16--gestion-des-corps)) ; en beta 1, par véhicule à charge utile seulement (pas à bras) ; les Sacs mortuaires consommés au ramassage viendront plus tard.
+  - **Suites** (2026-12-02, recommandations adoptées) : une unité refait ses munitions à la **mairie** comme à tout dépôt ; **25×137 mm explosif** et **25×137 mm perforant** ; **Obus de 40 mm** (patrouilleurs) ; **Carburant épaissi pour lance-flammes**, ressource nommée.
 - **Statut** : Décidé (2026-12-02).
 
 ### D-06 — Équilibrage

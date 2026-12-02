@@ -19,7 +19,7 @@
 
 ## Besoins logistiques
 
-- Munitions : carburant épaissi pour lance-flammes (à fabriquer), Grenades incendiaires, 5,56×45 mm OTAN.
+- Munitions : Carburant épaissi pour lance-flammes (à fabriquer), Grenades incendiaires, 5,56×45 mm OTAN.
 - Le carburant épaissi est produit à partir d'essence ou de gazole routier.
 - Vivres : rations de combat, eau potable.
 
@@ -35,3 +35,4 @@
 ## Décisions
 
 - Les zombies en feu continuent d'avancer et propagent l'incendie, jusqu'à ce que le feu détruise leur tête et les tue. Voir [ZOMBIES.md](../../zombies/ZOMBIES.md).
+- Le **Carburant épaissi pour lance-flammes** est une ressource nommée de RESOURCES, parmi les munitions adaptées (2026-12-02, recommandation adoptée).

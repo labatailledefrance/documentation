@@ -28,7 +28,7 @@ Chaque occupant d'une petite embarcation est un soldat individuel, commandable u
 ## Besoins logistiques
 
 - Carburant : F-76 ou gazole routier — consommation : faible à moyenne.
-- Munitions : 20 ou 40 mm, 7,62×51 mm OTAN, 12,7×99 mm.
+- Munitions : 20 mm ou Obus de 40 mm, 7,62×51 mm OTAN, 12,7×99 mm.
 - Vivres et eau potable.
 
 ## Mobilité
@@ -47,6 +47,7 @@ Chaque occupant d'une petite embarcation est un soldat individuel, commandable u
 
 - Les zombies franchissent les cours d'eau. Voir [ZOMBIES.md](../../zombies/ZOMBIES.md).
 - Les patrouilleurs du Pacifique **disparaissent** avec les forces du Pacifique ; ils ne rejoignent pas la flotte (2026-11-29, [G-06](../../../OPEN-PROBLEMS.md#g-06--état-initial-du-monde)).
+- Munitions du canon de 40 mm (2026-12-02, recommandation adoptée) : ressource **Obus de 40 mm** de RESOURCES (modèle à vérifier).
 
 ## Questions ouvertes
 
