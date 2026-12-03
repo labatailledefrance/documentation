@@ -560,6 +560,7 @@ Principe général proposé : **ne simuler finement que là où ça compte**, et
 - **Décision** (2026-11-27, recommandation adoptée par défaut, révisable) : **style** de la vue simplifiée : carte d'état-major sobre (relief ombré, bâti en texture, routes par classe, communes colorées en transparence, zombies en chaleur orange), dans la palette de la passe pixel art ([E-01](#e-01--volume-de-contenu)).
 - **Décision** (2026-11-27, recommandation adoptée par défaut, révisable) : **projection** : chaque territoire a sa carte dans sa projection (Lambert-93 en métropole, locale en outre-mer) ; pas de carte plane du monde : au-delà, le globe ([C-03](#c-03--globe)). La distance Paris–La Réunion ne se voit que sur le globe.
 - **Décision** (2026-11-27, recommandation adoptée par défaut, révisable) : le **seuil** exact de bascule entre la 3D et la vue simplifiée est fixé par la mesure de P-10.
+- **Décision** (2026-12-03) : **toutes les unités** (et tous les aéronefs) sont visibles en permanence sur la carte et le globe, pas seulement celles proches de la vue. Beta 1 : le serveur envoie toutes les 2 s la position de chacune (`Positions`, beta1-common v0.38.0 : case de 3,9 m, environ 6 octets par unité, le même message pour tous) ; au-delà des unités proches (5 km), le client les dessine en symboles de 4 pixels selon leur nature (à pied, véhicule, aéronef). Coût et limite : [H-05](#h-05--débit-réseau-et-gestion-dintérêt).
 - **Statut** : Décidé (style, projection, calques) ; Prototype (seuil de bascule, P-10).
 
 ### C-03 — Globe
@@ -1043,6 +1044,7 @@ Principe général proposé : **ne simuler finement que là où ça compte**, et
 - **Décision** (P-24, recommandation adoptée par défaut, révisable) : zombies **individuels jusqu'à environ 1 km** de la caméra ; au-delà, **carte de densité** par case de 50 m ; positions en différences d'un état à l'autre. Objectif : **60 ko/s par client**, quelle que soit la vue. À valider dans P-22.
 - **Constat** (P-25) : navigation à l'estime et budget d'octets : 24 ko/s (p99 30) pour 8 600 zombies suivis, écart p99 0,85 m ; 3 ko/s au p99 en vue de carte.
 - **Décision** (2026-11-29) : avec beaucoup de joueurs, l'ingress limite les abus ; sur `/tiles/` (fichiers statiques et immuables), la limite porte sur le **débit**, pas sur le nombre de requêtes ; les limites strictes par requête restent pour `/ws` et les ordres. Le client réagit à un **429** en attendant, garde le niveau grossier affiché et redemande d'abord le centre de l'écran : la caméra ne bloque jamais.
+- **Constat** (beta 1, 2026-12-03) : la position de toutes les unités ([C-02](#c-02--niveaux-de-vue)) coûte environ 6 octets par unité toutes les 2 s, soit 3 ko/s par client pour 1 000 unités, encodés une fois pour tous. Au-delà de quelques milliers d'unités (une division compte plus de 10 000 soldats), il faudra n'envoyer que ce qui a bougé, ou des agrégats par échelon ; borne du protocole : 16 384 positions.
 - **Statut** : Décidé (priorités, zombies en densité au-delà de 1 km, 60 ko/s visés) ; Prototype (P-22).
 
 ### H-06 — Diffusion des tiles
