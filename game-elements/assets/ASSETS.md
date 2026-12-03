@@ -203,12 +203,10 @@ Chaque construction a une barre de vie : prévoir un état **endommagé** si le 
 | Projecteur d'éclairage de périmètre | 3 | À trouver |
 | Point de contrôle (barrière, guérite) | 2 | À trouver |
 | Zone de poser hélicoptère (balisage) | 3 | À trouver |
-| Dépôt de carburant (citernes souples ou fixes) | 2 | À trouver |
-| Dépôt de munitions (conteneurs dans un merlon) | 2 | À composer : conteneurs maritimes dans un merlon de gabions (voir ci-dessus et section 7) |
+| Dépôt de carburant (citernes souples ou fixes ; FOB Ouessant) | 1 | À trouver |
+| Dépôt de munitions (conteneurs dans un merlon ; FOB Ouessant) | 1 | À composer : conteneurs maritimes dans un merlon de gabions (voir ci-dessus et section 7) |
 | Atelier de maintenance (hangar) | 3 | À trouver |
-| Hôpital de campagne (tentes, modules) | 2 | À trouver |
-| Cuisine / cantine (tente) | 3 | À trouver |
-| Logements (tentes, modules) | 2 | À trouver |
+| Hôpital de campagne (tentes, conteneurs ; FOB Ouessant) | 1 | À trouver |
 | Tente (FOB Ouessant ; bâtie aussi en jeu par l'infanterie) | 1 | À trouver |
 | Filet de camouflage (FOB Ouessant) | 1 | À trouver |
 | Abri modulaire : conteneur aménagé (FOB Ouessant) | 1 | À trouver |
@@ -230,7 +228,7 @@ Le modèle de données emballe les ressources : conteneurs, palettes, caisses, l
 | Citerne souple | 3 | À trouver |
 | Sacs (vivres, sable) | 2 | À trouver |
 | Sac mortuaire | 2 | À trouver |
-| Mobilier urbain : lampadaire, feu tricolore, abribus, poubelle, banc, panneaux (semé par le client depuis les données, comme les arbres, sans effet en jeu) | 3 | À trouver |
+| Mobilier urbain : lampadaire, feu tricolore, abribus, poubelle, banc, panneaux (semé par le client le long des rues, par hachage, comme les arbres ; sans effet en jeu) | 3 | À trouver |
 
 ## 8. Végétation
 

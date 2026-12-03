@@ -25,12 +25,12 @@ Index des lieux d'intérêt de la carte. Ce sont des sites réels, tirés des do
 
 ## Carte et calques
 
-Les lieux sont notés sur la carte du jeu, **à plat comme sur le globe**, par **catégorie**, chacune avec son bouton (afficher, masquer) ([C-02](../../OPEN-PROBLEMS.md#c-02--niveaux-de-vue)). Tous les lieux de cette liste sont affichés, poches de survivants et FOB Ouessant comprises ; la FOB a sa propre catégorie, et son nom, **FOB Ouessant**, est écrit sur la carte.
+Les lieux sont notés sur la carte du jeu, **à plat comme sur le globe**, par **catégorie**, chacune avec son bouton (afficher, masquer) ([C-02](../../OPEN-PROBLEMS.md#c-02--niveaux-de-vue)). Tous les lieux de cette liste sont affichés, poches de survivants et FOB Ouessant comprises ; la FOB a sa propre catégorie, et son nom, **FOB Ouessant**, est écrit sur la carte. Les poches et la FOB viennent du **scénario** : le serveur les envoie au client au handshake, la chaîne de données ne les écrit plus (2026-12-03).
 
 - **Lieux fixes** : une catégorie par fiche ci-dessus ; les pistes aériennes réunissent bases, aéroports et aérodromes secondaires.
 - **Couches dynamiques**, avec les mêmes interrupteurs : statut des communes, densité de zombies, régions électriques (alimentées ou dans le noir), routes coupées et ponts détruits, ponts à charge limitée, ports minés ou déminés, constructions (des joueurs, ou bâties au départ par le scénario : dépôts, hôpitaux de campagne, sites d'incinération), alertes, météo (vent, pluie, état de la mer ; annuaire des marées au clic sur un port).
 - **Catégories** : données du mod `base` (identifiant, clé de traduction, symbole, zoom minimal, visible par défaut) ; un mod peut en ajouter.
-- **Listes géographiques** écrites à la main (identifiants BD TOPO) : entrées de la publication des tiles, dans `beta1-datachain`.
+- **Listes géographiques** écrites à la main (identifiants BD TOPO) : entrées de la publication des tiles, dans `beta1-datachain` ; sauf les poches de survivants et la FOB, qui viennent du scénario.
 - **Interrupteurs** propres à chaque joueur, gardés dans ses préférences locales ; rien côté serveur.
 - **Catégories denses** (mairies, gares, ports de plaisance, aérodromes, hôpitaux) : seuls les sites principaux quand on dézoome, comme une carte routière, sur la carte comme sur le globe. Les **mairies** sont masquées par défaut. Le critère vient des **données** (classe ou importance dans la BD TOPO), sans liste écrite à la main.
 

@@ -31,7 +31,8 @@ Les douze autres poches restent à choisir. Effectifs, ressources et durées de 
 - **Toute unité** peut secourir une poche ; les [forces spéciales](../units/infanterie/forces-speciales.md) y sont orientées, sans exclusivité (2026-11-29, [G-06](../../OPEN-PROBLEMS.md#g-06--état-initial-du-monde)).
 - Les quantités (stocks, effectifs) sont dans le mod `base`, fixées en tests de jeu ([D-06](../../OPEN-PROBLEMS.md#d-06--équilibrage)).
 - (2026-11-29) Trois premières poches : **Mont-Saint-Michel**, **château de Chambord**, **Cité de Carcassonne** (le « château de Carcassonne » : la Cité et son château comtal). Effectif, ressources et résistance de chacune : recommandation adoptée par défaut, révisable.
-- (2026-12-03) Les poches se posent avec l'**éditeur de scénario** ([G-06](../../OPEN-PROBLEMS.md#g-06--état-initial-du-monde)), **après les constructions**.
+- (2026-12-03) Les poches se posent avec l'**éditeur de scénario** ([G-06](../../OPEN-PROBLEMS.md#g-06--état-initial-du-monde)), **après les constructions**, **sur un bâtiment** de la BD TOPO : son identifiant porte le stock de la poche.
+- (2026-12-03) Les poches sont **retirées de la chaîne de données** (qui ignore les mods) : le serveur les envoie au client au handshake, d'après le scénario, comme la FOB Ouessant ([C-02](../../OPEN-PROBLEMS.md#c-02--niveaux-de-vue)).
 
 ## Questions ouvertes
 
