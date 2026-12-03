@@ -17,7 +17,7 @@ Liste des assets (modèles 3D, animations, sons, icônes) à trouver pour le jeu
 
 Le jeu le génère lui-même à partir des données ou par le code :
 
-- **Bâtiments** : générés au chargement depuis la BD TOPO (B-02, P-08), avec des styles régionaux et des façades dessinées par le shader. Seuls les **monuments** fidèles (liste écrite à la main, déclarés en surcharge dans le mod `base`, posés avec l'éditeur de scénario après la FOB Ouessant) demanderont des modèles, plus tard. Les **textures tuilables** de murs, de toits et du sol, elles, sont à trouver (voir la liste).
+- **Bâtiments** : générés au chargement depuis la BD TOPO (B-02, P-08), avec des styles régionaux et des façades dessinées par le shader. Seuls les **monuments** fidèles (liste écrite à la main, dans un fichier de surcharges du mod `base`) et les **bâtiments de scénario** (dans le scénario), posés avec l'éditeur de scénario après la FOB Ouessant, demanderont des modèles, plus tard. Les **textures tuilables** de murs, de toits et du sol, elles, sont à trouver (voir la liste).
 - **Relief, routes, voies ferrées, cours d'eau** : tirés de l'IGN.
 - **Gravats** des bâtiments effondrés : un relief généré sur l'emprise.
 - **Symboles militaires** (APP-6) en vue stratégique : générables par code.
@@ -204,13 +204,14 @@ Chaque construction a une barre de vie : prévoir un état **endommagé** si le 
 | Point de contrôle (barrière, guérite) | 2 | À trouver |
 | Zone de poser hélicoptère (balisage) | 3 | À trouver |
 | Dépôt de carburant (citernes souples ou fixes) | 2 | À trouver |
-| Dépôt de munitions (abris) | 2 | À composer : conteneurs maritimes dans un merlon de gabions (voir ci-dessus et section 7) |
+| Dépôt de munitions (conteneurs dans un merlon) | 2 | À composer : conteneurs maritimes dans un merlon de gabions (voir ci-dessus et section 7) |
 | Atelier de maintenance (hangar) | 3 | À trouver |
 | Hôpital de campagne (tentes, modules) | 2 | À trouver |
 | Cuisine / cantine (tente) | 3 | À trouver |
 | Logements (tentes, modules) | 2 | À trouver |
-| Tente militaire (FOB Ouessant, posée par le scénario) | 1 | À trouver |
+| Tente (FOB Ouessant ; bâtie aussi en jeu par l'infanterie) | 1 | À trouver |
 | Filet de camouflage (FOB Ouessant) | 1 | À trouver |
+| Abri modulaire : conteneur aménagé (FOB Ouessant) | 1 | À trouver |
 | Groupe électrogène | 3 | À trouver |
 | Point de traitement de l'eau | 3 | À trouver |
 | Fosse commune | 3 | Peut-être généré (relief) |
@@ -229,7 +230,7 @@ Le modèle de données emballe les ressources : conteneurs, palettes, caisses, l
 | Citerne souple | 3 | À trouver |
 | Sacs (vivres, sable) | 2 | À trouver |
 | Sac mortuaire | 2 | À trouver |
-| Mobilier urbain : lampadaire, feu tricolore, abribus, poubelle, banc, panneaux | 3 | À trouver |
+| Mobilier urbain : lampadaire, feu tricolore, abribus, poubelle, banc, panneaux (semé par le client depuis les données, comme les arbres, sans effet en jeu) | 3 | À trouver |
 
 ## 8. Végétation
 

@@ -91,6 +91,8 @@ Les unités non combattantes sont au cœur du jeu. Toute munition tirée doit av
 
 Le génie militaire ([sapeurs](infanterie/sapeur.md)) et le génie civil ([équipes de génie civil](soutien/equipes-genie-civil.md)) ont les mêmes compétences de génie : remise en service des infrastructures (centrales nucléaires, notamment), garnison des lieux (CTM, centrales, bases aériennes) ([LOCATIONS.md](../locations/LOCATIONS.md#règles-communes)). Le génie militaire a en plus des compétences de combat. Les **gares** ne sont tenues que par le **régiment de chemin de fer**, qui seul répare les voies, et les **ports** (bases navales comprises) que par la **brigade portuaire** ; leurs soldats sont des sapeurs, sans fiche propre, qui ne comptent comme génie que pour ces lieux ([G-06](../../OPEN-PROBLEMS.md#g-06--état-initial-du-monde)).
 
+**Toute l'infanterie** bâtit les tentes, les filets de camouflage et les murs de sacs de sable ; les autres constructions demandent le génie ([CONSTRUCTIONS](../constructions/CONSTRUCTIONS.md), 2026-12-03).
+
 ### Pas de politique
 
 La politique n'est pas simulée. L'arme nucléaire est utilisable comme une arme, sous ses propres conditions d'emploi, dont le **vote des joueurs** (voir [SYSTEMES.md](../systemes/SYSTEMES.md#dissuasion-nucléaire)).

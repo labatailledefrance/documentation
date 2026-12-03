@@ -10,7 +10,7 @@ Liste des rares poches isolées de survivants en métropole au début de la part
 - Une poche non secourue peut tomber comme une colonie : la chute est émergente (règles normales d'infection).
 - Une poche est **simulée comme une colonie** : son stock est dans son bâtiment, comme un dépôt ; elle le consomme ; à épuisement, ses survivants tentent une sortie : ils deviennent des [civils](../units/soutien/civils.md) simulés, qui tombent ou survivent par les règles normales (on peut encore en sauver).
 - **Une quinzaine** de poches en métropole, sur des sites plausibles (forts, îles, citadelles, prisons, bases militaires, monastères, phares), **dispersées** sur tout le territoire, dont plusieurs loin de la Normandie.
-- Chaque poche a une **durée de résistance** qualitative (courte, moyenne, longue) ; la liste est écrite à la main dans le scénario du mod `base`.
+- Chaque poche a une **durée de résistance** qualitative (courte, moyenne, longue) ; la liste est dans le scénario du mod `base`, posée avec l'éditeur de scénario.
 
 ## Liste
 
@@ -18,7 +18,6 @@ Une entrée par poche, sous la forme :
 
 | Lieu | Commune (département) | Type de site | Effectif | Ressources sur place | Notes |
 |---|---|---|---|---|---|
-
 | Mont-Saint-Michel | Le Mont-Saint-Michel (Manche) | Île fortifiée, abbaye | moyen | moyennes | Isolé par la marée ; résistance **longue** |
 | Château de Chambord | Chambord (Loir-et-Cher) | Château, domaine clos de murs | faible | faibles | Pas de remparts ; résistance **courte** |
 | Cité de Carcassonne | Carcassonne (Aude) | Cité médiévale fortifiée, château comtal | moyen | moyennes | Double enceinte ; résistance **longue** |
@@ -32,6 +31,7 @@ Les douze autres poches restent à choisir. Effectifs, ressources et durées de 
 - **Toute unité** peut secourir une poche ; les [forces spéciales](../units/infanterie/forces-speciales.md) y sont orientées, sans exclusivité (2026-11-29, [G-06](../../OPEN-PROBLEMS.md#g-06--état-initial-du-monde)).
 - Les quantités (stocks, effectifs) sont dans le mod `base`, fixées en tests de jeu ([D-06](../../OPEN-PROBLEMS.md#d-06--équilibrage)).
 - (2026-11-29) Trois premières poches : **Mont-Saint-Michel**, **château de Chambord**, **Cité de Carcassonne** (le « château de Carcassonne » : la Cité et son château comtal). Effectif, ressources et résistance de chacune : recommandation adoptée par défaut, révisable.
+- (2026-12-03) Les poches se posent avec l'**éditeur de scénario** ([G-06](../../OPEN-PROBLEMS.md#g-06--état-initial-du-monde)), **après les constructions**.
 
 ## Questions ouvertes
 
