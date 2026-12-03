@@ -43,6 +43,7 @@ Chaque membre du personnel est commandable individuellement.
 ## Décisions
 
 - L'hôpital de campagne est une **construction**, pas une unité : on le bâtit, on le démonte, on le transporte et on le remonte ; il ne se déplace pas sur ordre.
+- (2026-12-03) Le scénario peut en poser **déjà bâtis**, avec leur modèle et leur barre de vie : les deux hôpitaux de la [FOB Ouessant](../../locations/fob-ouessant.md) ([CONSTRUCTIONS](../../constructions/CONSTRUCTIONS.md#décisions)).
 - Les blessés guéris retournent au combat, sauf les amputés, réaffectés à l'arrière à un poste pertinent pour leur métier : un infirmier de combat amputé peut y travailler.
 - Un blessé grave meurt s'il n'est pas opéré à temps : l'hôpital vaut par sa **distance au front**, ce qui pousse à l'avancer, donc à le protéger et à l'approvisionner ([A-18](../../../OPEN-PROBLEMS.md#a-18--chaîne-sanitaire--blessures-et-usure)).
 - Les blessures viennent des humains et des accidents (appuis-feux trop proches, tirs amis, véhicules, chantier, corps, brûlures, effondrements pour les humains proches du bâtiment), jamais des zombies.

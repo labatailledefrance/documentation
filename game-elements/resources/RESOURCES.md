@@ -143,7 +143,8 @@ Pris au dépôt par les chantiers ([CONSTRUCTIONS.md](../constructions/CONSTRUCT
 - **Éléments en béton préfabriqués** : murs en T (type Bremer), blocs.
 - **Conteneurs maritimes 20 pieds** et **Conteneurs maritimes 40 pieds** : vides, posés en abri, en stockage, en logement ou en mur.
 - **Barbelés et piquets**, **Sacs de sable** (vides, remplis sur place).
-- **Matériaux de construction** : bois, tôles, ciment, quincaillerie (réparations, abris légers).
+- **Tentes et filets de camouflage** : tentes militaires et filets, montés par l'infanterie (2026-12-03).
+- **Matériaux de construction** : bois, tôles, ciment, quincaillerie (réparations, abris de fortune).
 
 ## Matières premières et production
 
