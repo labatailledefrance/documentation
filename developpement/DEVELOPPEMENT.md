@@ -14,6 +14,7 @@ Tous publics, dans l'organisation [`labatailledefrance`](https://github.com/laba
 | [beta1-common](https://github.com/labatailledefrance/beta1-common) | Bibliothèque partagée : positions (`geo`), `Reader` et `Writer` binaires (`codec`), messages et handshake (`protocol`), aléatoire déterministe (`rng`), formats des tiles, du graphe routier, de la carte et des lieux, catalogue et affichage envoyés au handshake, emprise des constructions |
 | [beta1-server](https://github.com/labatailledefrance/beta1-server) | Serveur de simulation : Bevy sans rendu, 20 Hz, WebSocket ; il fait autorité |
 | [beta1-client](https://github.com/labatailledefrance/beta1-client) | Client natif Linux : Bevy, Vulkan, plusieurs threads ; il affiche et envoie des ordres ; distribué en releases signées et attestées |
+| [beta1-editor](https://github.com/labatailledefrance/beta1-editor) | Éditeur de scénario : on pose les objets du catalogue sur le relief, il écrit le TOML du scénario d'un mod ; embarque le client comme bibliothèque, se connecte au serveur de jeu (srv, ou un serveur local sur le mod du fichier) ; distribué en releases signées et attestées, proposées sur le site |
 | [beta1-datachain](https://github.com/labatailledefrance/beta1-datachain) | Chaîne de données, portée de P-07 et P-26 : IGN et INSEE vers tiles de 1 km, graphe routier, carte et lieux ; prévisions de Météo-France ; image lancée par le chart `game` (Job `datachain`, CronJob `meteo`) |
 | [beta1-assets](https://github.com/labatailledefrance/beta1-assets) | Manifeste des assets tiers (lockfile : URL, taille, SHA-256, licence) et outil `assets` (téléchargement, vérification, conversion : Blender pour les maillages, Rust pour les textures et les sons), portés de P-24 à P-26 ; image lancée en Job `assets` par le chart `game` ; aucun asset dans git. Le manifeste deviendra l'`assets.toml` du mod `base`, l'outil servira aux assets de tout mod |
 | [beta1-helm](https://github.com/labatailledefrance/beta1-helm) | Chart `game` : un monde sur Kubernetes (serveur, tiles et assets avec leurs Jobs de production, serveur de données, ingress, NetworkPolicies) |
@@ -27,13 +28,14 @@ Dépendances entre dépôts :
                  beta1-common (tag vX.Y.Z)
                /        |          \
    beta1-server   beta1-client   beta1-datachain ──> tiles
-         |              |                              |
+         |              |    \                         |
+         |              |     beta1-editor            |
    image ghcr.io   release GitHub     beta1-assets ──> assets
          |        (binaire signé)                      |
          └──> beta1-helm (chart game, image donnees) <─┘
 ```
 
-`server`, `client` et `datachain` épinglent `beta1-common` sur **le même tag** (`version = "=0.2.0", git = …, tag = "v0.2.0"`). Le protocole porte un **fingerprint** (hash BLAKE3 de ses sources, calculé par `build.rs`) que client et serveur comparent au handshake : un client d'une autre version est refusé. Monter `beta1-common`, c'est donc livrer client et serveur ensemble, ce qui est déjà la règle : toute mise à jour du serveur remet le monde à zéro ([H-01](../OPEN-PROBLEMS.md#h-01--architecture--serveur-unique-faisant-autorité)).
+`server`, `client` et `datachain` épinglent `beta1-common` sur **le même tag** (`version = "=0.2.0", git = …, tag = "v0.2.0"`). Le protocole porte un **fingerprint** (hash BLAKE3 de ses sources, calculé par `build.rs`) que client et serveur comparent au handshake : un client d'une autre version est refusé. Monter `beta1-common`, c'est donc livrer client et serveur ensemble, ce qui est déjà la règle : toute mise à jour du serveur remet le monde à zéro ([H-01](../OPEN-PROBLEMS.md#h-01--architecture--serveur-unique-faisant-autorité)). `beta1-editor` dépend du client (comme d'une bibliothèque, module `hote`) et de `beta1-common` au même tag que lui  : un changement de fingerprint se suit aussi dans l'éditeur, avec une release.
 
 ## Standard
 
@@ -65,7 +67,7 @@ Décisions : [E-02](../OPEN-PROBLEMS.md#e-02--format-des-données), [F-01](../OP
 Ce qui **décrit** le jeu est en données ; ce qui le **fait tourner** est en Rust. Comme dans Kubernetes : la ressource est déclarative, le controller est compilé.
 
 - **Catalogue** : un fichier TOML par objet (unité et ses versions et postes, véhicule compris (une unité avec une motorisation), arme, munition, ressource, recette, construction, lieu, paramètres des zombies, scénario et état initial), référencé par identifiant. Les textes affichés sont des clés de traduction (Fluent, français seul au début, E-05).
-- **Validation stricte au démarrage** : champs inconnus refusés, références et bornes vérifiées ; le serveur ne démarre pas sur une erreur. `beta1-server --check` en CI ; JSON Schema versionné dans le dépôt, vérifié à jour en CI, pour l'éditeur.
+- **Validation stricte au démarrage** : champs inconnus refusés, références et bornes vérifiées ; le serveur ne démarre pas sur une erreur. `beta1-server --check` en CI ; JSON Schema versionné dans le dépôt, vérifié à jour en CI, pour l'éditeur de texte.
 - **Compilation au chargement** en une ressource `Catalogue` indexée par entiers ; son hash entre dans le hash d'état. Le client le reçoit au handshake (types dans `beta1-common`).
 - **Pas de rechargement à chaud** : une donnée changée, c'est un redémarrage, donc un monde remis à zéro. Les assets sont hors du hash : changer un pack de textures demande un redémarrage, sans remise à zéro.
 - **Tout est mod**, à la manière de Factorio : le contenu de base est le mod `base` (`beta1-server/mods/base/`, dans l'image), chargé comme les autres. Chaque mod a un `mod.toml` (identifiant, version, dépendances) ; l'ordre suit les dépendances, puis l'ordre déclaré. Les mods d'un opérateur arrivent par une PVC, listés dans les values du chart `game` ; la partie officielle ne charge que `base`. Pas de code de mod chargé à l'exécution ; un mod de comportement est un fork. Un mod est un dossier autonome, assets compris (`assets.toml` : fichier du dossier ou source externe, licence obligatoire, identifiants préfixés par le mod, surcharge par `remplace`, 10 Mo au plus par asset) ; la liste des licences permises ne s'impose qu'à `base`. Il peut aussi déclarer des surcharges de tiles (bâtiments, dégâts initiaux).
@@ -122,14 +124,14 @@ Chaque dépôt appelle ceux qui le concernent, et son ruleset sur `main` les **e
 
 | Dépôts | Checks requis |
 |---|---|
-| `beta1-common`, `beta1-server`, `beta1-client` | `rust`, `securite`, `codeql` (Rust, Actions), `dco` ; fuzzing pour `beta1-common` |
+| `beta1-common`, `beta1-server`, `beta1-client`, `beta1-editor` | `rust`, `securite`, `codeql` (Rust, Actions), `dco` ; fuzzing pour `beta1-common` |
 | `beta1-helm` | `chart`, `securite`, `codeql` (Actions), `dco` |
 | `.github`, `beta1-datachain`, `beta1-assets`, `documentation`, `prototypes`, `agent` | `securite`, `codeql` (Actions), `dco` |
 
 ### Après fusion ou sur un tag
 
 - **Images** (`image`) : construites sur une base `dhi.io` (Docker Hardened Images), publiées sur `ghcr.io/labatailledefrance/<dépôt>` (sauf `donnees`, le nginx des données, construite par `beta1-helm`) avec SBOM et provenance, scannées par trivy (les vulnérabilités critiques ou élevées corrigeables bloquent), **signées** par cosign sans clé (identité OIDC du workflow) et attestées (SLSA v1). Les PR n'en construisent pas : celles des forks n'ont pas les secrets de dhi.io.
-- **Binaire du client** (`binaire`, sur un tag `v*` de `beta1-client`) : archive Linux x86_64 **signée** par cosign sans clé (bundle Sigstore) et attestée (SLSA), publiée en release GitHub ; les joueurs la vérifient avant de la lancer (`cosign verify-blob`, `gh attestation verify`).
+- **Binaire du client** (`binaire`, sur un tag `v*` de `beta1-client`) : archive Linux x86_64 **signée** par cosign sans clé (bundle Sigstore) et attestée (SLSA), publiée en release GitHub ; les joueurs la vérifient avant de la lancer (`cosign verify-blob`, `gh attestation verify`). L'éditeur de scénario (`beta1-editor`) est publié de la même façon, sur un tag `v*` de son dépôt.
 - **Chart** (`chart`) : publié en OCI sur `ghcr.io/labatailledefrance/charts/game` et signé de la même façon.
 
 La signature tient lieu d'approbation : l'image a été produite par **notre** workflow, depuis **notre** dépôt. Elle est vérifiée au déploiement.
@@ -148,7 +150,7 @@ Le monde officiel tourne sur `srv.labatailledefrance.fr` (k3s, ingress Traefik),
 1. Relever les digests des images publiées par la CI de `beta1-server`, `beta1-datachain`, `beta1-assets` et `beta1-helm` (image `donnees`, le nginx des données).
 2. Vérifier les signatures du chart et des quatre images avec **cosign ≥ 3** (la version des distributions ne lit pas les signatures en bundle OCI).
 3. Sur srv : `KUBECONFIG=/etc/rancher/k3s/k3s.yaml helm upgrade game oci://ghcr.io/labatailledefrance/charts/game …`, images **par digest**.
-4. Si le protocole a changé (fingerprint de `beta1-common`), publier en même temps une **release du client** (tag `v*` de `beta1-client`) : les anciens clients affichent « Nouvelle version du jeu » et ne se connectent plus.
+4. Si le protocole a changé (fingerprint de `beta1-common`), publier en même temps une **release du client** (tag `v*` de `beta1-client`) : les anciens clients affichent « Nouvelle version du jeu » et ne se connectent plus. L'éditeur de scénario passe ensuite à ce client (PR, puis release, tag `v*` de `beta1-editor`).
 
 ### Tiles et assets
 

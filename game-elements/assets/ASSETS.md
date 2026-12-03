@@ -17,7 +17,7 @@ Liste des assets (modèles 3D, animations, sons, icônes) à trouver pour le jeu
 
 Le jeu le génère lui-même à partir des données ou par le code :
 
-- **Bâtiments** : générés au chargement depuis la BD TOPO (B-02, P-08), avec des styles régionaux et des façades dessinées par le shader. Seuls les **monuments** fidèles (liste écrite à la main, déclarés en surcharge dans le mod `base`) demanderont des modèles, plus tard. Les **textures tuilables** de murs, de toits et du sol, elles, sont à trouver (voir la liste).
+- **Bâtiments** : générés au chargement depuis la BD TOPO (B-02, P-08), avec des styles régionaux et des façades dessinées par le shader. Seuls les **monuments** fidèles (liste écrite à la main, déclarés en surcharge dans le mod `base`, posés avec l'éditeur de scénario après la FOB Ouessant) demanderont des modèles, plus tard. Les **textures tuilables** de murs, de toits et du sol, elles, sont à trouver (voir la liste).
 - **Relief, routes, voies ferrées, cours d'eau** : tirés de l'IGN.
 - **Gravats** des bâtiments effondrés : un relief généré sur l'emprise.
 - **Symboles militaires** (APP-6) en vue stratégique : générables par code.
@@ -209,6 +209,8 @@ Chaque construction a une barre de vie : prévoir un état **endommagé** si le 
 | Hôpital de campagne (tentes, modules) | 2 | À trouver |
 | Cuisine / cantine (tente) | 3 | À trouver |
 | Logements (tentes, modules) | 2 | À trouver |
+| Tente militaire (FOB Ouessant, posée par le scénario) | 1 | À trouver |
+| Filet de camouflage (FOB Ouessant) | 1 | À trouver |
 | Groupe électrogène | 3 | À trouver |
 | Point de traitement de l'eau | 3 | À trouver |
 | Fosse commune | 3 | Peut-être généré (relief) |
