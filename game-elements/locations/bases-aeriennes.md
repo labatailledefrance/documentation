@@ -46,6 +46,7 @@
 - On peut y **transférer des aéronefs** et y établir une **logistique aérienne** (ravitaillement, entretien, transport de fret).
 - La **longueur de piste** est déterminante : les gros avions ne se posent pas partout. L'[A400M](../units/aerien/a400m.md) et le [C-130](../units/aerien/c130.md) acceptent des pistes courtes et sommaires ; le [Rafale](../units/aerien/rafale.md) exige une piste en dur (base aérienne, aéroport ; la piste d'Ouessant lui suffit dans le jeu, à vérifier).
 - Les aéroports civils ont de longues pistes et des stocks de **Jet A-1**.
+- Un avion stationne sur un **emplacement** rattaché à une piste ; une piste sans emplacement libre ne reçoit plus d'avion sans être bloquée ([décisions](#décisions)). Là où il n'y en a pas, le joueur en [construit](../constructions/CONSTRUCTIONS.md#logistique-et-soutien).
 
 ## Prise de contrôle
 
@@ -54,6 +55,7 @@
 ## Données
 
 - Longueur et revêtement des pistes : tirés des données (BD TOPO, OpenStreetMap en complément ; à vérifier).
+- La BD TOPO ne distingue pas les pistes des voies de circulation et des aires de stationnement, et ne connaît aucun emplacement : tous les emplacements viennent du scénario ou du joueur ([B-07](../../OPEN-PROBLEMS.md#b-07--pistes-voies-de-circulation-et-emplacements-des-aérodromes)).
 
 ## Décisions
 
@@ -64,6 +66,15 @@
 - Pas d'électricité nécessaire. Un cratère coupe une piste jusqu'à son comblement par le génie ([B-05](../../OPEN-PROBLEMS.md#b-05--destructions-et-modifications-du-terrain)).
 - Les aérodromes secondaires comptent comme des pistes, avec leur longueur et leur revêtement ; garnison du génie de 10 (2026-11-27, recommandation adoptée par défaut, révisable).
 - Une base de l'ALAT est aussi une [base militaire](bases-militaires.md) : un seul lieu, garnison 100.
+- **Emplacements d'avion** (2026-12-04) : un avion posé stationne sur un emplacement, une [construction](../constructions/CONSTRUCTIONS.md#logistique-et-soutien) rattachée à une piste :
+  - **Rattachement** : à la pose, à la piste en dur la plus proche, à une portée fixée au catalogue ; pose refusée sans piste à portée ; un emplacement ne change jamais de piste.
+  - **Roulage au sol** : au décollage, de l'emplacement en ligne droite jusqu'au point le plus proche de l'axe, puis le long de l'axe jusqu'au seuil face au vent ; l'inverse à l'atterrissage. Vitesse de roulage au catalogue de l'avion ; il consomme du carburant et s'entend. Ni voies de circulation ni collisions au sol dans la beta 1.
+  - **Piste occupée** : un seul avion à la fois, dès qu'il y entre (roulage vers le seuil, décollage, finale depuis le point d'approche finale, atterrissage) jusqu'à ce qu'il en sorte (vers son emplacement ou en l'air). Un avion posé dessus sans emplacement l'occupe jusqu'à son décollage.
+  - **Attente** : au décollage, l'avion attend à son emplacement ; à l'atterrissage, il tourne en cercle avant le point d'approche finale. L'atterrissage passe avant le décollage, puis le premier arrivé, puis le plus petit numéro.
+  - **Ordre « se poser »** : il désigne une piste ; refusé (client et serveur) si elle n'a aucun emplacement libre au moment de l'ordre. **Pas de réservation** : l'avion prend l'emplacement libre le plus proche à la fin de son roulage. S'il n'y en a plus (pris entre-temps, ou retour automatique à sa base après une frappe ou sur réserve), il s'arrête sur la piste et la **bloque**.
+  - **Avion qui bloque la piste** : il la libère en décollant ; si un emplacement est bâti sur sa piste, il y roule seul.
+  - **Pas de déroutement automatique** (le serveur ne connaît que les pistes des tiles actives) : une alerte commune ([D-04](../../OPEN-PROBLEMS.md#d-04--alertes-et-information)) signale un avion qui attend une piste bloquée ; à sec, panne sèche.
+  - **Scénario** : un avion posé par le scénario prend l'emplacement libre le plus proche de sa position ; sans emplacement libre, le scénario est refusé au démarrage, comme une construction sur une case occupée ([FOB Ouessant](fob-ouessant.md)).
 
 ## Questions ouvertes
 

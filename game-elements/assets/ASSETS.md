@@ -210,6 +210,7 @@ Chaque construction a une barre de vie : prévoir un état **endommagé** si le 
 | Tente (FOB Ouessant ; bâtie aussi en jeu par l'infanterie) | 1 | À trouver |
 | Filet de camouflage (FOB Ouessant) | 1 | À trouver |
 | Abri modulaire : conteneur aménagé (FOB Ouessant) | 1 | À trouver |
+| Emplacement d'avion : dalle et marquage au sol (FOB Ouessant) | 1 | À modéliser par le projet |
 | Groupe électrogène | 3 | À trouver |
 | Point de traitement de l'eau | 3 | À trouver |
 | Fosse commune | 3 | Peut-être généré (relief) |

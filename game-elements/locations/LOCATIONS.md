@@ -11,12 +11,12 @@ Index des lieux d'intérêt de la carte. Ce sont des sites réels, tirés des do
 | CTM de Rosnay | [ctm-rosnay.md](ctm-rosnay.md) | Ordres de tir des M51 des SNLE. | 10 |
 | Centrales nucléaires (CNPE) | [cnpe.md](cnpe.md) | Électricité dans leur région, une fois redémarrées. | 100, pour le redémarrage seulement |
 | Barrages hydroélectriques | [barrages.md](barrages.md) | Électricité dans leur région ; destruction possible pour noyer la vallée. | 10, pour le redémarrage seulement |
-| Bases aériennes et aéroports | [bases-aeriennes.md](bases-aeriennes.md) | Stationnement d'aéronefs et logistique aérienne, selon la longueur de piste. | 100 ; 10 pour un aérodrome secondaire ; aucune pour une piste sommaire |
+| Bases aériennes et aéroports | [bases-aeriennes.md](bases-aeriennes.md) | Stationnement d'aéronefs et logistique aérienne, selon la longueur de piste et le nombre d'emplacements. | 100 ; 10 pour un aérodrome secondaire ; aucune pour une piste sommaire |
 | Gares | [gares.md](gares.md) | Logistique ferroviaire de gare à gare. | 10, du régiment de chemin de fer |
 | Ports | [ports.md](ports.md) | Logistique navale et débarquement des colons, selon le tirant d'eau, les quais et la marée. | 100 (commerce, militaire) ; 10 (pêche, plaisance) ; de la brigade portuaire |
 | Mairies et communes | [mairies.md](mairies.md) | Affichage du territoire libéré (cosmétique) ; dépôt des ressources des colons de la commune. | — |
 | Poches de survivants | [survivants.md](survivants.md) | Civils secourus. | — |
-| FOB Ouessant | [fob-ouessant.md](fob-ouessant.md) | Base avancée tenue dès le début : hélicoptères, deux Rafale C, hôpitaux de campagne, dépôt avancé. | déjà tenue |
+| FOB Ouessant | [fob-ouessant.md](fob-ouessant.md) | Base avancée tenue dès le début : hélicoptères, quatre Rafale C, hôpitaux de campagne, dépôt avancé. | déjà tenue |
 | Bases et dépôts militaires | [bases-militaires.md](bases-militaires.md) | Stocks partiels, logement des soldats, atelier de maintenance ; bases navales, dont l'Île Longue. | 10 (100 pour une base navale, de la brigade portuaire, ou de l'ALAT) |
 | Raffineries et dépôts pétroliers | [raffineries.md](raffineries.md) | Raffinage du pétrole brut importé en carburants ; stocks de carburant. | 10 |
 | Usines d'armement | [usines-armement.md](usines-armement.md) | Production de munitions, poudres, missiles, blindés, navires, aéronefs. | 10 |
