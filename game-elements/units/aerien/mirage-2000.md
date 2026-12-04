@@ -52,7 +52,7 @@
 
 ## Décisions
 
-- Pas encore dans le jeu : les avions viendront avec les bases aériennes (piste, vitesse minimale, décollage et atterrissage). Les modèles 3D existent déjà (2000D en cinq configurations d'emport, 2000-5F).
+- Pas encore dans le jeu ; mêmes règles que le [Rafale](rafale.md#décisions) : piste en dur, emplacement de gabarit chasseur ([bases aériennes](../../locations/bases-aeriennes.md#décisions)). Les modèles 3D existent déjà (2000D en cinq configurations d'emport, 2000-5F).
 
 ## Questions ouvertes
 

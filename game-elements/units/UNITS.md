@@ -18,7 +18,7 @@ Les statistiques chiffrées seront définies plus tard, dans le catalogue TOML d
 Aucune unité n'est pilotée manuellement (voir [Pas de pilotage manuel](#pas-de-pilotage-manuel)). La légende indique le type d'ordres :
 
 - **[O]** : ordres d'unité : le joueur donne une destination ou une mission ; l'unité, même seule, choisit son chemin et ses cibles.
-- **[A]** : ordres de trajectoire (aéronefs, navires) : waypoints, patrouilles, axes de frappe ; pour les hélicoptères, aller se poser, vol stationnaire, débarquer (voir ci-dessous).
+- **[A]** : ordres de trajectoire (aéronefs, navires) : waypoints, patrouilles, axes de frappe ; pour les hélicoptères, aller se poser, vol stationnaire, débarquer ; pour les avions, se poser sur une piste désignée qui a un emplacement libre (voir ci-dessous).
 
 ----
 
@@ -68,7 +68,7 @@ Le joueur ne pilote pas les aéronefs. Il leur donne des ordres :
 
 - **Aller se poser** au plus près d'un point (hélicoptères) : sur la zone dégagée la plus proche, assez large pour le rotor ; à défaut, vol stationnaire au-dessus. Posé, l'ordre est rempli (2026-12-01, [NH90](aerien/nh90-caiman.md#décisions)).
 - **Vol stationnaire** : un hélicoptère qui tient, en vol.
-- **Avions** (2026-12-01, [Rafale](aerien/rafale.md#décisions)) : ils décollent et se posent sur une **piste en dur** assez longue, face au vent, et ne tiennent pas en l'air sur place (attente en cercle). **Axe de frappe** : le joueur trace une droite ; l'avion y largue toutes ses bombes, réparties régulièrement, puis rentre se poser d'où il est parti.
+- **Avions** (2026-12-01, [Rafale](aerien/rafale.md#décisions)) : ils décollent et se posent sur une **piste en dur** assez longue, face au vent, et ne tiennent pas en l'air sur place (attente en cercle). **Axe de frappe** : le joueur trace une droite ; l'avion y largue toutes ses bombes, réparties régulièrement, puis rentre se poser d'où il est parti. **Emplacements** (2026-12-04, [bases aériennes](../locations/bases-aeriennes.md#décisions)) : au sol, un avion stationne sur un emplacement rattaché à une piste et roule entre lui et la piste ; l'ordre « se poser » n'est accepté que vers une piste qui a un emplacement libre ; arrivé sans emplacement libre, il bloque la piste jusqu'à son départ, ou jusqu'à ce qu'un emplacement soit bâti sur sa piste.
 - **Embarquer et débarquer** : clic droit sur un aéronef posé, les soldats choisis y montent ; posé, il débarque tous ses passagers à côté de lui ([SYSTEMES](../systemes/SYSTEMES.md#véhicules)).
 - **Waypoints** : trajet point par point.
 - **Patrouilles stationnaires** : trajectoire précise au-dessus d'une zone (cercle, huit, hippodrome…).
