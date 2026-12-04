@@ -11,6 +11,8 @@ Liste des assets (modèles 3D, animations, sons, icônes) à trouver pour le jeu
 - **Direction artistique** (2026-12-01) : le **niveau de Project Zomboid** : modèles et arbres détaillés, textures peintes, proportions réalistes ; **pas de formes à facettes** ni de géométrie pauvre ; effets (feu, fumée, explosions) en planches animées, au niveau de Factorio. C'est le critère de choix de tout asset : il doit se mélanger aux autres sans détonner. Les bâtiments générés (façades dessinées par le shader, styles régionaux, B-02) suivent la même direction.
 - **Passe pixel art** ([E-01](../../OPEN-PROBLEMS.md#e-01--volume-de-contenu)) : **à revoir** (garder, adoucir ou retirer, 2026-12-01). Premiers assets intégrés à P-24 (Charles de Gaulle, Leclerc, Rafale, VBCI, personnages de Quaternius, textures de Poly Haven) : attributions dans le manifeste de [beta1-assets](https://github.com/labatailledefrance/beta1-assets) et son `ATTRIBUTIONS.md`.
 - **Assets dans les mods** (2026-11-30, [F-03](../../OPEN-PROBLEMS.md#f-03--modding)) : chaque mod déclare ses assets dans un `assets.toml` (fichier du dossier ou source externe), avec leur licence ; le manifeste de `beta1-assets` deviendra l'`assets.toml` du mod `base`, en sources externes et fichiers fournis seulement (le projet ne redistribue rien), et `beta1-assets` gardera les outils de conversion. Les crédits du client sont générés depuis ces manifestes. La liste ci-dessous reste celle du mod `base`.
+- **Modèles extraits de jeux commerciaux** (2026-12-04) : refusés, quelle que soit la licence affichée par celui qui les dépose (elle ne vaut rien) ; on regarde la page (tag « ripped », nom d'un jeu dans le titre, nomenclature interne). Écartés ainsi : un A400M (Turboprop Flight Simulator) et une AASM (War Thunder).
+- **Bombes** (2026-12-04, décision de l'utilisateur) : pas de modèle d'AASM ; les bombes en vol restent dessinées en traits.
 - **Navires civils** : il en faut, pour transporter les colons (navires de colons, unités simulées, [A-15](../../OPEN-PROBLEMS.md#a-15--civils-en-métropole--colonies)) et les importations.
 
 ## Ce qui n'est pas à chercher
@@ -149,7 +151,7 @@ Avec le train rentré et sorti, et les rotors animés pour les hélicoptères.
 | Caracal (H225M) | — | 3 | À trouver |
 | Gazelle | Canon, HOT, Viviane, Mistral | 3 | À trouver |
 | Guépard (H160M) | Terre, Air, Marine | 3 | À trouver |
-| A400M | — | 2 | À trouver |
+| A400M | — | 2 | Retenu : « Airbus A400M Atlas » de Spark_Customs (Sketchfab, CC BY), à intégrer ; un premier modèle, extrait d'un jeu commercial, écarté |
 | C-130 | H, J, KC-130J | 3 | À trouver |
 | Drones MALE | MQ-9 Reaper, Patroller | 3 | À trouver |
 | Spy'Ranger | — | 3 | Retenu |
@@ -181,7 +183,7 @@ Navires de colons et d'importations, chargés et déchargés à la main par le j
 |---|---|---|---|
 | Ferry (passagers et véhicules) | — | 2 | À trouver |
 | Paquebot | — | 3 | À trouver |
-| Cargo | Porte-conteneurs, vraquier | 2 | À trouver |
+| Cargo | Porte-conteneurs, vraquier | 2 | Porte-conteneurs : « Low Poly Cargo Ship » de Javier_Fernandez (Sketchfab, CC BY), intégré, visible quand les navires seront simulés ; vraquier à trouver |
 | Pétrolier | — | 2 | À trouver |
 | Navire roulier | — | 3 | À trouver |
 | Bateaux de pêche et de plaisance | Épaves dans les ports | 3 | À trouver |

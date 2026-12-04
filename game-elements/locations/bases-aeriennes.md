@@ -34,7 +34,7 @@
 | ALAT | Étain (Meuse) |
 | ALAT | Pau-Uzein (Pyrénées-Atlantiques) |
 | ALAT (école) | Le Cannet-des-Maures (Var) et Dax (Landes), à vérifier |
-| BA 181 | La Réunion |
+| BA 181 | La Réunion (aéroport Roland-Garros) : un A400M et un NH90 au départ (2026-12-04, [G-06](../../OPEN-PROBLEMS.md#g-06--état-initial-du-monde)) |
 | BA 367 | Cayenne-Rochambeau (Guyane) |
 
 - Aéroports civils : tous ceux des données, sans liste écrite à la main.
