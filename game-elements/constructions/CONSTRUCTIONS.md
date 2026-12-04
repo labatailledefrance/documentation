@@ -45,6 +45,7 @@ Bâtisseurs possibles : [sapeurs](../units/infanterie/sapeur.md), engins du gén
 | Tente | Tentes et filets de camouflage | Infanterie | Faible | Tente militaire d'une base ; ferme le passage comme les autres constructions. |
 | Filet de camouflage | Tentes et filets de camouflage | Infanterie | Faible | **Franchissable** et sans coupure de vue au sol : on le pose par-dessus des véhicules garés, des hélicoptères posés ou une autre construction ; il les cache d'en haut. Rendu transparent au-dessus des unités (C-06). |
 | Emplacement d'avion | Matériaux de construction | Sapeurs | Moyen | Aire où stationne un avion, rattachée à la piste en dur la plus proche à la pose (refusée sans piste à portée). **Franchissable** et sans coupure de vue. Un seul gabarit (chasseur) ; un gabarit gros porteur viendra avec l'A400M. Voir [bases aériennes](../locations/bases-aeriennes.md#décisions). |
+| Emplacement d'avion gros porteur | Matériaux de construction | Sapeurs | Élevé | Comme l'emplacement d'avion, pour un avion de transport (A400M, 48 × 46 m) ; un petit avion peut y stationner, pas l'inverse (2026-12-04). |
 | Abri modulaire | Conteneurs maritimes 20 pieds | Sapeurs, engin de levage | Moyen | Conteneur aménagé (bureau, poste de commandement). |
 | Groupe électrogène | Groupe, carburant | Ouvriers (électriciens) | Moyen | Consomme du gazole. |
 | Conteneur maritime posé | Conteneurs maritimes 20 pieds ou 40 pieds | Sapeurs, engin de levage | Faible | Abri, stockage, logement, élément de mur ; empilable sur deux niveaux. |
