@@ -13,7 +13,7 @@ Tous publics, dans l'organisation [`labatailledefrance`](https://github.com/laba
 | [.github](https://github.com/labatailledefrance/.github) | CONTRIBUTING, SECURITY, modèles d'issues et de PR ; **workflows réutilisables** appelés par les autres dépôts |
 | [beta1-common](https://github.com/labatailledefrance/beta1-common) | Bibliothèque partagée : positions (`geo`), `Reader` et `Writer` binaires (`codec`), messages et handshake (`protocol`), aléatoire déterministe (`rng`), formats des tiles, du graphe routier, de la carte et des lieux, catalogue et affichage envoyés au handshake, emprise des constructions |
 | [beta1-server](https://github.com/labatailledefrance/beta1-server) | Serveur de simulation : Bevy sans rendu, 20 Hz, WebSocket ; il fait autorité |
-| [beta1-client](https://github.com/labatailledefrance/beta1-client) | Client natif Linux : Bevy, Vulkan, plusieurs threads ; il affiche et envoie des ordres ; distribué en releases signées et attestées |
+| [beta1-client](https://github.com/labatailledefrance/beta1-client) | Client natif (Linux, Windows, macOS) : Bevy, plusieurs threads ; il affiche et envoie des ordres ; distribué en releases signées et attestées |
 | [beta1-editor](https://github.com/labatailledefrance/beta1-editor) | Éditeur de scénario : on pose les objets du catalogue sur le relief, il écrit le TOML du scénario d'un mod ; embarque le client comme bibliothèque, se connecte au serveur de jeu (srv, ou un serveur local sur le mod du fichier) ; distribué en releases signées et attestées, proposées sur le site |
 | [beta1-datachain](https://github.com/labatailledefrance/beta1-datachain) | Chaîne de données, portée de P-07 et P-26 : IGN et INSEE vers tiles de 1 km, graphe routier, carte et lieux ; prévisions de Météo-France ; image lancée par le chart `game` (Job `datachain`, CronJob `meteo`) |
 | [beta1-assets](https://github.com/labatailledefrance/beta1-assets) | Manifeste des assets tiers (lockfile : URL, taille, SHA-256, licence) et outil `assets` (téléchargement, vérification, conversion : Blender pour les maillages, Rust pour les textures et les sons), portés de P-24 à P-26 ; image lancée en Job `assets` par le chart `game` ; aucun asset dans git. Le manifeste deviendra l'`assets.toml` du mod `base`, l'outil servira aux assets de tout mod |
@@ -31,7 +31,7 @@ Dépendances entre dépôts :
          |              |    \                         |
          |              |     beta1-editor            |
    image ghcr.io   release GitHub     beta1-assets ──> assets
-         |        (binaire signé)                      |
+         |       (archives signées)                    |
          └──> beta1-helm (chart game, image donnees) <─┘
 ```
 
@@ -113,7 +113,7 @@ app.configure_sets(FixedUpdate, (Phase::Entrees, Phase::Tiles, /* … */ Phase::
 
 | Workflow | Contrôles |
 |---|---|
-| `rust` | format, clippy, tests (`nextest`), `cargo deny`, test de déterminisme |
+| `rust` | format, clippy, tests (`nextest`), `cargo deny`, test de déterminisme ; clippy aussi sous Windows et macOS pour le client et l'éditeur (entrée `plateformes`) |
 | `securite` | zizmor (workflows), gitleaks (secrets, tout l'historique), Semgrep CE (SAST), hadolint et trivy (Dockerfiles, configuration) |
 | `codeql` | CodeQL (Rust, Actions) |
 | `dco` | `Signed-off-by` de l'auteur sur chaque commit |
@@ -124,14 +124,14 @@ Chaque dépôt appelle ceux qui le concernent, et son ruleset sur `main` les **e
 
 | Dépôts | Checks requis |
 |---|---|
-| `beta1-common`, `beta1-server`, `beta1-client`, `beta1-editor` | `rust`, `securite`, `codeql` (Rust, Actions), `dco` ; fuzzing pour `beta1-common` |
+| `beta1-common`, `beta1-server`, `beta1-client`, `beta1-editor` | `rust`, `securite`, `codeql` (Rust, Actions), `dco` ; fuzzing pour `beta1-common` ; lints sous Windows et macOS pour `beta1-client` et `beta1-editor` |
 | `beta1-helm` | `chart`, `securite`, `codeql` (Actions), `dco` |
 | `.github`, `beta1-datachain`, `beta1-assets`, `documentation`, `prototypes`, `agent` | `securite`, `codeql` (Actions), `dco` |
 
 ### Après fusion ou sur un tag
 
 - **Images** (`image`) : construites sur une base `dhi.io` (Docker Hardened Images), publiées sur `ghcr.io/labatailledefrance/<dépôt>` (sauf `donnees`, le nginx des données, construite par `beta1-helm`) avec SBOM et provenance, scannées par trivy (les vulnérabilités critiques ou élevées corrigeables bloquent), **signées** par cosign sans clé (identité OIDC du workflow) et attestées (SLSA v1). Les PR n'en construisent pas : celles des forks n'ont pas les secrets de dhi.io.
-- **Binaire du client** (`binaire`, sur un tag `v*` de `beta1-client`) : archive Linux x86_64 **signée** par cosign sans clé (bundle Sigstore) et attestée (SLSA), publiée en release GitHub ; les joueurs la vérifient avant de la lancer (`cosign verify-blob`, `gh attestation verify`). L'éditeur de scénario (`beta1-editor`) est publié de la même façon, sur un tag `v*` de son dépôt.
+- **Binaire du client** (`binaire`, sur un tag `v*` de `beta1-client`) : une archive par système, Linux x86_64 (`tar.gz`), Windows x86_64 (`zip`) et macOS Apple Silicon (`.app` signée ad hoc dans un `zip`), chacune **signée** par cosign sans clé (bundle Sigstore) et attestée (SLSA), publiées dans la release GitHub ; les joueurs la vérifient avant de la lancer (`cosign verify-blob`, `gh attestation verify`). Pas de signature par le système (notarisation Apple, certificat Windows) pour l'instant ([F-04](../OPEN-PROBLEMS.md#f-04--plateformes-cibles)). Lancé à la main (`workflow_dispatch`) sur une branche, le même workflow produit des archives d'essai non signées, gardées 7 jours en artefacts. L'éditeur de scénario (`beta1-editor`) est publié de la même façon, sur un tag `v*` de son dépôt.
 - **Chart** (`chart`) : publié en OCI sur `ghcr.io/labatailledefrance/charts/game` et signé de la même façon.
 
 La signature tient lieu d'approbation : l'image a été produite par **notre** workflow, depuis **notre** dépôt. Elle est vérifiée au déploiement.
