@@ -25,7 +25,7 @@
 - Trajet par waypoints.
 - Patrouille stationnaire (cercle, huit, hippodrome) pour l'appui-feu à la demande (demandé par le joueur).
 - Axe de frappe : droite de longueur arbitraire le long de laquelle les bombes sont larguées : toutes ses bombes, réparties régulièrement du premier au dernier point visé ; puis il rentre se poser d'où il est parti. Il largue chaque bombe quand son point visé est à portée de largage ; guidée, elle vole seule jusqu'au point.
-- Aller se poser : sur une piste en dur assez longue qui a un **emplacement libre** ; il roule ensuite jusqu'à l'emplacement libre le plus proche, ou bloque la piste s'il n'y en a plus ([bases aériennes](../../locations/bases-aeriennes.md#décisions)).
+- Aller se poser : sur une piste en dur assez longue qui a un **emplacement libre** de son gabarit ; il roule ensuite jusqu'à l'emplacement libre de son gabarit le plus proche, ou bloque la piste s'il n'y en a plus ([bases aériennes](../../locations/bases-aeriennes.md#décisions)).
 - Tenir, en vol : il tourne en rond là où il est (attente) ; il ne tient pas en l'air sur place.
 
 ## Armement
@@ -78,7 +78,7 @@
   - **Réserve de carburant** : sous elle, il abandonne sa patrouille ou sa frappe et rentre ; en **panne sèche**, il plane droit devant lui et s'écrase (éjection non simulée).
   - **Souffle** d'une bombe : tous les zombies et les fantassins tués près du point d'impact, puis de moins en moins jusqu'au rayon de souffle ; les véhicules ne sont pas encore touchés. Le bruit de l'explosion attire les zombies de loin.
   - **Bombe incendiaire** : elle allume toutes les cases de végétation d'un disque autour de l'impact ; le feu suit ensuite ses propres règles ([A-06](../../../OPEN-PROBLEMS.md#a-06--feu)).
-- (2026-12-04, demande de l'utilisateur) **Emplacements** : il stationne sur un emplacement rattaché à une piste, roule de l'emplacement à la piste au décollage et de la piste à un emplacement à l'atterrissage ; l'ordre « se poser » n'est accepté que vers une piste qui a un emplacement libre ; sans emplacement libre à l'arrivée (pris entre-temps, ou retour automatique), il reste sur la piste et la bloque jusqu'à son départ, ou jusqu'à ce qu'un emplacement soit bâti sur sa piste. Règles communes : [bases aériennes](../../locations/bases-aeriennes.md#décisions).
+- (2026-12-04, demande de l'utilisateur) **Emplacements** : il stationne sur un emplacement rattaché à une piste, roule de l'emplacement à la piste au décollage et de la piste à un emplacement à l'atterrissage ; l'ordre « se poser » n'est accepté que vers une piste qui a un emplacement libre de son gabarit ; sans emplacement libre à l'arrivée (pris entre-temps, ou retour automatique), il reste sur la piste et la bloque jusqu'à son départ, ou jusqu'à ce qu'un emplacement soit bâti sur sa piste. Règles communes : [bases aériennes](../../locations/bases-aeriennes.md#décisions).
 - (2026-12-04) **Piste bloquée** : pas de déroutement automatique (le serveur ne connaît que les pistes des tiles actives) ; une alerte commune ([D-04](../../../OPEN-PROBLEMS.md#d-04--alertes-et-information)) signale un avion qui attend une piste bloquée ; à sec, panne sèche.
 
 ## Questions ouvertes
