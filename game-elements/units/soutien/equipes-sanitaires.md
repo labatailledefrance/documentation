@@ -37,6 +37,7 @@
 - **Deux formations** ramassent les corps, avec les mêmes règles : les équipes civiles et la brigade d'évacuation des corps (2026-11-29, [A-16](../../../OPEN-PROBLEMS.md#a-16--gestion-des-corps)).
 - **Ordre de décontamination** : le joueur pose un waypoint sur la zone à décontaminer ; l'équipe s'en charge seule (évacuation des corps vers un site de traitement, puis traitement) ([A-16](../../../OPEN-PROBLEMS.md#a-16--gestion-des-corps)).
 - **Tout le monde peut décontaminer**, mais seules les équipes sanitaires, civiles ou de la brigade d'évacuation des corps, le font **sans risque pour leur santé physique**. Les autres risquent de tomber malades ([A-17](../../../OPEN-PROBLEMS.md#a-17--maladies)).
+- (2026-12-05, beta 1) Un type d'unité **équipier sanitaire**, sans arme ; ordre **Décontaminer** pour tous les fantassins : les corps de la zone vont au tas de son centre, que les camions chargent ensuite ([A-16](../../../OPEN-PROBLEMS.md#a-16--gestion-des-corps)). Une équipe sanitaire est posée à la FOB Ouessant.
 - **Moral** : manipuler les corps baisse le moral de tous, équipes sanitaires comprises, et augmente leur usure psychologique ; personne ne s'y habitue. Les équipes doivent donc être relevées comme les combattants ([A-18](../../../OPEN-PROBLEMS.md#a-18--chaîne-sanitaire--blessures-et-usure)).
 
 ## Questions ouvertes

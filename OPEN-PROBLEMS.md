@@ -124,6 +124,7 @@ Principe général proposé : **ne simuler finement que là où ça compte**, et
 - **Décision** : l'évacuation des corps fait partie du combat. Sans elle, les rampes de corps et la maladie gagnent ; avec elle, l'incinérateur attire de nouvelles hordes. C'est l'un des moteurs de la boucle de reconquête ([README.md](README.md#boucle-de-reconquête)).
 - **Constat** (P-24) : avec des navettes de camions réglées à la main, les corps s'accumulent (112 au sol pour 129 abattus après 15 min) ; un camion entouré de zombies ne peut pas ramasser.
 - **Décision** (P-24, recommandation adoptée par défaut, révisable) : des **ordres logistiques permanents** (« vider les corps de ce secteur vers ce site », « tenir ce groupe ravitaillé ») évitent la micro-gestion ([SYSTEMES.md](game-elements/systemes/SYSTEMES.md)).
+- **Décision** (2026-12-05, beta 1, en attendant la fosse commune et l'incinération) : l'ordre **Décontaminer** envoie des fantassins sur une zone ; chacun ramasse les corps de la case la plus proche et les porte au **tas** du centre de la zone, un dépôt au sol de corps que les camions chargent ensuite. Le tas compte encore dans le risque sanitaire (A-17).
 - **Statut** : Décidé.
 
 ### A-17 — Maladies
@@ -138,6 +139,7 @@ Principe général proposé : **ne simuler finement que là où ça compte**, et
 - **Décision** : les **vêtements chauds** et les **couvertures** protègent du froid ([RESOURCES.md](game-elements/resources/RESOURCES.md#habillement)).
 - **Décision** : le **froid est calculé par personne**, pas stocké dans la carte : il dépend de la météo du lieu, de l'abri (chauffé ou non) et de l'équipement (vêtements chauds, couvertures). Chance de tomber malade = risque de la carte au lieu où l'on se trouve × facteur de froid de la personne × faim et fatigue, tirée à la mise à jour des jauges (P-00 : une fois par seconde, ou moins).
 - **Piste** : « malade » est un **champ d'état** (F-02), pas un composant marqueur.
+- **Décision** (2026-12-05, beta 1) : la carte de risque couvre les tiles actives, en cases de 100 m ; ses sources sont pour l'instant les **corps au sol et en tas** ; eaux usées, eau non potable et surpopulation viendront avec les colonies. Le froid se calcule sur la température ressentie (vent, pluie) de la météo réelle ; chacun demande **une fois** des vêtements chauds et une couverture au dépôt à portée quand il fait froid, et les garde ; être à bord d'un véhicule ou d'un aéronef compte comme un abri. Un malade demande ses médicaments au dépôt à portée ; soigné, il guérit après un temps, sinon il a une chance de mourir. Ramasser des corps ajoute du risque, sauf aux équipes sanitaires.
 - **Constat** (P-05, [résultats](https://github.com/labatailledefrance/prototypes/blob/main/p05-civils/README.md#4-hiver)) : la carte de risque par tile (cases de 100 m, une tile par tick, chacune une fois par minute) et le froid calculé par personne coûtent moins de 0,01 ms par tick. En hiver à −5 °C, sans chauffage, sur 100 000 colons et 7 jours :
   - sans vêtements chauds, couvertures ni médicaments : 5,2 % de morts et 17,5 % de main-d'œuvre disponible en moins ;
   - avec vêtements et couvertures, sans médicaments : 3 fois moins de morts ;
@@ -162,6 +164,16 @@ Principe général proposé : **ne simuler finement que là où ça compte**, et
 - **Décision** : la Légion étrangère résiste à la **débandade** ; son trait ne touche pas l'usure.
 - **Décision** : un humain mort **sans contact avec un zombie** (blessé mort de ses blessures, par exemple) **ne se relève pas** ([ZOMBIES.md](game-elements/zombies/ZOMBIES.md#infection)).
 - **Décision** : le **manque de sommeil** n'est pas simulé à part : la jauge de fatigue le couvre.
+- **Décision** (2026-12-05, beta 1 : plugin `sante` du serveur, règles dans l'objet `sante` du mod `base`) :
+  - **Vivres** : faim et soif montent ; au-delà d'un seuil, la personne demande une ration ou de l'eau au dépôt à portée (ou à un véhicule logistique arrêté près d'elle), sans ordre ; servie, la jauge retombe. Une faim, une soif ou une fatigue pressante lève l'alerte « Faim, soif » et pèse sur le moral.
+  - **Blessures** en beta 1 : souffle des bombes (mort dans le rayon létal, blessure au-delà, grave près du centre, légère au bord), éclats des obus amis près de leur point d'impact, accidents de chantier et de véhicule (à bord d'un véhicule terrestre en marche). Brûlures, effondrements et manipulation des corps viendront avec le feu des humains, les bâtiments simulés et le ramassage à bras.
+  - **Blessé léger** : diminué (précision, vitesse) jusqu'à être soigné au matériel médical, puis guéri après un temps. **Blessé grave** : inapte, plus lent (porté par ses camarades), il peut être évacué à pied, en véhicule ou en hélicoptère ; dans le rayon d'un hôpital qui a un lit libre, il est opéré dès que le dépôt à portée de l'hôpital fournit médicaments et matériel ; sinon il meurt à l'échéance, sans se relever, et laisse son corps.
+  - **Hôpitaux** : l'hôpital de campagne bâti (construction, ses lits au catalogue) et l'hôpital fixe (lieu « hopitaux ») d'une tile active **sans zombie autour**, en attendant la reprise des lieux (garnison du génie).
+  - **Tile sûre**, en attendant celles de la colonisation : la tile et ses huit voisines sans aucun zombie, actives ou inertes.
+  - **Débandade** : sous le seuil de moral, la personne n'obéit plus, ne tire plus et fuit à l'opposé du zombie le plus proche ; elle se ressaisit quand son moral remonte. Sans menace en vue, elle se terre sur place.
+  - **Réaffectation** : le poste à l'arrière d'un amputé est un type d'unité désigné par le catalogue pour son métier ; sans poste, il devient blessé de guerre.
+  - **Expérience** : temps de combat, zombies abattus, travail (chantier, corps) ; elle donne de la précision, de la résistance à l'usure et du rendement au chantier.
+  - **Alertes** : blessé grave, blessé psychique, débandade, relève (usure au seuil), malade sans soin, faim ou soif.
 - **Statut** : Décidé (principes).
 
 ### A-19 — Suivi des zombies par commune
