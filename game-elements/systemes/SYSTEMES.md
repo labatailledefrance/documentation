@@ -135,6 +135,7 @@ Décidé avec [P-06](https://github.com/labatailledefrance/prototypes/blob/main/
 - Un régiment peut porter des traits qui modifient le comportement de ses soldats.
 - Premier exemple : la Légion étrangère (moral élevé, résistance à la débandade ; pas d'effet sur l'usure).
 - Liste des traits à définir.
+- **Beta 1** (2026-12-05) : un régiment est un objet du catalogue, avec ses traits (pertes de moral moindres, seuil de débandade plus bas) ; un groupe du scénario désigne son régiment, ses membres en prennent les traits. Le mod `base` décrit les six régiments de la Légion de la force ([organigramme](https://labatailledefrance.fr/organigramme/)). Les échelons commandables viendront avec le commandement (D-01).
 
 ## Véhicules
 
