@@ -689,6 +689,7 @@ Principe général proposé : **ne simuler finement que là où ça compte**, et
 - **Décision** (2026-11-27) : une unité **sans ordre tient sa position et se défend**.
 - **Décision** (2026-12-01, recommandation adoptée par défaut, révisable) : ordres des hélicoptères : **aller se poser** au plus près d'un point (zone dégagée, sinon vol stationnaire), **vol stationnaire**, **débarquer** ; ordre **embarquer** pour les soldats ; à bord, ils ne sont ni vus ni commandables, et débarqués, ils tiennent leur position ([NH90](game-elements/units/aerien/nh90-caiman.md#décisions), [SYSTEMES](game-elements/systemes/SYSTEMES.md#véhicules)).
 - **Décision** (2026-12-01, puis 2026-12-04) : ordres des avions : **se poser** sur une piste désignée (accepté seulement si elle a un emplacement libre), **patrouiller**, **axe de frappe**, **tenir** (attente en cercle) ; au sol, l'avion roule seul entre son emplacement et la piste ([Rafale](game-elements/units/aerien/rafale.md#décisions), [bases aériennes](game-elements/locations/bases-aeriennes.md#décisions)).
+- **Constat** (2026-12-06, essai sur les vraies tiles de Brest, non intégré) : un **repli à pied** ne sauve pas un groupe. Le réflexe essayé (bond de 120 m à l'opposé de la menace quand les zombies actifs sont plus de six par tireur, enchaîné tant qu'il est débordé, rien s'il est encerclé) n'a presque rien changé : en centre-ville, le groupe est encerclé et reste ; à la densité d'une campagne, il n'est jamais débordé ; entre les deux, il ne gagne qu'une quarantaine de secondes. Un soldat qui court ne distance pas des zombies qui courent aussi et ne s'épuisent jamais. Le repli utile passe par l'**embarquement** dans un véhicule ou l'**entrée dans un bâtiment** ([B-02](#b-02--génération-des-bâtiments)) : il viendra avec eux.
 - **Statut** : Décidé (2026-11-27).
 
 ### D-03 — Logistique automatisée
@@ -711,7 +712,8 @@ Principe général proposé : **ne simuler finement que là où ça compte**, et
 - **Décision** (2026-11-27) : **pas de résumé** de l'état du front à la connexion : le joueur qui arrive lit les alertes en cours.
 - **Décision** (2026-11-27) : les alertes passent en **priorité 1** des envois, avec les accusés d'ordres et les votes ([H-05](#h-05--débit-réseau-et-gestion-dintérêt)).
 - **Décision** (2026-12-04) : un **avion qui attend une piste bloquée** (un avion posé dessus sans emplacement libre) produit une alerte ; il n'est pas dérouté seul ([bases aériennes](game-elements/locations/bases-aeriennes.md#décisions)).
-- **Statut** : Décidé (2026-11-27 ; 2026-12-04).
+- **Décision** (2026-12-06, recommandation, révisable) : alerte **« unité attaquée »** : une seule par **groupe** au combat, sur son membre de plus petit rang (le chef, ou celui qui le remplace). Un groupe est au combat tant qu'un de ses membres a tiré ou a été mordu dans la dernière **demi-minute** ; l'alerte tombe une demi-minute après le dernier coup, ce qui couvre les pauses entre deux rafales et les rechargements.
+- **Statut** : Décidé (2026-11-27 ; 2026-12-04 ; 2026-12-06).
 
 ### D-05 — Inspection de la cargaison
 
