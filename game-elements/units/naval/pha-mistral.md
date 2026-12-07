@@ -52,3 +52,4 @@ L'équipage n'est pas commandable à bord. Les troupes embarquées redeviennent 
 ## Décisions
 
 - Le joueur voit et gère en détail la cargaison embarquée.
+- (2026-12-08, opération Roscanvel) Premier navire simulé avec le Charles de Gaulle : il porte des **EDA-R** et les met à l'eau au large d'une plage ([engins de débarquement](engins-de-debarquement.md)).

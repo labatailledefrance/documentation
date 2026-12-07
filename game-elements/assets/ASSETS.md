@@ -164,11 +164,11 @@ Les navires de la Marine sont nommés individuellement, mais un modèle par **cl
 
 | Asset | Variantes à couvrir | Priorité | Statut |
 |---|---|---|---|
-| PHA classe Mistral | — | 2 | À trouver |
-| Engins de débarquement | EDA-R, EDA-S, CTM | 2 | À trouver |
+| PHA classe Mistral | — | 1 | À trouver (opération Roscanvel) |
+| Engins de débarquement | EDA-R, EDA-S, CTM | 1 | À trouver (EDA-R d'abord : opération Roscanvel) |
 | FREMM | ASM, DA | 2 | À trouver |
 | FDI | — | 3 | À trouver |
-| Porte-avions Charles de Gaulle | — | 3 | Retenu |
+| Porte-avions Charles de Gaulle | — | 1 | Retenu (opération Roscanvel) |
 | BRF (classe Jacques Chevallier) | — | 3 | À trouver |
 | SNA classe Suffren | — | 3 | Retenu : coque seule |
 | Chasseurs de mines | Tripartite, drones SLAM-F | 3 | À trouver |
@@ -183,7 +183,7 @@ Navires de colons et d'importations, chargés et déchargés à la main par le j
 |---|---|---|---|
 | Ferry (passagers et véhicules) | — | 2 | À trouver |
 | Paquebot | — | 3 | À trouver |
-| Cargo | Porte-conteneurs, vraquier | 2 | Porte-conteneurs : « Low Poly Cargo Ship » de Javier_Fernandez (Sketchfab, CC BY), intégré, visible quand les navires seront simulés ; vraquier à trouver |
+| Cargo | Porte-conteneurs, vraquier | 2 | Porte-conteneurs : « Low Poly Cargo Ship » de Javier_Fernandez (Sketchfab, CC BY), intégré, visible quand les navires de transport seront simulés ; vraquier à trouver |
 | Pétrolier | — | 2 | À trouver |
 | Navire roulier | — | 3 | À trouver |
 | Bateaux de pêche et de plaisance | Épaves dans les ports | 3 | À trouver |
@@ -201,7 +201,7 @@ Chaque construction a une barre de vie : prévoir un état **endommagé** si le 
 | Mur en béton préfabriqué | 2 | Retenu : mur en T « Bremer » de endbored (Sketchfab, CC-BY-4.0), `modeles/constructions.p24v` |
 | Fossé, talus / merlon, cratère | 2 | Généré (modification du relief, B-05) |
 | Champ de mines / pièges (signalisation) | 3 | À trouver |
-| Poste de tir surélevé / tour de guet | 2 | À trouver |
+| Poste de tir surélevé / tour de guet | 1 | À trouver |
 | Projecteur d'éclairage de périmètre | 3 | À trouver |
 | Point de contrôle (barrière, guérite) | 2 | À trouver |
 | Zone de poser hélicoptère (balisage) | 3 | À trouver |
@@ -228,6 +228,7 @@ Le modèle de données emballe les ressources : conteneurs, palettes, caisses, l
 | Palette (vide, chargée) | 2 | À trouver |
 | Conteneur maritime (20 et 40 pieds) | 2 | Retenu : pack de conteneurs de drcrazzie (Sketchfab, CC-BY-4.0), réduit à environ 1 500 triangles, `modeles/constructions.p24v` |
 | Fût, jerrican | 1 | À trouver |
+| Plateforme de largage lourd, avec sa voile affalée (pleine, vide ; opération Roscanvel, 2026-12-08) | 1 | À trouver |
 | Citerne souple | 3 | À trouver |
 | Sacs (vivres, sable) | 2 | À trouver |
 | Sac mortuaire | 2 | À trouver |
@@ -265,7 +266,8 @@ Planches animées (flipbooks) rendues par le projet dans Blender, depuis des sim
 | Flammes de cime | sommet des arbres des cases en feu | 1 | À rendre |
 | Fumée | panache des incendies, poussé par le vent | 1 | À rendre |
 | Braises | étincelles au vent | 1 | Calculées par le GPU, texture à rendre |
-| Explosion | bombe, bombe incendiaire, obus | 2 | À rendre |
+| Explosion | bombe, bombe incendiaire, obus | 1 | À rendre |
+| Départ du coup | tir du CAESAR (opération Roscanvel) | 1 | À rendre |
 
 ## 9. Sons
 

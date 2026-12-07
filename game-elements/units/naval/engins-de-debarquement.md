@@ -54,3 +54,5 @@ Chaque occupant est un soldat individuel, commandable une fois descendu (à bord
 ## Décisions
 
 - Débarquement uniquement sur les plages, et seulement quand la marée et l'état de la mer le permettent (météo réelle, marées calculées, annuaire en jeu). Voir [SYSTEMES.md](../../systemes/SYSTEMES.md#météo-et-marées).
+- (2026-12-08, opération Roscanvel) Premier engin simulé : l'**EDA-R**, mis à l'eau par un [PHA](pha-mistral.md) ; il porte des véhicules (dont le [VBCI](../vehicules-legers/vbci.md)) et des fantassins, s'échoue sur l'**estran** et les débarque.
+- (2026-12-08, recommandation adoptée par défaut, révisable) L'EDA-R passe à flot sur l'estran couvert tant que l'eau dépasse son tirant d'eau, puis s'échoue ; ses véhicules ne débarquent que sur une case **découverte** ou la terre ferme ; échoué, il est atteignable par les zombies ([G-02](../../../OPEN-PROBLEMS.md#g-02--les-zombies-et-la-mer)).
