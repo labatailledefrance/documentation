@@ -39,7 +39,7 @@ Chaque occupant est un soldat individuel, commandable une fois descendu (à bord
 ## Mobilité
 
 - 8×8, tout-terrain.
-- Transportable par : A400M (à la limite de sa capacité).
+- Transportable par : A400M (à la limite de sa capacité), EDA-R ([engins de débarquement](../naval/engins-de-debarquement.md)).
 - Classe d'itinéraire : blindé à roues ([classes d'itinéraire](../UNITS.md#classes-ditinéraire)).
 
 ## Interactions
@@ -55,6 +55,7 @@ Chaque occupant est un soldat individuel, commandable une fois descendu (à bord
 
 - Beta 1 (2026-12-01) : armes de bord simulées : canon de 25 mm en tourelle (obus explosif) et coaxiale de 7,62 ; la tourelle se pointe avant de tirer. Dotations à vérifier, dans le catalogue.
 - Munitions du canon (2026-12-02, recommandation adoptée) : deux ressources, **25×137 mm explosif** et **25×137 mm perforant** (une ressource par variante, [D-05](../../../OPEN-PROBLEMS.md#d-05--inspection-de-la-cargaison)).
+- (2026-12-08, opération Roscanvel) Le VBCI **n'est pas amphibie** (à vérifier) : il débarque d'un **EDA-R** échoué sur une plage, mis à l'eau par un [PHA](../naval/pha-mistral.md) ([engins de débarquement](../naval/engins-de-debarquement.md)).
 
 ## Questions ouvertes
 

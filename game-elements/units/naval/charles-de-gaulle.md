@@ -52,3 +52,4 @@ L'équipage n'est pas commandable à bord.
 
 - Les pétroliers-ravitailleurs sont des unités : voir [BRF](brf.md).
 - Le porte-avions emporte les ASMP-A et leurs têtes TNA (300 kt) ; il est le seul point de départ possible d'une frappe nucléaire aéroportée.
+- (2026-12-08, opération Roscanvel) Beta 1 : d'abord une **simple présence au large**, en soutien (il navigue, sans armes ni avions) ; les **Rafale M** catapultés depuis son pont viendront plus tard.
