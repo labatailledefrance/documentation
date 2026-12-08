@@ -56,4 +56,4 @@ Chaque occupant est un soldat individuel, commandable une fois descendu (à bord
 
 - Le bruit des tirs attire les zombies vers la batterie. Voir [ZOMBIES.md](../../zombies/ZOMBIES.md).
 - Beta 1 (2026-12-01) : arme d'autodéfense simulée, une mitrailleuse de 7,62 (à vérifier) ; le canon de 155 mm viendra avec les tirs indirects, qui entrent dans la beta 1 (2026-12-08, ci-dessous).
-- (2026-12-08, opération Roscanvel, [F-03](../../../OPEN-PROBLEMS.md#f-03--modding)) Les CAESAR du scénario `roscanvel` tirent **depuis Ouessant** sur la presqu'île de Roscanvel : la portée du 155 mm doit la couvrir (valeur au catalogue, [E-02](../../../OPEN-PROBLEMS.md#e-02--format-des-données)).
+- (2026-12-08, opération Roscanvel, [F-03](../../../OPEN-PROBLEMS.md#f-03--modding)) Les CAESAR du scénario `roscanvel` tirent **depuis Ouessant** sur la **seule partie** de la presqu'île de Roscanvel **à portée** : la portée réelle du 155 mm reste au catalogue ([E-02](../../../OPEN-PROBLEMS.md#e-02--format-des-données)), sans être allongée pour couvrir toute la presqu'île.
