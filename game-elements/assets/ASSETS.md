@@ -12,6 +12,7 @@ Liste des assets (modèles 3D, animations, sons, icônes) à trouver pour le jeu
 - **Passe pixel art** ([E-01](../../OPEN-PROBLEMS.md#e-01--volume-de-contenu)) : **à revoir** (garder, adoucir ou retirer, 2026-12-01). Premiers assets intégrés à P-24 (Charles de Gaulle, Leclerc, Rafale, VBCI, personnages de Quaternius, textures de Poly Haven) : attributions dans le manifeste de [beta1-assets](https://github.com/labatailledefrance/beta1-assets) et son `ATTRIBUTIONS.md`.
 - **Assets dans les mods** (2026-11-30, [F-03](../../OPEN-PROBLEMS.md#f-03--modding)) : chaque mod déclare ses assets dans un `assets.toml` (fichier du dossier ou source externe), avec leur licence ; le manifeste de `beta1-assets` deviendra l'`assets.toml` du mod `base`, en sources externes et fichiers fournis seulement (le projet ne redistribue rien), et `beta1-assets` gardera les outils de conversion. Les crédits du client sont générés depuis ces manifestes. La liste ci-dessous reste celle du mod `base`.
 - **Modèles extraits de jeux commerciaux** (2026-12-04) : refusés, quelle que soit la licence affichée par celui qui les dépose (elle ne vaut rien) ; on regarde la page (tag « ripped », nom d'un jeu dans le titre, nomenclature interne). Écartés ainsi : un A400M (Turboprop Flight Simulator) et une AASM (War Thunder).
+- **Modèles provisoires** (2026-12-09, décision de l'utilisateur) : un asset qui manque est remplacé, en attendant le vrai, par un modèle **provisoire** modélisé par script Blender ([blender/provisoires.py](https://github.com/labatailledefrance/beta1-assets/blob/main/blender/provisoires.py) de beta1-assets), sans IA ni source (CC-BY-SA-4.0) : volumes simples aux dimensions réelles ou à celles de l'emprise du catalogue, et une texture qui le signale, un **damier magenta** et d'une teinte de la pièce. Navires en `modeles/vehicules/<nom>.p24v`, constructions en `modeles/constructions-provisoires.p24v` ; le vrai modèle trouvé, sa ligne du script est retirée. Statut « provisoire » dans les tableaux ci-dessous (l'asset reste à trouver).
 - **Bombes** (2026-12-04, décision de l'utilisateur) : pas de modèle d'AASM ; les bombes en vol restent dessinées en traits.
 - **Navires civils** : il en faut, pour transporter les colons (navires de colons, unités simulées, [A-15](../../OPEN-PROBLEMS.md#a-15--civils-en-métropole--colonies)) et les importations.
 
@@ -164,8 +165,8 @@ Les navires de la Marine sont nommés individuellement, mais un modèle par **cl
 
 | Asset | Variantes à couvrir | Priorité | Statut |
 |---|---|---|---|
-| PHA classe Mistral | — | 1 | À trouver (opération Roscanvel) |
-| Engins de débarquement | EDA-R, EDA-S, CTM | 1 | À trouver (EDA-R d'abord : opération Roscanvel) |
+| PHA classe Mistral | — | 1 | À trouver (opération Roscanvel) ; **provisoire** en attendant (damier) |
+| Engins de débarquement | EDA-R, EDA-S, CTM | 1 | À trouver (EDA-R d'abord : opération Roscanvel) ; EDA-R **provisoire** en attendant (damier) |
 | FREMM | ASM, DA | 2 | À trouver |
 | FDI | — | 3 | À trouver |
 | Porte-avions Charles de Gaulle | — | 1 | Retenu (opération Roscanvel) |
@@ -194,23 +195,23 @@ Chaque construction a une barre de vie : prévoir un état **endommagé** si le 
 
 | Asset | Priorité | Statut |
 |---|---|---|
-| Réseau de barbelés | 1 | À trouver |
-| Mur de sacs de sable | 1 | À trouver |
+| Réseau de barbelés | 1 | À trouver ; **provisoire** en attendant (damier) |
+| Mur de sacs de sable | 1 | À trouver ; **provisoire** en attendant (damier) |
 | Chevaux de frise | 2 | À trouver |
 | Bastion de gabions (type HESCO) | 2 | Retenu : HESCO de KIDosn (Sketchfab, CC-BY-NC-4.0), `modeles/constructions.p24v` |
 | Mur en béton préfabriqué | 2 | Retenu : mur en T « Bremer » de endbored (Sketchfab, CC-BY-4.0), `modeles/constructions.p24v` |
 | Fossé, talus / merlon, cratère | 2 | Généré (modification du relief, B-05) |
 | Champ de mines / pièges (signalisation) | 3 | À trouver |
-| Poste de tir surélevé / tour de guet | 1 | À trouver |
+| Poste de tir surélevé / tour de guet | 1 | À trouver ; **provisoire** en attendant (damier) |
 | Projecteur d'éclairage de périmètre | 3 | À trouver |
 | Point de contrôle (barrière, guérite) | 2 | À trouver |
-| Zone de poser hélicoptère (balisage) | 3 | À trouver |
+| Zone de poser hélicoptère (balisage) | 3 | À trouver ; **provisoire** en attendant (damier) |
 | Dépôt de carburant (citernes souples ou fixes ; FOB Ouessant) | 1 | À trouver |
 | Dépôt de munitions (conteneurs dans un merlon ; FOB Ouessant) | 1 | À composer : conteneurs maritimes dans un merlon de gabions (voir ci-dessus et section 7) |
 | Atelier de maintenance (hangar) | 3 | À trouver |
 | Hôpital de campagne (tentes, conteneurs ; FOB Ouessant) | 1 | À trouver |
-| Tente (FOB Ouessant ; bâtie aussi en jeu par l'infanterie) | 1 | À trouver |
-| Filet de camouflage (FOB Ouessant) | 1 | À trouver |
+| Tente (FOB Ouessant ; bâtie aussi en jeu par l'infanterie) | 1 | À trouver ; **provisoire** en attendant (damier) |
+| Filet de camouflage (FOB Ouessant) | 1 | À trouver ; **provisoire** en attendant (damier) |
 | Abri modulaire : conteneur aménagé (FOB Ouessant) | 1 | À trouver |
 | Emplacement d'avion : dalle et marquage au sol (FOB Ouessant) | 1 | À modéliser par le projet |
 | Groupe électrogène | 3 | À trouver |
@@ -228,7 +229,7 @@ Le modèle de données emballe les ressources : conteneurs, palettes, caisses, l
 | Palette (vide, chargée) | 2 | À trouver |
 | Conteneur maritime (20 et 40 pieds) | 2 | Retenu : pack de conteneurs de drcrazzie (Sketchfab, CC-BY-4.0), réduit à environ 1 500 triangles, `modeles/constructions.p24v` |
 | Fût, jerrican | 1 | À trouver |
-| Plateforme de largage lourd, avec sa voile affalée (pleine, vide ; opération Roscanvel, 2026-12-08) | 1 | À trouver |
+| Plateforme de largage lourd, avec sa voile affalée (pleine, vide ; opération Roscanvel, 2026-12-08) | 1 | À trouver ; **provisoire** en attendant (damier) : pleine, vide et voile ronde (en vol) |
 | Citerne souple | 3 | À trouver |
 | Sacs (vivres, sable) | 2 | À trouver |
 | Sac mortuaire | 2 | À trouver |
