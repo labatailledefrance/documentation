@@ -169,7 +169,7 @@ Les navires de la Marine sont nommés individuellement, mais un modèle par **cl
 | Engins de débarquement | EDA-R, EDA-S, CTM | 1 | À trouver (EDA-R d'abord : opération Roscanvel) ; EDA-R **provisoire** en attendant (damier) |
 | FREMM | ASM, DA | 2 | À trouver |
 | FDI | — | 3 | À trouver |
-| Porte-avions Charles de Gaulle | — | 1 | Retenu (opération Roscanvel) |
+| Porte-avions Charles de Gaulle | — | 1 | Intégré (opération Roscanvel) : modèle de Muhamad Mirza Arrafi (CC-BY-4.0), converti avec les autres navires |
 | BRF (classe Jacques Chevallier) | — | 3 | À trouver |
 | SNA classe Suffren | — | 3 | Retenu : coque seule |
 | Chasseurs de mines | Tripartite, drones SLAM-F | 3 | À trouver |
