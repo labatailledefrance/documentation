@@ -33,3 +33,4 @@
 ## Décisions
 
 - Fiche distincte de celle du [tireur d'élite](tireur-elite.md).
+- Au catalogue (2026-12-10, mise en œuvre de la beta 1) : le HK417, au coup par coup, très précis à moyenne distance ; un peu d'expérience au départ. Le pistolet n'est pas simulé : une unité ne change pas d'arme selon la distance.

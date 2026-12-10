@@ -51,3 +51,4 @@ Chaque occupant est un soldat individuel, commandable une fois descendu (à bord
 ## Décisions
 
 - Son successeur FLP-T n'est pas inclus dans le jeu.
+- Au catalogue (2026-12-10, mise en œuvre de la beta 1) : roquettes guidées en **mission de feu**, comme le [CAESAR](caesar.md), précises même sans JTAC mais plus encore avec ; modèle provisoire.

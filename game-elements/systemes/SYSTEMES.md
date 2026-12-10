@@ -192,7 +192,8 @@ Décidé avec [P-06](https://github.com/labatailledefrance/prototypes/blob/main/
 - **Le joueur désigne la zone** : artillerie sur une zone, axes de frappe des aéronefs, appui-feu naval sur une zone côtière ; l'appui-feu à la demande est demandé par le joueur. C'est l'exception à « l'unité choisit ses cibles » ([D-02](../../OPEN-PROBLEMS.md#d-02--ia-des-unités-amies)).
 - **Destruction d'une infrastructure précise** (pont, rails, bâtiment) : toujours un ordre du joueur ; une unité ne la décide jamais seule. Frappe sur un barrage et frappe nucléaire : cible désignée par le joueur, puis soumise au vote.
 - Les frappes d'artillerie et aériennes sont possibles sans JTAC, avec une précision dégradée.
-- Avec un JTAC, elles sont précises.
+- Avec un JTAC, elles sont précises : une frappe dont le point visé est à la portée de guidage d'un [JTAC](../units/infanterie/operateur-radio-jtac.md) au sol et apte a la précision de sa munition ; sinon, son écart est plus grand, l'un et l'autre au catalogue (2026-12-10, mise en œuvre de la beta 1).
+- **Armes de groupe et armes incendiaires** (2026-12-10) : le lance-roquettes et le missile antichar ne partent que sur un groupe de zombies ; le lance-flammes et la grenade incendiaire enflamment les zombies touchés sans les abattre (ils avancent encore et propagent le feu) et allument la végétation.
 
 ## Largages
 

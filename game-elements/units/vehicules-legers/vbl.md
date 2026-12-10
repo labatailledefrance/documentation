@@ -51,6 +51,10 @@ Chaque occupant est un soldat individuel, commandable une fois descendu (à bord
 
 - Rapide pour fuir ou reconnaître ; trop léger pour forcer une horde.
 
+## Décisions
+
+- Au catalogue (2026-12-10, mise en œuvre de la beta 1) : la version **de base** seule (mitrailleuse de 7,62, deux places en plus du pilote), avec un modèle provisoire ; les autres versions suivront.
+
 ## Questions ouvertes
 
 - Aucune pour l'instant.
