@@ -35,3 +35,4 @@
 
 - Les drones restent un **équipement** du télépilote : pas d'unité à part, pas d'ordres propres ([UNITS](../UNITS.md#pas-de-pilotage-manuel)).
 - Les drones n'attirent pas les zombies.
+- (2026-12-10, mise en œuvre de la beta 1) Ses drones activent les tiles autour de lui dans leur rayon, plus loin que celles d'un soldat : les zombies y sont simulés un à un et visibles. Leur consommation de batteries n'est pas encore simulée.

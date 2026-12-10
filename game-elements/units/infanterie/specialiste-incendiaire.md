@@ -36,3 +36,4 @@
 
 - Les zombies en feu continuent d'avancer et propagent l'incendie, jusqu'à ce que le feu détruise leur tête et les tue. Voir [ZOMBIES.md](../../zombies/ZOMBIES.md).
 - Le **Carburant épaissi pour lance-flammes** est une ressource nommée de RESOURCES, parmi les munitions adaptées (2026-12-02, recommandation adoptée).
+- (2026-12-10, mise en œuvre de la beta 1) Le lance-flammes et les grenades incendiaires **enflamment** les zombies qu'ils touchent, sans les abattre, et allument la végétation où ils tombent ; ils ne visent pas un zombie déjà en feu. Le réservoir touché n'est pas simulé.

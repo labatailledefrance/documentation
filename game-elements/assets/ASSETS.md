@@ -100,12 +100,12 @@ Petits modèles accrochés à la main du personnage.
 | Griffon (6×6) | VTT, EPC, VOA, VSS, MEPAC, génie | 1 | Retenu : VTT, EPC, VOA, MEPAC ; VSS et génie à trouver |
 | VBCI (8×8) | VCI, VPC | 1 | Retenu : VCI ; VPC à trouver |
 | Camion logistique | PPT, PPLD ; TRM 10000, GBC 180 ; citerne | 1 | Retenu : GBC 180 ; les autres à trouver |
-| Serval (4×4) | VPB, MCT, LAD, sol-air Mistral, génie, NRBC, guerre électronique | 2 | À trouver |
-| VBL | Base, Ultima, porte-missiles, VB2L | 2 | À trouver |
+| Serval (4×4) | VPB, MCT, LAD, sol-air Mistral, génie, NRBC, guerre électronique | 2 | À trouver ; VPB **provisoire** en attendant (damier) |
+| VBL | Base, Ultima, porte-missiles, VB2L | 2 | À trouver ; base **provisoire** en attendant (damier) |
 | Jaguar (6×6) | Version unique | 2 | Retenu |
 | Leclerc | XLR, non rénové | 2 | Retenu |
 | CAESAR | Mk I, Mk II | 2 | Retenu : une version (à vérifier) |
-| LRU | Version unique | 3 | À trouver |
+| LRU | Version unique | 3 | À trouver ; **provisoire** en attendant (damier) |
 | VLTP-NP (pick-up tactique) | VT4 | 2 | Retenu |
 | PVP | — | 3 | Retenu |
 | VPS (forces spéciales) | — | 3 | Retenu |

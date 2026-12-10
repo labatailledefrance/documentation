@@ -33,3 +33,4 @@
 ## Décisions
 
 - Les frappes restent possibles sans JTAC, avec une précision dégradée.
+- (2026-12-10, mise en œuvre de la beta 1) Une frappe (bombe, obus, roquette) dont le **point visé** est à sa portée de guidage a la précision de sa munition ; sinon, son écart est plus grand. Il doit être au sol et apte. La ligne de vue jusqu'au point visé n'est pas encore vérifiée.

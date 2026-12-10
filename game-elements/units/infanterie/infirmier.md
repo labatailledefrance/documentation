@@ -35,3 +35,4 @@
 
 - 10 secondes séparent l'exposition de la zombification : un soldat exposé est perdu. Voir [ZOMBIES.md](../../zombies/ZOMBIES.md).
 - Un blessé grave meurt s'il n'est pas opéré à temps : stabiliser et évacuer vite est son rôle principal. Amputé, il est réaffecté en hôpital de campagne ([A-18](../../../OPEN-PROBLEMS.md#a-18--chaîne-sanitaire--blessures-et-usure)).
+- (2026-12-10, mise en œuvre de la beta 1) L'infirmier porte une **trousse** de matériel médical, refaite au dépôt. À portée de soins, il panse les blessés légers qui n'ont pas de matériel, et **stabilise** les blessés graves : le délai avant leur mort court bien plus lentement tant qu'il reste auprès d'eux, pour un peu de matériel. L'évacuation sanitaire par hélicoptère reste à venir.

@@ -34,3 +34,4 @@
 ## Décisions
 
 - Les missiles antichars n'ont pas d'utilité réelle contre les zombies, en dehors des obstacles. C'est voulu.
+- (2026-12-10, mise en œuvre de la beta 1) Le lance-roquettes et le missile ne partent que sur un **groupe** de zombies, jamais sur un zombie seul ; sinon, il se bat au fusil d'assaut. Ouvrir une route ou faire s'effondrer un bâtiment viendra avec la destruction d'infrastructures.

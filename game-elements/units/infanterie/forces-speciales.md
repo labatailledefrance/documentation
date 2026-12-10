@@ -38,6 +38,7 @@
 - **Formation possible pendant la partie** (2026-11-29), avec le recrutement massif ([G-06](../../../OPEN-PROBLEMS.md#g-06--état-initial-du-monde)).
 - Le sauvetage des poches de survivants est leur orientation, **pas une exclusivité** : toute unité peut secourir une poche ([survivants](../../locations/survivants.md)).
 - **Formation** : à partir de **soldats réguliers d'expérience élevée**, dans un camp d'entraînement tenu ([bases militaires](../../locations/bases-militaires.md)), en un temps **long** (2026-11-29 ; origine et durée : recommandation adoptée par défaut, révisable).
+- (2026-12-10, mise en œuvre de la beta 1) Une **expérience élevée** au départ (précision, résistance à l'usure) et une **arme silencieuse**, qu'on entend bien moins loin ; les explosifs viendront avec la destruction d'infrastructures.
 
 ## Questions ouvertes
 
