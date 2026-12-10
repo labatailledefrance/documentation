@@ -12,7 +12,7 @@ Liste des assets (modèles 3D, animations, sons, icônes) à trouver pour le jeu
 - **Passe pixel art** ([E-01](../../OPEN-PROBLEMS.md#e-01--volume-de-contenu)) : **à revoir** (garder, adoucir ou retirer, 2026-12-01). Premiers assets intégrés à P-24 (Charles de Gaulle, Leclerc, Rafale, VBCI, personnages de Quaternius, textures de Poly Haven) : attributions dans le manifeste de [beta1-assets](https://github.com/labatailledefrance/beta1-assets) et son `ATTRIBUTIONS.md`.
 - **Assets dans les mods** (2026-11-30, [F-03](../../OPEN-PROBLEMS.md#f-03--modding)) : chaque mod déclare ses assets dans un `assets.toml` (fichier du dossier ou source externe), avec leur licence ; le manifeste de `beta1-assets` deviendra l'`assets.toml` du mod `base`, en sources externes et fichiers fournis seulement (le projet ne redistribue rien), et `beta1-assets` gardera les outils de conversion. Les crédits du client sont générés depuis ces manifestes. La liste ci-dessous reste celle du mod `base`.
 - **Modèles extraits de jeux commerciaux** (2026-12-04) : refusés, quelle que soit la licence affichée par celui qui les dépose (elle ne vaut rien) ; on regarde la page (tag « ripped », nom d'un jeu dans le titre, nomenclature interne). Écartés ainsi : un A400M (Turboprop Flight Simulator) et une AASM (War Thunder).
-- **Modèles provisoires** (2026-12-09, décision de l'utilisateur) : un asset qui manque est remplacé, en attendant le vrai, par un modèle **provisoire** modélisé par script Blender ([blender/provisoires.py](https://github.com/labatailledefrance/beta1-assets/blob/main/blender/provisoires.py) de beta1-assets), sans IA ni source (CC-BY-SA-4.0) : volumes simples aux dimensions réelles ou à celles de l'emprise du catalogue, et une texture qui le signale, un **damier magenta** et d'une teinte de la pièce. Navires en `modeles/vehicules/<nom>.p24v`, constructions en `modeles/constructions-provisoires.p24v` ; le vrai modèle trouvé, sa ligne du script est retirée. Statut « provisoire » dans les tableaux ci-dessous (l'asset reste à trouver).
+- **Modèles provisoires** (2026-12-09, décision de l'utilisateur) : un asset qui manque est remplacé, en attendant le vrai, par un modèle **provisoire** modélisé par script Blender ([blender/provisoires.py](https://github.com/labatailledefrance/beta1-assets/blob/main/blender/provisoires.py) de beta1-assets), sans IA ni source (CC-BY-SA-4.0) : volumes simples aux dimensions réelles ou à celles de l'emprise du catalogue, et une texture qui le signale, un **damier magenta** et d'une teinte de la pièce. Navires, avions et munitions en vol en `modeles/vehicules/<nom>.p24v`, constructions en `modeles/constructions-provisoires.p24v` ; le vrai modèle trouvé, sa ligne du script est retirée. Statut « provisoire » dans les tableaux ci-dessous (l'asset reste à trouver).
 - **Bombes** (2026-12-04, décision de l'utilisateur) : pas de modèle d'AASM ; les bombes en vol restent dessinées en traits. **(abandonnée)**
 - **Munitions en vol** (2026-12-10, décision de l'utilisateur ; remplace la précédente) : les **bombes**, les **missiles** et les **obus de 155 mm** en vol ont un **modèle 3D**, comme les véhicules ; les traits ne servent qu'en attendant ce modèle. Formes simples (corps, ailettes, empennage) : à défaut d'une source permise, ils sont **modélisés par le projet** dans Blender, sans IA (CC-BY-SA-4.0) ; un modèle extrait d'un jeu reste refusé. Liste dans *Munitions en vol*.
 - **Navires civils** : il en faut, pour transporter les colons (navires de colons, unités simulées, [A-15](../../OPEN-PROBLEMS.md#a-15--civils-en-métropole--colonies)) et les importations.
@@ -153,7 +153,7 @@ Avec le train rentré et sorti, et les rotors animés pour les hélicoptères.
 | Caracal (H225M) | — | 3 | À trouver |
 | Gazelle | Canon, HOT, Viviane, Mistral | 3 | À trouver |
 | Guépard (H160M) | Terre, Air, Marine | 3 | À trouver |
-| A400M | — | 2 | Retenu : « Airbus A400M Atlas » de Spark_Customs (Sketchfab, CC BY), à intégrer ; un premier modèle, extrait d'un jeu commercial, écarté |
+| A400M | — | 2 | Retenu : « Airbus A400M Atlas » de Spark_Customs (Sketchfab, CC BY), à intégrer ; un premier modèle, extrait d'un jeu commercial, écarté ; **provisoire** en attendant (damier) |
 | C-130 | H, J, KC-130J | 3 | À trouver |
 | Drones MALE | MQ-9 Reaper, Patroller | 3 | À trouver |
 | Spy'Ranger | — | 3 | Retenu |
@@ -210,11 +210,11 @@ Chaque construction a une barre de vie : prévoir un état **endommagé** si le 
 | Dépôt de carburant (citernes souples ou fixes ; FOB Ouessant) | 1 | À trouver |
 | Dépôt de munitions (conteneurs dans un merlon ; FOB Ouessant) | 1 | À composer : conteneurs maritimes dans un merlon de gabions (voir ci-dessus et section 7) |
 | Atelier de maintenance (hangar) | 3 | À trouver |
-| Hôpital de campagne (tentes, conteneurs ; FOB Ouessant) | 1 | À trouver ; au catalogue, dessiné en traits en attendant |
+| Hôpital de campagne (tentes, conteneurs ; FOB Ouessant) | 1 | À trouver ; **provisoire** en attendant (damier) |
 | Tente (FOB Ouessant ; bâtie aussi en jeu par l'infanterie) | 1 | À trouver ; **provisoire** en attendant (damier) |
 | Filet de camouflage (FOB Ouessant) | 1 | À trouver ; **provisoire** en attendant (damier) |
 | Abri modulaire : conteneur aménagé (FOB Ouessant) | 1 | À trouver |
-| Emplacement d'avion : dalle et marquage au sol (FOB Ouessant) ; chasseur et gros porteur | 1 | À modéliser par le projet ; au catalogue, dessiné en traits en attendant |
+| Emplacement d'avion : dalle et marquage au sol (FOB Ouessant) ; chasseur et gros porteur | 1 | À modéliser par le projet ; **provisoire** en attendant (damier) |
 | Groupe électrogène | 3 | À trouver |
 | Point de traitement de l'eau | 3 | À trouver |
 | Fosse commune | 3 | Peut-être généré (relief) |
@@ -244,8 +244,8 @@ Une bombe, un missile ou un obus de 155 mm apparaît en vol comme une unité, qu
 
 | Asset | Variantes à couvrir | Priorité | Statut |
 |---|---|---|---|
-| Bombe AASM Hammer | AASM Hammer, AASM Hammer incendiaire (arme fictive : même corps, marquage propre) ; kit à vérifier | 1 | À trouver ou à modéliser par le projet ; dessinée en traits en attendant ; une AASM extraite d'un jeu, écartée |
-| Obus de 155 mm | Obus de 155 mm explosif, fumigène, éclairant, BONUS, guidé | 1 | À trouver ou à modéliser par le projet ; dessiné en traits en attendant |
+| Bombe AASM Hammer | AASM Hammer, AASM Hammer incendiaire (arme fictive : même corps, marquage propre) ; kit à vérifier | 1 | À trouver ou à modéliser par le projet ; **provisoire** (damier, bande jaune ou rouge), pas encore dessiné par le client : traits en attendant ; une AASM extraite d'un jeu, écartée |
+| Obus de 155 mm | Obus de 155 mm explosif, fumigène, éclairant, BONUS, guidé | 1 | À trouver ou à modéliser par le projet ; explosif **provisoire** (damier), pas encore dessiné par le client : traits en attendant |
 | Bombe GBU | Modèles à vérifier | 3 | À trouver |
 | Missiles antichars | Akeron MP, Hellfire, HOT | 2 | À trouver |
 | Missiles sol-air et air-air | Mistral, VT1, MICA, Meteor, Aster 15, Aster 30 | 2 | À trouver |
