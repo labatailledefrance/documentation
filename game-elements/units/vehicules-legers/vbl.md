@@ -53,7 +53,7 @@ Chaque occupant est un soldat individuel, commandable une fois descendu (à bord
 
 ## Décisions
 
-- Au catalogue (2026-12-10, mise en œuvre de la beta 1) : la version **de base** seule (mitrailleuse de 7,62, deux places en plus du pilote), avec un modèle provisoire ; les autres versions suivront.
+- Au catalogue (2026-12-10, mise en œuvre de la beta 1) : la version **de base** seule (mitrailleuse de 7,62, une place de passager : pilote et chef de bord forment l'équipage, implicite en beta 1), avec un modèle provisoire ; les autres versions suivront.
 
 ## Questions ouvertes
 

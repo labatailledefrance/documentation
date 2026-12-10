@@ -80,9 +80,9 @@
   - **Bombe incendiaire** : elle allume toutes les cases de végétation d'un disque autour de l'impact ; le feu suit ensuite ses propres règles ([A-06](../../../OPEN-PROBLEMS.md#a-06--feu)).
 - (2026-12-04, demande de l'utilisateur) **Emplacements** : il stationne sur un emplacement rattaché à une piste, roule de l'emplacement à la piste au décollage et de la piste à un emplacement à l'atterrissage ; l'ordre « se poser » n'est accepté que vers une piste qui a un emplacement libre de son gabarit ; sans emplacement libre à l'arrivée (pris entre-temps, ou retour automatique), il reste sur la piste et la bloque jusqu'à son départ, ou jusqu'à ce qu'un emplacement soit bâti sur sa piste. Règles communes : [bases aériennes](../../locations/bases-aeriennes.md#décisions).
 - (2026-12-04) **Piste bloquée** : pas de déroutement automatique (le serveur ne connaît que les pistes des tiles actives) ; une alerte commune ([D-04](../../../OPEN-PROBLEMS.md#d-04--alertes-et-information)) signale un avion qui attend une piste bloquée ; à sec, panne sèche.
+- (2026-12-10) **JTAC** : une bombe dont le point visé est à la portée de guidage d'un [JTAC](../infanterie/operateur-radio-jtac.md) au sol et apte a la précision de sa munition ; sinon, son écart est plus grand ; le JTAC devra voir le point visé (ligne de vue à coder plus tard) ([SYSTEMES](../../systemes/SYSTEMES.md#appuis-feux)).
 
 ## Questions ouvertes
 
 - La **piste d'Ouessant** (environ 950 m, d'après la BD TOPO) suffit-elle à un Rafale armé de six bombes ? Pour l'instant, son roulage (catalogue du mod `base`, à vérifier) y tient : il y décolle et s'y pose.
-- Faut-il un **JTAC** pour une frappe précise, et une précision dégradée sans lui ([SYSTEMES](../../systemes/SYSTEMES.md#appuis-feux)) ? Pour l'instant, la précision du guidage GPS seule, sans JTAC.
 - La **reconnaissance** du point par la nacelle avant la frappe est-elle à simuler ? (Le roulage au sol l'est depuis le 2026-12-04.)

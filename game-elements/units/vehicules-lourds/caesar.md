@@ -43,7 +43,7 @@ Chaque occupant est un soldat individuel, commandable une fois descendu (à bord
 
 ## Interactions
 
-- Tire sur une **zone désignée par le joueur** ; un [JTAC / opérateur radio](../infanterie/operateur-radio-jtac.md) rend le tir précis.
+- Tire sur une **zone désignée par le joueur** ; un [JTAC](../infanterie/operateur-radio-jtac.md) à portée du point visé lui donne la précision de sa munition ; sans lui, l'écart est plus grand.
 - Ravitaillé par : [camions logistiques](../vehicules-legers/camions-logistiques.md).
 
 ## Face aux zombies
@@ -55,5 +55,5 @@ Chaque occupant est un soldat individuel, commandable une fois descendu (à bord
 ## Décisions
 
 - Le bruit des tirs attire les zombies vers la batterie. Voir [ZOMBIES.md](../../zombies/ZOMBIES.md).
-- Beta 1 (2026-12-01) : arme d'autodéfense simulée, une mitrailleuse de 7,62 (à vérifier) ; le canon de 155 mm viendra avec les tirs indirects, qui entrent dans la beta 1 (2026-12-08, ci-dessous).
+- Beta 1 (2026-12-01) : arme d'autodéfense simulée, une mitrailleuse de 7,62 (à vérifier) ; le canon de 155 mm est entré en jeu avec les tirs indirects (2026-12-08, ci-dessous) : il tire en mission de feu.
 - (2026-12-08, opération Roscanvel, [F-03](../../../OPEN-PROBLEMS.md#f-03--modding)) Les CAESAR du scénario `roscanvel` tirent **depuis Ouessant** sur la **seule partie** de la presqu'île de Roscanvel **à portée** : la portée réelle du 155 mm reste au catalogue ([E-02](../../../OPEN-PROBLEMS.md#e-02--format-des-données)), sans être allongée pour couvrir toute la presqu'île.

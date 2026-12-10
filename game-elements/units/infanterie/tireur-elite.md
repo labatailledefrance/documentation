@@ -25,7 +25,7 @@
 ## Interactions
 
 - Travaille en binôme (tireur et observateur).
-- Peut renseigner pour l'artillerie et l'aviation.
+- Peut renseigner pour l'artillerie et l'aviation ; il ne guide pas les frappes : c'est le rôle du [JTAC](operateur-radio-jtac.md).
 
 ## Face aux zombies
 
@@ -35,4 +35,4 @@
 ## Décisions
 
 - Fiche distincte de celle du [tireur de précision](tireur-de-precision.md).
-- Au catalogue (2026-12-10, mise en œuvre de la beta 1) : l'Hécate II, très précis au loin, cadence très faible, très bruyant (il attire les zombies de loin) ; une expérience moyenne au départ. L'observateur du binôme est un autre soldat du groupe ; le guidage des frappes revient au [JTAC](operateur-radio-jtac.md). Pistolet non simulé.
+- Au catalogue (2026-12-10, mise en œuvre de la beta 1) : l'Hécate II, très précis au loin, cadence très faible, très bruyant (il attire les zombies de loin) ; comme tout le monde, sans expérience au départ ([A-18](../../../OPEN-PROBLEMS.md#a-18--chaîne-sanitaire--blessures-et-usure)). L'observateur du binôme n'a pas de fiche propre : c'est un autre soldat, détaché avec lui. Pistolet non simulé.
