@@ -32,6 +32,10 @@ Chaque version de chaque véhicule est incluse. Les bâtiments de la Marine sont
 
 Un véhicule est un contenant : chaque membre d'équipage et chaque passager est un soldat individuel, commandable une fois descendu. Un Griffon, c'est un pilote, un chef d'engin et 8 fantassins, chacun avec sa propre fiche d'infanterie. Beta 1 : l'équipage est implicite, seuls les passagers sont des soldats ([SYSTEMES](../systemes/SYSTEMES.md#véhicules)). Chaque véhicule qui a un modèle 3D entre dans le jeu ; un véhicule terrestre est un type d'unité avec une motorisation (2026-12-01).
 
+### Armes de l'infanterie
+
+- **Pas d'arme de secours** en beta 1 (2026-12-10, décision de l'utilisateur) : une unité ne change pas d'arme selon la distance ; les pistolets (Glock 17, 9×19 mm) que citent les fiches ne sont pas simulés ([SYSTEMES](../systemes/SYSTEMES.md#combat)).
+
 ### Pas de pilotage manuel
 
 - **Décision** : le joueur **ne pilote aucune unité** : pas de conduite d'un véhicule au clavier ou à la manette, pas de vue à la première ou à la troisième personne. Il peut toujours **commander une unité individuelle** (un soldat, un char, un drone MALE) en lui donnant des ordres, que l'unité exécute seule ([D-02](../../OPEN-PROBLEMS.md#d-02--ia-des-unités-amies)).

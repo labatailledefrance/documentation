@@ -42,7 +42,7 @@ Chaque occupant est un soldat individuel, commandable une fois descendu (à bord
 
 ## Interactions
 
-- Tire sur une **zone désignée par le joueur** ; un JTAC rend le tir précis.
+- Tire sur une **zone désignée par le joueur** ; un [JTAC](../infanterie/operateur-radio-jtac.md) à portée du point visé lui donne la précision de sa munition ; sans lui, l'écart est plus grand.
 
 ## Face aux zombies
 
@@ -51,4 +51,4 @@ Chaque occupant est un soldat individuel, commandable une fois descendu (à bord
 ## Décisions
 
 - Son successeur FLP-T n'est pas inclus dans le jeu.
-- Au catalogue (2026-12-10, mise en œuvre de la beta 1) : roquettes guidées en **mission de feu**, comme le [CAESAR](caesar.md), précises même sans JTAC mais plus encore avec ; modèle provisoire.
+- Au catalogue (2026-12-10, mise en œuvre de la beta 1) : roquettes guidées en **mission de feu**, comme le [CAESAR](caesar.md) : guidées par GPS, elles s'écartent peu sans JTAC, encore moins avec ; modèle provisoire.
