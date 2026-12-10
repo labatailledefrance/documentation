@@ -13,25 +13,26 @@ Liste des assets (modèles 3D, animations, sons, icônes) à trouver pour le jeu
 - **Assets dans les mods** (2026-11-30, [F-03](../../OPEN-PROBLEMS.md#f-03--modding)) : chaque mod déclare ses assets dans un `assets.toml` (fichier du dossier ou source externe), avec leur licence ; le manifeste de `beta1-assets` deviendra l'`assets.toml` du mod `base`, en sources externes et fichiers fournis seulement (le projet ne redistribue rien), et `beta1-assets` gardera les outils de conversion. Les crédits du client sont générés depuis ces manifestes. La liste ci-dessous reste celle du mod `base`.
 - **Modèles extraits de jeux commerciaux** (2026-12-04) : refusés, quelle que soit la licence affichée par celui qui les dépose (elle ne vaut rien) ; on regarde la page (tag « ripped », nom d'un jeu dans le titre, nomenclature interne). Écartés ainsi : un A400M (Turboprop Flight Simulator) et une AASM (War Thunder).
 - **Modèles provisoires** (2026-12-09, décision de l'utilisateur) : un asset qui manque est remplacé, en attendant le vrai, par un modèle **provisoire** modélisé par script Blender ([blender/provisoires.py](https://github.com/labatailledefrance/beta1-assets/blob/main/blender/provisoires.py) de beta1-assets), sans IA ni source (CC-BY-SA-4.0) : volumes simples aux dimensions réelles ou à celles de l'emprise du catalogue, et une texture qui le signale, un **damier magenta** et d'une teinte de la pièce. Navires en `modeles/vehicules/<nom>.p24v`, constructions en `modeles/constructions-provisoires.p24v` ; le vrai modèle trouvé, sa ligne du script est retirée. Statut « provisoire » dans les tableaux ci-dessous (l'asset reste à trouver).
-- **Bombes** (2026-12-04, décision de l'utilisateur) : pas de modèle d'AASM ; les bombes en vol restent dessinées en traits.
+- **Bombes** (2026-12-04, décision de l'utilisateur) : pas de modèle d'AASM ; les bombes en vol restent dessinées en traits. **(abandonnée)**
+- **Munitions en vol** (2026-12-10, décision de l'utilisateur ; remplace la précédente) : les **bombes**, les **missiles** et les **obus de 155 mm** en vol ont un **modèle 3D**, comme les véhicules ; les traits ne servent qu'en attendant ce modèle. Formes simples (corps, ailettes, empennage) : à défaut d'une source permise, ils sont **modélisés par le projet** dans Blender, sans IA (CC-BY-SA-4.0) ; un modèle extrait d'un jeu reste refusé. Liste dans *Munitions en vol*.
 - **Navires civils** : il en faut, pour transporter les colons (navires de colons, unités simulées, [A-15](../../OPEN-PROBLEMS.md#a-15--civils-en-métropole--colonies)) et les importations.
 
 ## Ce qui n'est pas à chercher
 
 Le jeu le génère lui-même à partir des données ou par le code :
 
-- **Bâtiments** : générés au chargement depuis la BD TOPO (B-02, P-08), avec des styles régionaux et des façades dessinées par le shader. Seuls les **monuments** fidèles (liste écrite à la main, dans un fichier de surcharges du mod `base`) et les **bâtiments de scénario** (dans le scénario), posés avec l'éditeur de scénario après la FOB Ouessant, demanderont des modèles, plus tard. Les **textures tuilables** de murs, de toits et du sol, elles, sont à trouver (voir la liste).
+- **Bâtiments** : générés au chargement depuis la BD TOPO (B-02, P-08), avec des styles régionaux et des façades dessinées par le shader. Seuls les **monuments** fidèles (liste écrite à la main, dans un fichier de surcharges du mod `base`) et les **bâtiments de scénario** (dans le scénario), posés avec l'éditeur de scénario après la FOB Ouessant, demanderont des modèles, plus tard. Les **textures tuilables** de murs, de toits et du sol, elles, sont à trouver (voir la liste, *Textures du monde*).
 - **Relief, routes, voies ferrées, cours d'eau** : tirés de l'IGN.
 - **Gravats** des bâtiments effondrés : un relief généré sur l'emprise.
 - **Symboles militaires** (APP-6) en vue stratégique : générables par code.
 - **Détails de toit** (cheminées, lucarnes, antennes) : géométrie générée par le code (B-02).
-- **Eau, traçantes** : surtout des shaders et des particules. Le **feu**, la **fumée**, les **braises** et les **explosions** sont des planches animées rendues par le projet dans Blender (voir *Effets*, [A-06](../../OPEN-PROBLEMS.md#a-06--feu)).
+- **Eau, traçantes, pluie et neige** : surtout des shaders et des particules. Le **feu**, la **fumée** et les **explosions** sont des planches animées rendues par le projet dans Blender, les **braises** des particules du GPU (voir *Effets*, [A-06](../../OPEN-PROBLEMS.md#a-06--feu)).
 
 ## Comment lire la liste
 
 - **Priorité** : **1** = nécessaire au premier prototype jouable ; **2** = cœur du jeu ; **3** = plus tard.
 - **Variantes** : les versions d'une unité partagent en général **un modèle de base** ; une variante ne change que des pièces (tourelle, armement, cabine). Il vaut mieux trouver un modèle de base propre que dix modèles disparates.
-- **Statut** : *À trouver*, *Trouvé* (candidat repéré), *Retenu*.
+- **Statut** : *À trouver*, *Trouvé* (candidat repéré), *Retenu*, *Intégré* (en jeu). *Provisoire* : damier magenta en attendant (voir les décisions) ; *en attendant* : un asset intégré mais en dessous du niveau visé (bouche-trou de Quaternius, effet du shader) sert jusqu'au vrai, qui reste à trouver.
 - Pour chaque asset retenu, noter : **source, auteur, licence, URL, modifications**. Dans le mod `base` (vérifié en CI), seules les licences **CC0-1.0, CC-BY-3.0, CC-BY-4.0, CC-BY-NC-4.0 et OFL-1.1** sont acceptées (CC-BY-NC-4.0 : le projet n'a aucun usage commercial, un fork commercial devrait remplacer ces assets) : le jeu déployé sert les assets aux joueurs ; tout autre asset est éliminé, sauf **autorisation de son auteur** (`LicenseRef-autorisation-auteur` au manifeste, licence d'origine notée : cas des modèles militaires de rran81, Sketchfab) ([F-05](../../OPEN-PROBLEMS.md#f-05--licence)).
 
 ----
@@ -42,36 +43,36 @@ Un seul squelette humain partagé par tous les personnages permet de réutiliser
 
 | Asset | Variantes à couvrir | Priorité | Statut |
 |---|---|---|---|
-| Soldat | Tenue de combat, casque, gilet ; sac ; Légion étrangère (képi blanc hors combat, à vérifier) ; forces spéciales | 1 | À trouver |
+| Soldat | Tenue de combat, casque, gilet ; sac ; Légion étrangère (képi blanc hors combat, à vérifier) ; forces spéciales ; équipements des fiches d'infanterie : poste radio dorsal (opérateur radio / JTAC), tenue de camouflage (tireurs de précision et d'élite), lance-roquettes (grenadier antichar), lance-flammes porté (spécialiste incendiaire), drone et sa station (télépilote) | 1 | À trouver ; en attendant, « SWAT » de Quaternius (poly.pizza, CC0-1.0), treillis reteint, intégré pour toute l'infanterie (fusilier, chef de groupe, mitrailleur, sapeur, équipier sanitaire) |
 | Zombie | Plusieurs silhouettes (homme, femme, tenues civiles déchirées) ; zombie en feu | 1 | Trouvé : quatre tenues d'homme de Quaternius (Casual, Worker, Farmer, Adventurer ; poly.pizza, CC0-1.0), en jeu dans le client (animations précalculées en textures) ; femmes et zombie en feu à trouver ; à confronter au niveau de Project Zomboid |
 | Civil (colon) | Hommes, femmes ; tenue civile, vêtements chauds | 2 | À trouver |
 | Ouvrier du génie civil | Gilet de chantier, casque | 2 | À trouver |
 | Gendarme, policier | Uniformes | 2 | À trouver |
 | Sapeur-pompier | Tenue de feu, casque | 2 | À trouver |
-| Équipe sanitaire | Combinaison de protection, masque | 2 | À trouver |
+| Équipe sanitaire | Combinaison de protection, masque | 2 | À trouver ; en attendant, l'équipier sanitaire a le modèle du soldat |
 | Personnel de santé | Blouse, tenue de bloc | 3 | À trouver |
 | Milicien | Tenue civile, brassard, arme sommaire | 3 | À trouver |
 | Blessé, amputé | Pansements ; béquilles | 3 | À trouver |
 
 ### Animations
 
-| Animation | Pour qui | Priorité |
-|---|---|---|
-| Attente, marche, course | Tous | 1 |
-| Tir debout, accroupi, couché | Soldats, gendarmes, miliciens | 1 |
-| Rechargement | Soldats | 2 |
-| Lancer de grenade | Soldats | 2 |
-| Tir au lance-roquettes, épaule | Grenadier / antichar | 2 |
-| Mitrailleuse sur trépied, à deux | Mitrailleur | 2 |
-| Mort, chute ; corps au sol | Tous (les corps sont générés à l'affichage) | 1 |
-| Course de zombie, bras tendus | Zombie | 1 |
-| Attaque, agrippement | Zombie | 1 |
-| Escalade, entassement | Zombie (franchissement d'obstacles) | 2 |
-| Combustion (zombie qui avance en feu) | Zombie | 3 |
-| Travail : pelle, marteau, porter une charge | Sapeurs, ouvriers | 2 |
-| Brancard à deux, porter un corps | Sanitaires, infirmiers | 2 |
-| Lance à incendie | Pompiers | 3 |
-| Lance-flammes | Spécialiste incendiaire | 3 |
+| Animation | Pour qui | Priorité | Statut |
+|---|---|---|---|
+| Attente, marche, course | Tous | 1 | Zombies : intégrées (Quaternius) ; soldat : attente et course intégrées, marche à trouver ; autres : à trouver |
+| Tir debout, accroupi, couché | Soldats, gendarmes, miliciens | 1 | Debout intégré (soldat, Quaternius) ; accroupi et couché à trouver |
+| Rechargement | Soldats | 2 | À trouver |
+| Lancer de grenade | Soldats | 2 | À trouver |
+| Tir au lance-roquettes, épaule | Grenadier / antichar | 2 | À trouver |
+| Mitrailleuse sur trépied, à deux | Mitrailleur | 2 | À trouver |
+| Mort, chute ; corps au sol | Tous (les corps sont générés à l'affichage) | 1 | Mort intégrée (zombies, soldat) |
+| Course de zombie, bras tendus | Zombie | 1 | Intégrée (bras tendus ajoutés par `blender/personnages.py`) |
+| Attaque, agrippement | Zombie | 1 | Attaque intégrée (coup de poing de Quaternius) ; agrippement à trouver |
+| Escalade, entassement | Zombie (franchissement d'obstacles) | 2 | À trouver |
+| Combustion (zombie qui avance en feu) | Zombie | 3 | À trouver |
+| Travail : pelle, marteau, porter une charge | Sapeurs, ouvriers | 2 | À trouver |
+| Brancard à deux, porter un corps | Sanitaires, infirmiers | 2 | À trouver |
+| Lance à incendie | Pompiers | 3 | À trouver |
+| Lance-flammes | Spécialiste incendiaire | 3 | À trouver |
 
 ## 2. Armes portées
 
@@ -79,7 +80,7 @@ Petits modèles accrochés à la main du personnage.
 
 | Asset | Priorité | Statut |
 |---|---|---|
-| Fusil d'assaut HK416F (avec et sans lance-grenades de 40 mm) | 1 | À trouver |
+| Fusil d'assaut HK416F (avec et sans lance-grenades de 40 mm) | 1 | À trouver ; en attendant, « Assault Rifle » de Quaternius (poly.pizza, CC0-1.0), intégré, porté par toute l'infanterie (mitrailleur compris) |
 | Pistolet Glock 17 | 3 | À trouver |
 | Mitrailleuse légère Minimi | 2 | À trouver |
 | Mitrailleuse MAG 58 sur trépied | 2 | À trouver |
@@ -209,15 +210,17 @@ Chaque construction a une barre de vie : prévoir un état **endommagé** si le 
 | Dépôt de carburant (citernes souples ou fixes ; FOB Ouessant) | 1 | À trouver |
 | Dépôt de munitions (conteneurs dans un merlon ; FOB Ouessant) | 1 | À composer : conteneurs maritimes dans un merlon de gabions (voir ci-dessus et section 7) |
 | Atelier de maintenance (hangar) | 3 | À trouver |
-| Hôpital de campagne (tentes, conteneurs ; FOB Ouessant) | 1 | À trouver |
+| Hôpital de campagne (tentes, conteneurs ; FOB Ouessant) | 1 | À trouver ; au catalogue, dessiné en traits en attendant |
 | Tente (FOB Ouessant ; bâtie aussi en jeu par l'infanterie) | 1 | À trouver ; **provisoire** en attendant (damier) |
 | Filet de camouflage (FOB Ouessant) | 1 | À trouver ; **provisoire** en attendant (damier) |
 | Abri modulaire : conteneur aménagé (FOB Ouessant) | 1 | À trouver |
-| Emplacement d'avion : dalle et marquage au sol (FOB Ouessant) | 1 | À modéliser par le projet |
+| Emplacement d'avion : dalle et marquage au sol (FOB Ouessant) ; chasseur et gros porteur | 1 | À modéliser par le projet ; au catalogue, dessiné en traits en attendant |
 | Groupe électrogène | 3 | À trouver |
 | Point de traitement de l'eau | 3 | À trouver |
 | Fosse commune | 3 | Peut-être généré (relief) |
 | Bûcher d'incinération | 3 | À trouver |
+| Barricade d'épaves | 2 | Épaves des véhicules civils (section 3) |
+| Piste sommaire (terre compactée, pour A400M et C-130) | 3 | À trouver : texture ou dalle |
 
 ## 7. Cargaisons et objets
 
@@ -235,16 +238,30 @@ Le modèle de données emballe les ressources : conteneurs, palettes, caisses, l
 | Sac mortuaire | 2 | À trouver |
 | Mobilier urbain : lampadaire, feu tricolore, abribus, poubelle, banc, panneaux (semé par le client le long des rues, par hachage, comme les arbres ; sans effet en jeu) | 3 | À trouver |
 
+## Munitions en vol
+
+Une bombe, un missile ou un obus de 155 mm apparaît en vol comme une unité, que la caméra suit comme un véhicule : il a un **modèle 3D** (décision du 2026-12-10). Un modèle de base par famille ; les variantes ne changent que le marquage. Noms des munitions : ceux de [RESOURCES.md](../resources/RESOURCES.md).
+
+| Asset | Variantes à couvrir | Priorité | Statut |
+|---|---|---|---|
+| Bombe AASM Hammer | AASM Hammer, AASM Hammer incendiaire (arme fictive : même corps, marquage propre) ; kit à vérifier | 1 | À trouver ou à modéliser par le projet ; dessinée en traits en attendant ; une AASM extraite d'un jeu, écartée |
+| Obus de 155 mm | Obus de 155 mm explosif, fumigène, éclairant, BONUS, guidé | 1 | À trouver ou à modéliser par le projet ; dessiné en traits en attendant |
+| Bombe GBU | Modèles à vérifier | 3 | À trouver |
+| Missiles antichars | Akeron MP, Hellfire, HOT | 2 | À trouver |
+| Missiles sol-air et air-air | Mistral, VT1, MICA, Meteor, Aster 15, Aster 30 | 2 | À trouver |
+| Missiles antinavires et de croisière | Exocet, MdCN, SCALP | 3 | À trouver |
+| Armes nucléaires | ASMP-A, M51 | 3 | À trouver |
+
 ## 8. Végétation
 
 Les arbres sont placés au chargement depuis les données ([B-04](../../OPEN-PROBLEMS.md#b-04--végétation)). Le feu brûle la végétation par cases de 2 m : les arbres d'une case qui a brûlé prennent un état **brûlé**.
 
 | Asset | Variantes à couvrir | Priorité | Statut |
 |---|---|---|---|
-| Arbre feuillu | Chêne, hêtre, frêne, châtaignier, platane, bouleau, tilleul, peuplier ; fruitiers : pommier, poirier, olivier ; brûlé | 1 | Modélisé par le projet (CC-BY-SA-4.0, [blender/arbres.py](https://github.com/labatailledefrance/beta1-assets/blob/main/blender/arbres.py), sans source ni IA ; décision du 2026-12-03, rendu validé, format v2 ; statut définitif à la fusion de la PR `arbres` de beta1-assets) ; état brûlé : une version par essence (même squelette, sans feuillage ni rameaux fins, écorce calcinée) |
-| Conifère | Sapin, épicéa, pin maritime, pin sylvestre ; brûlé | 1 | Modélisé par le projet (CC-BY-SA-4.0, [blender/arbres.py](https://github.com/labatailledefrance/beta1-assets/blob/main/blender/arbres.py), sans source ni IA ; décision du 2026-12-03, rendu validé, format v2 ; statut définitif à la fusion de la PR `arbres` de beta1-assets) ; état brûlé : une version par essence (même squelette, sans feuillage ni rameaux fins, écorce calcinée) |
-| Haie, buisson | Noisetier | 2 | Modélisé par le projet (CC-BY-SA-4.0, [blender/arbres.py](https://github.com/labatailledefrance/beta1-assets/blob/main/blender/arbres.py), sans source ni IA ; décision du 2026-12-03, rendu validé, format v2 ; statut définitif à la fusion de la PR `arbres` de beta1-assets) ; état brûlé : une version par essence (même squelette, sans feuillage ni rameaux fins, écorce calcinée) |
-| Végétation tropicale (outre-mer) | Fromager, manguier, flamboyant, arbre de forêt tropicale, cocotier, palmier royal, bananier, palmier en éventail | 3 | Modélisé par le projet (CC-BY-SA-4.0, [blender/arbres.py](https://github.com/labatailledefrance/beta1-assets/blob/main/blender/arbres.py), sans source ni IA ; décision du 2026-12-03, rendu validé, format v2 ; statut définitif à la fusion de la PR `arbres` de beta1-assets) ; état brûlé : une version par essence (même squelette, sans feuillage ni rameaux fins, écorce calcinée) |
+| Arbre feuillu | Chêne, hêtre, frêne, châtaignier, platane, bouleau, tilleul, peuplier ; fruitiers : pommier, poirier, olivier ; brûlé | 1 | Modélisé par le projet (CC-BY-SA-4.0, [blender/arbres.py](https://github.com/labatailledefrance/beta1-assets/blob/main/blender/arbres.py), sans source ni IA ; décision du 2026-12-03, rendu validé, format v2 ; intégré) ; état brûlé : une version par essence (même squelette, sans feuillage ni rameaux fins, écorce calcinée) |
+| Conifère | Sapin, épicéa, pin maritime, pin sylvestre ; brûlé | 1 | Modélisé par le projet (CC-BY-SA-4.0, [blender/arbres.py](https://github.com/labatailledefrance/beta1-assets/blob/main/blender/arbres.py), sans source ni IA ; décision du 2026-12-03, rendu validé, format v2 ; intégré) ; état brûlé : une version par essence (même squelette, sans feuillage ni rameaux fins, écorce calcinée) |
+| Haie, buisson | Noisetier | 2 | Modélisé par le projet (CC-BY-SA-4.0, [blender/arbres.py](https://github.com/labatailledefrance/beta1-assets/blob/main/blender/arbres.py), sans source ni IA ; décision du 2026-12-03, rendu validé, format v2 ; intégré) ; état brûlé : une version par essence (même squelette, sans feuillage ni rameaux fins, écorce calcinée) |
+| Végétation tropicale (outre-mer) | Fromager, manguier, flamboyant, arbre de forêt tropicale, cocotier, palmier royal, bananier, palmier en éventail | 3 | Modélisé par le projet (CC-BY-SA-4.0, [blender/arbres.py](https://github.com/labatailledefrance/beta1-assets/blob/main/blender/arbres.py), sans source ni IA ; décision du 2026-12-03, rendu validé, format v2 ; intégré) ; état brûlé : une version par essence (même squelette, sans feuillage ni rameaux fins, écorce calcinée) |
 
 ### Textures du monde
 
@@ -252,9 +269,9 @@ Textures **tuilables**, ramenées autour de leur moyenne (la teinte vient du jeu
 
 | Asset | Variantes à couvrir | Priorité | Statut |
 |---|---|---|---|
-| Murs | Pierre, granite, brique, crépi, béton, bois, tôle, colombages | 1 | À trouver |
-| Toits | Ardoise, tuile plate, tuile canal, zinc, tôle, béton | 1 | À trouver |
-| Sol | Herbe, champ, forêt, sable, asphalte, pavés, terre | 1 | À trouver |
+| Murs | Pierre, granite, brique, crépi, béton, bois, tôle, colombages | 1 | Intégrés (Poly Haven, CC0-1.0, `batiments.p24t`) : pierre, meulière, enduit (crépi, béton, aggloméré), brique, bois ; granite et colombages à trouver |
+| Toits | Ardoise, tuile plate, tuile canal, zinc, tôle, béton | 1 | Intégrés (Poly Haven, CC0-1.0, `batiments.p24t`) : tuiles (une texture pour la plate et la canal), ardoise, tôle et zinc (une texture), béton (toit-terrasse) ; tuile canal et zinc propres à trouver |
+| Sol | Herbe, champ, forêt, sable, asphalte, pavés, terre | 1 | Intégrés (Poly Haven, CC0-1.0, `sol.p24t`) : herbe, terre, sous-bois, lande, sable, roche, asphalte, pavés ; champ (cultures) à trouver |
 
 
 ## Effets
@@ -263,24 +280,29 @@ Planches animées (flipbooks) rendues par le projet dans Blender, depuis des sim
 
 | Effet | Usage | Priorité | Statut |
 |---|---|---|---|
-| Flammes au sol | cases de végétation en feu | 1 | À rendre (Blender, Mantaflow) |
-| Flammes de cime | sommet des arbres des cases en feu | 1 | À rendre |
-| Fumée | panache des incendies, poussé par le vent | 1 | À rendre |
-| Braises | étincelles au vent | 1 | Calculées par le GPU, texture à rendre |
-| Explosion | bombe, bombe incendiaire, obus | 1 | À rendre |
+| Flammes au sol | cases de végétation en feu | 1 | Intégrées : planche de flammes de [blender/effets.py](https://github.com/labatailledefrance/beta1-assets/blob/main/blender/effets.py) (Mantaflow) |
+| Flammes de cime | sommet des arbres des cases en feu | 1 | Intégrées (même planche) |
+| Fumée | panache des incendies, poussé par le vent | 1 | Intégrée : planche de fumée de `blender/effets.py` |
+| Braises | étincelles au vent | 1 | Intégrées : calculées et dessinées par le GPU, sans planche |
+| Explosion | bombe, bombe incendiaire, obus | 1 | À rendre ; en attendant, boule de feu et fumée dessinées par le shader |
 | Départ du coup | tir du CAESAR (opération Roscanvel) | 1 | À rendre |
+| Écran de fumée | Grenades fumigènes, obus fumigènes (mortier, 155 mm) | 2 | À rendre |
+| Gaz lacrymogène | Grenades lacrymogènes | 3 | À rendre |
+| Obus éclairant | fusée sous parachute et sa lumière (obus de mortier et de 155 mm éclairants) | 3 | À rendre |
+| Explosion nucléaire | boule de feu et champignon (ASMP-A, M51) | 3 | À rendre |
 
 ## 9. Sons
 
 | Asset | Variantes à couvrir | Priorité | Statut |
 |---|---|---|---|
-| Tirs d'armes légères | Par arme (HK416F, Minimi, MAG 58, Hécate II…), proche et lointain | 1 | À trouver |
-| Explosions | Grenade, obus, roquette, bombe ; proche et lointain | 1 | À trouver |
-| Zombies | Cris isolés, râles, rumeur de foule, course | 1 | À trouver |
-| Moteurs | Véhicule à roues, chenillé, camion, hélicoptère, avion à réaction, turbopropulseur, navire | 2 | À trouver |
+| Tirs d'armes légères | Par arme (HK416F, Minimi, MAG 58, Hécate II…), proche et lointain | 1 | À trouver ; en attendant, trois tirs de fusil et deux de mitrailleuse (OpenGameArt, CC0-1.0), intégrés |
+| Explosions | Grenade, obus, roquette, bombe ; proche et lointain | 1 | Une proche et une lointaine intégrées (OpenGameArt, CC0-1.0), dont les coups de canon de 25 et 120 mm sont tirés ; une par type à trouver |
+| Artillerie | Départ du coup de 155 mm, sifflement de l'obus en vol | 1 | À trouver (opération Roscanvel) |
+| Zombies | Cris isolés, râles, rumeur de foule, course | 1 | Dix cris et râles intégrés (OpenGameArt, CC0-1.0) ; rumeur de foule et course à trouver |
+| Moteurs | Véhicule à roues, chenillé, camion, hélicoptère, avion à réaction (et postcombustion), turbopropulseur, navire | 2 | Un moteur pour tous les véhicules (OpenGameArt, CC0-1.0), rotor et réacteur synthétisés par le projet, intégrés ; chenillé, camion, postcombustion, turbopropulseur et navire à trouver |
 | Chantier | Pelle, marteau, engin, scie | 3 | À trouver |
 | Feu | Incendie, lance-flammes | 3 | À trouver |
-| Ambiance | Vent, pluie, ville vide, mer, oiseaux | 2 | À trouver |
+| Ambiance | Vent, pluie, ville vide, mer, oiseaux | 2 | Vent et mer intégrés (OpenGameArt, CC0-1.0) ; pluie, ville vide et oiseaux à trouver |
 | Radio | Bruits de transmission | 3 | À trouver |
 | Interface | Clic, ordre donné, alerte, vote | 2 | À trouver |
 | Explosion nucléaire | — | 3 | À trouver |
@@ -290,10 +312,10 @@ Planches animées (flipbooks) rendues par le projet dans Blender, depuis des sim
 
 | Asset | Priorité | Statut |
 |---|---|---|
-| Police de caractères (OFL-1.1 ou CC0-1.0, accents français) | 1 | À trouver |
+| Police de caractères (OFL-1.1 ou CC0-1.0, accents français) | 1 | Intégrées : VT323, Jersey 10 (titres) et DotGothic16 (OFL-1.1) |
 | Icônes des ordres (déplacer, attaquer, patrouille, axe de frappe, se poser, vol stationnaire, embarquer, débarquer, construire, charger, décharger…) | 1 | À trouver |
 | Icônes des ressources (une par ressource de [RESOURCES.md](../resources/RESOURCES.md)) | 2 | À trouver |
-| Icônes des lieux (CTM, FOB, CNPE, barrage, base aérienne, aérodrome, gare, port, mairie, survivants, base et dépôt militaires, raffinerie et dépôt pétrolier, usine d'armement, hôpital, eau potable) | 2 | À trouver |
+| Icônes des lieux (CTM, FOB, CNPE, barrage, base aérienne, aérodrome, gare, port, mairie, survivants, base et dépôt militaires, raffinerie et dépôt pétrolier, usine d'armement, hôpital, eau potable) | 2 | À trouver ; en attendant, disques de couleur dessinés par le client |
 | Symboles des couches dynamiques (coupures, ponts à charge limitée, ports minés, alertes, météo, régions électriques) | 2 | À trouver |
 | Curseurs | 2 | À trouver |
 
