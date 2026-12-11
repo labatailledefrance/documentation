@@ -276,7 +276,7 @@ Textures **tuilables**, ramenées autour de leur moyenne (la teinte vient du jeu
 
 ## Effets
 
-Planches animées (flipbooks) rendues par le projet dans Blender, depuis des simulations Mantaflow de feu et de fumée ([A-06](../../OPEN-PROBLEMS.md#a-06--feu), [E-01](../../OPEN-PROBLEMS.md#e-01--volume-de-contenu)) : niveau de Factorio.
+Planches animées (flipbooks) rendues par le projet dans Blender, depuis des simulations Mantaflow de feu, de fumée et d'explosion ([A-06](../../OPEN-PROBLEMS.md#a-06--feu), [E-01](../../OPEN-PROBLEMS.md#e-01--volume-de-contenu)) : niveau de Factorio.
 
 | Effet | Usage | Priorité | Statut |
 |---|---|---|---|
@@ -284,8 +284,8 @@ Planches animées (flipbooks) rendues par le projet dans Blender, depuis des sim
 | Flammes de cime | sommet des arbres des cases en feu | 1 | Intégrées (même planche) |
 | Fumée | panache des incendies, poussé par le vent | 1 | Intégrée : planche de fumée de `blender/effets.py` |
 | Braises | étincelles au vent | 1 | Intégrées : calculées et dessinées par le GPU, sans planche |
-| Explosion | bombe, bombe incendiaire, obus | 1 | À rendre ; en attendant, boule de feu et fumée dessinées par le shader |
-| Départ du coup | tir du CAESAR (opération Roscanvel) | 1 | À rendre |
+| Explosion | bombe, bombe incendiaire, obus | 1 | Intégrée : planche d'explosion de `blender/effets.py` (boule de feu, puis fumée qui monte), jouée une fois à la taille du souffle, plus longue et plus rouge pour une munition incendiaire |
+| Départ du coup | tir du CAESAR (opération Roscanvel) | 1 | Intégré : la planche d'explosion, petite et brève, à la bouche du canon, fumée plus claire ; reste le recul de la pièce |
 | Écran de fumée | Grenades fumigènes, obus fumigènes (mortier, 155 mm) | 2 | À rendre |
 | Gaz lacrymogène | Grenades lacrymogènes | 3 | À rendre |
 | Obus éclairant | fusée sous parachute et sa lumière (obus de mortier et de 155 mm éclairants) | 3 | À rendre |
