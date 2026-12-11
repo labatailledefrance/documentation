@@ -20,6 +20,7 @@ Tous publics, dans l'organisation [`labatailledefrance`](https://github.com/laba
 | [beta1-helm](https://github.com/labatailledefrance/beta1-helm) | Chart `game` : un monde sur Kubernetes (serveur, tiles et assets avec leurs Jobs de production, serveur de données, ingress, NetworkPolicies) |
 | [documentation](https://github.com/labatailledefrance/documentation) | Conception du jeu (ce dépôt) |
 | [prototypes](https://github.com/labatailledefrance/prototypes) | Prototypes techniques jetables (P-00 à P-26), dont on porte le code |
+| [analyse](https://github.com/labatailledefrance/analyse) | Outils d'analyse du code, pour préparer le rewrite qui suivra la beta 1 : graphe d'appels et graphe ECS des dépôts Rust (index SCIP de rust-analyzer), dans une base DuckDB qu'on interroge en ligne de commande ou en SQL |
 | [agent](https://github.com/labatailledefrance/agent) | Configuration de Claude Code (instructions, skills, agents) |
 
 Dépendances entre dépôts :
@@ -151,6 +152,15 @@ Le monde officiel tourne sur `srv.labatailledefrance.fr` (k3s, ingress Traefik),
 2. Vérifier les signatures du chart et des quatre images avec **cosign ≥ 3** (la version des distributions ne lit pas les signatures en bundle OCI).
 3. Sur srv : `KUBECONFIG=/etc/rancher/k3s/k3s.yaml helm upgrade game oci://ghcr.io/labatailledefrance/charts/game …`, images **par digest**.
 4. Si le protocole a changé (fingerprint de `beta1-common`), publier en même temps une **release du client** (tag `v*` de `beta1-client`) : les anciens clients affichent « Nouvelle version du jeu » et ne se connectent plus. L'éditeur de scénario passe ensuite à ce client (PR, puis release, tag `v*` de `beta1-editor`).
+
+### Preprod
+
+À côté du monde officiel, une **preprod** tourne sur le même serveur : `preprod.labatailledefrance.fr`, namespace `labatailledefrance-preprod`, même chart `game`. Tout ce qui se développe y est essayé avant la prod, qui n'est mise à jour que par une décision explicite.
+
+- **Sans registre ni CI** : les images sont construites sur le poste du développeur depuis la branche en cours des clones (mêmes Dockerfile qu'en CI), exportées (`docker save`) et importées directement dans le containerd de k3s (`k3s ctr images import --base-name preprod.local/<image> --digests`), puis référencées **par digest**, comme en prod. Le chart vient du clone de `beta1-helm`. Ces images ne sont ni signées ni publiées : elles ne quittent pas srv.
+- **Un composant à la fois** : seul le composant reconstruit change d'image ; les autres gardent la leur. Une nouvelle image du serveur remet le monde de la preprod à zéro ; une nouvelle image de la chaîne ou des assets refait sa publication.
+- **Données copiées de la prod par reflink** : à la création, les volumes `sources`, `tiles`, `assets` et `meteo` de la prod ont été copiés en copie sur écriture (XFS, `cp --reflink=always`). C'est instantané, ça ne prend aucune place tant que rien ne change, et les deux copies restent isolées, comme un clone ZFS. Les publications de la prod (mêmes entrées, donc même identifiant) sont reconnues par les Jobs de la preprod, qui ne refont rien.
+- Le client compilé depuis un clone se connecte à la preprod avec `LBDF_SERVEUR=https://preprod.labatailledefrance.fr`.
 
 ### Tiles et assets
 
