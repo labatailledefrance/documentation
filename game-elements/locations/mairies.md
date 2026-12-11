@@ -59,7 +59,7 @@ L'état est une simple fonction de la situation, recalculée à chaque changemen
 - État = fonction de la situation : moins de 10 colons dans la mairie → rouge ; sinon un zombie sur la surface → jaune ; sinon bleu.
 - Un zombie arrivé par migration entre tiles inertes compte.
 - Paris, Lyon, Marseille : chaque mairie d'arrondissement est rattachée à son arrondissement par sa position (dans son polygone), son code INSEE étant celui de la commune (P-07).
-- (2026-12-08, recommandation adoptée par défaut, révisable) La mairie garde aussi les **Matériaux de construction** : les chantiers à portée y prennent les leurs, comme à tout dépôt.
+- (2026-12-08, recommandation adoptée par défaut, révisable) La mairie garde aussi les **Matériaux de construction** : les chantiers proches, même hors de son rayon, y prennent les leurs, comme à tout dépôt.
 
 ## Questions ouvertes
 

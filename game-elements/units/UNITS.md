@@ -76,7 +76,7 @@ Le joueur ne pilote pas les aéronefs. Il leur donne des ordres :
 - **Embarquer et débarquer** : clic droit sur un aéronef posé, les soldats choisis y montent ; posé, il débarque tous ses passagers à côté de lui ([SYSTEMES](../systemes/SYSTEMES.md#véhicules)).
 - **Waypoints** : trajet point par point.
 - **Patrouilles stationnaires** : trajectoire précise au-dessus d'une zone (cercle, huit, hippodrome…).
-- **Axes de frappe** : droite de longueur arbitraire le long de laquelle l'appareil tire, bombarde ou largue (parachutistes, matériel, eau).
+- **Axes de frappe** : droite de longueur arbitraire le long de laquelle l'appareil tire, bombarde ou largue (parachutistes, matériel, eau). Il ne prend l'axe qu'**aligné dessus**, en amont du premier point ; arrivé à contre-sens, il va faire demi-tour plus en amont (2026-12-11). Le fret ne se largue qu'à l'aplomb de l'axe, sinon il refait un passage ([SYSTEMES.md](../systemes/SYSTEMES.md#largages)).
 
 ### Efficacité réaliste
 

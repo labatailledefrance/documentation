@@ -48,12 +48,12 @@ Chaque occupant est un soldat individuel, commandable une fois descendu (à bord
 ## Mobilité
 
 - Routier et tout-terrain moyen.
-- Transportable par : A400M (certaines versions).
+- Transportable par : A400M (certaines versions), EDA-R ([engins de débarquement](../naval/engins-de-debarquement.md)).
 - Classe d'itinéraire : camion ([classes d'itinéraire](../UNITS.md#classes-ditinéraire)).
 
 ## Interactions
 
-- **Dépôt mobile** : arrêté près d'une unité, le camion la ravitaille seul, dans un rayon court (munitions jusqu'à la dotation, carburant) ; seuls les véhicules qui ont une charge utile au catalogue, dont le GBC 180, emportent du fret (beta 1, D-05).
+- **Dépôt mobile** : arrêté près d'une unité, le camion la ravitaille seul, dans un rayon court (munitions jusqu'à la dotation, carburant) ; à l'arrêt, il fournit aussi les matériaux d'un chantier proche, même hors de ce rayon (2026-12-11, [CONSTRUCTIONS.md](../../constructions/CONSTRUCTIONS.md)) ; seuls les véhicules qui ont une charge utile au catalogue, dont le GBC 180, emportent du fret (beta 1, D-05).
 - Ravitaille : toutes les unités terrestres.
 - Les convois doivent être escortés.
 
