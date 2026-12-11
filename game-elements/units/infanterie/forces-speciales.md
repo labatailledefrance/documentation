@@ -39,6 +39,7 @@
 - Le sauvetage des poches de survivants est leur orientation, **pas une exclusivité** : toute unité peut secourir une poche ([survivants](../../locations/survivants.md)).
 - **Formation** : à partir de **soldats réguliers d'expérience élevée**, dans un camp d'entraînement tenu ([bases militaires](../../locations/bases-militaires.md)), en un temps **long** (2026-11-29 ; origine et durée : recommandation adoptée par défaut, révisable).
 - (2026-12-10, mise en œuvre de la beta 1) Une **arme silencieuse**, qu'on entend bien moins loin ; comme tout le monde, aucune expérience au départ ([A-18](../../../OPEN-PROBLEMS.md#a-18--chaîne-sanitaire--blessures-et-usure)) ; les explosifs viendront avec la destruction d'infrastructures.
+- (2026-12-11, décision de l'utilisateur) Un soldat formé aux forces spéciales **garde son expérience** ([A-18](../../../OPEN-PROBLEMS.md#a-18--chaîne-sanitaire--blessures-et-usure)).
 
 ## Questions ouvertes
 

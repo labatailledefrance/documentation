@@ -13,7 +13,7 @@
 - **Hélicoptères** : point de départ et de ravitaillement des hélicoptères de la division de débarquement, à portée de toute la Bretagne.
 - **Soins** : les blessés de la tête de pont y sont évacués par hélicoptère ou par bateau.
 - **Stocks avancés** : premier dépôt de la reconquête, réapprovisionné par la flotte de transport.
-- Elle s'ajoute à la force d'invasion qui attend au large de la Normandie ; elle n'en est pas une partie.
+- Elle s'ajoute à la force d'invasion qui attend au large de la Normandie ; elle n'en est pas une partie. Elle accueille pourtant, tant que toute la flotte de débarquement n'est pas simulée, le **parc de véhicules** de cette force (ci-dessous).
 
 ## Ce qui y est installé au début
 
@@ -23,7 +23,8 @@ Recommandation adoptée par défaut, révisable ; quantités dans le scénario d
 - Sur l'aérodrome : un **emplacement d'avion** sous chaque Rafale, dans les alvéoles de HESCO, des **zones de poser hélicoptère** et un **dépôt de carburant** (F-34), avec un **dépôt de munitions** pour les hélicoptères (30×113 mm, Roquettes de 68 mm, Hellfire, Mistral) ([CONSTRUCTIONS](../constructions/CONSTRUCTIONS.md)).
 - **Deux [hôpitaux de campagne](../units/soutien/hopital-de-campagne.md)**, avec leur personnel, et des [équipes sanitaires](../units/soutien/equipes-sanitaires.md).
 - **Dépôt avancé**, dans la **mairie d'Ouessant**, qui fait office de dépôt par défaut comme toute mairie ([mairies](mairies.md)) : Rations de combat, Eau potable, Matériel médical, Médicaments, Sang et produits sanguins, 5,56×45 mm OTAN, 7,62×51 mm OTAN, F-34, Gazole routier pour les groupes électrogènes ; niveau **moyen**.
-- **Groupe de combat de départ** : celui du scénario officiel, posé dans le bourg de Lampaul ([G-06](../../OPEN-PROBLEMS.md#g-06--état-initial-du-monde)).
+- **Groupe de combat de départ** : le premier groupe du scénario officiel, près de l'aérodrome ; la caméra de départ s'y pose ([G-06](../../OPEN-PROBLEMS.md#g-06--état-initial-du-monde)).
+- **Parc de véhicules** (2026-12-11) : un exemplaire de chaque véhicule terrestre qui a un modèle 3D, en ligne face à la piste, un groupe de combat, un groupe du génie et leur dépôt sans modèle ; ce sont les forces de l'ancienne tête de pont d'Utah Beach ([G-06](../../OPEN-PROBLEMS.md#g-06--état-initial-du-monde)).
 - **Garnison** : une compagnie de la **brigade de garnison** (fantassins ordinaires) ; un détachement de la **brigade portuaire** tient le port de l'île ([ports](ports.md)) ; des [sapeurs](../units/infanterie/sapeur.md) pour les constructions.
 - **Drones** : une équipe de [télépilotes](../units/infanterie/telepilote.md) et ses drones tactiques, pour reconnaître la côte et Brest ; un drone [Spy'Ranger](../units/aerien/spyranger.md), unité aérienne.
 - **Avions** (2026-12-01, demande de l'utilisateur ; **quatre** depuis le 2026-12-04, décision de l'utilisateur) : quatre [Rafale C](../units/aerien/rafale.md) avec six AASM Hammer incendiaires (arme fictive), chacun sur un **emplacement** bâti au départ, rattaché à la piste en dur de l'aérodrome (2026-12-04) ; le dépôt de l'aérodrome (dépôt sans modèle du scénario, provisoire, D-05) tient des bombes de rechange des deux sortes.
@@ -51,6 +52,7 @@ Recommandation adoptée par défaut, révisable ; quantités dans le scénario d
 - (2026-12-03) Les **hôpitaux de campagne** et les **dépôts de carburant et de munitions** de l'aérodrome sont des **constructions bâties au départ** (modèle, barre de vie) ; un dépôt bâti **porte ses stocks** ([D-05](../../OPEN-PROBLEMS.md#d-05--inspection-de-la-cargaison)). Tant que le dépôt de carburant n'a pas de modèle, le dépôt de F-34 de l'aérodrome reste un dépôt du scénario sans modèle (`[[scenario.depots]]`), et les munitions de l'aérodrome (bombes, puis obus, roquettes et missiles des hélicoptères) y restent aussi.
 - (2026-12-04) **Avions du scénario** : chacun prend l'emplacement libre le plus proche de sa position ; sans emplacement libre, le scénario est refusé au démarrage, comme une construction sur une case occupée. Un **emplacement** est bâti au départ sous chaque Rafale, dans les alvéoles de HESCO ([bases aériennes](bases-aeriennes.md#décisions)).
 - (2026-12-03) La FOB n'est plus écrite par la chaîne de données dans les lieux : elle vient du scénario, et le serveur l'envoie au client au handshake, comme les poches de survivants ([C-02](../../OPEN-PROBLEMS.md#c-02--niveaux-de-vue)).
+- (2026-12-11, décision de l'utilisateur) La tête de pont d'Utah Beach est **retirée** : ses forces sont posées à Ouessant, en **parc de véhicules** face à la piste, avec leur dépôt ; il reste tant que toute la flotte de débarquement n'est pas simulée ([G-06](../../OPEN-PROBLEMS.md#g-06--état-initial-du-monde)).
 
 ## Questions ouvertes
 
