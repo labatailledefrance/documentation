@@ -37,4 +37,4 @@
 
 - Les constructions possibles et leurs matériaux sont décrits dans [CONSTRUCTIONS.md](../../constructions/CONSTRUCTIONS.md).
 - **Bâtir** (2026-12-02, recommandation adoptée par défaut, révisable) : envoyé bâtir une zone, le sapeur y choisit lui-même un chantier ouvert et travaille au bord de son emprise, puis passe au suivant ([CONSTRUCTIONS.md](../../constructions/CONSTRUCTIONS.md#décisions)).
-- **Beta 1** : les sapeurs bâtissent seuls HESCO, murs Bremer, conteneurs et emplacements d'avion, sans engin, en attendant les engins du génie ; un groupe du génie (un chef de groupe, sept sapeurs) tient la tête de pont d'Utah Beach.
+- **Beta 1** : les sapeurs bâtissent seuls HESCO, murs Bremer, conteneurs et emplacements d'avion, sans engin, en attendant les engins du génie ; un groupe du génie (un chef de groupe, sept sapeurs) attend au parc de véhicules de la FOB Ouessant (2026-12-11 ; la tête de pont d'Utah Beach est retirée).
