@@ -48,5 +48,5 @@
 
 ## Questions ouvertes
 
-- (2026-12-12) Les corps qu'une équipe affectée à un incinérateur va chercher : seulement dans la commune de l'incinérateur, ou partout, le plus proche d'abord ? (Beta 1, par défaut : dans sa commune, à sa portée.)
+- (2026-12-12) Les corps qu'une équipe affectée à un incinérateur va chercher : seulement dans la commune de l'incinérateur, ou partout, le plus proche d'abord ? (Beta 1, par défaut : dans sa commune, à sa portée, sauf les corps proches d'un zombie.)
 - (2026-12-12) Le camion affecté : le même clic droit, avec l'équipe dans la sélection, ou un clic droit à part, camion seul ? L'équipe monte-t-elle dans le camion entre deux ramassages ? (Beta 1, par défaut : l'un ou l'autre ; l'équipe va à pied.)
