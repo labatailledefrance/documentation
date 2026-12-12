@@ -42,7 +42,7 @@ Des navires chargés de civils attendent au large de Brest. Le joueur les débar
 
 ### Multijoueur
 
-- Le jeu est **multijoueur seulement** et se joue avec un **client natif** pour Linux, Windows et macOS (le navigateur est abandonné depuis le 2026-11-30). Il n'y a qu'**une partie officielle**, sur un serveur unique ; le code étant libre, d'autres peuvent héberger la leur.
+- Le jeu est **multijoueur seulement** et se joue avec un **client natif** pour Linux, Windows et macOS (le navigateur est abandonné depuis le 2026-11-30). Il n'y a qu'**une partie officielle**, sur un serveur unique ; le code étant libre, d'autres peuvent héberger la leur. Le client s'ouvre sur un **menu principal** : Jouer mène à la partie officielle, Serveur personnalisé aux autres (2026-12-12).
 - **Pas de compte**, pour le moment : n'importe qui peut rejoindre la partie, anonymement, et l'influencer.
 - **Tout le monde commande tout** : toutes les unités, tous les lieux et tous les stocks sont communs ; le dernier ordre l'emporte. Dans la documentation, « le joueur » désigne n'importe quel joueur.
 - Les actions **irréversibles** (frappe nucléaire, destruction d'un barrage) sont soumises au **vote des joueurs**.
