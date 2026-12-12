@@ -28,6 +28,7 @@ Chaque occupant est un soldat individuel, commandable une fois descendu (à bord
 - **Charger en A, décharger en B** : ressource et quantité, ou « plein » ; A est un dépôt ; B un dépôt, un point ou une unité ; un seul ordre ([D-05](../../../OPEN-PROBLEMS.md#d-05--inspection-de-la-cargaison)).
 - **Tenir ce groupe ravitaillé** (ordre permanent) : suivre le groupe à distance, s'arrêter près de lui quand il en a besoin, retourner au dépôt une fois vide ([D-03](../../../OPEN-PROBLEMS.md#d-03--logistique-automatisée)).
 - **Vider les corps de ce secteur vers ce site** (ordre permanent, [A-16](../../../OPEN-PROBLEMS.md#a-16--gestion-des-corps)).
+- **Affecté à un incinérateur** (2026-12-12, clic droit sur l'incinérateur, avec les équipes sanitaires) : les [équipes sanitaires](../soutien/equipes-sanitaires.md) affectées au même incinérateur le chargent d'un maximum de corps, puis il les y ramène ([A-16](../../../OPEN-PROBLEMS.md#a-16--gestion-des-corps)).
 
 ## Armement
 

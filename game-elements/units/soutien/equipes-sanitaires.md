@@ -6,6 +6,11 @@
 - Rôle : décontamination des zones (évacuation et traitement des corps de zombies et d'humains).
 - Statut : équipes dédiées, formées et équipées pour manipuler les corps, de deux origines : **équipes civiles** et **brigade d'évacuation des corps** de l'armée, qui y ajoute ses moyens du génie (terrassement, incinérateurs) ([G-06](../../../OPEN-PROBLEMS.md#g-06--état-initial-du-monde)).
 
+## Ordres possibles
+
+- **Incinérer** (2026-12-12) : clic droit sur un incinérateur ; l'équipe y est affectée et va d'elle-même chercher les corps, le plus proche d'abord, pour les y brûler. Avec un camion affecté au même incinérateur, elle le charge d'un maximum de corps avant de le ramener ([A-16](../../../OPEN-PROBLEMS.md#a-16--gestion-des-corps)).
+- **Décontaminer** : voir les décisions.
+
 ## Armement
 
 - Aucun.
@@ -39,7 +44,9 @@
 - **Tout le monde peut décontaminer**, mais seules les équipes sanitaires, civiles ou de la brigade d'évacuation des corps, le font **sans risque pour leur santé physique**. Les autres risquent de tomber malades ([A-17](../../../OPEN-PROBLEMS.md#a-17--maladies)).
 - (2026-12-05, beta 1) Un type d'unité **équipier sanitaire**, sans arme ; ordre **Décontaminer** pour tous les fantassins : les corps de la zone vont au tas de son centre, que les camions chargent ensuite ([A-16](../../../OPEN-PROBLEMS.md#a-16--gestion-des-corps)). Une équipe sanitaire est posée à la FOB Ouessant.
 - **Moral** : manipuler les corps baisse le moral de tous, équipes sanitaires comprises, et augmente leur usure psychologique ; personne ne s'y habitue. Les équipes doivent donc être relevées comme les combattants ([A-18](../../../OPEN-PROBLEMS.md#a-18--chaîne-sanitaire--blessures-et-usure)).
+- (2026-12-12) **Affectation à un incinérateur** par clic droit : l'équipe ramasse seule les corps, le plus proche d'abord, et les brûle à l'incinérateur ; avec un camion affecté aussi, elle le charge au maximum avant de revenir ([A-16](../../../OPEN-PROBLEMS.md#a-16--gestion-des-corps)).
 
 ## Questions ouvertes
 
-- Aucune pour l'instant.
+- (2026-12-12) Les corps qu'une équipe affectée à un incinérateur va chercher : seulement dans la commune de l'incinérateur, ou partout, le plus proche d'abord ? (Beta 1, par défaut : dans sa commune, à sa portée, sauf les corps proches d'un zombie.)
+- (2026-12-12) Le camion affecté : le même clic droit, avec l'équipe dans la sélection, ou un clic droit à part, camion seul ? L'équipe monte-t-elle dans le camion entre deux ramassages ? (Beta 1, par défaut : l'un ou l'autre ; l'équipe va à pied.)
