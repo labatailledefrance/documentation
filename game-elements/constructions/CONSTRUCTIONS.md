@@ -52,7 +52,7 @@ Bâtisseurs possibles : [sapeurs](../units/infanterie/sapeur.md), engins du gén
 | Point de contrôle | Barrières, sacs de sable | Sapeurs, gendarmerie | Faible | Filtre les entrées d'une zone. |
 | Point de traitement de l'eau | Matériel de purification | Ouvriers | Moyen | Produit de l'eau potable. |
 | Fosse commune | — | EGAME, EBG (génie, brigade d'évacuation des corps) | Moyen | Reçoit les corps ; capacité limitée ; consomme du carburant pour les engins ([A-16](../../OPEN-PROBLEMS.md#a-16--gestion-des-corps)). |
-| Site d'incinération | Bois | Équipes sanitaires, brigade d'évacuation des corps, ouvriers | Faible | Brûle les corps ; consomme du bois. Ne se remplit jamais, mais sa fumée attire les zombies et le moral en souffre plus qu'avec une fosse. |
+| Site d'incinération | Bois | Équipes sanitaires, brigade d'évacuation des corps, ouvriers | Faible | Brûle les corps ; consomme du bois. Ne se remplit jamais, mais sa fumée attire les zombies et le moral en souffre plus qu'avec une fosse. **Un par commune au plus** ; les équipes sanitaires qu'on y affecte (clic droit) y portent seules les corps (2026-12-12). |
 
 ## Infrastructures à remettre en service
 
@@ -96,6 +96,7 @@ Sites existants à reconquérir puis à remettre en route plutôt qu'à construi
 - **Emplacement d'avion** (2026-12-04, demande de l'utilisateur) : construction de soutien où stationne un avion ; **Matériaux de construction**, bâtie par les **sapeurs**, coût moyen ; **franchissable** et sans coupure de vue, comme le filet ; rattachée **à la pose** à la piste en dur la plus proche, à une portée fixée au catalogue, et refusée sans piste à portée ; elle ne change jamais de piste. Gabarit chasseur ; l'emplacement gros porteur accueille aussi les chasseurs, pas l'inverse (gabarit sur l'emplacement et sur l'avion, 2026-12-05) ; modèle fait par le projet (dalle et marquage au sol). Ses règles d'usage : [bases aériennes](../locations/bases-aeriennes.md#décisions).
 - **Beta 1, simplifications** : les sapeurs bâtissent seuls HESCO, murs Bremer et conteneurs, sans engin du génie ni engin de levage, qui viendront avec leurs véhicules ; pas encore de barre de vie, de franchissement par entassement ni de démontage.
 - **Plateforme de largage lourd** (2026-12-08, recommandation adoptée par défaut, révisable) : pas une construction qu'on bâtit, mais un **dépôt au sol** né d'un largage d'A400M ([SYSTEMES](../systemes/SYSTEMES.md#largages)) ; elle ferme le passage de son emprise sans couper la vue ; vidée, elle reste en **décor**, sans rôle de dépôt.
+- **Incinérateur** (2026-12-12) : **un par commune au plus** : un second chantier d'incinérateur dans la même commune est refusé. Les [équipes sanitaires](../units/soutien/equipes-sanitaires.md) affectées par clic droit à un incinérateur vont chercher seules les corps, le plus proche d'abord, et les y brûlent ; avec un camion affecté, elles le chargent au maximum avant de revenir ([A-16](../../OPEN-PROBLEMS.md#a-16--gestion-des-corps)).
 
 ## Questions ouvertes
 
