@@ -47,7 +47,7 @@ Un véhicule est un contenant : chaque membre d'équipage et chaque passager est
   - **frappe nucléaire** et **frappe sur un barrage** : cible désignée par le joueur, puis soumise au vote.
 - **Décision** : **un seul ordre à la fois** : pas de file d'ordres. Un nouvel ordre remplace le précédent. Comptent pour un seul ordre : un trajet par waypoints, une patrouille, une **livraison** (charger en A, aller, décharger en B), un ordre permanent ([SYSTEMES](../systemes/SYSTEMES.md#cargaison-et-logistique)). **Exception** : un SNLE peut mener plusieurs tirs nucléaires en parallèle, sur plusieurs cibles.
 - **Décision** : un **ordre de groupe** (donné au chef de groupe, à une section, à une compagnie) **remplace l'ordre en cours** de chacun de ses membres, par les ordres issus de sa décomposition par l'IA du chef (voir *Chaîne de commandement et IA*).
-- **Décision** : une unité **sans ordre tient sa position et se défend**.
+- **Décision** : une unité **sans ordre tient sa position et se défend** ; dans l'emprise d'un chantier, elle s'en écarte d'abord (réflexe, 2026-12-13, [D-02](../../OPEN-PROBLEMS.md#d-02--ia-des-unités-amies)).
 - **Pourquoi** : le serveur reçoit des **ordres ponctuels** plutôt qu'un flux continu d'entrées, sensible à la latence ; et, sans verrou, plusieurs joueurs ne se disputent pas le volant d'une même unité ([H-03](../../OPEN-PROBLEMS.md#h-03--commandement-partagé)).
 
 ### Chaîne de commandement et IA
@@ -95,7 +95,7 @@ Les unités non combattantes sont au cœur du jeu. Toute munition tirée doit av
 
 Le génie militaire ([sapeurs](infanterie/sapeur.md)) et le génie civil ([équipes de génie civil](soutien/equipes-genie-civil.md)) ont les mêmes compétences de génie : remise en service des infrastructures (centrales nucléaires, notamment), garnison des lieux (CTM, centrales, bases aériennes) ([LOCATIONS.md](../locations/LOCATIONS.md#règles-communes)). Le génie militaire a en plus des compétences de combat. Les **gares** ne sont tenues que par le **régiment de chemin de fer**, qui seul répare les voies, et les **ports** (bases navales comprises) que par la **brigade portuaire** ; leurs soldats sont des sapeurs, sans fiche propre, qui ne comptent comme génie que pour ces lieux ([G-06](../../OPEN-PROBLEMS.md#g-06--état-initial-du-monde)).
 
-**Toute l'infanterie** bâtit les tentes, les filets de camouflage et les murs de sacs de sable ; les autres constructions demandent le génie ([CONSTRUCTIONS](../constructions/CONSTRUCTIONS.md), 2026-12-03).
+**Toute l'infanterie** bâtit les tentes, les filets de camouflage, les murs de sacs de sable, les réseaux de barbelés et les chevaux de frise (2026-12-13) ; les autres constructions demandent le génie ([CONSTRUCTIONS](../constructions/CONSTRUCTIONS.md), 2026-12-03).
 
 ### Pas de politique
 

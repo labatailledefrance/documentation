@@ -27,6 +27,7 @@ Chaque occupant est un soldat individuel, commandable une fois descendu (à bord
 
 - **Charger en A, décharger en B** : ressource et quantité, ou « plein » ; A est un dépôt ; B un dépôt, un point ou une unité ; un seul ordre ([D-05](../../../OPEN-PROBLEMS.md#d-05--inspection-de-la-cargaison)).
 - **Tenir ce groupe ravitaillé** (ordre permanent) : suivre le groupe à distance, s'arrêter près de lui quand il en a besoin, retourner au dépôt une fois vide ([D-03](../../../OPEN-PROBLEMS.md#d-03--logistique-automatisée)).
+- **Approvisionner les chantiers de cette zone** (ordre permanent, 2026-12-13) : charger ce qui manque aux chantiers de la zone au dépôt le plus proche qui l'a, le livrer dans la zone, et recommencer ; il s'arrête quand plus aucun chantier n'y attend de matériaux ([D-03](../../../OPEN-PROBLEMS.md#d-03--logistique-automatisée), [CONSTRUCTIONS.md](../../constructions/CONSTRUCTIONS.md#décisions)).
 - **Vider les corps de ce secteur vers ce site** (ordre permanent, [A-16](../../../OPEN-PROBLEMS.md#a-16--gestion-des-corps)).
 - **Affecté à un incinérateur** (2026-12-12, clic droit sur l'incinérateur, avec les équipes sanitaires) : les [équipes sanitaires](../soutien/equipes-sanitaires.md) affectées au même incinérateur le chargent d'un maximum de corps, puis il les y ramène ([A-16](../../../OPEN-PROBLEMS.md#a-16--gestion-des-corps)).
 
@@ -54,7 +55,7 @@ Chaque occupant est un soldat individuel, commandable une fois descendu (à bord
 
 ## Interactions
 
-- **Dépôt mobile** : arrêté près d'une unité, le camion la ravitaille seul, dans un rayon court (munitions jusqu'à la dotation, carburant) ; à l'arrêt, il fournit aussi les matériaux d'un chantier proche, même hors de ce rayon (2026-12-11, [CONSTRUCTIONS.md](../../constructions/CONSTRUCTIONS.md)) ; seuls les véhicules qui ont une charge utile au catalogue, dont le GBC 180, emportent du fret (beta 1, D-05).
+- **Dépôt mobile** : arrêté près d'une unité, le camion la ravitaille seul, dans un rayon court (munitions jusqu'à la dotation, carburant) ; à l'arrêt, il fournit aussi les matériaux d'un chantier à moins de 300 m, même hors de ce rayon (2026-12-11, 300 m le 2026-12-13, [CONSTRUCTIONS.md](../../constructions/CONSTRUCTIONS.md)) ; seuls les véhicules qui ont une charge utile au catalogue, dont le GBC 180, emportent du fret (beta 1, D-05).
 - Ravitaille : toutes les unités terrestres.
 - Les convois doivent être escortés.
 
@@ -64,5 +65,5 @@ Chaque occupant est un soldat individuel, commandable une fois descendu (à bord
 
 ## Décisions
 
-- **Ordres permanents** : un camion peut recevoir un ordre durable (« tenir ce groupe ravitaillé », « vider les corps de ce secteur vers ce site ») et enchaîner seul trajets et chargements (P-24, révisable). Voir [SYSTEMES.md](../../systemes/SYSTEMES.md).
+- **Ordres permanents** : un camion peut recevoir un ordre durable (« tenir ce groupe ravitaillé », « approvisionner les chantiers de cette zone », « vider les corps de ce secteur vers ce site ») et enchaîner seul trajets et chargements (P-24, révisable). Voir [SYSTEMES.md](../../systemes/SYSTEMES.md).
 - La cargaison est gérée au détail : chaque objet est visible, avec une masse et un volume. Palettes et conteneurs peuvent être inspectés (après la beta 1 ; en beta 1, des lots seulement, une charge utile limitée en masse et en volume, une citerne à part pour les liquides, et le camion arrêté près d'une unité la ravitaille seul). Voir [SYSTEMES.md](../../systemes/SYSTEMES.md#cargaison-et-logistique).
