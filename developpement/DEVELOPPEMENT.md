@@ -58,6 +58,8 @@ Les règles sont dans CONTRIBUTING ; voici ce qui les fait respecter.
 
 L'analogie : chaque dépôt est un service, `.github` est sa **bibliothèque de pipelines** partagée, versionnée comme une dépendance. Un dépôt appelle `labatailledefrance/.github/.github/workflows/rust.yml@<SHA> # v2.0.0` : changer de version de pipeline est une PR explicite, jamais une dérive silencieuse.
 
+Chaque CI se termine par le job `discord` (workflow `discord.yml`, qui attend tous les autres) : le résultat, avec le dépôt, la branche ou le tag, le déclencheur, le commit, l'heure de début et les jobs en échec, arrive dans le salon `#github-actions` du [Discord](https://discord.gg/Zv2uUnNeEB), par un webhook rangé dans le secret d'organisation `DISCORD_WEBHOOK`. Sans ce secret (PR d'un fork, Dependabot), rien n'est envoyé ; un nouveau job s'ajoute à ses `needs`.
+
 ## Organisation du serveur
 
 Décisions : [E-02](../OPEN-PROBLEMS.md#e-02--format-des-données), [F-01](../OPEN-PROBLEMS.md#f-01--moteur), [F-03](../OPEN-PROBLEMS.md#f-03--modding).
