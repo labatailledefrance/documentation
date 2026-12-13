@@ -80,6 +80,7 @@ Exigences identifiées :
 - Sans compte (pour le moment)
 - Jeu 100 % open source : code sous AGPL-3.0-or-later, documentation sous CC-BY-SA-4.0, contributions sous DCO ; assets tiers du jeu officiel (mod `base`) en CC0-1.0, CC-BY-3.0, CC-BY-4.0, CC-BY-NC-4.0 ou OFL-1.1 ([F-05](OPEN-PROBLEMS.md#f-05--licence))
 - Données géographiques issues de l'IGN (BD TOPO, RGE ALTI ; Licence Ouverte Etalab), OpenStreetMap en complément (licence ODbL : attribution obligatoire)
+- Accessibilité, au jeu comme dans l'éditeur : police pour la dyslexie, couleurs pour daltoniens (jamais l'information par la seule couleur), échelle de l'interface, contraste élevé, journal des alertes relisible, vitesse de la caméra bornée, mode épilepsie (fond du menu toujours sous trois éclairs par seconde), volume par catégorie de son ; pas de lecteur d'écran ([C-08](OPEN-PROBLEMS.md#c-08--accessibilité))
 
 Choix de conception :
 

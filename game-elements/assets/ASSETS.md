@@ -325,7 +325,7 @@ Planches animées (flipbooks) rendues par le projet dans Blender, depuis des sim
 
 | Asset | Priorité | Statut |
 |---|---|---|
-| Police de caractères (OFL-1.1 ou CC0-1.0, accents français) | 1 | Intégrées : VT323, Jersey 10 (titres) et DotGothic16 (OFL-1.1) |
+| Police de caractères (OFL-1.1 ou CC0-1.0, accents français) | 1 | Intégrées : VT323, Jersey 10 (titres), OpenDyslexic (option d'accessibilité pour la dyslexie) et DotGothic16 (OFL-1.1) |
 | Icônes des ordres (déplacer, waypoints, patrouilles, axe de frappe, axe de largage, se poser, vol stationnaire, embarquer, débarquer, construire, bâtir, charger, décharger, mission de feu, incinérer, ordres permanents, destruction, frappe nucléaire… : ceux des fiches, liste dans l'inventaire) | 1 | À trouver |
 | Icônes des ressources (une par ressource de [RESOURCES.md](../resources/RESOURCES.md)) | 2 | À trouver |
 | Icônes des lieux (CTM, FOB, CNPE, barrage, base aérienne, aérodrome, gare, port, mairie, survivants, base et dépôt militaires, raffinerie et dépôt pétrolier, usine d'armement, hôpital, eau potable) | 2 | À trouver ; en attendant, disques de couleur dessinés par le client |
