@@ -137,7 +137,7 @@ Munitions absentes ou rares dans les stocks réels, que le joueur peut produire 
 
 ## Matériaux de construction
 
-Pris par les chantiers à un dépôt, ou à un véhicule logistique à l'arrêt, proche, même hors de son rayon ([CONSTRUCTIONS.md](../constructions/CONSTRUCTIONS.md)). La **terre** de remplissage et de remblai se prend sur place : elle n'est jamais transportée.
+Pris par les chantiers à un dépôt, ou à un véhicule logistique à l'arrêt, à moins de 300 m (portée des matériaux, au catalogue, par type de construction), même hors de son rayon ([CONSTRUCTIONS.md](../constructions/CONSTRUCTIONS.md)). La **terre** de remplissage et de remblai se prend sur place : elle n'est jamais transportée.
 
 - **Gabions HESCO** : cellules repliées, remplies de terre sur place.
 - **Éléments en béton préfabriqués** : murs en T (type Bremer), blocs.
