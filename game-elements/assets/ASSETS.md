@@ -2,6 +2,8 @@
 
 Liste des assets (modèles 3D, animations, sons, icônes) à trouver pour le jeu, tirée des fiches de [UNITS.md](../units/UNITS.md), [CONSTRUCTIONS.md](../constructions/CONSTRUCTIONS.md), [ZOMBIES.md](../zombies/ZOMBIES.md), [LOCATIONS.md](../locations/LOCATIONS.md) et [RESOURCES.md](../resources/RESOURCES.md). Les fichiers eux-mêmes ne sont **jamais versionnés** : chaque asset du mod `base` est inscrit en source externe (source, auteur, licence, hash), ou en fichier fourni quand il ne se télécharge pas, au manifeste de [beta1-assets](https://github.com/labatailledefrance/beta1-assets), futur `assets.toml` de `base`, dont les outils le téléchargent et le convertissent ([F-03](../../OPEN-PROBLEMS.md#f-03--modding)) ([F-05](../../OPEN-PROBLEMS.md#f-05--licence)).
 
+La **liste complète**, un asset par ligne avec son nom servi et son état, est l'[inventaire de beta1-assets](https://github.com/labatailledefrance/beta1-assets/blob/main/inventaire.toml) : tout ce que le jeu affiche ou fait entendre quand cette documentation est en jeu. Les tableaux ci-dessous en sont le résumé par famille, avec les critères de choix.
+
 ----
 
 ## Décisions
@@ -15,6 +17,7 @@ Liste des assets (modèles 3D, animations, sons, icônes) à trouver pour le jeu
 - **Modèles provisoires** (2026-12-09, décision de l'utilisateur) : un asset qui manque est remplacé, en attendant le vrai, par un modèle **provisoire** modélisé par script Blender ([blender/provisoires.py](https://github.com/labatailledefrance/beta1-assets/blob/main/blender/provisoires.py) de beta1-assets), sans IA ni source (CC-BY-SA-4.0) : volumes simples aux dimensions réelles ou à celles de l'emprise du catalogue, et une texture qui le signale, un **damier magenta** et d'une teinte de la pièce. Navires, avions et munitions en vol en `modeles/vehicules/<nom>.p24v`, constructions en `modeles/constructions-provisoires.p24v` ; le vrai modèle trouvé, sa ligne du script est retirée. Statut « provisoire » dans les tableaux ci-dessous (l'asset reste à trouver).
 - **Bombes** (2026-12-04, décision de l'utilisateur) : pas de modèle d'AASM ; les bombes en vol restent dessinées en traits. **(abandonnée)**
 - **Munitions en vol** (2026-12-10, décision de l'utilisateur ; remplace la précédente) : les **bombes**, les **missiles** et les **obus de 155 mm** en vol ont un **modèle 3D**, comme les véhicules ; les traits ne servent qu'en attendant ce modèle. Formes simples (corps, ailettes, empennage) : à défaut d'une source permise, ils sont **modélisés par le projet** dans Blender, sans IA (CC-BY-SA-4.0) ; un modèle extrait d'un jeu reste refusé. Liste dans *Munitions en vol*.
+- **Inventaire et provisoires partout** (2026-12-13, demande de l'utilisateur) : l'[inventaire](https://github.com/labatailledefrance/beta1-assets/blob/main/inventaire.toml) recense tous les assets dont le jeu a besoin quand la documentation est entièrement en jeu (609 au 2026-12-13 : 95 intégrés, 17 en attendant, 497 provisoires). **Chaque asset qui manque a un provisoire** fait par le projet, sans IA ni source tierce hors les enregistrements CC0 déjà au manifeste (CC-BY-SA-4.0), marqué d'un damier magenta : modèles (gabarits paramétrés aux dimensions publiques, à vérifier ; rotors d'hélicoptère animés), personnages (corps de Quaternius aux teintes du rôle), animations (celle de Quaternius la plus proche), sons (tirés des coups et explosions CC0, ou synthétisés), icônes (carré étiqueté), planches d'effets et textures. Le jeu peut ainsi tout afficher dès qu'une fonction est codée ; le vrai asset trouvé remplace son provisoire, et `cargo test` de beta1-assets vérifie que l'inventaire et les provisoires concordent.
 - **Navires civils** : il en faut, pour transporter les colons (navires de colons, unités simulées, [A-15](../../OPEN-PROBLEMS.md#a-15--civils-en-métropole--colonies)) et les importations.
 
 ## Ce qui n'est pas à chercher
@@ -32,7 +35,7 @@ Le jeu le génère lui-même à partir des données ou par le code :
 
 - **Priorité** : **1** = nécessaire au premier prototype jouable ; **2** = cœur du jeu ; **3** = plus tard.
 - **Variantes** : les versions d'une unité partagent en général **un modèle de base** ; une variante ne change que des pièces (tourelle, armement, cabine). Il vaut mieux trouver un modèle de base propre que dix modèles disparates.
-- **Statut** : *À trouver*, *Trouvé* (candidat repéré), *Retenu*, *Intégré* (en jeu). *Provisoire* : damier magenta en attendant (voir les décisions) ; *en attendant* : un asset intégré mais en dessous du niveau visé (bouche-trou de Quaternius, effet du shader) sert jusqu'au vrai, qui reste à trouver.
+- **Statut** : *À trouver*, *Trouvé* (candidat repéré), *Retenu*, *Intégré* (en jeu). *Provisoire* : damier magenta en attendant (voir les décisions) ; *en attendant* : un asset intégré mais en dessous du niveau visé (bouche-trou de Quaternius, effet du shader) sert jusqu'au vrai, qui reste à trouver. Depuis le 2026-12-13, **tout ce qui est à trouver a son provisoire** ; l'état exact de chaque asset est dans l'[inventaire](https://github.com/labatailledefrance/beta1-assets/blob/main/inventaire.toml).
 - Pour chaque asset retenu, noter : **source, auteur, licence, URL, modifications**. Dans le mod `base` (vérifié en CI), seules les licences **CC0-1.0, CC-BY-3.0, CC-BY-4.0, CC-BY-NC-4.0 et OFL-1.1** sont acceptées (CC-BY-NC-4.0 : le projet n'a aucun usage commercial, un fork commercial devrait remplacer ces assets) : le jeu déployé sert les assets aux joueurs ; tout autre asset est éliminé, sauf **autorisation de son auteur** (`LicenseRef-autorisation-auteur` au manifeste, licence d'origine notée : cas des modèles militaires de rran81, Sketchfab) ([F-05](../../OPEN-PROBLEMS.md#f-05--licence)).
 
 ----
@@ -73,6 +76,7 @@ Un seul squelette humain partagé par tous les personnages permet de réutiliser
 | Brancard à deux, porter un corps | Sanitaires, infirmiers | 2 | À trouver |
 | Lance à incendie | Pompiers | 3 | À trouver |
 | Lance-flammes | Spécialiste incendiaire | 3 | À trouver |
+| Descente en parachute | Parachutistes largués (A400M, C-130) | 2 | À trouver |
 
 ## 2. Armes portées
 
@@ -206,6 +210,8 @@ Chaque construction a une barre de vie : prévoir un état **endommagé** si le 
 | Poste de tir surélevé / tour de guet | 1 | À trouver ; **provisoire** en attendant (damier) |
 | Projecteur d'éclairage de périmètre | 3 | À trouver |
 | Point de contrôle (barrière, guérite) | 2 | À trouver |
+| Pont d'assaut posé (travure du SPRAT) | 3 | À trouver |
+| Pont flottant : module à l'eau (PFM) | 3 | À trouver |
 | Zone de poser hélicoptère (balisage) | 3 | À trouver ; **provisoire** en attendant (damier) |
 | Dépôt de carburant (citernes souples ou fixes ; FOB Ouessant) | 1 | À trouver |
 | Dépôt de munitions (conteneurs dans un merlon ; FOB Ouessant) | 1 | À composer : conteneurs maritimes dans un merlon de gabions (voir ci-dessus et section 7) |
@@ -218,7 +224,7 @@ Chaque construction a une barre de vie : prévoir un état **endommagé** si le 
 | Groupe électrogène | 3 | À trouver |
 | Point de traitement de l'eau | 3 | À trouver |
 | Fosse commune | 3 | Peut-être généré (relief) |
-| Bûcher d'incinération | 3 | À trouver |
+| Site d'incinération (incinérateur) | 2 | À trouver ; **provisoire** en attendant (damier) : incinérateur à rideau d'air |
 | Barricade d'épaves | 2 | Épaves des véhicules civils (section 3) |
 | Piste sommaire (terre compactée, pour A400M et C-130) | 3 | À trouver : texture ou dalle |
 
@@ -236,6 +242,7 @@ Le modèle de données emballe les ressources : conteneurs, palettes, caisses, l
 | Citerne souple | 3 | À trouver |
 | Sacs (vivres, sable) | 2 | À trouver |
 | Sac mortuaire | 2 | À trouver |
+| Parachute de personnel, ouvert | 2 | À trouver |
 | Mobilier urbain : lampadaire, feu tricolore, abribus, poubelle, banc, panneaux (semé par le client le long des rues, par hachage, comme les arbres ; sans effet en jeu) | 3 | À trouver |
 
 ## Munitions en vol
@@ -247,6 +254,7 @@ Une bombe, un missile ou un obus de 155 mm apparaît en vol comme une unité, qu
 | Bombe AASM Hammer | AASM Hammer, AASM Hammer incendiaire (arme fictive : même corps, marquage propre) ; kit à vérifier | 1 | À trouver ou à modéliser par le projet ; **provisoire** (damier, bande jaune ou rouge), pas encore dessiné par le client : traits en attendant ; une AASM extraite d'un jeu, écartée |
 | Obus de 155 mm | Obus de 155 mm explosif, fumigène, éclairant, BONUS, guidé | 1 | À trouver ou à modéliser par le projet ; explosif **provisoire** (damier), pas encore dessiné par le client : traits en attendant |
 | Bombe GBU | Modèles à vérifier | 3 | À trouver |
+| Roquette de 227 mm (GMLRS) | LRU | 3 | À trouver |
 | Missiles antichars | Akeron MP, Hellfire, HOT | 2 | À trouver |
 | Missiles sol-air et air-air | Mistral, VT1, MICA, Meteor, Aster 15, Aster 30 | 2 | À trouver |
 | Missiles antinavires et de croisière | Exocet, MdCN, SCALP | 3 | À trouver |
@@ -290,6 +298,8 @@ Planches animées (flipbooks) rendues par le projet dans Blender, depuis des sim
 | Gaz lacrymogène | Grenades lacrymogènes | 3 | À rendre |
 | Obus éclairant | fusée sous parachute et sa lumière (obus de mortier et de 155 mm éclairants) | 3 | À rendre |
 | Explosion nucléaire | boule de feu et champignon (ASMP-A, M51) | 3 | À rendre |
+| Jet du lance-flammes | spécialiste incendiaire | 3 | À rendre |
+| Largage d'eau, de retardant | Canadair, Dash 8 | 3 | À rendre |
 
 ## 9. Sons
 
@@ -298,6 +308,8 @@ Planches animées (flipbooks) rendues par le projet dans Blender, depuis des sim
 | Tirs d'armes légères | Par arme (HK416F, Minimi, MAG 58, Hécate II…), proche et lointain | 1 | À trouver ; en attendant, trois tirs de fusil et deux de mitrailleuse (OpenGameArt, CC0-1.0), intégrés |
 | Explosions | Grenade, obus, roquette, bombe ; proche et lointain | 1 | Une proche et une lointaine intégrées (OpenGameArt, CC0-1.0), dont les coups de canon de 25 et 120 mm sont tirés ; une par type à trouver |
 | Artillerie | Départ du coup de 155 mm, sifflement de l'obus en vol | 1 | À trouver (opération Roscanvel) |
+| Canons et mortiers | 20, 30, 40 mm CTA, 76 mm ; départ d'un obus de mortier | 2 | À trouver |
+| Départs | Roquette (AT4, 68 mm, 227 mm), missile, grenade de 40 mm | 2 | À trouver |
 | Zombies | Cris isolés, râles, rumeur de foule, course | 1 | Dix cris et râles intégrés (OpenGameArt, CC0-1.0) ; rumeur de foule et course à trouver |
 | Moteurs | Véhicule à roues, chenillé, camion, hélicoptère, avion à réaction (et postcombustion), turbopropulseur, navire | 2 | Un moteur pour tous les véhicules (OpenGameArt, CC0-1.0), rotor et réacteur synthétisés par le projet, intégrés ; chenillé, camion, postcombustion, turbopropulseur et navire à trouver |
 | Chantier | Pelle, marteau, engin, scie | 3 | À trouver |
@@ -313,10 +325,11 @@ Planches animées (flipbooks) rendues par le projet dans Blender, depuis des sim
 | Asset | Priorité | Statut |
 |---|---|---|
 | Police de caractères (OFL-1.1 ou CC0-1.0, accents français) | 1 | Intégrées : VT323, Jersey 10 (titres) et DotGothic16 (OFL-1.1) |
-| Icônes des ordres (déplacer, attaquer, patrouille, axe de frappe, se poser, vol stationnaire, embarquer, débarquer, construire, charger, décharger…) | 1 | À trouver |
+| Icônes des ordres (déplacer, waypoints, patrouilles, axe de frappe, axe de largage, se poser, vol stationnaire, embarquer, débarquer, construire, bâtir, charger, décharger, mission de feu, incinérer, ordres permanents, destruction, frappe nucléaire… : ceux des fiches, liste dans l'inventaire) | 1 | À trouver |
 | Icônes des ressources (une par ressource de [RESOURCES.md](../resources/RESOURCES.md)) | 2 | À trouver |
 | Icônes des lieux (CTM, FOB, CNPE, barrage, base aérienne, aérodrome, gare, port, mairie, survivants, base et dépôt militaires, raffinerie et dépôt pétrolier, usine d'armement, hôpital, eau potable) | 2 | À trouver ; en attendant, disques de couleur dessinés par le client |
 | Symboles des couches dynamiques (coupures, ponts à charge limitée, ports minés, alertes, météo, régions électriques) | 2 | À trouver |
+| Icônes des alertes (unité attaquée, munitions basses, carburant bas, colonie menacée, pont détruit, avion qui attend une piste bloquée) et du vote | 2 | À trouver |
 | Curseurs | 2 | À trouver |
 
 ----
