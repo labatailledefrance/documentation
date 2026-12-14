@@ -32,7 +32,7 @@ Chaque membre du personnel est commandable individuellement.
 
 ## Interactions
 
-- Reçoit les blessés des [infirmiers](../infanterie/infirmier.md) et des évacuations sanitaires.
+- Reçoit les blessés graves conduits dans son rayon (à pied, en véhicule ou en hélicoptère, avec les ordres communs) ; les [infirmiers](../infanterie/infirmier.md) les stabilisent avant.
 - Le [PHA Mistral](../naval/pha-mistral.md) dispose d'un hôpital embarqué.
 - Les [hôpitaux](../../locations/hopitaux.md) fixes repris opèrent aussi les blessés graves : ils valent par leur capacité, l'hôpital de campagne par sa distance au front.
 

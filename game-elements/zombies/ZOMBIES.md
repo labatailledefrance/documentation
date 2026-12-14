@@ -7,7 +7,7 @@ Comportement des zombies, tel que décidé jusqu'ici. Document à compléter.
 ## Infection
 
 - **Exposition** : tout contact entre un zombie et un humain.
-- **10 secondes** séparent l'exposition de la zombification. Exception : un soldat mordu monté à bord d'un véhicule ne se change qu'une fois redescendu ([SYSTEMES](../systemes/SYSTEMES.md#véhicules)). Beta 1 : un véhicule n'est pas mordu ; les zombies l'entourent sans effet.
+- **10 secondes** séparent l'exposition de la zombification. Exception : un soldat mordu monté à bord d'un véhicule ne se change qu'une fois redescendu ([SYSTEMES](../systemes/SYSTEMES.md#véhicules)). Beta 1 : un véhicule fermé n'est pas mordu ; les zombies l'entourent sans effet. Les occupants d'un véhicule **ouvert** (VPS, VT4, fardier, quad, moto) sont mordus à l'arrêt comme à pied (2026-12-14).
 - Un soldat ou un civil exposé est donc perdu : aucun soin n'est possible.
 - Un humain à l'intérieur d'un véhicule blindé fermé est à l'abri de tout contact (mais pas des effets d'une arme nucléaire).
 - Un humain mort **sans contact** avec un zombie (blessure, accident, maladie) **ne se relève pas** ([A-18](../../OPEN-PROBLEMS.md#a-18--chaîne-sanitaire--blessures-et-usure)).

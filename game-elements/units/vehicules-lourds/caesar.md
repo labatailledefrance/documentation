@@ -32,7 +32,7 @@ Chaque occupant est un soldat individuel, commandable une fois descendu (à bord
 
 - Carburant : F-34 — consommation : moyenne.
 - Munitions : Obus de 155 mm explosif, Obus de 155 mm fumigène, Obus de 155 mm éclairant, Obus de 155 mm BONUS, Obus de 155 mm guidé ; Charges propulsives.
-- Maintenance : pièces détachées, pneus, tube de canon.
+- Maintenance : pièces détachées, pneus, Tubes de canon (pas d'usure en beta 1).
 - Vivres de l'équipage.
 
 ## Mobilité

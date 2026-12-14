@@ -53,7 +53,8 @@ Chaque occupant est un soldat individuel, commandable une fois descendu (à bord
 ## Décisions
 
 - Fiche propre, sortie de la liste des [camions logistiques](camions-logistiques.md), où il figurait comme VLTP-NP : c'est un véhicule de liaison, pas un porteur.
-- Beta 1 : un véhicule n'est pas mordu (l'équipage est supposé à l'abri) ; pour un véhicule ouvert comme le VT4, c'est une simplification, à revoir avec les dégâts.
+- Beta 1 : un véhicule n'est pas mordu (l'équipage est supposé à l'abri) ; pour un véhicule ouvert comme le VT4, c'est une simplification, à revoir avec les dégâts. (Abandonnée le 2026-12-14, ci-dessous.)
+- (2026-12-14) Véhicule **ouvert** (benne et cabine de pick-up) : ses occupants **peuvent être mordus**. À l'arrêt, un zombie au contact les mord comme des fantassins à pied ; les passagers mordus descendent et se changent comme à pied ([SYSTEMES](../../systemes/SYSTEMES.md#véhicules)).
 
 ## Questions ouvertes
 

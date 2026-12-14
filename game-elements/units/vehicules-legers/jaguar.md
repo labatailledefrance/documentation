@@ -32,7 +32,7 @@ Chaque occupant est un soldat individuel, commandable une fois descendu (à bord
 
 - Carburant : F-34 — consommation : moyenne.
 - Munitions : 40 mm CTA, Akeron MP, 7,62×51 mm OTAN.
-- Maintenance : pièces détachées, pneus, tube de canon.
+- Maintenance : pièces détachées, pneus, Tubes de canon (pas d'usure en beta 1).
 - Vivres de l'équipage.
 
 ## Mobilité
@@ -55,3 +55,4 @@ Chaque occupant est un soldat individuel, commandable une fois descendu (à bord
 
 - La munition de 40 mm CTA est fabricable en France pendant la partie.
 - Beta 1 (2026-12-01) : armes de bord simulées : canon de 40 mm CTA en tourelle (obus explosif) et tourelleau de 7,62 ; les missiles Akeron MP viendront plus tard. Dotations à vérifier, dans le catalogue.
+- (2026-12-14) SCORPION : **aucun effet en jeu** dans la beta 1 ([UNITS](../UNITS.md#équipements-sans-effet-en-beta-1)).

@@ -35,3 +35,4 @@
 - Le commandement agit sur le moral et la précision du groupe.
 - La réactivité aux ordres n'est pas simulée (trop bas niveau).
 - La perte du chef est un événement ponctuel : ses effets (moral, précision, usure) sont appliqués à la mise à jour d'une seconde, comme les autres événements. Voir [SYSTEMES.md](../../systemes/SYSTEMES.md#soldats).
+- (2026-12-14) Terminal de partage de situation tactique (SCORPION) : **aucun effet en jeu** dans la beta 1 ([UNITS](../UNITS.md#équipements-sans-effet-en-beta-1)).

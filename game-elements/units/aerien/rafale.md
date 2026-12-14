@@ -81,6 +81,7 @@
 - (2026-12-04, demande de l'utilisateur) **Emplacements** : il stationne sur un emplacement rattaché à une piste, roule de l'emplacement à la piste au décollage et de la piste à un emplacement à l'atterrissage ; l'ordre « se poser » n'est accepté que vers une piste qui a un emplacement libre de son gabarit ; sans emplacement libre à l'arrivée (pris entre-temps, ou retour automatique), il reste sur la piste et la bloque jusqu'à son départ, ou jusqu'à ce qu'un emplacement soit bâti sur sa piste. Règles communes : [bases aériennes](../../locations/bases-aeriennes.md#décisions).
 - (2026-12-04) **Piste bloquée** : pas de déroutement automatique (le serveur ne connaît que les pistes des tiles actives) ; une alerte commune ([D-04](../../../OPEN-PROBLEMS.md#d-04--alertes-et-information)) signale un avion qui attend une piste bloquée ; à sec, panne sèche.
 - (2026-12-10) **JTAC** : une bombe dont le point visé est à la portée de guidage d'un [JTAC](../infanterie/operateur-radio-jtac.md) au sol et apte a la précision de sa munition ; sinon, son écart est plus grand ; le JTAC devra voir le point visé (ligne de vue à coder plus tard) ([SYSTEMES](../../systemes/SYSTEMES.md#appuis-feux)).
+- (2026-12-14) Contre-mesures : **aucun effet en jeu** dans la beta 1 ([UNITS](../UNITS.md#équipements-sans-effet-en-beta-1)).
 
 ## Questions ouvertes
 

@@ -154,12 +154,16 @@ Le monde officiel tourne sur `srv.labatailledefrance.fr` (k3s, ingress Traefik),
 3. Sur srv : `KUBECONFIG=/etc/rancher/k3s/k3s.yaml helm upgrade game oci://ghcr.io/labatailledefrance/charts/game …`, images **par digest**.
 4. Si le protocole a changé (fingerprint de `beta1-common`), publier en même temps une **release du client** (tag `v*` de `beta1-client`) : les anciens clients affichent « Nouvelle version du jeu » et ne se connectent plus. L'éditeur de scénario, dans le client, suit avec la même release.
 
+### Instantanés et archives
+
+Le serveur écrit un instantané du monde toutes les 5 minutes sur son volume (`state`, monté sur le dossier `--sauvegardes`) et garde les plus récents de ce monde. Une mise à jour du serveur remet le monde à zéro ([H-01](../OPEN-PROBLEMS.md#h-01--architecture--serveur-unique-faisant-autorité)) : le **dernier instantané du monde fini** est alors **archivé** dans le dossier `archives/` de ce même dossier, jamais repris ; c'est le corpus du rejeu et du rewrite ([H-07](../OPEN-PROBLEMS.md#h-07--remise-à-zéro-du-monde)). Les archives grossissent à chaque remise à zéro, donc à chaque nouvelle image du serveur sur la preprod : le **ménage revient à l'opérateur**, rien ne les supprime seul.
+
 ### Preprod
 
 À côté du monde officiel, une **preprod** tourne sur le même serveur : `preprod.labatailledefrance.fr`, namespace `labatailledefrance-preprod`, même chart `game`. Tout ce qui se développe y est essayé avant la prod, qui n'est mise à jour que par une décision explicite.
 
 - **Sans registre ni CI** : les images sont construites sur le poste du développeur depuis la branche en cours des clones (mêmes Dockerfile qu'en CI), exportées (`docker save`) et importées directement dans le containerd de k3s (`k3s ctr images import --base-name preprod.local/<image> --digests`), puis référencées **par digest**, comme en prod. Le chart vient du clone de `beta1-helm`. Ces images ne sont ni signées ni publiées : elles ne quittent pas srv.
-- **Un composant à la fois** : seul le composant reconstruit change d'image ; les autres gardent la leur. Une nouvelle image du serveur remet le monde de la preprod à zéro ; une nouvelle image de la chaîne ou des assets refait sa publication.
+- **Un composant à la fois** : seul le composant reconstruit change d'image ; les autres gardent la leur. Une nouvelle image du serveur remet le monde de la preprod à zéro (et archive son dernier instantané) ; une nouvelle image de la chaîne ou des assets refait sa publication.
 - **Données copiées de la prod par reflink** : à la création, les volumes `sources`, `tiles`, `assets` et `meteo` de la prod ont été copiés en copie sur écriture (XFS, `cp --reflink=always`). C'est instantané, ça ne prend aucune place tant que rien ne change, et les deux copies restent isolées, comme un clone ZFS. Les publications de la prod (mêmes entrées, donc même identifiant) sont reconnues par les Jobs de la preprod, qui ne refont rien.
 - Le client compilé depuis un clone se connecte à la preprod avec `LBDF_SERVEUR=https://preprod.labatailledefrance.fr`.
 

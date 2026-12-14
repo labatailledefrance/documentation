@@ -51,6 +51,10 @@
 
 - Idéal pour les missions de sauvetage profondes en territoire infesté.
 
+## Décisions
+
+- (2026-12-14) Contre-mesures : **aucun effet en jeu** dans la beta 1 ([UNITS](../UNITS.md#équipements-sans-effet-en-beta-1)).
+
 ## Questions ouvertes
 
 - Aucune pour l'instant.

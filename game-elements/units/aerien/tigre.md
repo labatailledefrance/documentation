@@ -61,6 +61,7 @@
 - Dans le catalogue, une configuration d'emport est un type d'aéronef (2026-12-01).
 - Scénario officiel : trois Tigre (HAP, HAD antichar, HAD Mistral) à la [FOB Ouessant](../../locations/fob-ouessant.md) (2026-12-01).
 - Beta 1 : sans armes pour l'instant (armes de bord à venir).
+- (2026-12-14) Contre-mesures : **aucun effet en jeu** dans la beta 1 ([UNITS](../UNITS.md#équipements-sans-effet-en-beta-1)).
 
 ## Questions ouvertes
 
