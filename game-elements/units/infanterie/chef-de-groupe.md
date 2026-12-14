@@ -23,7 +23,8 @@
 
 ## Interactions
 
-- Le joueur peut donner un ordre au chef de groupe, qui le **décompose** en ordres pour les membres du groupe (répartition du secteur, formation) ; ils remplacent l'ordre en cours de chacun ([D-01](../../../OPEN-PROBLEMS.md#d-01--du-soldat-à-larmée)).
+- Le joueur donne un ordre au groupe (choisi entier : touche E depuis l'un de ses membres) ; son chef le **décompose** : pour rejoindre un point, les membres se forment autour de lui ; les autres consignes vont telles quelles à chacun ; elles remplacent l'ordre en cours de chacun. Un ordre donné au chef seul ne vaut que pour lui ([D-01](../../../OPEN-PROBLEMS.md#d-01--du-soldat-à-larmée)).
+- Faute de types d'unités, le mod `base` met un chef de groupe à la place du commandant d'unité et du chef de corps ; une section est commandée par le chef de son 1er groupe (2026-12-14, [D-01](../../../OPEN-PROBLEMS.md#d-01--du-soldat-à-larmée)).
 - S'il est tué, le suivant dans l'ordre de commandement prend le relais. Sa perte fait baisser le moral et la précision du groupe et augmente son usure psychologique, à la mise à jour suivante des jauges (au plus une seconde de jeu plus tard).
 
 ## Face aux zombies

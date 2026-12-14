@@ -68,7 +68,7 @@ Décisions : [E-02](../OPEN-PROBLEMS.md#e-02--format-des-données), [F-01](../OP
 
 Ce qui **décrit** le jeu est en données ; ce qui le **fait tourner** est en Rust. Comme dans Kubernetes : la ressource est déclarative, le controller est compilé.
 
-- **Catalogue** : un fichier TOML par objet (unité et ses versions et postes, véhicule compris (une unité avec une motorisation), arme, munition, ressource, recette, construction, plan de construction, lieu, paramètres des zombies, scénario et état initial), référencé par identifiant. Les textes affichés sont des clés de traduction (Fluent, français seul au début, E-05).
+- **Catalogue** : un fichier TOML par objet (unité et ses versions et postes, véhicule compris (une unité avec une motorisation), arme, munition, ressource, recette, construction, plan de construction, régiment, modèle de formation (D-01), lieu, paramètres des zombies, scénario et état initial), référencé par identifiant. Les textes affichés sont des clés de traduction (Fluent, français seul au début, E-05).
 - **Validation stricte au démarrage** : champs inconnus refusés, références et bornes vérifiées ; le serveur ne démarre pas sur une erreur. `beta1-server --check` en CI ; JSON Schema versionné dans le dépôt, vérifié à jour en CI, pour l'éditeur de texte.
 - **Compilation au chargement** en une ressource `Catalogue` indexée par entiers ; son hash entre dans le hash d'état. Le client le reçoit au handshake (types dans `beta1-common`).
 - **Pas de rechargement à chaud** : une donnée changée, c'est un redémarrage, donc un monde remis à zéro. Les assets sont hors du hash : changer un pack de textures demande un redémarrage, sans remise à zéro.
@@ -84,6 +84,7 @@ beta1-server/src/
   catalogue/       chargement des mods, fusion et validation
   tiles/           actives, inertes, sûres ; terrain
   zombies/         perception, relais, champs, déplacement
+  commandement.rs  organigramme des formations, décomposition des ordres par le chef (D-01)
   unites/          ordres, IA (D-02), déplacement, embarquement
   aeronefs.rs      vol, poser, carburant, soute
   combat/
