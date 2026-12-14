@@ -84,6 +84,7 @@ beta1-server/src/
   catalogue/       chargement des mods, fusion et validation
   tiles/           actives, inertes, sûres ; terrain
   zombies/         perception, relais, champs, déplacement
+  commandement.rs  organigramme des formations, décomposition des ordres par le chef (D-01)
   unites/          ordres, IA (D-02), déplacement, embarquement
   aeronefs.rs      vol, poser, carburant, soute
   combat/
