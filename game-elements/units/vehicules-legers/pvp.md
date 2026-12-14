@@ -54,7 +54,7 @@ Chaque occupant est un soldat individuel, commandable une fois descendu (à bord
 
 ## Décisions
 
-- Beta 1 : un véhicule n'est pas mordu, ni endommagé (dégâts à venir).
+- Beta 1 : véhicule fermé, le PVP n'est pas mordu, ni endommagé (dégâts à venir) ; les occupants des véhicules ouverts, si (2026-12-14, [SYSTEMES](../../systemes/SYSTEMES.md#véhicules)).
 - Beta 1 (2026-12-01) : mitrailleuse de 7,62 sur affût simulée, qui tire tout autour. Dotation à vérifier, dans le catalogue.
 
 ## Questions ouvertes

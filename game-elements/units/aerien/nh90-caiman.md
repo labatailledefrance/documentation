@@ -25,7 +25,6 @@
 - **Débarquer** ses passagers, posé.
 - Trajet par waypoints, avec point de poser ou d'hélitreuillage.
 - Patrouille stationnaire (cercle, huit, hippodrome).
-- Évacuation sanitaire.
 
 ## Armement
 
@@ -66,6 +65,11 @@ Recommandations adoptées par défaut, révisables (2026-12-01, premier aéronef
 - **Bruit** : en vol, son rotor attire les zombies, comme un tir ([ZOMBIES](../../zombies/ZOMBIES.md)).
 - **Équipage** : pas encore simulé en individus (survie au crash, voir *Postes*) ; il le sera avec les crashs.
 - **Scénario officiel** : un premier NH90 est posé sur l'aérodrome de la [FOB Ouessant](../../locations/fob-ouessant.md), à côté du dépôt de F-34.
+
+Décisions du 2026-12-14 :
+
+- **Pas d'ordre « Évacuation sanitaire »** : on évacue un blessé avec les ordres communs (le faire **embarquer** dans l'appareil posé, **aller se poser** près d'un hôpital, **débarquer**) ; il est opéré dans le rayon d'un hôpital qui a un lit libre ([A-18](../../../OPEN-PROBLEMS.md#a-18--chaîne-sanitaire--blessures-et-usure)).
+- **Contre-mesures** : **aucun effet en jeu** dans la beta 1 ([UNITS](../UNITS.md#équipements-sans-effet-en-beta-1)).
 
 ## Questions ouvertes
 

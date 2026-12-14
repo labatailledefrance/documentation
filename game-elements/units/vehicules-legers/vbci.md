@@ -26,14 +26,14 @@ Chaque occupant est un soldat individuel, commandable une fois descendu (à bord
 
 ## Équipement
 
-- Radio, système de partage d'information.
+- Radio, système de partage d'information (SCORPION).
 - Optiques jour/nuit.
 
 ## Besoins logistiques
 
 - Carburant : F-34 — consommation : élevée.
 - Munitions : 25×137 mm explosif, 25×137 mm perforant, 7,62×51 mm OTAN.
-- Maintenance : pièces détachées, pneus, tube de canon.
+- Maintenance : pièces détachées, pneus, Tubes de canon (pas d'usure en beta 1).
 - Vivres de l'équipage et des passagers.
 
 ## Mobilité
@@ -56,6 +56,7 @@ Chaque occupant est un soldat individuel, commandable une fois descendu (à bord
 - Beta 1 (2026-12-01) : armes de bord simulées : canon de 25 mm en tourelle (obus explosif) et coaxiale de 7,62 ; la tourelle se pointe avant de tirer. Dotations à vérifier, dans le catalogue.
 - Munitions du canon (2026-12-02, recommandation adoptée) : deux ressources, **25×137 mm explosif** et **25×137 mm perforant** (une ressource par variante, [D-05](../../../OPEN-PROBLEMS.md#d-05--inspection-de-la-cargaison)).
 - (2026-12-08, opération Roscanvel) Le VBCI **n'est pas amphibie** (à vérifier) : il débarque d'un **EDA-R** échoué sur une plage, mis à l'eau par un [PHA](../naval/pha-mistral.md) ([engins de débarquement](../naval/engins-de-debarquement.md)).
+- (2026-12-14) SCORPION : **aucun effet en jeu** dans la beta 1 ([UNITS](../UNITS.md#équipements-sans-effet-en-beta-1)).
 
 ## Questions ouvertes
 

@@ -46,3 +46,4 @@ Chaque occupant est un soldat individuel, commandable une fois descendu (à bord
 ## Décisions
 
 - Les véhicules civils récupérés sont inclus : voir [Véhicules civils](vehicules-civils.md).
+- (2026-12-14) Véhicules **ouverts** : leurs occupants **peuvent être mordus**. À l'arrêt, un zombie au contact les mord comme des fantassins à pied ; un passager mordu descend et se change comme à pied ([SYSTEMES](../../systemes/SYSTEMES.md#véhicules)).

@@ -82,6 +82,10 @@ Le joueur ne pilote pas les aéronefs. Il leur donne des ordres :
 
 Le manque de pertinence d'une grande partie de l'arsenal face aux zombies est voulu. Le joueur dispose des stocks réels (obus flèche pour les chars, missiles antichars, radars…), avec leur efficacité réelle. C'est à lui de s'adapter : fabriquer des munitions adaptées et les livrer sur place.
 
+### Équipements sans effet en beta 1
+
+Décision du 2026-12-14 : le **brouilleur**, la **détection des départs de coups**, les **contre-mesures** des aéronefs et le système de partage d'information **SCORPION** (terminal de partage de situation tactique compris) n'ont **aucun effet en jeu** dans la beta 1. Les zombies ne tirent pas, ne guident rien et ne communiquent pas : ces équipements n'ont rien à contrer. Les fiches les gardent dans **Équipement**, pour l'exactitude et pour plus tard.
+
 ### Logistique complète
 
 Les unités non combattantes sont au cœur du jeu. Toute munition tirée doit avoir été produite, à partir de matières premières qu'il faut se procurer, puis livrée. Les ouvriers doivent être nourris. Sacrifier des civils aux zombies est possible ; le coût réel est la perte de main-d'œuvre.

@@ -54,8 +54,9 @@ Chaque occupant est un soldat individuel, commandable une fois descendu (à bord
 
 ## Décisions
 
-- Beta 1 : un véhicule n'est pas mordu ; pour un véhicule ouvert, c'est une simplification, à revoir avec les dégâts.
+- Beta 1 : un véhicule n'est pas mordu ; pour un véhicule ouvert, c'est une simplification, à revoir avec les dégâts. (Abandonnée pour les véhicules ouverts le 2026-12-14, ci-dessous.)
 - Beta 1 (2026-12-01) : armes de bord simulées : mitrailleuses de 12,7 et de 7,62 sur affûts, qui tirent tout autour ; le lance-grenades automatique viendra plus tard. Dotations à vérifier, dans le catalogue.
+- (2026-12-14) Véhicule **ouvert** : ses occupants **peuvent être mordus**. À l'arrêt, un zombie au contact les mord comme des fantassins à pied ; les passagers mordus descendent et se changent comme à pied ([SYSTEMES](../../systemes/SYSTEMES.md#véhicules)). Sinon un VPS protégerait autant qu'un VBCI.
 
 ## Questions ouvertes
 

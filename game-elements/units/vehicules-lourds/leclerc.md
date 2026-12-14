@@ -36,7 +36,7 @@ Chaque occupant est un soldat individuel, commandable une fois descendu (à bord
 
 - Carburant : F-34 — consommation : très élevée.
 - Munitions : Obus de 120 mm explosif, Obus de 120 mm flèche, 12,7×99 mm, 7,62×51 mm OTAN.
-- Maintenance : chenilles, pièces détachées, tube de canon ; très exigeant.
+- Maintenance : chenilles, pièces détachées, Tubes de canon (pas d'usure en beta 1) ; très exigeant.
 - Vivres de l'équipage.
 
 ## Mobilité
@@ -61,3 +61,4 @@ Chaque occupant est un soldat individuel, commandable une fois descendu (à bord
 
 - Un char immobilisé (par exemple faute de carburant) peut servir de fortin.
 - Beta 1 (2026-12-01) : armes de bord simulées : canon de 120 mm en tourelle (obus explosif seulement), coaxiale de 12,7, tourelleau de 7,62 qui tire tout autour ; pas d'obus près des fantassins amis. Dotations à vérifier, dans le catalogue.
+- (2026-12-14) SCORPION et brouilleur : **aucun effet en jeu** dans la beta 1 ([UNITS](../UNITS.md#équipements-sans-effet-en-beta-1)).
