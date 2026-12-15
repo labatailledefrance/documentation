@@ -617,6 +617,7 @@ Principe général proposé : **ne simuler finement que là où ça compte**, et
 - **Décision** (2026-12-03) : **toutes les unités** (et tous les aéronefs) sont visibles en permanence sur la carte et le globe, pas seulement celles proches de la vue. Beta 1 : le serveur envoie toutes les 2 s la position de chacune (`Positions`, beta1-common v0.38.0 : case de 3,9 m, environ 6 octets par unité, le même message pour tous) ; au-delà des unités proches (5 km), le client les dessine en symboles de 4 pixels selon leur nature (à pied, véhicule, aéronef). Coût et limite : [H-05](#h-05--débit-réseau-et-gestion-dintérêt).
 - **Décision** (2026-12-03) : les **poches de survivants** et la **FOB Ouessant** viennent du scénario d'un mod, que la chaîne de données ignore : elles sont **retirées de la chaîne** (`lieux.bin`) et le serveur les envoie au client au handshake.
 - **Décision** (2026-12-04) : la **densité de zombies** (population par tile de 1 km, cases de 50 m près de la vue) n'est affichée que **sur la carte et le globe**, jamais en vue au sol : posée à plat, elle n'y couvrait que l'eau. Elle est **opaque** là où sont des zombies ; la terre sans zombie garde un voile léger : le **territoire repris** se lit d'un coup d'œil. Son interrupteur est la couche « Densité ». En vue au sol, les zombies ne se voient qu'un par un, jusqu'à environ 1 km ([H-05](#h-05--débit-réseau-et-gestion-dintérêt)). Beta 1 : client 0.14.3.
+- **Décision** (2026-12-15, demande de l'utilisateur) : un interrupteur **« Cercles »**, avec ceux des couches, éteint les anneaux au sol sous nos unités, sous les mordus et sous les zombies qui chassent ; allumé par défaut. L'anneau d'une unité **choisie** reste (recommandation adoptée par défaut, révisable).
 - **Statut** : Décidé (style, projection, calques) ; Prototype (seuil de bascule, P-10).
 
 ### C-03 — Globe
@@ -1028,7 +1029,7 @@ Principe général proposé : **ne simuler finement que là où ça compte**, et
   - un point hors d'atteinte (à terre, trop peu profond) : il mouille **au plus près, en eau sûre** ; seul un engin de débarquement va s'échouer ;
   - des navires envoyés **ensemble** gardent leur ordre, font route **en file** dans les passes et mouillent en rangs espacés ;
   - leur route s'affiche au joueur, avec distance et durée, et la caméra suit un navire comme un véhicule.
-- **Constat** (2026-12-15, essai local, Finistère et Manche) : carte de 3 766 tiles côtières lue en 1,5 s au démarrage ; une route de 360 km en 0,3 s. Sur la France entière (preprod, srv) : 22 968 tiles côtières, **41 s** de plus au démarrage, sans effet en jeu. Piste si ce délai gêne : la carte écrite par la chaîne de données, avec les tiles.
+- **Constat** (2026-12-15, essai local, Finistère et Manche) : carte de 3 766 tiles côtières lue en 1,5 s au démarrage ; une route de 360 km en 0,3 s. Sur la France entière (preprod, srv) : 22 968 tiles côtières, **15 à 41 s** de plus au démarrage selon ce que le disque a en cache, sans effet en jeu. Piste si ce délai gêne : la carte écrite par la chaîne de données, avec les tiles.
 - **Statut** : Décidé (2026-11-27, 2026-12-05, 2026-12-08, 2026-12-15).
 
 ### G-03 — Importations
