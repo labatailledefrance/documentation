@@ -53,3 +53,4 @@ L'équipage n'est pas commandable à bord. Les troupes embarquées redeviennent 
 
 - Le joueur voit et gère en détail la cargaison embarquée.
 - (2026-12-08, opération Roscanvel) Premier navire simulé avec le Charles de Gaulle : il porte des **EDA-R** et les met à l'eau au large d'une plage ([engins de débarquement](engins-de-debarquement.md)).
+- (2026-12-15) Les trois PHA sont au large de la Normandie au départ, la première vague à bord ; au radier, deux EDA-R ou quatre EDA-S. Son panneau nomme les formations qu'il porte, et des engins en navette le vident ([G-06](../../../OPEN-PROBLEMS.md#g-06--état-initial-du-monde)).
