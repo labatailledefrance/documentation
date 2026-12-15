@@ -9,7 +9,7 @@ Liste des rares poches isolées de survivants en métropole au début de la part
 - Une fois secourus, les survivants deviennent des [civils](../units/soutien/civils.md), au même titre que les colons.
 - Une poche non secourue peut tomber comme une colonie : la chute est émergente (règles normales d'infection).
 - Une poche est **simulée comme une colonie** : son stock est dans son bâtiment, comme un dépôt ; elle le consomme ; à épuisement, ses survivants tentent une sortie : ils deviennent des [civils](../units/soutien/civils.md) simulés, qui tombent ou survivent par les règles normales (on peut encore en sauver).
-- **Une quinzaine** de poches en métropole, sur des sites plausibles (forts, îles, citadelles, prisons, bases militaires, monastères, phares), **dispersées** sur tout le territoire, dont plusieurs loin de la Normandie.
+- **Une quinzaine** de poches en métropole, sur des sites plausibles (forts, îles, citadelles, prisons, bases militaires, monastères, phares), **dispersées** sur tout le territoire, dont plusieurs loin de la Bretagne.
 - Chaque poche a une **durée de résistance** qualitative (courte, moyenne, longue) ; la liste est dans le scénario du mod `base`, posée avec l'éditeur de scénario.
 
 ## Liste

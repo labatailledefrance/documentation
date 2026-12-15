@@ -24,7 +24,7 @@ Les quantités et les taux de consommation seront définis dans le mod `base`, e
 | Ressource | Utilisateurs | Notes |
 |---|---|---|
 | **F-34** | Véhicules terrestres, aéronefs de l'armée de Terre et de l'armée de l'Air | Kérosène militaire (équivalent JP-8). Carburant unique terre-air. |
-| **F-44** | Aéronefs embarqués (Rafale M, hélicoptères de la Marine) | Kérosène à point éclair élevé (équivalent JP-5), exigé à bord des navires. |
+| **F-44** | Aéronefs embarqués (Rafale M, hélicoptères de la Marine) | Kérosène à point éclair élevé (équivalent JP-5), exigé à bord des navires. En beta 1, la soute d'aviation des PHA porte du F-34, celui des hélicoptères de l'armée de Terre. |
 | **F-76** | Navires à propulsion classique | Gazole marine. |
 | **Gazole routier** | Véhicules civils, groupes électrogènes (dont ceux du CTM de Rosnay, des hôpitaux, des usines, des raffineries et des usines d'eau potable hors région alimentée, et des centrales à redémarrer) | Stocks civils récupérables dans les stations et les dépôts. Utilisable en dépannage par certains véhicules militaires. |
 | **Essence** | Motos, quads, petits moteurs, engins civils | Également matière première des armes incendiaires improvisées. |
