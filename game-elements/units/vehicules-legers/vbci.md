@@ -39,7 +39,7 @@ Chaque occupant est un soldat individuel, commandable une fois descendu (à bord
 ## Mobilité
 
 - 8×8, tout-terrain.
-- Transportable par : A400M (à la limite de sa capacité), EDA-R ([engins de débarquement](../naval/engins-de-debarquement.md)).
+- Transportable par : A400M (à la limite de sa capacité), EDA-R, EDA-S, CTM ([engins de débarquement](../naval/engins-de-debarquement.md)).
 - Classe d'itinéraire : blindé à roues ([classes d'itinéraire](../UNITS.md#classes-ditinéraire)).
 
 ## Interactions
