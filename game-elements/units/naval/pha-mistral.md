@@ -33,7 +33,7 @@ L'équipage n'est pas commandable à bord. Les troupes embarquées redeviennent 
 
 - Carburant : F-76 (navire), F-44 (hélicoptères embarqués) — consommation : élevée.
 - Munitions : Mistral, 20 mm, 12,7×99 mm.
-- Vivres et eau potable pour l'équipage et les troupes.
+- Vivres et eau potable pour l'équipage et les troupes (non décomptés en beta 1).
 - Santé : matériel médical, médicaments, sang (hôpital).
 
 ## Mobilité

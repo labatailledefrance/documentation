@@ -172,7 +172,7 @@ Les navires de la Marine sont nommés individuellement, mais un modèle par **cl
 | Asset | Variantes à couvrir | Priorité | Statut |
 |---|---|---|---|
 | PHA classe Mistral | — | 1 | À trouver (opération Roscanvel) ; **provisoire** en attendant (damier) |
-| Engins de débarquement | EDA-R, EDA-S, CTM | 1 | À trouver (EDA-R d'abord : opération Roscanvel) ; EDA-R **provisoire** en attendant (damier) |
+| Engins de débarquement | EDA-R, EDA-S, CTM | 1 | À trouver (tous trois visibles en jeu) ; **provisoires** en attendant (damier) |
 | FREMM | ASM, DA | 2 | À trouver |
 | FDI | — | 3 | À trouver |
 | Porte-avions Charles de Gaulle | — | 1 | Intégré (opération Roscanvel) : modèle de Muhamad Mirza Arrafi (CC-BY-4.0), converti avec les autres navires |
@@ -184,15 +184,15 @@ Les navires de la Marine sont nommés individuellement, mais un modèle par **cl
 
 ### Navires civils
 
-Navires de colons et d'importations, chargés et déchargés à la main par le joueur.
+Navires de colons et d'importations, chargés et déchargés à la main par le joueur ; le ferry et le roulier portent aussi la force d'invasion, que des navettes débarquent (2026-12-15).
 
 | Asset | Variantes à couvrir | Priorité | Statut |
 |---|---|---|---|
-| Ferry (passagers et véhicules) | — | 2 | À trouver |
+| Ferry (passagers et véhicules) | — | 1 | À trouver ; **provisoire** en attendant |
 | Paquebot | — | 3 | À trouver |
-| Cargo | Porte-conteneurs, vraquier | 2 | Porte-conteneurs : « Low Poly Cargo Ship » de Javier_Fernandez (Sketchfab, CC BY), intégré, visible quand les navires de transport seront simulés ; vraquier à trouver |
+| Cargo | Porte-conteneurs, vraquier | 2 | Porte-conteneurs : « Low Poly Cargo Ship » de Javier_Fernandez (Sketchfab, CC BY), intégré, visible quand les porte-conteneurs seront simulés ; vraquier à trouver |
 | Pétrolier | — | 2 | À trouver |
-| Navire roulier | — | 3 | À trouver |
+| Navire roulier | — | 1 | À trouver ; **provisoire** en attendant |
 | Bateaux de pêche et de plaisance | Épaves dans les ports | 3 | À trouver |
 
 ## 6. Constructions

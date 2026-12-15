@@ -10,7 +10,7 @@
 - EDA-R (engin de débarquement amphibie rapide).
 - EDA-S (engin de débarquement amphibie standard).
 - CTM (chaland de transport de matériel).
-- Dans la force d'invasion : 4 EDA-R, 14 EDA-S (commande complète, à vérifier en 2030) et quelques CTM gardés pour la reconquête (hypothèse).
+- Dans la force d'invasion : 4 EDA-R, 14 EDA-S (commande complète, à vérifier en 2030) et 5 CTM gardés pour la reconquête (hypothèse).
 
 ## Postes
 
@@ -18,7 +18,7 @@ Chaque occupant est un soldat individuel, commandable une fois descendu (à bord
 
 - Pilote.
 - Équipage de pont.
-- Cargaison : véhicules (jusqu'à un char Leclerc pour l'EDA-R) et infanterie.
+- Cargaison : véhicules (deux par EDA-R ou EDA-S, un par CTM) et infanterie.
 
 ## Ordres possibles
 
@@ -45,7 +45,8 @@ Chaque occupant est un soldat individuel, commandable une fois descendu (à bord
 
 ## Interactions
 
-- Embarqué sur [PHA Mistral](pha-mistral.md).
+- Embarqué sur [PHA Mistral](pha-mistral.md), au radier ; les autres traversent sur les rouliers et sont mis à l'eau sur place.
+- Vide les PHA et les navires civils réquisitionnés, bord à bord.
 - Débarque : chars, véhicules, infanterie.
 
 ## Face aux zombies
