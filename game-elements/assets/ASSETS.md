@@ -154,7 +154,7 @@ Avec le train rentré et sorti, et les rotors animés pour les hélicoptères.
 | Rafale | B (biplace), C, M (crosse d'appontage) | 2 | Retenu : C (cinq configurations d'emport) ; B et M à trouver |
 | Mirage 2000 | 2000D, 2000-5F | 3 | Retenu |
 | Tigre | HAP, HAD | 2 | Retenu : HAP, HAD (antichar, Mistral) |
-| NH90 Caïman | TTH (Terre), NFH (Marine) | 1 | Retenu : TTH ; NFH à trouver |
+| NH90 Caïman | TTH (Terre), NFH (Marine) | 1 | Retenu : TTH, portes ouvertes, avec deux mitrailleuses de sabord modélisées par le projet ; NFH à trouver |
 | Caracal (H225M) | — | 3 | À trouver |
 | Gazelle | Canon, HOT, Viviane, Mistral | 3 | À trouver |
 | Guépard (H160M) | Terre, Air, Marine | 3 | À trouver |

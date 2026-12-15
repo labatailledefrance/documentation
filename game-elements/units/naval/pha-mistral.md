@@ -3,7 +3,7 @@
 ## Identité
 
 - Catégorie : naval — Contrôle : [A]
-- Rôle : porte-hélicoptères amphibie ; navire de commandement, cœur du débarquement en Normandie.
+- Rôle : porte-hélicoptères amphibie ; navire de commandement, cœur du débarquement.
 - Navires : Mistral, Tonnerre, Dixmude.
 
 ## Postes
@@ -24,15 +24,15 @@ L'équipage n'est pas commandable à bord. Les troupes embarquées redeviennent 
 
 ## Équipement
 
-- Pont d'envol pour hélicoptères.
+- Pont d'envol pour hélicoptères : six spots (à vérifier).
 - Radier (bassin) pour engins de débarquement.
 - Hôpital embarqué.
 - Centre de commandement.
 
 ## Besoins logistiques
 
-- Carburant : F-76 (navire), F-44 (hélicoptères embarqués) — consommation : élevée.
-- Munitions : Mistral, 20 mm, 12,7×99 mm.
+- Carburant : F-76 (navire), F-44 (hélicoptères embarqués ; en beta 1, le F-34 des hélicoptères de l'armée de Terre) — consommation : élevée.
+- Munitions : Mistral, 20 mm, 12,7×99 mm ; celles des hélicoptères, dans sa soute d'aviation.
 - Vivres et eau potable pour l'équipage et les troupes (non décomptés en beta 1).
 - Santé : matériel médical, médicaments, sang (hôpital).
 
@@ -42,7 +42,7 @@ L'équipage n'est pas commandable à bord. Les troupes embarquées redeviennent 
 
 ## Interactions
 
-- Embarque : hélicoptères (Tigre, NH90, Caracal), [engins de débarquement](engins-de-debarquement.md), véhicules, infanterie.
+- Reçoit et ravitaille sur son pont les hélicoptères (Tigre, NH90, Caracal) ; embarque : [engins de débarquement](engins-de-debarquement.md), véhicules, infanterie.
 - Escorté par des frégates ([FREMM](fremm.md), [FDI](fdi.md)).
 
 ## Face aux zombies
@@ -53,4 +53,5 @@ L'équipage n'est pas commandable à bord. Les troupes embarquées redeviennent 
 
 - Le joueur voit et gère en détail la cargaison embarquée.
 - (2026-12-08, opération Roscanvel) Premier navire simulé avec le Charles de Gaulle : il porte des **EDA-R** et les met à l'eau au large d'une plage ([engins de débarquement](engins-de-debarquement.md)).
-- (2026-12-15) Les trois PHA sont au large de la Normandie au départ, la première vague à bord ; au radier, deux EDA-R ou quatre EDA-S. Son panneau nomme les formations qu'il porte, et des engins en navette le vident ([G-06](../../../OPEN-PROBLEMS.md#g-06--état-initial-du-monde)).
+- (2026-12-15) Les trois PHA sont en mer d'Iroise au départ, entre Brest et Ouessant, la première vague à bord ; au radier, deux EDA-R ou quatre EDA-S. Son panneau nomme les formations qu'il porte, et des engins en navette le vident ([G-06](../../../OPEN-PROBLEMS.md#g-06--état-initial-du-monde)).
+- (2026-12-15, demande de l'utilisateur ; détail : recommandations adoptées par défaut, révisables) **Pont d'envol** : un clic droit sur le navire avec des hélicoptères choisis les y envoie. Chacun réserve un **spot libre**, s'y pose même si le navire est **en marche**, et le suit ; pont plein, il attend à côté, en vol. Posé, il refait seul son **plein** et ses **munitions** dans la **soute d'aviation** du navire, séparée des stocks que les navettes débarquent ; **débarquer** fait passer ses passagers à bord du navire. En patrouille, un hélicoptère à sa réserve de carburant, ou à court de munitions, rentre au plus proche, dépôt ou pont. Reste : embarquer les troupes du navire dans un hélicoptère posé sur son pont, et les hélicoptères embarqués au départ.
