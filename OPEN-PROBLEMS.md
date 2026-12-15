@@ -1028,7 +1028,7 @@ Principe général proposé : **ne simuler finement que là où ça compte**, et
   - un point hors d'atteinte (à terre, trop peu profond) : il mouille **au plus près, en eau sûre** ; seul un engin de débarquement va s'échouer ;
   - des navires envoyés **ensemble** gardent leur ordre, font route **en file** dans les passes et mouillent en rangs espacés ;
   - leur route s'affiche au joueur, avec distance et durée, et la caméra suit un navire comme un véhicule.
-- **Constat** (2026-12-15, essai local, Finistère et Manche) : carte de 3 766 tiles côtières lue en 1,5 s au démarrage ; une route de 360 km en 0,3 s. À mesurer sur toute la France.
+- **Constat** (2026-12-15, essai local, Finistère et Manche) : carte de 3 766 tiles côtières lue en 1,5 s au démarrage ; une route de 360 km en 0,3 s. Sur la France entière (preprod, srv) : 22 968 tiles côtières, **41 s** de plus au démarrage, sans effet en jeu. Piste si ce délai gêne : la carte écrite par la chaîne de données, avec les tiles.
 - **Statut** : Décidé (2026-11-27, 2026-12-05, 2026-12-08, 2026-12-15).
 
 ### G-03 — Importations
