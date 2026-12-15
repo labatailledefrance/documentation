@@ -10,7 +10,7 @@
 - EDA-R (engin de débarquement amphibie rapide).
 - EDA-S (engin de débarquement amphibie standard).
 - CTM (chaland de transport de matériel).
-- Nombres et noms à recenser.
+- Dans la force d'invasion : 4 EDA-R, 14 EDA-S (commande complète, à vérifier en 2030) et quelques CTM gardés pour la reconquête (hypothèse).
 
 ## Postes
 
@@ -22,7 +22,8 @@ Chaque occupant est un soldat individuel, commandable une fois descendu (à bord
 
 ## Ordres possibles
 
-- Trajet par waypoints entre le navire et la plage ; point de débarquement désigné sur la plage.
+- **Navette** (ordre permanent, 2026-12-15) : clic droit sur le navire à vider, puis un clic sur la grève ; l'engin enchaîne chargements et débarquements jusqu'à l'avoir vidé.
+- Rejoindre un point (une grève découverte : il s'y échoue), débarquer.
 
 ## Armement
 
@@ -58,3 +59,5 @@ Chaque occupant est un soldat individuel, commandable une fois descendu (à bord
 - (2026-12-08, recommandation adoptée par défaut, révisable) L'EDA-R passe à flot sur l'estran couvert tant que l'eau dépasse son tirant d'eau, puis s'échoue ; ses véhicules ne débarquent que sur une case **découverte** ou la terre ferme ; échoué, il est atteignable par les zombies ([G-02](../../../OPEN-PROBLEMS.md#g-02--les-zombies-et-la-mer)).
 - (2026-12-11, recommandation adoptée) Envoyé sur un point encore **dans l'eau**, l'EDA-R s'y arrête **à flot** : il ne file pas jusqu'au sable. Pour l'échouer, le joueur vise la **grève découverte** ; il s'échoue en touchant le fond avant le point.
 - (2026-12-11, recommandation adoptée) Dans le scénario `roscanvel`, deux véhicules par EDA-R : le second porte un VBCI et un [camion logistique](../vehicules-legers/camions-logistiques.md) (GBC 180), qui porte le fret largué jusqu'à la mairie et au chantier de la FOB.
+- (2026-12-15) **EDA-S** et **CTM** simulés comme l'EDA-R ; **navette** entre un navire (PHA ou transport civil réquisitionné) et une grève : formations entières, dans l'ordre de l'organigramme, puis stocks ; il attend quand la grève est encombrée ou couverte ([D-03](../../../OPEN-PROBLEMS.md#d-03--logistique-automatisée)).
+- (2026-12-15, recommandation adoptée par défaut, révisable) Les véhicules sont **comptés**, pas pesés : deux par EDA-R ou EDA-S, un par CTM, char Leclerc compris.
