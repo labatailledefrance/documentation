@@ -22,7 +22,7 @@ Chaque occupant est un soldat individuel, commandable une fois descendu (à bord
 
 ## Ordres possibles
 
-- **Navette** (ordre permanent, 2026-12-15) : clic droit sur le navire à vider, puis un clic sur la grève ; l'engin enchaîne chargements et débarquements jusqu'à l'avoir vidé.
+- **Navette** (ordre permanent, 2026-12-15) : clic droit sur le navire à vider, puis un clic sur la grève ; l'engin enchaîne chargements et débarquements jusqu'à l'avoir vidé. Elle se commande aussi **depuis le navire** (2026-12-16) : navire choisi, Navette, clic sur la grève.
 - Rejoindre un point (une grève découverte : il s'y échoue), débarquer.
 
 ## Armement
@@ -62,3 +62,4 @@ Chaque occupant est un soldat individuel, commandable une fois descendu (à bord
 - (2026-12-11, recommandation adoptée) Dans le scénario `roscanvel`, deux véhicules par EDA-R : le second porte un VBCI et un [camion logistique](../vehicules-legers/camions-logistiques.md) (GBC 180), qui porte le fret largué jusqu'à la mairie et au chantier de la FOB.
 - (2026-12-15) **EDA-S** et **CTM** simulés comme l'EDA-R ; **navette** entre un navire (PHA ou transport civil réquisitionné) et une grève : formations entières, dans l'ordre de l'organigramme, puis stocks ; il attend quand la grève est encombrée ou couverte ([D-03](../../../OPEN-PROBLEMS.md#d-03--logistique-automatisée)).
 - (2026-12-15, recommandation adoptée par défaut, révisable) Les véhicules sont **comptés**, pas pesés : deux par EDA-R ou EDA-S, un par CTM, char Leclerc compris.
+- (2026-12-16, demande de l'utilisateur ; détail : recommandations adoptées par défaut, révisables) La navette se commande aussi depuis le **navire à vider** : ses engins se mettent à l'eau et chacun la fait, avec ceux qui la font déjà et ceux qui attendent à moins de 2 km, plus près de lui que de tout autre navire. Débarquer un navire qui n'a plus d'engin à bord la commence. Un point en pleine mer, sans terre à un kilomètre, est refusé. Une barre de progression suit chaque chargement et chaque débarquement ([D-04](../../../OPEN-PROBLEMS.md#d-04--alertes-et-information)).

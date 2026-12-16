@@ -17,6 +17,7 @@ L'équipage n'est pas commandable à bord. Les troupes embarquées redeviennent 
 
 - Trajet par waypoints.
 - Patrouille stationnaire (zone de mouillage, hippodrome).
+- Débarquer : mettre ses engins à l'eau. **Navette** : les mettre à l'eau et débarquer ses unités, puis ses stocks, sur une grève ([engins de débarquement](engins-de-debarquement.md)).
 
 ## Armement
 
