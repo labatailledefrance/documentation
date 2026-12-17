@@ -80,11 +80,11 @@ Exigences identifiées :
 - Sans compte (pour le moment)
 - Jeu 100 % open source : code sous AGPL-3.0-or-later, documentation sous CC-BY-SA-4.0, contributions sous DCO ; assets tiers du jeu officiel (mod `base`) en CC0-1.0, CC-BY-3.0, CC-BY-4.0, CC-BY-NC-4.0 ou OFL-1.1 ([F-05](OPEN-PROBLEMS.md#f-05--licence))
 - Données géographiques issues de l'IGN (BD TOPO, RGE ALTI ; Licence Ouverte Etalab), OpenStreetMap en complément (licence ODbL : attribution obligatoire)
-- Accessibilité, au jeu comme dans l'éditeur : police pour la dyslexie, daltonisme (filtre plein écran pour la protanopie, la deutéranopie ou la tritanopie, couleurs de la carte ; jamais l'information par la seule couleur), échelle de l'interface, contraste élevé, journal des alertes relisible, vitesse de la caméra bornée, mode épilepsie (fond du menu toujours sous trois éclairs par seconde), volume par catégorie de son ; pas de lecteur d'écran ([C-08](OPEN-PROBLEMS.md#c-08--accessibilité))
+- Accessibilité, au jeu comme dans l'éditeur : police pour la dyslexie, daltonisme (filtre plein écran pour la protanopie, la deutéranopie ou la tritanopie, couleurs de la carte ; jamais l'information par la seule couleur), échelle de l'interface, contraste élevé, journal des alertes relisible, vitesse de la caméra bornée, mode épilepsie (fond du menu toujours sous trois éclairs par seconde, explosion nucléaire sans éclair ni éblouissement), volume par catégorie de son ; pas de lecteur d'écran ([C-08](OPEN-PROBLEMS.md#c-08--accessibilité))
 
 Choix de conception :
 
 - Vue 3D en **perspective**, caméra en orbite autour du point visé (pas de vue isométrique) ; au dézoom, carte d'état-major (une par territoire), puis le globe ([C-02](OPEN-PROBLEMS.md#c-02--niveaux-de-vue), [C-03](OPEN-PROBLEMS.md#c-03--globe))
-- Direction artistique au niveau de **Project Zomboid** (modèles et arbres détaillés, textures peintes, pas de formes à facettes), effets au niveau de Factorio ([E-01](OPEN-PROBLEMS.md#e-01--volume-de-contenu))
+- Direction artistique au niveau de **Project Zomboid** (modèles et arbres détaillés, textures peintes, pas de formes à facettes), effets au niveau de Factorio, nuages et champignon nucléaire volumétriques ([E-01](OPEN-PROBLEMS.md#e-01--volume-de-contenu))
 - Jeu décrit par des fichiers de données (TOML) ; mods de données et d'assets, chargés par le serveur, sans code ([E-02](OPEN-PROBLEMS.md#e-02--format-des-données), [F-03](OPEN-PROBLEMS.md#f-03--modding))
 - Facilité de traduction
