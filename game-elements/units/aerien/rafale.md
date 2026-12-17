@@ -35,7 +35,7 @@
 - **AASM Hammer incendiaire** : arme **fictive**, propre au jeu, qui n'existe pas dans l'arsenal réel : le kit de guidage et de propulsion de l'AASM sur un corps de bombe incendiaire imaginaire. Souffle faible ; elle allume la végétation sur un disque autour du point d'impact ([feu](../../systemes/SYSTEMES.md#feu)).
 - Missiles air-air MICA, Meteor.
 - Missiles de croisière SCALP, antinavires Exocet.
-- Missile nucléaire ASMP-A, tête TNA de 300 kt (Rafale M, depuis le Charles de Gaulle uniquement). Explosion aérienne à 1,5 km d'altitude : boule de feu 600 m, rayonnement thermique de l'ordre de 7 km (selon la fluence), souffle 13 km ([G-05](../../../OPEN-PROBLEMS.md#g-05--effets-des-armes-nucléaires)).
+- Missile nucléaire ASMP-A, tête TNA de 300 kt (Rafale M, depuis le Charles de Gaulle uniquement). Explosion aérienne à 1,5 km d'altitude : boule de feu 600 m, rayonnement thermique de l'ordre de 7 km (selon la fluence), souffle de l'ordre de 13 km (selon la surpression) ([G-05](../../../OPEN-PROBLEMS.md#g-05--effets-des-armes-nucléaires)).
 
 ## Équipement
 

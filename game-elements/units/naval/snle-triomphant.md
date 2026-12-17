@@ -50,7 +50,7 @@ L'équipage n'est pas commandable à bord.
 - Leurs M51 ne sont utilisables que si le joueur contrôle le [CTM de Rosnay](../../locations/ctm-rosnay.md). Pour limiter la complexité, c'est le seul centre de transmissions de la Marine en état de marche.
 - Un tir de M51 est soumis au **vote des joueurs** ([H-04](../../../OPEN-PROBLEMS.md#h-04--vote-sur-les-actions-irréversibles)) ; l'ordre n'existe qu'une fois le vote acquis.
 - Délais : transmission de l'ordre en 5 minutes, puis vol du missile en 20 minutes. Un tir ordonné part même si le CTM est perdu entre-temps. Durée de vol fixe, quelle que soit la cible ; plusieurs tirs possibles en parallèle, sur plusieurs cibles.
-- Les têtes nucléaires océaniques (TNO) des M51 ont une puissance de 100 kt. Explosion aérienne à 1 km d'altitude : boule de feu 500 m, rayonnement thermique de l'ordre de 4 km (selon la fluence), souffle 9 km ([G-05](../../../OPEN-PROBLEMS.md#g-05--effets-des-armes-nucléaires)).
+- Les têtes nucléaires océaniques (TNO) des M51 ont une puissance de 100 kt. Explosion aérienne à 1 km d'altitude : boule de feu 500 m, rayonnement thermique de l'ordre de 4 km (selon la fluence), souffle de l'ordre de 9 km (selon la surpression) ([G-05](../../../OPEN-PROBLEMS.md#g-05--effets-des-armes-nucléaires)).
 
 ## Questions ouvertes
 
