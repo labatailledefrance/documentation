@@ -28,6 +28,7 @@ Le jeu le génère lui-même à partir des données ou par le code :
 - **Bâtiments** : générés au chargement depuis la BD TOPO (B-02, P-08), avec des styles régionaux et des façades dessinées par le shader. Seuls les **monuments** fidèles (liste écrite à la main, dans un fichier de surcharges du mod `base`) et les **bâtiments de scénario** (dans le scénario), posés avec l'éditeur de scénario après la FOB Ouessant, demanderont des modèles, plus tard. Les **textures tuilables** de murs, de toits et du sol, elles, sont à trouver (voir la liste, *Textures du monde*).
 - **Relief, routes, voies ferrées, cours d'eau** : tirés de l'IGN.
 - **Gravats** des bâtiments effondrés : un relief généré sur l'emprise.
+- **Dégâts des bâtiments** (vitres soufflées, toit arraché, façade roussie) : dessinés par le shader des façades ; **sol roussi** et **ombres portées de l'éclair** d'une explosion nucléaire : rendus d'après la fluence (2026-12-17, B-02, G-05).
 - **Symboles militaires** (APP-6) en vue stratégique : générables par code.
 - **Détails de toit** (cheminées, lucarnes, antennes) : géométrie générée par le code (B-02).
 - **Eau, traçantes, pluie et neige** : surtout des shaders et des particules. Le **feu**, la **fumée** et les **explosions** sont des planches animées rendues par le projet dans Blender (sauf l'explosion nucléaire, les nuages et la fumée des grands incendies : moteur volumétrique du client, rien à chercher), les **braises** des particules du GPU (voir *Effets*, [A-06](../../OPEN-PROBLEMS.md#a-06--feu)).
@@ -299,6 +300,8 @@ Planches animées (flipbooks) rendues par le projet dans Blender, depuis des sim
 | Écran de fumée | Grenades fumigènes, obus fumigènes (mortier, 155 mm) | 2 | À rendre |
 | Gaz lacrymogène | Grenades lacrymogènes | 3 | À rendre |
 | Obus éclairant | fusée sous parachute et sa lumière (obus de mortier et de 155 mm éclairants) | 3 | À rendre |
+| Effondrement d'un bâtiment | bouffée de poussière quand il s'affaisse (souffle nucléaire, B-02) | 2 | À rendre |
+| Feu de bâtiment | flammes aux fenêtres et au toit, fumée | 2 | À rendre |
 | Explosion nucléaire | double éclair, boule de feu, champignon (ASMP-A, M51) | 2 | Pas de planche : dessinée par le client, champignon dans le moteur volumétrique des nuages ([E-01](../../OPEN-PROBLEMS.md#e-01--volume-de-contenu)) ; prototype P-27 |
 | Jet du lance-flammes | spécialiste incendiaire | 3 | À rendre |
 | Largage d'eau, de retardant | Canadair, Dash 8 | 3 | À rendre |
@@ -319,6 +322,7 @@ Planches animées (flipbooks) rendues par le projet dans Blender, depuis des sim
 | Ambiance | Vent, pluie, ville vide, mer, oiseaux | 2 | Vent et mer intégrés (OpenGameArt, CC0-1.0) ; pluie, ville vide et oiseaux à trouver |
 | Radio | Bruits de transmission | 3 | À trouver |
 | Interface | Clic, ordre donné, alerte, vote | 2 | À trouver |
+| Effondrement d'un bâtiment | fracas, chute de gravats | 2 | À trouver |
 | Explosion nucléaire | proche et lointaine : grondement long, qui n'arrive qu'avec le choc | 2 | À trouver |
 | Musique | Facultatif | 3 | À trouver |
 
