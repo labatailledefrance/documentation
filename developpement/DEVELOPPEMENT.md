@@ -19,7 +19,7 @@ Tous publics, dans l'organisation [`labatailledefrance`](https://github.com/laba
 | [beta1-assets](https://github.com/labatailledefrance/beta1-assets) | Manifeste des assets tiers (lockfile : URL, taille, SHA-256, licence) et outil `assets` (téléchargement, vérification, conversion : Blender pour les maillages, Rust pour les textures et les sons), portés de P-24 à P-26 ; image lancée en Job `assets` par le chart `game` ; aucun asset dans git. Le manifeste deviendra l'`assets.toml` du mod `base`, l'outil servira aux assets de tout mod |
 | [beta1-helm](https://github.com/labatailledefrance/beta1-helm) | Chart `game` : un monde sur Kubernetes (serveur, tiles et assets avec leurs Jobs de production, serveur de données, ingress, NetworkPolicies) |
 | [documentation](https://github.com/labatailledefrance/documentation) | Conception du jeu (ce dépôt) |
-| [prototypes](https://github.com/labatailledefrance/prototypes) | Prototypes techniques jetables (P-00 à P-26), dont on porte le code |
+| [prototypes](https://github.com/labatailledefrance/prototypes) | Prototypes techniques jetables (P-00 à P-27 ; P-24 à P-27 restent en local, non versionnés), dont on porte le code |
 | [analyse](https://github.com/labatailledefrance/analyse) | Outils d'analyse du code, pour préparer le rewrite qui suivra la beta 1 : graphe d'appels et graphe ECS des dépôts Rust (index SCIP de rust-analyzer), dans une base DuckDB qu'on interroge en ligne de commande ou en SQL |
 | [agent](https://github.com/labatailledefrance/agent) | Configuration de Claude Code (instructions, skills, agents) |
 
@@ -194,7 +194,7 @@ Commandes complètes : [README de beta1-helm](https://github.com/labatailledefra
 
 ### Météo
 
-Un **CronJob `meteo`** récupère toutes les heures les prévisions ouvertes de Météo-France (ARPEGE 0,25°, sans jeton ; il sort en 443 comme les Jobs de données) et les écrit sur une PVC (`meteo.bin`, `chaine meteo` de `beta1-datachain`) ; le serveur les ingère à un tick fixé, comme un ordre, et les garde dans l'instantané. Une panne de l'API ne bloque rien : la dernière prévision reste ([A-11](../OPEN-PROBLEMS.md#a-11--météo-et-marées)).
+Un **CronJob `meteo`** récupère toutes les heures les prévisions ouvertes de Météo-France (ARPEGE 0,25°, sans jeton ; il sort en 443 comme les Jobs de données ; format v2 du 2026-12-17 : nébulosité par couches et vent en altitude en plus, la chaîne, `beta1-common`, le serveur et le client suivant ensemble) et les écrit sur une PVC (`meteo.bin`, `chaine meteo` de `beta1-datachain`) ; le serveur les ingère à un tick fixé, comme un ordre, et les garde dans l'instantané. Une panne de l'API ne bloque rien : la dernière prévision reste ([A-11](../OPEN-PROBLEMS.md#a-11--météo-et-marées)).
 
 ## Contribuer
 

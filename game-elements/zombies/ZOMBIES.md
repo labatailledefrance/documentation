@@ -42,7 +42,7 @@ Comportement des zombies, tel que décidé jusqu'ici. Document à compléter.
 - Ils se marchent dessus : en s'entassant, ils franchissent les obstacles (murs, fossés, barbelés). Les corps des zombies abattus au pied d'un obstacle servent de rampe aux suivants, tant qu'ils ne sont pas évacués. Le nombre de zombies par case est exact partout : une case pleine n'accepte plus personne (réservation des places, [A-05](../../OPEN-PROBLEMS.md#a-05--entassement-et-franchissement-dobstacles)).
 - **Chemin** : un zombie qui a une cible descend un **flow field**, une carte des distances à pied calculée pour toute la tile, à cases de 2 m ([P-03](https://github.com/labatailledefrance/prototypes/blob/main/p03-flow-fields/README.md)). Il contourne les îlots et longe les rues sans raser les façades. Sous 15 m de sa cible, il va droit sur elle. Son pas mêle la pente du champ et un **écart individuel** (une vingtaine de degrés au plus, réorienté de temps en temps ; poids au catalogue), pour que la foule s'étale au lieu d'avancer en colonne (P-24, révisable). Les champs ne couvrent que les tiles actives et leur couronne.
 - **Limite de la simulation** : un zombie sans cible (errance) ne quitte pas la zone simulée vers une tile inerte ; il fait demi-tour. Un zombie qui poursuit une cible la suit partout ([A-01](../../OPEN-PROBLEMS.md#a-01--nombre-de-zombies--simulation-par-tiles), [P-04](https://github.com/labatailledefrance/prototypes/blob/main/p04-activation/README.md)).
-- **Obstacles** : dans le calcul du chemin, chaque obstacle a un coût de franchissement qui lui est propre (barbelés faible, mur et gravats d'un bâtiment effondré élevés). La foule contourne un obstacle quand le détour est court, et l'attaque en s'entassant quand il est long.
+- **Obstacles** : dans le calcul du chemin, chaque obstacle a un coût de franchissement qui lui est propre (barbelés faible, mur, gravats d'un bâtiment effondré et arbres abattus par un souffle nucléaire élevés). La foule contourne un obstacle quand le détour est court, et l'attaque en s'entassant quand il est long.
 
 ## Mort
 
@@ -57,7 +57,7 @@ Comportement des zombies, tel que décidé jusqu'ici. Document à compléter.
 
 ## Feu
 
-- **Arme nucléaire** : la boule de feu tue tous les zombies ; le rayonnement thermique les enflamme ; le souffle les laisse intacts, sur place ([G-05](../../OPEN-PROBLEMS.md#g-05--effets-des-armes-nucléaires)).
+- **Arme nucléaire** : la boule de feu tue tous les zombies ; le rayonnement thermique enflamme ceux qui voient l'explosion, là où la fluence suffit (pas derrière une crête ni dans un bâtiment) ; le souffle les laisse intacts, sur place ([G-05](../../OPEN-PROBLEMS.md#g-05--effets-des-armes-nucléaires)).
 - Un zombie en feu continue d'avancer et propage l'incendie, jusqu'à ce que le feu détruise sa tête et le tue.
 - (2026-12-01, beta 1) Un zombie s'**enflamme** dans une case en feu, ou touché par le lance-flammes ou une grenade incendiaire, qui ne l'abattent pas (2026-12-10) ; il continue d'avancer, sans rien sentir, et allume la végétation des cases où il passe ; il meurt quand le feu a détruit sa tête, au bout de quelques minutes (durée du type de zombie, dans le mod `base`).
 - La **fumée** d'un incendie attire les zombies, comme un bruit : ils y vont, et beaucoup s'y enflamment.

@@ -10,7 +10,7 @@ La **liste complète**, un asset par ligne avec son nom servi et son état, est 
 
 - **Pas de génération par IA** pour les modèles 3D : essai de TRELLIS (texte vers 3D) abandonné, résultat jugé trop laid ([E-01](../../OPEN-PROBLEMS.md#e-01--volume-de-contenu)).
 - Les assets viendront de **sources existantes**, ou seront **modélisés et rendus par le projet** dans Blender (arbres procéduraux, planches d'effets), sans IA, sous **CC-BY-SA-4.0** ; rendus par le Job `assets` à l'installation du chart, et refaits seulement quand leurs entrées changent ([F-03](../../OPEN-PROBLEMS.md#f-03--modding), 2026-12-01). Pour le mod `base`, toute source convient si l'asset est en **CC0-1.0, CC-BY-3.0, CC-BY-4.0, CC-BY-NC-4.0 ou OFL-1.1** (déjà utilisées : Sketchfab, poly.pizza, Poly Haven, OpenGameArt).
-- **Direction artistique** (2026-12-01) : le **niveau de Project Zomboid** : modèles et arbres détaillés, textures peintes, proportions réalistes ; **pas de formes à facettes** ni de géométrie pauvre ; effets (feu, fumée, explosions) en planches animées, au niveau de Factorio. C'est le critère de choix de tout asset : il doit se mélanger aux autres sans détonner. Les bâtiments générés (façades dessinées par le shader, styles régionaux, B-02) suivent la même direction.
+- **Direction artistique** (2026-12-01) : le **niveau de Project Zomboid** : modèles et arbres détaillés, textures peintes, proportions réalistes ; **pas de formes à facettes** ni de géométrie pauvre ; effets (feu, fumée, explosions) en planches animées, au niveau de Factorio, sauf les **nuages**, le **champignon nucléaire**, puis la fumée des grands incendies et le pyrocumulus, **volumétriques**, dessinés par le client (2026-12-17, [E-01](../../OPEN-PROBLEMS.md#e-01--volume-de-contenu)). C'est le critère de choix de tout asset : il doit se mélanger aux autres sans détonner. Les bâtiments générés (façades dessinées par le shader, styles régionaux, B-02) suivent la même direction.
 - **Passe pixel art** ([E-01](../../OPEN-PROBLEMS.md#e-01--volume-de-contenu)) : **adoucie** (2026-12-11) : pixel de 1, palette à 30 %, contours à moitié, sans tramage. Premiers assets intégrés à P-24 (Charles de Gaulle, Leclerc, Rafale, VBCI, personnages de Quaternius, textures de Poly Haven) : attributions dans le manifeste de [beta1-assets](https://github.com/labatailledefrance/beta1-assets) et son `ATTRIBUTIONS.md`.
 - **Assets dans les mods** (2026-11-30, [F-03](../../OPEN-PROBLEMS.md#f-03--modding)) : chaque mod déclare ses assets dans un `assets.toml` (fichier du dossier ou source externe), avec leur licence ; le manifeste de `beta1-assets` deviendra l'`assets.toml` du mod `base`, en sources externes et fichiers fournis seulement (le projet ne redistribue rien), et `beta1-assets` gardera les outils de conversion. Les crédits du client sont générés depuis ces manifestes. La liste ci-dessous reste celle du mod `base`.
 - **Modèles extraits de jeux commerciaux** (2026-12-04) : refusés, quelle que soit la licence affichée par celui qui les dépose (elle ne vaut rien) ; on regarde la page (tag « ripped », nom d'un jeu dans le titre, nomenclature interne). Écartés ainsi : un A400M (Turboprop Flight Simulator) et une AASM (War Thunder).
@@ -30,7 +30,7 @@ Le jeu le génère lui-même à partir des données ou par le code :
 - **Gravats** des bâtiments effondrés : un relief généré sur l'emprise.
 - **Symboles militaires** (APP-6) en vue stratégique : générables par code.
 - **Détails de toit** (cheminées, lucarnes, antennes) : géométrie générée par le code (B-02).
-- **Eau, traçantes, pluie et neige** : surtout des shaders et des particules. Le **feu**, la **fumée** et les **explosions** sont des planches animées rendues par le projet dans Blender, les **braises** des particules du GPU (voir *Effets*, [A-06](../../OPEN-PROBLEMS.md#a-06--feu)).
+- **Eau, traçantes, pluie et neige** : surtout des shaders et des particules. Le **feu**, la **fumée** et les **explosions** sont des planches animées rendues par le projet dans Blender (sauf l'explosion nucléaire, les nuages et la fumée des grands incendies : moteur volumétrique du client, rien à chercher), les **braises** des particules du GPU (voir *Effets*, [A-06](../../OPEN-PROBLEMS.md#a-06--feu)).
 
 ## Comment lire la liste
 
@@ -285,20 +285,21 @@ Textures **tuilables**, ramenées autour de leur moyenne (la teinte vient du jeu
 
 ## Effets
 
-Planches animées (flipbooks) rendues par le projet dans Blender, depuis des simulations Mantaflow de feu, de fumée et d'explosion ([A-06](../../OPEN-PROBLEMS.md#a-06--feu), [E-01](../../OPEN-PROBLEMS.md#e-01--volume-de-contenu)) : niveau de Factorio.
+Planches animées (flipbooks) rendues par le projet dans Blender, depuis des simulations Mantaflow de feu, de fumée et d'explosion ([A-06](../../OPEN-PROBLEMS.md#a-06--feu), [E-01](../../OPEN-PROBLEMS.md#e-01--volume-de-contenu)) : niveau de Factorio. Exceptions dessinées par le moteur volumétrique du client (2026-12-17) : nuages, champignon nucléaire, fumée des grands incendies et pyrocumulus.
 
 | Effet | Usage | Priorité | Statut |
 |---|---|---|---|
 | Flammes au sol | cases de végétation en feu | 1 | Intégrées : planche de flammes de [blender/effets.py](https://github.com/labatailledefrance/beta1-assets/blob/main/blender/effets.py) (Mantaflow) |
 | Flammes de cime | sommet des arbres des cases en feu | 1 | Intégrées (même planche) |
 | Fumée | panache des incendies, poussé par le vent | 1 | Intégrée : planche de fumée de `blender/effets.py` |
+| Fumée des grands incendies, pyrocumulus | grands feux, tempête de feu | 2 | Pas de planche : moteur volumétrique du client ([C-07](../../OPEN-PROBLEMS.md#c-07--feu-et-fumée-à-grande-échelle)) |
 | Braises | étincelles au vent | 1 | Intégrées : calculées et dessinées par le GPU, sans planche |
 | Explosion | bombe, bombe incendiaire, obus | 1 | Intégrée : planche d'explosion de `blender/effets.py` (boule de feu, puis fumée qui monte), jouée une fois à la taille du souffle, plus longue et plus rouge pour une munition incendiaire |
 | Départ du coup | tir du CAESAR (opération Roscanvel) | 1 | Intégré : la planche d'explosion, petite et brève, à la bouche du canon, fumée plus claire ; reste le recul de la pièce |
 | Écran de fumée | Grenades fumigènes, obus fumigènes (mortier, 155 mm) | 2 | À rendre |
 | Gaz lacrymogène | Grenades lacrymogènes | 3 | À rendre |
 | Obus éclairant | fusée sous parachute et sa lumière (obus de mortier et de 155 mm éclairants) | 3 | À rendre |
-| Explosion nucléaire | boule de feu et champignon (ASMP-A, M51) | 3 | À rendre |
+| Explosion nucléaire | double éclair, boule de feu, champignon (ASMP-A, M51) | 2 | Pas de planche : dessinée par le client, champignon dans le moteur volumétrique des nuages ([E-01](../../OPEN-PROBLEMS.md#e-01--volume-de-contenu)) ; prototype P-27 |
 | Jet du lance-flammes | spécialiste incendiaire | 3 | À rendre |
 | Largage d'eau, de retardant | Canadair, Dash 8 | 3 | À rendre |
 
@@ -318,7 +319,7 @@ Planches animées (flipbooks) rendues par le projet dans Blender, depuis des sim
 | Ambiance | Vent, pluie, ville vide, mer, oiseaux | 2 | Vent et mer intégrés (OpenGameArt, CC0-1.0) ; pluie, ville vide et oiseaux à trouver |
 | Radio | Bruits de transmission | 3 | À trouver |
 | Interface | Clic, ordre donné, alerte, vote | 2 | À trouver |
-| Explosion nucléaire | — | 3 | À trouver |
+| Explosion nucléaire | proche et lointaine : grondement long, qui n'arrive qu'avec le choc | 2 | À trouver |
 | Musique | Facultatif | 3 | À trouver |
 
 ## 10. Interface
