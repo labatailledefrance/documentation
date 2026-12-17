@@ -48,5 +48,5 @@
 
 ## Décisions
 
-- Le feu est simulé sur deux niveaux : cases de 2 m dans les tiles actives, feu agrégé par maille d'environ 64 m partout ; c'est ce qui tient un incendie de la taille d'une ville comme Bordeaux ([A-06](../../../OPEN-PROBLEMS.md#a-06--feu)). Voir [SYSTEMES.md](../../systemes/SYSTEMES.md).
+- Le feu est simulé par cases de 2 m partout, tiles inertes comprises, sur une structure taillée pour des incendies de la taille d'une ville comme Bordeaux ([A-06](../../../OPEN-PROBLEMS.md#a-06--feu)). Voir [SYSTEMES.md](../../systemes/SYSTEMES.md).
 - Les Dash 8 bombardiers d'eau ont leur propre fiche : voir [Dash 8](dash8.md).
