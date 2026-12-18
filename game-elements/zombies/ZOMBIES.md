@@ -57,7 +57,7 @@ Comportement des zombies, tel que décidé jusqu'ici. Document à compléter.
 
 ## Feu
 
-- **Arme nucléaire** : la boule de feu ne touche pas le sol (2026-12-17) ; le rayonnement thermique enflamme ceux qui voient l'explosion, là où la fluence suffit (pas derrière une crête ni dans un bâtiment) ; le souffle les laisse intacts, sur place ([G-05](../../OPEN-PROBLEMS.md#g-05--effets-des-armes-nucléaires)).
+- **Arme nucléaire** : la boule de feu ne touche pas le sol (2026-12-17) ; le rayonnement thermique enflamme ceux qui voient l'explosion, là où la fluence suffit (pas derrière une crête ni dans un bâtiment) ; le souffle les laisse intacts, sur place. En beta 1 (2026-12-18) : au tick de l'explosion, sans ligne de vue pour l'instant ; dans une tile inerte, ceux qui s'enflamment meurent d'emblée et laissent leur corps, sans activer la tile ([G-05](../../OPEN-PROBLEMS.md#g-05--effets-des-armes-nucléaires)).
 - Un zombie en feu continue d'avancer et propage l'incendie, jusqu'à ce que le feu détruise sa tête et le tue.
 - (2026-12-01, beta 1) Un zombie s'**enflamme** dans une case en feu, ou touché par le lance-flammes ou une grenade incendiaire, qui ne l'abattent pas (2026-12-10) ; il continue d'avancer, sans rien sentir, et allume la végétation des cases où il passe ; il meurt quand le feu a détruit sa tête, au bout de quelques minutes (durée du type de zombie, dans le mod `base`).
 - La **fumée** d'un incendie attire les zombies, comme un bruit : ils y vont, et beaucoup s'y enflamment.

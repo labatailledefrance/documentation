@@ -15,11 +15,11 @@ L'équipage n'est pas commandable à bord.
 
 ## Ordres possibles
 
-- Frappe nucléaire, tant que le joueur contrôle le [CTM de Rosnay](../../locations/ctm-rosnay.md).
+- Frappe nucléaire, tant que le joueur contrôle le [CTM de Rosnay](../../locations/ctm-rosnay.md) : depuis le panneau **Dissuasion** (les SNLE sont invisibles), « Tirer » attend une cible par tête (dix clics), puis la demande ouvre le vote.
 
 ## Armement
 
-- Missiles balistiques nucléaires M51 (têtes TNO de 100 kt).
+- Missiles balistiques nucléaires M51 à **têtes multiples** (MIRV) : **dix têtes** TNO de 100 kt, une cible chacune (2026-12-18).
 - Torpilles F21.
 
 ## Équipement
@@ -51,6 +51,9 @@ L'équipage n'est pas commandable à bord.
 - Un tir de M51 est soumis au **vote des joueurs** ([H-04](../../../OPEN-PROBLEMS.md#h-04--vote-sur-les-actions-irréversibles)) ; l'ordre n'existe qu'une fois le vote acquis.
 - Délais : transmission de l'ordre en 5 minutes, puis vol du missile en 20 minutes. Un tir ordonné part même si le CTM est perdu entre-temps. Durée de vol fixe, quelle que soit la cible ; plusieurs tirs possibles en parallèle, sur plusieurs cibles.
 - Les têtes nucléaires océaniques (TNO) des M51 ont une puissance de 100 kt. Explosion aérienne à 1 km d'altitude : boule de feu 500 m, rayonnement thermique de l'ordre de 4 km (selon la fluence), souffle de l'ordre de 9 km (selon la surpression) ([G-05](../../../OPEN-PROBLEMS.md#g-05--effets-des-armes-nucléaires)).
+
+- (2026-12-18, demande de l'utilisateur) **Les SNLE et leurs M51 entrent dans le jeu**. Un M51 est un **MIRV** : le joueur choisit **les dix cibles de ses dix têtes** ; elles arrivent l'une après l'autre, à quelques secondes d'écart (au catalogue), au bout du même vol.
+- (2026-12-18, recommandations adoptées par défaut, révisables) Scénario officiel : les **quatre** SNLE en patrouille, **seize** M51 chacun (à vérifier : il n'y a en vrai que trois jeux de missiles et bien moins de têtes) ; le nombre de missiles restants de chacun est montré dans le panneau Dissuasion, avec les tirs en cours (transmission, vol) et leurs cibles sur la carte.
 
 ## Questions ouvertes
 

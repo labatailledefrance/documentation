@@ -42,7 +42,7 @@ L'équipage n'est pas commandable à bord.
 ## Interactions
 
 - Base des [Rafale M](../aerien/rafale.md).
-- Escorté par des frégates ([FREMM](fremm.md), [FDI](fdi.md)) et un [SNA](sna-suffren.md).
+- Escorté par des frégates ([FREMM](fremm.md), [FDI](fdi.md)) et un [SNA](sna-suffren.md) (pas encore dans le scénario).
 
 ## Face aux zombies
 
@@ -52,4 +52,6 @@ L'équipage n'est pas commandable à bord.
 
 - Les pétroliers-ravitailleurs sont des unités : voir [BRF](brf.md).
 - Le porte-avions emporte les ASMP-A et leurs têtes TNA (300 kt) ; il est le seul point de départ possible d'une frappe nucléaire aéroportée.
-- (2026-12-08, opération Roscanvel) Beta 1 : d'abord une **simple présence au large**, en soutien (il navigue, sans armes ni avions) ; les **Rafale M** catapultés depuis son pont viendront plus tard.
+- (2026-12-08, opération Roscanvel) Beta 1 : d'abord une **simple présence au large**, en soutien (il navigue, sans armes ni avions) ; les **Rafale M** catapultés depuis son pont viendront plus tard. (Remplacée le 2026-12-18 : décision suivante.)
+- (2026-12-18, demande de l'utilisateur) **Groupe aérien embarqué** : des [Rafale M](../aerien/rafale.md) sur son **pont d'envol** (des spots de parking, au catalogue), catapultés, appontage aux brins d'arrêt ; ils se cliquent sur le pont. Sa **soute d'aviation** (un dépôt qui le suit) porte leur F-44, leurs bombes et les **ASMP-A** ; elle ne sert que les aéronefs de son pont. Toujours sans armes de bord ni escorte.
+- (2026-12-18, recommandation adoptée par défaut, révisable) Scénario officiel : douze Rafale M sur le pont ; soute : F-44, AASM Hammer, AASM Hammer incendiaires, et une cinquantaine d'ASMP-A (à vérifier).

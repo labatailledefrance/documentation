@@ -84,7 +84,7 @@ Les quantités et les taux de consommation seront définis dans le mod `base`, e
 ### Armes nucléaires
 
 - **ASMP-A (tête TNA, 300 kt)** : stockés sur le Charles de Gaulle, tirés uniquement par des Rafale M partis du porte-avions. Explosion aérienne à 1,5 km d'altitude : boule de feu 600 m, rayonnement thermique de l'ordre de 7 km (selon la fluence), souffle de l'ordre de 13 km (selon la surpression).
-- **M51 (têtes TNO, 100 kt)** : emportés par les SNLE ; explosion aérienne à 1 km d'altitude : boule de feu 500 m, rayonnement thermique de l'ordre de 4 km (selon la fluence), souffle de l'ordre de 9 km (selon la surpression) ; utilisables seulement si le joueur contrôle le [CTM de Rosnay](../locations/ctm-rosnay.md).
+- **M51 (MIRV : dix têtes TNO de 100 kt, une cible chacune, 2026-12-18)** : emportés par les SNLE ; explosion aérienne à 1 km d'altitude : boule de feu 500 m, rayonnement thermique de l'ordre de 4 km (selon la fluence), souffle de l'ordre de 9 km (selon la surpression) ; utilisables seulement si le joueur contrôle le [CTM de Rosnay](../locations/ctm-rosnay.md).
 - Pas de dimension politique : leur emploi est un choix tactique comme un autre.
 
 ### Explosifs du génie
