@@ -22,7 +22,7 @@
 
 - Un barrage remis en service restaure l'**Électricité** dans sa région, comme une [CNPE](cnpe.md).
 - Les barrages entrent dans le découpage de Voronoï fixe des régions électriques, avec les CNPE.
-- **Destruction** : un barrage a une **barre de vie** ; il faut plusieurs frappes de **bombes guidées** ou d'**artillerie** pour la vider et le rompre. Sa rupture **noie la vallée en aval** : les zombies sont dispersés, les humains, bâtiments, ponts et véhicules sont détruits. Un barrage détruit ne peut pas être reconstruit : sa région reste **dans le noir pour toujours** ([A-20](../../OPEN-PROBLEMS.md#a-20--rupture-de-barrage)).
+- **Destruction** : un barrage a une **barre de vie** ; il faut plusieurs frappes de **bombes guidées** ou d'**artillerie** pour la vider et le rompre : leur surpression contre les seuils de son type, pertes cumulées (2026-12-19, [B-02](../../OPEN-PROBLEMS.md#b-02--génération-des-bâtiments)). Sa rupture **noie la vallée en aval** : les zombies sont dispersés, les humains, bâtiments, ponts et véhicules sont détruits. Un barrage détruit ne peut pas être reconstruit : sa région reste **dans le noir pour toujours** ([A-20](../../OPEN-PROBLEMS.md#a-20--rupture-de-barrage)).
 
 ## Prise de contrôle
 
@@ -42,7 +42,7 @@
 - Les barrages entrent dans le Voronoï des régions électriques.
 - Seuls les 10 plus gros barrages de France, par volume de la retenue, sont dans le jeu.
 - Remise en service : même règle que les CNPE.
-- Un barrage a une barre de vie, comme toute construction ou infrastructure ; endommagé mais pas rompu, il continue de produire. Plusieurs frappes de bombes guidées ou d'artillerie sont nécessaires pour le rompre ; sa rupture noie la vallée en aval.
+- Un barrage a une barre de vie, comme toute construction ou infrastructure ; endommagé mais pas rompu, il continue de produire. Plusieurs frappes de bombes guidées ou d'artillerie sont nécessaires pour le rompre (surpression contre les seuils de son type, pertes cumulées, 2026-12-19) ; sa rupture noie la vallée en aval.
 - Un barrage détruit ne peut pas être reconstruit ; sa région reste dans le noir pour toujours.
 - Tout ordre de frappe visant un barrage est soumis au **vote des joueurs** ([H-04](../../OPEN-PROBLEMS.md#h-04--vote-sur-les-actions-irréversibles)).
 - La rupture d'un barrage d'amont (Grandval, Bort-les-Orgues) ne rompt **pas** le barrage d'aval (Sarrans, L'Aigle) : la crue s'arrête à la retenue d'aval (2026-11-27, recommandation adoptée par défaut, révisable).
