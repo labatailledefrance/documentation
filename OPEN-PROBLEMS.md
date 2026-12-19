@@ -1318,6 +1318,37 @@ Principe général proposé : **ne simuler finement que là où ça compte**, et
 - **Constat** (beta 1, 2026-12-14) : fait. Au premier instantané d'un nouveau monde, le serveur range le plus récent de chaque monde précédent dans `archives/` (nommé par son tick et son hash d'état) et supprime les autres ; une archive n'est jamais lue à la reprise.
 - **Statut** : Décidé.
 
+### H-08 — Observabilité du serveur
+
+- **Problème** : on suit le serveur à l'aveugle. On n'a que le bilan des ticks au journal chaque minute, `GET /etat` et `kubectl logs`. Il n'y a ni courbes dans le temps, ni comparaison d'une version à l'autre, ni alertes. Une frappe nucléaire sur la preprod a fait passer la phase Sortie à 50 ms par tick sans qu'on sache quel système ni depuis quand.
+- **Décision** (2026-12-19) : une **télémétrie OpenTelemetry profonde** du serveur, dans l'image publiée : métriques, journaux, puis traces.
+  - Elle est **éteinte par défaut**. Une variable d'environnement l'allume (`LBDF_OTEL=1`, `server.otel.actif` dans le chart).
+  - La destination est **au choix de l'administrateur**, par les variables standard `OTEL_*`. Export en OTLP HTTP, sans TLS, comme le WebSocket : vers un collecteur proche.
+  - **Un seul chart** (`game`) : il ne fait qu'allumer et configurer.
+- **Décision** (2026-12-19) : pour la partie officielle et la preprod, le choix de l'administrateur est **SigNoz**, déployé par son chart dans son propre namespace (`signoz`). Ses NetworkPolicies et celle de la sortie de chaque monde sont des **manifestes à part**, appliqués à la main. SigNoz n'est **pas exposé** : on y accède par `kubectl port-forward`, à travers le tunnel SSH de l'API Kubernetes.
+- **Décision** (2026-12-19, recommandations adoptées) :
+  - **Déterminisme** : la télémétrie lit, n'écrit jamais l'état simulé et reste hors du hash ([A-12](#a-12--déterminisme-et-multijoueur)). La CI compare le hash d'état télémétrie allumée.
+  - **Coût** : un événement noté coûte une incrémentation de compteur ; l'export se fait hors du tick.
+  - **Repères** : chaque série porte la version du serveur (une partie, [H-01](#h-01--architecture--serveur-unique-faisant-autorité)) et le scénario ; chaque journal porte le **tick**.
+  - **Anonymat** : aucune IP dans les métriques ; dans les journaux, des IP **pseudonymisées** (HMAC à clé changée chaque jour) ; aucune télémétrie du client, le serveur mesure ce qu'il voit des clients ([H-02](#h-02--identité-et-abus)).
+  - **Rétention** : métriques un an, journaux 30 jours, traces 7 jours.
+  - **Alertes** dans un salon Discord `#alertes`.
+  - **Tableaux de bord** versionnés (`beta1-helm/observabilite/tableaux/`).
+  - Plus tard, un **tableau public** sur le site : joueurs en ligne, zombies restants, communes reprises, cadence.
+- **Décision** (2026-12-19) : trois étapes.
+  1. **Socle** : tick, cadence, phases, attentes des tâches de fond, réseau, instantanés ; journaux structurés avec le tick ; tableau « santé du serveur ».
+  2. **Domaines** : monde, zombies, unités, logistique, feu, chemins, avec leurs tableaux. Revue des journaux domaine par domaine (champs plutôt que phrases, niveaux) ; filtre du journal modifiable **à chaud**, par une commande joignable seulement dans le cluster.
+  3. **Analyse fine** :
+     - traces des **ticks lents** seulement (tri par le collecteur) ;
+     - vie d'un ordre et des tâches de fond ;
+     - **suivi d'une entité** (tous les journaux de décision d'une unité ou d'un zombie marqué) ;
+     - temps par système en prod, si son coût le permet.
+- **Constat** (2026-12-19, beta 1) : l'étape 1 est faite.
+  - Les métriques et journaux de la preprod arrivent dans SigNoz.
+  - Le hash d'état est identique télémétrie allumée ou non, à 1 et 16 threads.
+  - Première lecture, preprod sans joueur : tick p99 vers 38 ms pour un budget de 50 ms ; la phase Sortie occupe 0,22 cœur, plus que toutes les autres réunies.
+- **Statut** : Décidé ; étape 1 faite, étapes 2 et 3 à faire.
+
 ----
 
 ## Prototypes

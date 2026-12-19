@@ -196,6 +196,14 @@ Commandes complètes : [README de beta1-helm](https://github.com/labatailledefra
 
 Un **CronJob `meteo`** récupère toutes les heures les prévisions ouvertes de Météo-France (ARPEGE 0,25°, sans jeton ; il sort en 443 comme les Jobs de données ; format v2 du 2026-12-17 : nébulosité par couches et vent en altitude en plus, la chaîne, `beta1-common`, le serveur et le client suivant ensemble) et les écrit sur une PVC (`meteo.bin`, `chaine meteo` de `beta1-datachain`) ; le serveur les ingère à un tick fixé, comme un ordre, et les garde dans l'instantané. Une panne de l'API ne bloque rien : la dernière prévision reste ([A-11](../OPEN-PROBLEMS.md#a-11--météo-et-marées)).
 
+### Télémétrie
+
+Le serveur exporte ses journaux et ses métriques en OpenTelemetry (OTLP HTTP) quand `server.otel.actif` est vrai ; il est **éteint par défaut**. La destination est celle des variables `OTEL_*` de `server.otel.env`, au choix de l'administrateur ([H-08](../OPEN-PROBLEMS.md#h-08--observabilité-du-serveur)).
+
+Sur srv, la destination est **SigNoz**, dans le namespace `signoz`, installé par son propre chart avec les valeurs de `beta1-helm/observabilite/`. Ses NetworkPolicies et la sortie de chaque monde vers son collecteur (`sortie-otel.yaml`) sont appliquées à la main : le chart `game` ferme toutes les sorties. SigNoz n'est pas exposé : `kubectl -n signoz port-forward svc/signoz 8080`, à travers le tunnel SSH de l'API Kubernetes. Le choix *environnement* des tableaux de bord sépare la prod et la preprod (`deployment.environment.name`).
+
+Chaque ligne du journal porte l'heure et le **tick** ; le niveau se règle par `RUST_LOG`.
+
 ## Contribuer
 
 Fork, branche, `git commit -s -S`, PR vers `main`, CI verte : le détail est dans [CONTRIBUTING.md](https://github.com/labatailledefrance/.github/blob/main/CONTRIBUTING.md), les vulnérabilités se signalent selon [SECURITY.md](https://github.com/labatailledefrance/.github/blob/main/SECURITY.md).
