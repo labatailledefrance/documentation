@@ -1325,7 +1325,12 @@ Principe général proposé : **ne simuler finement que là où ça compte**, et
   - Elle est **éteinte par défaut**. Une variable d'environnement l'allume (`LBDF_OTEL=1`, `server.otel.actif` dans le chart).
   - La destination est **au choix de l'administrateur**, par les variables standard `OTEL_*`. Export en OTLP HTTP, sans TLS, comme le WebSocket : vers un collecteur proche.
   - **Un seul chart** (`game`) : il ne fait qu'allumer et configurer.
-- **Décision** (2026-12-19) : pour la partie officielle et la preprod, le choix de l'administrateur est **SigNoz**, déployé par son chart dans son propre namespace (`signoz`). Ses NetworkPolicies et celle de la sortie de chaque monde sont des **manifestes à part**, appliqués à la main. SigNoz n'est **pas exposé** : on y accède par `kubectl port-forward`, à travers le tunnel SSH de l'API Kubernetes.
+- **Décision** (2026-12-19) : pour la partie officielle et la preprod, le choix de l'administrateur est **SigNoz**, déployé par son chart dans son propre namespace (`signoz`). Ses NetworkPolicies et celle de la sortie de chaque monde sont des **manifestes à part**, appliqués à la main. SigNoz n'est **pas exposé** : on y accède par `kubectl port-forward`, à travers le tunnel SSH de l'API Kubernetes (abandonnée pour l'accès).
+- **Décision** (2026-12-19) : SigNoz est **exposé** sur `signoz.labatailledefrance.fr` par Traefik, en HTTPS (Let's Encrypt), comme le reste de srv.
+  - Seule l'**interface** est ouverte ; le collecteur reste fermé à tout sauf aux serveurs des mondes.
+  - Traefik pose les en-têtes de sécurité et limite le débit par adresse IP, plus serré sur la connexion.
+  - Le compte d'administration est tenu par la **configuration** de SigNoz : son mot de passe est dans un Secret créé à la main, jamais dans un dépôt.
+  - Les manifestes restent à part (`beta1-helm/observabilite/exposition-signoz.yaml`).
 - **Décision** (2026-12-19, recommandations adoptées) :
   - **Déterminisme** : la télémétrie lit, n'écrit jamais l'état simulé et reste hors du hash ([A-12](#a-12--déterminisme-et-multijoueur)). La CI compare le hash d'état télémétrie allumée.
   - **Coût** : un événement noté coûte une incrémentation de compteur ; l'export se fait hors du tick.
