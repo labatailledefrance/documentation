@@ -20,7 +20,7 @@ Tous publics, dans l'organisation [`labatailledefrance`](https://github.com/laba
 | [beta1-helm](https://github.com/labatailledefrance/beta1-helm) | Chart `game` : un monde sur Kubernetes (serveur, tiles et assets avec leurs Jobs de production, serveur de données, ingress, NetworkPolicies) |
 | [documentation](https://github.com/labatailledefrance/documentation) | Conception du jeu (ce dépôt) |
 | [prototypes](https://github.com/labatailledefrance/prototypes) | Prototypes techniques jetables (P-00 à P-27 ; P-24 à P-27 restent en local, non versionnés), dont on porte le code |
-| [analyse](https://github.com/labatailledefrance/analyse) | Outils d'analyse du code, pour préparer le rewrite qui suivra la beta 1 : graphe d'appels et graphe ECS des dépôts Rust (index SCIP de rust-analyzer), dans une base DuckDB qu'on interroge en ligne de commande ou en SQL |
+| [analyse](https://github.com/labatailledefrance/analyse) | Outils d'analyse du code : graphe d'appels et graphe ECS des dépôts Rust (index SCIP de rust-analyzer), archéologie git, règles d'architecture vérifiées en CI, revue d'une branche avant sa PR, rapport de structure ; dans une base DuckDB qu'on interroge en ligne de commande ou en SQL |
 | [agent](https://github.com/labatailledefrance/agent) | Configuration de Claude Code (instructions, skills, agents) |
 
 Dépendances entre dépôts :
@@ -55,6 +55,8 @@ Les règles sont dans CONTRIBUTING ; voici ce qui les fait respecter.
 | Ordre des systèmes explicite (aucune ambiguïté) | détection d'ambiguïté de Bevy en erreur, au démarrage du serveur en CI |
 | Catalogue valide (champs connus, références, bornes) | `beta1-server --check` |
 | JSON Schema du catalogue à jour | régénéré en CI et comparé à la version du dépôt |
+| Architecture : fonctions et fichiers bornés, un domaine n'écrit que ses données, pas de cycle entre domaines, pas de doublon, cadence du tick jamais en dur | `analyse regles` (job `analyse`), contre l'`analyse.toml` du dépôt, hors de la dette d'`analyse-dette.toml`, qui ne peut que rétrécir |
+| Revue de l'implémentation avant chaque PR | `analyse revue <dépôt>`, résumée dans la section « Revue d'analyse » de la PR (un hook de Claude Code refuse la PR sans elle) |
 
 L'analogie : chaque dépôt est un service, `.github` est sa **bibliothèque de pipelines** partagée, versionnée comme une dépendance. Un dépôt appelle `labatailledefrance/.github/.github/workflows/rust.yml@<SHA> # v2.0.0` : changer de version de pipeline est une PR explicite, jamais une dérive silencieuse.
 
@@ -96,7 +98,7 @@ beta1-server/src/
 mods/base/         le contenu de base : mod.toml, TOML, textes Fluent, assets.toml (à venir)
 ```
 
-- Un **plugin par domaine** : il possède ses composants, ses systèmes et ses messages ; il lit les composants des autres, n'écrit que les siens (règle de revue).
+- Un **plugin par domaine** : il possède ses composants, ses systèmes et ses messages ; il lit les composants des autres, n'écrit que les siens (règle `ecriture-hors-domaine` d'`analyse`, en CI).
 - Les plugins ne s'appellent pas : ils échangent des **messages** (`combat` émet `ZombieAbattu`, `logistique` le consomme).
 - Un tick suit des **phases** dans un ordre fixe : Entrees, Tiles, Perception, Decision, Mouvement, Combat, Logistique, Nettoyage, Sortie.
 
@@ -119,6 +121,7 @@ app.configure_sets(FixedUpdate, (Phase::Entrees, Phase::Tiles, /* … */ Phase::
 | `rust` | format, clippy, tests (`nextest`), `cargo deny`, test de déterminisme ; clippy aussi sous Windows et macOS pour le client (entrée `plateformes`) |
 | `securite` | zizmor (workflows), gitleaks (secrets, tout l'historique), Semgrep CE (SAST), hadolint et trivy (Dockerfiles, configuration) |
 | `codeql` | CodeQL (Rust, Actions) |
+| `analyse` | règles d'architecture du dépôt (`analyse regles` : index rust-analyzer, `analyse.toml`, dette) ; rapport dans le résumé du job |
 | `dco` | `Signed-off-by` de l'auteur sur chaque commit |
 | `chart` | `helm lint`, kubeconform, kube-linter (`beta1-helm`) |
 | fuzzing | 60 s sur une PR, 30 min chaque nuit (`beta1-common`) |
@@ -127,7 +130,7 @@ Chaque dépôt appelle ceux qui le concernent, et son ruleset sur `main` les **e
 
 | Dépôts | Checks requis |
 |---|---|
-| `beta1-common`, `beta1-server`, `beta1-client` | `rust`, `securite`, `codeql` (Rust, Actions), `dco` ; fuzzing pour `beta1-common` ; lints sous Windows et macOS pour `beta1-client` |
+| `beta1-common`, `beta1-server`, `beta1-client` | `rust`, `securite`, `codeql` (Rust, Actions), `dco`, `analyse` ; fuzzing pour `beta1-common` ; lints sous Windows et macOS pour `beta1-client` |
 | `beta1-helm` | `chart`, `securite`, `codeql` (Actions), `dco` |
 | `.github`, `beta1-datachain`, `beta1-assets`, `documentation`, `prototypes`, `agent` | `securite`, `codeql` (Actions), `dco` |
 
