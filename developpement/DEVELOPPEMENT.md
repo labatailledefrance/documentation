@@ -200,7 +200,7 @@ Un **CronJob `meteo`** récupère toutes les heures les prévisions ouvertes de 
 
 Le serveur exporte ses journaux et ses métriques en OpenTelemetry (OTLP HTTP) quand `server.otel.actif` est vrai ; il est **éteint par défaut**. La destination est celle des variables `OTEL_*` de `server.otel.env`, au choix de l'administrateur ([H-08](../OPEN-PROBLEMS.md#h-08--observabilité-du-serveur)).
 
-Sur srv, la destination est **SigNoz**, dans le namespace `signoz`, installé par son propre chart avec les valeurs de `beta1-helm/observabilite/`. Ses NetworkPolicies et la sortie de chaque monde vers son collecteur (`sortie-otel.yaml`) sont appliquées à la main : le chart `game` ferme toutes les sorties. SigNoz n'est pas exposé : `kubectl -n signoz port-forward svc/signoz 8080`, à travers le tunnel SSH de l'API Kubernetes. Le choix *environnement* des tableaux de bord sépare la prod et la preprod (`deployment.environment.name`).
+Sur srv, la destination est **SigNoz**, dans le namespace `signoz`, installé par son propre chart avec les valeurs de `beta1-helm/observabilite/`. Ses NetworkPolicies et la sortie de chaque monde vers son collecteur (`sortie-otel.yaml`) sont appliquées à la main : le chart `game` ferme toutes les sorties. SigNoz est exposé sur https://signoz.labatailledefrance.fr par Traefik (HTTPS, débit limité, plus serré sur la connexion) ; seule l'interface l'est, le collecteur reste fermé. Son compte d'administration est tenu par sa configuration, le mot de passe dans un Secret. Le choix *environnement* des tableaux de bord sépare la prod et la preprod (`deployment.environment.name`).
 
 Chaque ligne du journal porte l'heure et le **tick** ; le niveau se règle par `RUST_LOG`.
 
