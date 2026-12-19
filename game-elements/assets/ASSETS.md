@@ -295,12 +295,12 @@ Planches animées (flipbooks) rendues par le projet dans Blender, depuis des sim
 | Fumée | panache des incendies, poussé par le vent | 1 | Intégrée : planche de fumée de `blender/effets.py` |
 | Fumée des grands incendies, pyrocumulus | grands feux, tempête de feu | 2 | Pas de planche : moteur volumétrique du client ([C-07](../../OPEN-PROBLEMS.md#c-07--feu-et-fumée-à-grande-échelle)) |
 | Braises | étincelles au vent | 1 | Intégrées : calculées et dessinées par le GPU, sans planche |
-| Explosion | bombe, bombe incendiaire, obus | 1 | Intégrée : planche d'explosion de `blender/effets.py` (boule de feu, puis fumée qui monte), jouée une fois à la taille du souffle, plus longue et plus rouge pour une munition incendiaire |
+| Explosion | bombe, bombe incendiaire, obus | 1 | Intégrée : planche d'explosion de `blender/effets.py` (boule de feu, puis fumée qui monte), jouée une fois à la taille du souffle (tirée du rendement, 2026-12-19), plus longue et plus rouge pour une munition incendiaire |
 | Départ du coup | tir du CAESAR (opération Roscanvel) | 1 | Intégré : la planche d'explosion, petite et brève, à la bouche du canon, fumée plus claire ; reste le recul de la pièce |
 | Écran de fumée | Grenades fumigènes, obus fumigènes (mortier, 155 mm) | 2 | À rendre |
 | Gaz lacrymogène | Grenades lacrymogènes | 3 | À rendre |
 | Obus éclairant | fusée sous parachute et sa lumière (obus de mortier et de 155 mm éclairants) | 3 | À rendre |
-| Effondrement d'un bâtiment | bouffée de poussière quand il s'affaisse (souffle nucléaire, B-02) | 2 | À rendre |
+| Effondrement d'un bâtiment | bouffée de poussière quand il s'affaisse (souffle d'une explosion, bombes comprises, B-02) | 2 | À rendre |
 | Feu de bâtiment | flammes aux fenêtres et au toit, fumée | 2 | À rendre |
 | Explosion nucléaire | double éclair, boule de feu, champignon (ASMP-A, M51) | 2 | Pas de planche : dessinée par le client, champignon dans le moteur volumétrique des nuages ([E-01](../../OPEN-PROBLEMS.md#e-01--volume-de-contenu)) ; prototype P-27 |
 | Jet du lance-flammes | spécialiste incendiaire | 3 | À rendre |
