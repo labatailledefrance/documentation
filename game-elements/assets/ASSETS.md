@@ -247,7 +247,8 @@ Le modèle de données emballe les ressources : conteneurs, palettes, caisses, l
 | Parachute de personnel, ouvert | 2 | À trouver |
 | Mobilier urbain : lampadaire, abribus, poubelle, banc (semé par le client le long des rues, par hachage, comme les arbres ; sans effet en jeu) | 3 | À trouver |
 | Signalisation : feu tricolore, panneau STOP, panneau cédez-le-passage (posés par le client aux carrefours selon les règles de [C-09](../../OPEN-PROBLEMS.md#c-09--routes-et-ponts-à-lécran) ; sans effet en jeu) | 3 | À trouver |
-| Grands ouvrages célèbres (pont de l'Iroise, pont de Normandie, viaduc de Millau…), qui remplacent le pont généré ([C-09](../../OPEN-PROBLEMS.md#c-09--routes-et-ponts-à-lécran)) | 3 | À trouver ou à modéliser |
+| Grands ouvrages célèbres (pont de l'Iroise, pont de Normandie, viaduc de Millau…), en surcharges de tiles du mod `base` qui remplacent le pont généré ; ceux dont la charge limite est écrite à la main ([C-09](../../OPEN-PROBLEMS.md#c-09--routes-et-ponts-à-lécran), B-03) | 3 | À trouver ou à modéliser |
+| Tête de tunnel générique, à chaque entrée de tunnel ([C-09](../../OPEN-PROBLEMS.md#c-09--routes-et-ponts-à-lécran)) | 3 | À modéliser par le projet |
 
 ## Munitions en vol
 
