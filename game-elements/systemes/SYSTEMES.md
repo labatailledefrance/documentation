@@ -202,14 +202,16 @@ Décidé avec [P-06](https://github.com/labatailledefrance/prototypes/blob/main/
 
 ## Explosions
 
-- **Une explosion est une explosion** (2026-12-19, [G-05](../../OPEN-PROBLEMS.md#g-05--effets-des-armes-nucléaires)) : bombe, obus, roquette, missile ou arme nucléaire, c'est un seul événement physique (point, hauteur, **rendement** en équivalent TNT, incendiaire ou non), soumis aux mêmes lois de surpression et de fluence (`beta1-common`) ; chaque effet est appliqué par son domaine : zombies, humains, végétation, bâtiments, constructions.
+- **Une explosion est une explosion** (2026-12-19, [G-05](../../OPEN-PROBLEMS.md#g-05--effets-des-armes-nucléaires)) : bombe, obus, roquette, missile ou arme nucléaire, c'est un seul événement physique (point, hauteur, **rendement** en équivalent TNT, incendiaire ou non), soumis aux mêmes lois de surpression et de fluence (`beta1-common`) ; chaque effet est appliqué par son domaine : zombies, humains, véhicules, végétation, bâtiments, constructions. Elle est décrite par sa **charge** (2026-12-20) : souffle et bruit toujours, éclats, part incendiaire et part nucléaire s'il y a lieu ; chaque domaine lit sa partie.
 - **Souffle** : les humains à découvert sont tués ou blessés selon la surpression, contre les seuils des règles de santé ; un véhicule fermé ne protège pas ses occupants ; les zombies meurent au-delà de leur seuil létal (une explosion nucléaire aérienne les laisse debout au sol) ; les bâtiments, constructions et infrastructures perdent une part de leur barre de vie selon les seuils de leur classe ou de leur type, et ces pertes se cumulent ([B-02](../../OPEN-PROBLEMS.md#b-02--génération-des-bâtiments)) ; les arbres sont abattus au-delà du seuil de leur essence ; les bâtiments prennent feu, avec une probabilité par classe.
-- **Éclats** d'une bombe ou d'un obus : un effet à part, à côté du souffle, dans un rayon au catalogue ; ils ne touchent que les humains.
+- **Éclats** d'une bombe ou d'un obus : un effet à part, à côté du souffle, dans un rayon au catalogue ; ils blessent les humains à découvert et ont une chance de toucher la tête des zombies, de moins en moins loin de l'impact (2026-12-20).
 - **Rayonnement thermique** : la fluence ne compte que pour les très grosses explosions ([Dissuasion nucléaire](#dissuasion-nucléaire)).
-- **Cratère** : une explosion au sol en laisse un selon son rendement ; une explosion aérienne n'en laisse pas.
+- **Cratère** : une explosion au sol en laisse un selon son rendement, s'il couvre au moins une case de 2 m ; une explosion aérienne n'en laisse pas ; pas d'ornières des chenillés (2026-12-20, [B-05](../../OPEN-PROBLEMS.md#b-05--destructions-et-modifications-du-terrain)).
+- **Véhicules et navires** (2026-12-20) : un véhicule a une barre de vie que le souffle entame contre les seuils de sa catégorie (non blindé, blindé léger, blindé lourd) : immobilisé à la moitié, détruit à la fin ; les passagers d'un navire sont protégés dans la coque.
+- **Cibles** (2026-12-20) : une unité ne vise jamais l'infrastructure d'elle-même ; ses tirs explosifs l'endommagent par accident, selon la loi ; tout ordre de frappe dont le souffle atteindrait le seuil d'un barrage passe par le vote ([H-04](../../OPEN-PROBLEMS.md#h-04--vote-sur-les-actions-irréversibles)).
 - **Bruit** : sa portée est au catalogue de chaque arme ; il attire les zombies.
 - Une explosion de bombe est un **événement ponctuel** ; seules les explosions qui marquent le sol (sol roussi, ombres de l'éclair) restent dans l'état.
-- Les armes de bord des véhicules gardent leur rayon d'effet tant que le combat probabiliste (P-15) n'est pas fait ; la distance de sécurité des tirs d'obus explosifs, de roquettes et de missiles est tirée du rendement.
+- Les armes de bord des véhicules gardent leur rayon d'effet tant que le combat probabiliste (P-15) n'est pas fait, et n'endommagent rien ; avec lui, toutes les munitions explosives (AT4, roquettes de 68 mm, Akeron MP, grenades, 76 mm des navires) seront décrites par leur rendement (2026-12-20) ; la distance de sécurité des tirs d'obus explosifs, de roquettes et de missiles est tirée du rendement.
 
 ## Largages
 

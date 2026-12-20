@@ -54,7 +54,7 @@ Chaque occupant est un soldat individuel, commandable une fois descendu (à bord
 
 ## Décisions
 
-- (2026-12-19, [G-05](../../../OPEN-PROBLEMS.md#g-05--effets-des-armes-nucléaires)) Ses obus explosifs sont des explosions décrites par leur **rendement** : souffle selon la surpression, éclats dans un rayon au catalogue (humains seulement), cratère au sol ; la distance de sécurité de tir est tirée du rendement ([Explosions](../../systemes/SYSTEMES.md#explosions)).
+- (2026-12-19, [G-05](../../../OPEN-PROBLEMS.md#g-05--effets-des-armes-nucléaires)) Ses obus explosifs sont des explosions décrites par leur **rendement** : souffle selon la surpression, éclats dans un rayon au catalogue (humains, et tête des zombies depuis le 2026-12-20), cratère au sol ; la distance de sécurité de tir est tirée du rendement ([Explosions](../../systemes/SYSTEMES.md#explosions)).
 - Le bruit des tirs attire les zombies vers la batterie. Voir [ZOMBIES.md](../../zombies/ZOMBIES.md).
 - Beta 1 (2026-12-01) : arme d'autodéfense simulée, une mitrailleuse de 7,62 (à vérifier) ; le canon de 155 mm est entré en jeu avec les tirs indirects (2026-12-08, ci-dessous) : il tire en mission de feu.
 - (2026-12-08, opération Roscanvel, [F-03](../../../OPEN-PROBLEMS.md#f-03--modding)) Les CAESAR du scénario `roscanvel` tirent **depuis Ouessant** sur la **seule partie** de la presqu'île de Roscanvel **à portée** : la portée réelle du 155 mm reste au catalogue ([E-02](../../../OPEN-PROBLEMS.md#e-02--format-des-données)), sans être allongée pour couvrir toute la presqu'île.
