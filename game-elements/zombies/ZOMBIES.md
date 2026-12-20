@@ -48,7 +48,7 @@ Comportement des zombies, tel que décidé jusqu'ici. Document à compléter.
 
 - Un zombie ne meurt que d'une destruction de la **tête** (tir, explosion, feu…).
 - Un zombie abattu laisse un **corps**, qu'il faut évacuer et traiter ([A-16](../../OPEN-PROBLEMS.md#a-16--gestion-des-corps)). Un corps n'est pas contagieux : il ne transmet pas la zombification, seulement des maladies (A-17).
-- **Souffle** d'une explosion : il tue les zombies là où la surpression dépasse leur **seuil létal**, près du point d'impact d'une bombe, d'un obus, d'une roquette ou d'un missile ; une explosion nucléaire aérienne les laisse debout (2026-12-19, [G-05](../../OPEN-PROBLEMS.md#g-05--effets-des-armes-nucléaires)) ; le bruit de l'explosion attire ceux de loin.
+- **Souffle** d'une explosion : il tue les zombies là où la surpression dépasse leur **seuil létal**, près du point d'impact d'une bombe, d'un obus, d'une roquette ou d'un missile ; une explosion nucléaire aérienne les laisse debout (2026-12-19, [G-05](../../OPEN-PROBLEMS.md#g-05--effets-des-armes-nucléaires)) ; les **éclats** d'une bombe ou d'un obus ont une chance de leur toucher la tête, de moins en moins loin de l'impact (2026-12-20) ; le bruit de l'explosion attire ceux de loin.
 - L'écrasement (par un véhicule, par exemple) ne compte pas comme une destruction de la tête : un zombie écrasé reste actif.
 - Les zombies ne peuvent pas arrêter un [train](../units/vehicules-lourds/trains.md), même en s'entassant sur la voie, ni monter dans ses wagons.
 
