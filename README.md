@@ -85,6 +85,6 @@ Exigences identifiées :
 Choix de conception :
 
 - Vue 3D en **perspective**, caméra en orbite autour du point visé (pas de vue isométrique), qui lève le regard vers le ciel sous son orbite la plus basse (2026-12-17) ; au dézoom, carte d'état-major (une par territoire), puis le globe ([C-02](OPEN-PROBLEMS.md#c-02--niveaux-de-vue), [C-03](OPEN-PROBLEMS.md#c-03--globe))
-- Direction artistique au niveau de **Project Zomboid** (modèles et arbres détaillés, textures peintes, pas de formes à facettes), effets au niveau de Factorio, nuages et champignon nucléaire volumétriques ([E-01](OPEN-PROBLEMS.md#e-01--volume-de-contenu))
+- Direction artistique au niveau de **Project Zomboid** (modèles et arbres détaillés, textures peintes, pas de formes à facettes), effets au niveau de Factorio, nuages et champignon nucléaire volumétriques ; routes en rubans sur le relief, avec leurs marquages, et ponts générés depuis les données ([C-09](OPEN-PROBLEMS.md#c-09--routes-et-ponts-à-lécran), [E-01](OPEN-PROBLEMS.md#e-01--volume-de-contenu))
 - Jeu décrit par des fichiers de données (TOML) ; mods de données et d'assets, chargés par le serveur, sans code ([E-02](OPEN-PROBLEMS.md#e-02--format-des-données), [F-03](OPEN-PROBLEMS.md#f-03--modding))
 - Facilité de traduction
