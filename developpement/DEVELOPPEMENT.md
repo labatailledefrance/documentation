@@ -93,13 +93,15 @@ beta1-server/src/
   logistique.rs    dépôts, demandes et livraisons
   routes/          CCH, tâches de fond à tick fixé
   reseau/          WebSocket, handshake, send queue, quota des ordres coûteux
-  sauvegarde/
-  determinisme/    hash d'état
+  etat/            registre de l'état : ce que chaque domaine inscrit est sauvé, repris et haché
+  sauvegarde/      fichiers des instantanés, reprise, archives
+  determinisme.rs  hash d'état
 mods/base/         le contenu de base : mod.toml, TOML, textes Fluent, assets.toml (à venir)
 ```
 
 - Un **plugin par domaine** : il possède ses composants, ses systèmes et ses messages ; il lit les composants des autres, n'écrit que les siens (règle `ecriture-hors-domaine` d'`analyse`, en CI).
 - Les plugins ne s'appellent pas : ils échangent des **messages** (`combat` émet `ZombieAbattu`, `logistique` le consomme).
+- Un domaine **inscrit son état** dans son plugin, une ligne par donnée ([A-13](../OPEN-PROBLEMS.md#a-13--sauvegardes)) : une ressource (`inscrire_ressource`), des entités numérotées (`inscrire_entites`), un de leurs composants (`inscrire_composant`), un message lu au tick suivant (`inscrire_messages`). L'essai `tests/etat.rs` échoue sur ce qui n'est ni inscrit, ni déclaré hors de l'état.
 - Un tick suit des **phases** dans un ordre fixe : Entrees, Tiles, Perception, Decision, Mouvement, Combat, Logistique, Nettoyage, Sortie.
 
 ```rust
