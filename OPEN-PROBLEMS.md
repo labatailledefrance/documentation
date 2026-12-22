@@ -887,7 +887,11 @@ Principe général proposé : **ne simuler finement que là où ça compte**, et
   - **Facultatif** : le vrac reste transportable ; une cargaison emballée se charge et se décharge **bien plus vite**, c'est l'intérêt de l'emballage.
   - **Contenants** : les conteneurs maritimes et les palettes vides sont des **ressources**, à produire et à rapporter ; les caisses n'en sont pas, elles sont comprises dans la munition ou l'objet emballé.
   - **Manutention** : un **conteneur plein** demande un engin de levage ou un camion à grue ; caisses et palettes se manient sans engin.
-- **Décision** (2026-12-22) : l'**inventaire individuel** du soldat, limité en masse et en volume et augmenté par le sac à dos, entre lui aussi **dans la beta 1**.
+  - **Une ressource par colis** : une caisse ou une palette ne porte qu'une ressource ; seul un conteneur mélange des palettes.
+  - **Distribution** : ce qui est en caisses se distribue sans déballer ; ce qui est sur palettes se déballe d'abord, et ne se livre pas à une unité.
+  - **Largage** : une cargaison larguée sur palettes arrive en vrac.
+  - **Ordre de réalisation** : caisses et palettes, puis l'inventaire du soldat, puis le [camion à grue](game-elements/units/vehicules-legers/camions-logistiques.md) et les conteneurs.
+- **Décision** (2026-12-22) : l'**inventaire individuel** du soldat, limité en masse et en volume et augmenté par le sac à dos, entre lui aussi **dans la beta 1**. Il contient les munitions des armes du soldat, des vivres, de l'eau et du matériel médical, et se remplit seul au dépôt, sans ordre (recommandation adoptée).
 - **Statut** : Décidé (2026-12-02, 2026-12-03 ; emballage et inventaire individuel en beta 1, 2026-12-22).
 
 ### D-06 — Équilibrage
