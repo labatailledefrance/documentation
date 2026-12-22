@@ -190,11 +190,11 @@ Navires de colons et d'importations, chargés et déchargés à la main par le j
 
 | Asset | Variantes à couvrir | Priorité | Statut |
 |---|---|---|---|
-| Ferry (passagers et véhicules) | — | 1 | À trouver ; **provisoire** en attendant |
+| Ferry (passagers et véhicules) | — | 1 | Modélisé par le projet (CC-BY-SA-4.0, [blender/ferry.py](https://github.com/labatailledefrance/beta1-assets/blob/main/blender/ferry.py), écrit par une IA, sans source tierce, 2026-12-22 ; intégré) ; gabarit du *Pont-Aven*, sans nom ni marque ; formes relevées sur photos (à vérifier) |
 | Paquebot | — | 3 | À trouver |
 | Cargo | Porte-conteneurs, vraquier | 2 | Porte-conteneurs : « Low Poly Cargo Ship » de Javier_Fernandez (Sketchfab, CC BY), intégré, visible quand les porte-conteneurs seront simulés ; vraquier à trouver |
 | Pétrolier | — | 2 | À trouver |
-| Navire roulier | — | 1 | À trouver ; **provisoire** en attendant |
+| Navire roulier | — | 1 | Modélisé par le projet (CC-BY-SA-4.0, [blender/roulier.py](https://github.com/labatailledefrance/beta1-assets/blob/main/blender/roulier.py), écrit par une IA, sans source tierce, 2026-12-22 ; intégré) ; gabarit des *MN Calao* et *MN Tangara*, sans nom ni marque ; formes relevées sur photos (à vérifier) ; abris de passagers sur le pont : hypothèse du catalogue |
 | Bateaux de pêche et de plaisance | Épaves dans les ports | 3 | À trouver |
 
 ## 6. Constructions
