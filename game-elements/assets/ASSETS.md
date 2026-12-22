@@ -203,27 +203,27 @@ Chaque construction a une barre de vie : prévoir un état **endommagé** si le 
 
 | Asset | Priorité | Statut |
 |---|---|---|
-| Réseau de barbelés | 1 | À trouver ; **provisoire** en attendant (damier) |
-| Mur de sacs de sable | 1 | À trouver ; **provisoire** en attendant (damier) |
-| Chevaux de frise | 2 | À trouver |
+| Réseau de barbelés | 1 | Modélisé par le projet (CC-BY-SA-4.0, [blender/constructions.py](https://github.com/labatailledefrance/beta1-assets/blob/main/blender/constructions.py), écrit par une IA, sans source tierce, 2026-12-23 ; intégré) ; trois rouleaux de concertina, 10 m |
+| Mur de sacs de sable | 1 | Modélisé par le projet (CC-BY-SA-4.0, [blender/constructions.py](https://github.com/labatailledefrance/beta1-assets/blob/main/blender/constructions.py), écrit par une IA, sans source tierce, 2026-12-23 ; intégré) |
+| Chevaux de frise | 2 | Modélisés par le projet (CC-BY-SA-4.0, [blender/constructions.py](https://github.com/labatailledefrance/beta1-assets/blob/main/blender/constructions.py), écrits par une IA, sans source tierce, 2026-12-23 ; intégrés) |
 | Bastion de gabions (type HESCO) | 2 | Retenu : HESCO de KIDosn (Sketchfab, CC-BY-NC-4.0), `modeles/constructions.p24v` |
 | Mur en béton préfabriqué | 2 | Retenu : mur en T « Bremer » de endbored (Sketchfab, CC-BY-4.0), `modeles/constructions.p24v` |
 | Fossé, talus / merlon, cratère | 2 | Généré (modification du relief, B-05) |
 | Champ de mines / pièges (signalisation) | 3 | À trouver |
-| Poste de tir surélevé / tour de guet | 1 | À trouver ; **provisoire** en attendant (damier) |
+| Poste de tir surélevé / tour de guet | 1 | Modélisé par le projet (CC-BY-SA-4.0, [blender/constructions.py](https://github.com/labatailledefrance/beta1-assets/blob/main/blender/constructions.py), écrit par une IA, sans source tierce, 2026-12-23 ; intégré) ; mirador en bois, à sacs de sable |
 | Projecteur d'éclairage de périmètre | 3 | À trouver |
 | Point de contrôle (barrière, guérite) | 2 | À trouver |
 | Pont d'assaut posé (travure du SPRAT) | 3 | À trouver |
 | Pont flottant : module à l'eau (PFM) | 3 | À trouver |
-| Zone de poser hélicoptère (balisage) | 3 | À trouver ; **provisoire** en attendant (damier) |
+| Zone de poser hélicoptère (balisage) | 3 | Modélisée par le projet (CC-BY-SA-4.0, [blender/constructions.py](https://github.com/labatailledefrance/beta1-assets/blob/main/blender/constructions.py), écrite par une IA, sans source tierce, 2026-12-23 ; intégrée) ; tapis d'aire de poser, panneaux, balises, manche à air |
 | Dépôt de carburant (citernes souples ou fixes ; FOB Ouessant) | 1 | À trouver |
 | Dépôt de munitions (conteneurs dans un merlon ; FOB Ouessant) | 1 | À composer : conteneurs maritimes dans un merlon de gabions (voir ci-dessus et section 7) |
 | Atelier de maintenance (hangar) | 3 | À trouver |
-| Hôpital de campagne (tentes, conteneurs ; FOB Ouessant) | 1 | À trouver ; **provisoire** en attendant (damier) |
-| Tente (FOB Ouessant ; bâtie aussi en jeu par l'infanterie) | 1 | À trouver ; **provisoire** en attendant (damier) |
-| Filet de camouflage (FOB Ouessant) | 1 | À trouver ; **provisoire** en attendant (damier) |
+| Hôpital de campagne (tentes, conteneurs ; FOB Ouessant) | 1 | Modélisé par le projet (CC-BY-SA-4.0, [blender/constructions.py](https://github.com/labatailledefrance/beta1-assets/blob/main/blender/constructions.py), écrit par une IA, sans source tierce, 2026-12-23 ; intégré) ; deux abris et une tente de soins |
+| Tente (FOB Ouessant ; bâtie aussi en jeu par l'infanterie) | 1 | Modélisée par le projet (CC-BY-SA-4.0, [blender/constructions.py](https://github.com/labatailledefrance/beta1-assets/blob/main/blender/constructions.py), écrite par une IA, sans source tierce, 2026-12-23 ; intégrée) |
+| Filet de camouflage (FOB Ouessant) | 1 | Modélisé par le projet (CC-BY-SA-4.0, [blender/constructions.py](https://github.com/labatailledefrance/beta1-assets/blob/main/blender/constructions.py), écrit par une IA, sans source tierce, 2026-12-23 ; intégré) |
 | Abri modulaire : conteneur aménagé (FOB Ouessant) | 1 | À trouver |
-| Emplacement d'avion : dalle et marquage au sol (FOB Ouessant) ; chasseur et gros porteur | 1 | À modéliser par le projet ; **provisoire** en attendant (damier) |
+| Emplacement d'avion : dalle et marquage au sol (FOB Ouessant) ; chasseur et gros porteur | 1 | Modélisés par le projet (CC-BY-SA-4.0, [blender/constructions.py](https://github.com/labatailledefrance/beta1-assets/blob/main/blender/constructions.py), écrits par une IA, sans source tierce, 2026-12-23 ; intégrés) ; un modèle par gabarit |
 | Groupe électrogène | 3 | À trouver |
 | Point de traitement de l'eau | 3 | À trouver |
 | Fosse commune | 3 | Peut-être généré (relief) |
