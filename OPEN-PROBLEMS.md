@@ -1307,6 +1307,8 @@ Principe général proposé : **ne simuler finement que là où ça compte**, et
 - **Conséquence** : le jeu ne peut ni bannir un joueur, ni lui attribuer un ordre, ni limiter ses actions dans la durée (hors du quota par connexion sur les ordres coûteux) : seule l'adresse IP le désigne, au niveau de l'ingress. Limites connues : plusieurs joueurs derrière une même adresse (CGNAT, entreprise) ; un seul joueur derrière beaucoup d'adresses (IPv6, VPN).
 - **Piste** (remplacée par la décision ci-dessous) : les ordres coûteux pour le serveur (calcul d'itinéraire, ordres groupés à des milliers d'unités) ont en plus un **quota par connexion** dans le serveur, que l'ingress ne voit pas.
 - **Décision** (2026-11-27, recommandation adoptée par défaut, révisable) : les ordres coûteux ont un **quota par connexion** dans le serveur ; valeurs fixées après mesure.
+- **Décision** (2026-12-22, recommandation adoptée, révisable) : le quota d'une connexion compte les **ordres** (5 par seconde, rafale de 20) et les **unités qu'ils font marcher** (64 par seconde, rafale de 1 024, soit le plus grand régiment deux fois de suite) ; un ordre à une formation compte son effectif ; « tenir » ne coûte rien et passe toujours. Les itinéraires se calculent par **ancienneté de la demande**, sans regarder son auteur ([H-03](#h-03--commandement-partagé)) ; un ordre remplacé abandonne son calcul ; ce qui est en cours reste sous ce que le serveur finit avant l'échéance ([A-12](#a-12--déterminisme-et-multijoueur)), pour que le temps ne ralentisse pas.
+- **Reste** : dire au joueur qu'un ordre est refusé par le quota.
 - **Statut** : Décidé (pour le moment).
 
 ### H-03 — Commandement partagé
