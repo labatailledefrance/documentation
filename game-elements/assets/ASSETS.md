@@ -106,7 +106,7 @@ Petits modèles accrochés à la main du personnage.
 |---|---|---|---|
 | Griffon (6×6) | VTT, EPC, VOA, VSS, MEPAC, génie | 1 | Retenu : VTT, EPC, VOA, MEPAC ; VSS et génie à trouver |
 | VBCI (8×8) | VCI, VPC | 1 | Retenu : VCI ; VPC à trouver |
-| Camion logistique | PPT, PPLD ; TRM 10000, GBC 180 ; citerne | 1 | Retenu : GBC 180 ; les autres à trouver |
+| Camion logistique | PPLOG (8×8, bras pour conteneur) ; TRM 10000, GBC 180 ; citerne | 1 | Retenu : GBC 180 ; PPLOG **provisoire** en attendant (damier), pistes sur Sketchfab en CC BY : « Military Kamaz 63501 8x8 » de dzik, « Tatra T Force 815-7 » de dugito03, à adapter ; les autres à trouver |
 | Serval (4×4) | VPB, MCT, LAD, sol-air Mistral, génie, NRBC, guerre électronique | 2 | À trouver ; VPB **provisoire** en attendant (damier) |
 | VBL | Base, Ultima, porte-missiles, VB2L | 2 | À trouver ; base **provisoire** en attendant (damier) |
 | Jaguar (6×6) | Version unique | 2 | Retenu |

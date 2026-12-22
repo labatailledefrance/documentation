@@ -8,8 +8,8 @@
 
 ## Versions
 
-- PPT (porteur polyvalent terrestre).
-- PPLD (porteur polyvalent logistique).
+- PPLOG (porteur polyvalent logistique) : 8×8 à **bras hydraulique**, qui prend et pose seul un plateau ou un conteneur de 20 pieds ([Soframe](https://www.soframe.com/us/catalogue/pplog-multi-purpose-logistic-carrier/)) ; non blindé ou à cabine blindée.
+- PPLD (porteur polyvalent lourd de dépannage) : la dépanneuse du même programme PPT (porteur polyvalent terrestre) ; elle ne porte pas de fret.
 - TRM 10000 et GBC 180 (anciens, en stock).
 - Camions-citernes.
 - VLTP-NP (pick-up tactique) : fiche propre, [VT4](vt4.md).
@@ -37,7 +37,7 @@ Chaque occupant est un soldat individuel, commandable une fois descendu (à bord
 
 ## Équipement
 
-- Grue de chargement, système de conteneurs, citerne.
+- PPLOG : bras hydraulique pour les conteneurs de 20 pieds. Autres versions : hayon, citerne.
 - Radio.
 
 ## Besoins logistiques
@@ -56,6 +56,7 @@ Chaque occupant est un soldat individuel, commandable une fois descendu (à bord
 ## Interactions
 
 - **Dépôt mobile** : arrêté près d'une unité, le camion la ravitaille seul, dans un rayon court (munitions jusqu'à la dotation, carburant) ; à l'arrêt, il fournit aussi les matériaux d'un chantier à moins de 300 m, même hors de ce rayon (2026-12-11, 300 m le 2026-12-13, [CONSTRUCTIONS.md](../../constructions/CONSTRUCTIONS.md)) ; seuls les véhicules qui ont une charge utile au catalogue, dont le GBC 180, emportent du fret (beta 1, D-05).
+- **Conteneurs** (2026-12-22) : le PPLOG porte un conteneur plein, qu'il prend et pose entier, bien plus vite que son contenu en vrac ; les autres camions n'en portent pas. Règles : [D-05](../../../OPEN-PROBLEMS.md#d-05--inspection-de-la-cargaison).
 - Ravitaille : toutes les unités terrestres.
 - Les convois doivent être escortés.
 
