@@ -18,7 +18,7 @@
 - Radio individuelle.
 - Équipement de vision nocturne.
 - Trousse de premiers secours individuelle.
-- Sac à dos (augmente l'inventaire ; après la beta 1).
+- Sac à dos (augmente l'inventaire).
 
 ## Besoins logistiques
 
@@ -39,5 +39,5 @@
 
 ## Décisions
 
-- Chaque soldat a un inventaire individuel limité, augmenté par un sac à dos (après la beta 1 ; en beta 1, il porte la dotation de ses armes, [D-05](../../../OPEN-PROBLEMS.md#d-05--inspection-de-la-cargaison)).
+- Chaque soldat a un inventaire individuel limité, augmenté par un sac à dos (en beta 1, 2026-12-22, [D-05](../../../OPEN-PROBLEMS.md#d-05--inspection-de-la-cargaison)).
 - Chaque soldat a ses propres jauges de fatigue, de moral, d'usure psychologique, de faim et de soif, et sa propre expérience. Voir [SYSTEMES.md](../../systemes/SYSTEMES.md).

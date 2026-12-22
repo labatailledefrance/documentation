@@ -328,8 +328,9 @@ Principe général proposé : **ne simuler finement que là où ça compte**, et
 
 - **Problème** : chaque objet a une masse et un volume, et les palettes et conteneurs sont inspectables. Toute la chaîne (matières premières → production → transport → consommation) est simulée.
 - **Pistes** : regrouper les objets identiques en lots (une caisse de 1 000 cartouches, pas 1 000 objets) ; détailler à l'inspection seulement.
-- **Décision** : objets identiques regroupés en lots, avec une mécanique « emballer / déballer » : on emballe des objets en caisses, palettes ou conteneurs pour le transport, et on les déballe à l'arrivée ou pour les distribuer ; l'inspection se fait dans le panneau de cargaison ([D-05](#d-05--inspection-de-la-cargaison)). Après la beta 1 : en beta 1, lots seulement, emballage compris dans le volume ([D-05](#d-05--inspection-de-la-cargaison)).
-- **Statut** : Décidé.
+- **Décision** : objets identiques regroupés en lots, avec une mécanique « emballer / déballer » : on emballe des objets en caisses, palettes ou conteneurs pour le transport, et on les déballe à l'arrivée ou pour les distribuer ; l'inspection se fait dans le panneau de cargaison ([D-05](#d-05--inspection-de-la-cargaison)). Après la beta 1 : en beta 1, lots seulement (abandonnée le 2026-12-22, voir ci-dessous).
+- **Décision** (2026-12-22) : emballer et déballer en caisses, palettes et conteneurs entre **dans la beta 1** ([D-05](#d-05--inspection-de-la-cargaison)). Les lots seuls, emballage compris dans le volume, sont l'état du jeu en attendant.
+- **Statut** : Décidé (emballage en beta 1, 2026-12-22).
 
 ### A-10 — Population civile
 
@@ -858,15 +859,15 @@ Principe général proposé : **ne simuler finement que là où ça compte**, et
 ### D-05 — Inspection de la cargaison
 
 - **Problème** : interface pour inspecter palettes, conteneurs, soutes de navires et inventaires des soldats sans noyer le joueur.
-- **Décision** (2026-11-27, recommandation adoptée par défaut, révisable) : panneau de cargaison **en arbre repliable** (navire → conteneurs → palettes → caisses → lots ; en beta 1, véhicule → lots), avec en tête le **total par ressource** (noms de RESOURCES).
+- **Décision** (2026-11-27, recommandation adoptée par défaut, révisable) : panneau de cargaison **en arbre repliable** (navire → conteneurs → palettes → caisses → lots ; véhicule → lots tant que l'emballage n'est pas fait), avec en tête le **total par ressource** (noms de RESOURCES).
 - **Décision** (2026-11-27, recommandation adoptée par défaut, révisable) : **recherche par ressource** dans tout le monde (« où reste-t-il du F-34 ? »), commune à tous les joueurs.
-- **Décision** (2026-11-27, recommandation adoptée par défaut, révisable ; après la beta 1) : emballer, déballer et transborder sont des **ordres** donnés à une unité, pas des actions instantanées ([D-02](#d-02--ia-des-unités-amies)).
-- **Décision** (2026-11-27, recommandation adoptée par défaut, révisable) : l'inspection est **libre**, sans déballer ; après la beta 1, emballer, déballer et transborder sont faits par les unités de logistique, le génie civil et les équipages des navires et des véhicules de transport.
+- **Décision** (2026-11-27, recommandation adoptée par défaut, révisable ; en beta 1 depuis le 2026-12-22) : emballer, déballer et transborder sont des **ordres** donnés à une unité, pas des actions instantanées ([D-02](#d-02--ia-des-unités-amies)).
+- **Décision** (2026-11-27, recommandation adoptée par défaut, révisable) : l'inspection est **libre**, sans déballer ; emballer, déballer et transborder sont faits par les unités de logistique, le génie civil et les équipages des navires et des véhicules de transport.
 - **Modèle des ressources** (2026-12-02, beta 1, première étape du code de la chaîne 1) : une ressource par fichier du mod `base`, nommée exactement comme dans [RESOURCES](game-elements/resources/RESOURCES.md) ; une unité de compte (litre, kilogramme ou pièce ; une munition se compte au coup, un carburant au litre), une masse et un volume par unité ; toutes les ressources transportables (ni l'électricité, ni la main-d'œuvre, ni la terre, prise sur place).
 - **Décisions de la chaîne 1** (2026-12-02, recommandations adoptées, révisables) :
-  - **Lots seulement** en beta 1 : pas de caisses, de palettes ni de conteneurs à emballer ou déballer ; l'emballage est compris dans le volume ; l'arbre du panneau commence à « véhicule → lots ». Caisses, palettes et conteneurs après la beta.
+  - **Lots seulement** en beta 1 (abandonnée le 2026-12-22, voir plus bas) : pas de caisses, de palettes ni de conteneurs à emballer ou déballer ; l'emballage est compris dans le volume ; l'arbre du panneau commence à « véhicule → lots ». Caisses, palettes et conteneurs après la beta.
   - **Une ressource par variante** dès qu'elle s'emploie différemment (obus explosif, fumigène, éclairant ; Mistral, Aster 15, Aster 30 ; grenades) : [RESOURCES](game-elements/resources/RESOURCES.md) complété.
-  - **Pas d'inventaire individuel** en beta 1 : le soldat porte la dotation de ses armes ; le sac à dos viendra avec les vivres et l'eau (chaîne 2).
+  - **Pas d'inventaire individuel** en beta 1 (abandonnée le 2026-12-22, voir plus bas) : le soldat porte la dotation de ses armes ; le sac à dos viendra avec les vivres et l'eau (chaîne 2).
   - **Fret** : seuls les véhicules qui ont une **charge utile** au catalogue emportent de la cargaison (camions logistiques, GBC 180) ; les blindés n'emportent que la dotation de leurs armes et leurs passagers. Masse et volume limitent tous deux ; les passagers comptent à part, en places.
   - **Citerne** : contenance à part, en litres, un seul liquide à la fois ; un liquide sur un plateau voyage en jerricans ou en fûts, emballage compris dans le volume.
   - **Dépôt** en beta 1 : un point, un rayon et des stocks en lots, **sans limite de capacité** (comme les dépôts du scénario) ; les constructions « dépôt de carburant » et « dépôt de munitions » et la mairie en seront des cas, avec une capacité.
@@ -879,7 +880,13 @@ Principe général proposé : **ne simuler finement que là où ça compte**, et
   - **Corps** : ressource du catalogue, transportée comme les autres ([A-16](#a-16--gestion-des-corps)) ; en beta 1, par véhicule à charge utile, ou à bras par les fantassins qui décontaminent (2026-12-05) et par les équipes sanitaires affectées à un incinérateur (2026-12-12) ; les Sacs mortuaires consommés au ramassage viendront plus tard.
   - **Suites** (2026-12-02, recommandations adoptées) : une unité refait ses munitions à la **mairie** comme à tout dépôt ; **25×137 mm explosif** et **25×137 mm perforant** ; **Obus de 40 mm** (patrouilleurs) ; **Carburant épaissi pour lance-flammes**, ressource nommée.
 - **Décision** (2026-12-03) : un dépôt **bâti au départ** par le scénario (dépôt de carburant ou de munitions, [constructions](game-elements/constructions/CONSTRUCTIONS.md)) **porte ses stocks**. Sa **portée** (rayon où l'on puise) est fixée par type au catalogue. Les dépôts du scénario **sans modèle** (`[[scenario.depots]]` : point, rayon, stocks) restent, pour le dépôt du parc de véhicules de la FOB Ouessant (2026-12-11 ; avant, la plage d'Utah Beach) et en attendant les modèles ; celui de l'aérodrome d'Ouessant deviendra une construction quand le dépôt de carburant aura son modèle.
-- **Statut** : Décidé (2026-12-02, 2026-12-03).
+- **Décision** (2026-12-22) : **caisses, palettes et conteneurs en beta 1** : on les emballe, on les déballe et on les transborde sur ordre, et le panneau de cargaison montre l'arbre entier. Remplace « lots seulement » ; le reste des décisions de la chaîne 1 tient, sauf l'inventaire individuel.
+- **Règles de l'emballage** (2026-12-22, recommandations adoptées) :
+  - **Facultatif** : le vrac reste transportable ; une cargaison emballée se charge et se décharge **bien plus vite**, c'est l'intérêt de l'emballage.
+  - **Contenants** : les conteneurs maritimes et les palettes vides sont des **ressources**, à produire et à rapporter ; les caisses n'en sont pas, elles sont comprises dans la munition ou l'objet emballé.
+  - **Manutention** : un **conteneur plein** demande un engin de levage ou un camion à grue ; caisses et palettes se manient sans engin.
+- **Décision** (2026-12-22) : l'**inventaire individuel** du soldat, limité en masse et en volume et augmenté par le sac à dos, entre lui aussi **dans la beta 1**.
+- **Statut** : Décidé (2026-12-02, 2026-12-03 ; emballage et inventaire individuel en beta 1, 2026-12-22).
 
 ### D-06 — Équilibrage
 
