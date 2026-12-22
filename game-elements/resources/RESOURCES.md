@@ -15,7 +15,7 @@ Les quantités et les taux de consommation seront définis dans le mod `base`, e
 - **La main-d'œuvre est une ressource.** Les soldats, les ouvriers et les civils doivent être nourris, soignés et logés. Sacrifier des civils a un coût réel : la perte de main-d'œuvre.
 - **Chaque objet a une masse et un volume.** La cargaison est gérée au détail, par lots (voir [SYSTEMES.md](../systemes/SYSTEMES.md#cargaison-et-logistique)).
 - **Une ressource par variante** (2026-12-02, recommandation adoptée) : dès qu'une munition s'emploie différemment (explosif, fumigène, éclairant ; missile sol-air ou antichar), chaque variante est une ressource à part, sous son propre nom ci-dessous ([D-05](../../OPEN-PROBLEMS.md#d-05--inspection-de-la-cargaison)).
-- **Unité de compte** : chaque ressource se compte en litres, en kilogrammes ou en pièces ; une munition se compte **au coup** (cartouche, obus, roquette, missile, bombe), un carburant **au litre**. Masse et volume sont donnés par unité, emballage compris (beta 1 : pas de caisses ni de palettes, [D-05](../../OPEN-PROBLEMS.md#d-05--inspection-de-la-cargaison)). Ni l'électricité, ni la main-d'œuvre, ni la terre (prise sur place) ne sont des ressources transportables.
+- **Unité de compte** : chaque ressource se compte en litres, en kilogrammes ou en pièces ; une munition se compte **au coup** (cartouche, obus, roquette, missile, bombe), un carburant **au litre**. Masse et volume sont donnés par unité, emballage compris (tant que les caisses, palettes et conteneurs, prévus en beta 1, ne sont pas faits, [D-05](../../OPEN-PROBLEMS.md#d-05--inspection-de-la-cargaison)). Ni l'électricité, ni la main-d'œuvre, ni la terre (prise sur place) ne sont des ressources transportables.
 
 ----
 
@@ -141,7 +141,8 @@ Pris par les chantiers à un dépôt, ou à un véhicule logistique à l'arrêt,
 
 - **Gabions HESCO** : cellules repliées, remplies de terre sur place.
 - **Éléments en béton préfabriqués** : murs en T (type Bremer), blocs.
-- **Conteneurs maritimes 20 pieds** et **Conteneurs maritimes 40 pieds** : vides, posés en abri, en stockage, en logement ou en mur.
+- **Conteneurs maritimes 20 pieds** et **Conteneurs maritimes 40 pieds** : vides, posés en abri, en stockage, en logement ou en mur ; remplis de fret pour le transport (2026-12-22).
+- **Palettes** : vides, réutilisables, pour grouper caisses et objets (2026-12-22).
 - **Barbelés et piquets**, **Sacs de sable** (vides, remplis sur place).
 - **Tentes et filets de camouflage** : tentes militaires et filets, montés par l'infanterie (2026-12-03).
 - **Matériaux de construction** : bois, tôles, ciment, quincaillerie (réparations, abris de fortune).

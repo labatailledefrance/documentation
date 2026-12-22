@@ -232,13 +232,13 @@ Chaque construction a une barre de vie : prévoir un état **endommagé** si le 
 
 ## 7. Cargaisons et objets
 
-Le modèle de données emballe les ressources : conteneurs, palettes, caisses, lots (P-20), **après la beta 1** ; en beta 1, des lots seulement ; fûts et jerricans servent dès la beta aux liquides sur un plateau ([D-05](../../OPEN-PROBLEMS.md#d-05--inspection-de-la-cargaison)).
+Le modèle de données emballe les ressources : conteneurs, palettes, caisses, lots (P-20), **en beta 1** (2026-12-22) ; fûts et jerricans servent dès la beta aux liquides sur un plateau ([D-05](../../OPEN-PROBLEMS.md#d-05--inspection-de-la-cargaison)).
 
 | Asset | Priorité | Statut |
 |---|---|---|
-| Caisse de munitions | 2 | À trouver |
-| Palette (vide, chargée) | 2 | À trouver |
-| Conteneur maritime (20 et 40 pieds) | 2 | Retenu : pack de conteneurs de drcrazzie (Sketchfab, CC-BY-4.0), réduit à environ 1 500 triangles, `modeles/constructions.p24v` |
+| Caisse de munitions | 1 | À trouver |
+| Palette (vide, chargée) | 1 | À trouver |
+| Conteneur maritime (20 et 40 pieds) | 1 | Retenu : pack de conteneurs de drcrazzie (Sketchfab, CC-BY-4.0), réduit à environ 1 500 triangles, `modeles/constructions.p24v` |
 | Fût, jerrican | 1 | À trouver |
 | Plateforme de largage lourd, avec sa voile affalée (pleine, vide ; opération Roscanvel, 2026-12-08) | 1 | À trouver ; **provisoire** en attendant (damier) : pleine, vide et voile ronde (en vol) |
 | Citerne souple | 3 | À trouver |
