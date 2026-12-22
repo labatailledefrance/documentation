@@ -886,11 +886,17 @@ Principe général proposé : **ne simuler finement que là où ça compte**, et
 - **Règles de l'emballage** (2026-12-22, recommandations adoptées) :
   - **Facultatif** : le vrac reste transportable ; une cargaison emballée se charge et se décharge **bien plus vite**, c'est l'intérêt de l'emballage.
   - **Contenants** : les conteneurs maritimes et les palettes vides sont des **ressources**, à produire et à rapporter ; les caisses n'en sont pas, elles sont comprises dans la munition ou l'objet emballé.
-  - **Manutention** : un **conteneur plein** demande un engin de levage ou un camion à grue ; caisses et palettes se manient sans engin.
+  - **Manutention** : un **conteneur plein** demande un camion à bras hydraulique (règles ci-dessous) ; caisses et palettes se manient sans engin.
   - **Une ressource par colis** : une caisse ou une palette ne porte qu'une ressource ; seul un conteneur mélange des palettes.
   - **Distribution** : ce qui est en caisses se distribue sans déballer ; ce qui est sur palettes se déballe d'abord, et ne se livre pas à une unité.
   - **Largage** : une cargaison larguée sur palettes arrive en vrac.
-  - **Ordre de réalisation** : caisses et palettes, puis l'inventaire du soldat, puis le [camion à grue](game-elements/units/vehicules-legers/camions-logistiques.md) et les conteneurs.
+  - **Ordre de réalisation** : caisses et palettes, puis l'inventaire du soldat, puis le [camion à bras](game-elements/units/vehicules-legers/camions-logistiques.md) et les conteneurs.
+- **Règles des conteneurs** (2026-12-22, recommandations adoptées par défaut, révisables) :
+  - **20 pieds seulement** : celui de 40 pieds reste une construction ; aucun véhicule du jeu ne le porte.
+  - **Remplir** : tout véhicule logistique met en conteneur les **palettes** d'un dépôt, jamais du vrac ni des caisses. Il complète d'abord un conteneur entamé, quoi qu'il contienne : deux ordres de suite, sur deux ressources, font un conteneur mélangé.
+  - **Porter** : seul le **PPLOG**, à bras hydraulique, prend et pose un conteneur plein, entier, en un temps fixe. À l'ordre « charger » une ressource, il prend d'abord un conteneur qui en contient, sauf si on lui en demande moins que ce conteneur n'en a.
+  - **Ouvrir** : sur ordre, au dépôt ; les palettes en sortent, le conteneur vide redevient une ressource. Rien ne se distribue depuis un conteneur, ni aux unités, ni aux chantiers.
+  - **Pas de transvasement** de camion à camion, ni de largage, pour un conteneur ; ni chargement dans une cale, tant que la manutention des ports n'est pas faite.
 - **Décision** (2026-12-22) : l'**inventaire individuel** du soldat, limité en masse et en volume et augmenté par le sac à dos, entre lui aussi **dans la beta 1**. Il contient les munitions des armes du soldat, des vivres, de l'eau et du matériel médical, et se remplit seul au dépôt, sans ordre (recommandation adoptée).
 - **Statut** : Décidé (2026-12-02, 2026-12-03 ; emballage et inventaire individuel en beta 1, 2026-12-22).
 
