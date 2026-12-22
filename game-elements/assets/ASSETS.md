@@ -174,7 +174,7 @@ Les navires de la Marine sont nommés individuellement, mais un modèle par **cl
 | Asset | Variantes à couvrir | Priorité | Statut |
 |---|---|---|---|
 | PHA classe Mistral | — | 1 | Modélisé par le projet (CC-BY-SA-4.0, [blender/pha-mistral.py](https://github.com/labatailledefrance/beta1-assets/blob/main/blender/pha-mistral.py), écrit par une IA, sans source tierce, 2026-12-22 ; intégré) ; pont d'envol à environ 22 m de la flottaison et six spots, relevés sur photos (à vérifier) |
-| Engins de débarquement | EDA-R, EDA-S, CTM | 1 | À trouver (tous trois visibles en jeu) ; **provisoires** en attendant (damier) |
+| Engins de débarquement | EDA-R, EDA-S, CTM | 1 | Modélisés par le projet (CC-BY-SA-4.0, [blender/eda-r.py](https://github.com/labatailledefrance/beta1-assets/blob/main/blender/eda-r.py), [eda-s.py](https://github.com/labatailledefrance/beta1-assets/blob/main/blender/eda-s.py) et [ctm.py](https://github.com/labatailledefrance/beta1-assets/blob/main/blender/ctm.py), écrits par une IA, sans source tierce, 2026-12-22 ; intégrés) ; rampes relevées, formes relevées sur photos (à vérifier) |
 | FREMM | ASM, DA | 2 | À trouver |
 | FDI | — | 3 | À trouver |
 | Porte-avions Charles de Gaulle | — | 1 | Intégré (opération Roscanvel) : modèle de Muhamad Mirza Arrafi (CC-BY-4.0), converti avec les autres navires |
