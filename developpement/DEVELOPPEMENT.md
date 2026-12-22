@@ -162,16 +162,11 @@ Le monde officiel tourne sur `srv.labatailledefrance.fr` (k3s, ingress Traefik),
 
 ### Instantanés et archives
 
-Le serveur écrit un instantané du monde toutes les 5 minutes sur son volume (`state`, monté sur le dossier `--sauvegardes`) et garde les plus récents de ce monde. Une mise à jour du serveur remet le monde à zéro ([H-01](../OPEN-PROBLEMS.md#h-01--architecture--serveur-unique-faisant-autorité)) : le **dernier instantané du monde fini** est alors **archivé** dans le dossier `archives/` de ce même dossier, jamais repris ; c'est le corpus du rejeu et du rewrite ([H-07](../OPEN-PROBLEMS.md#h-07--remise-à-zéro-du-monde)). Les archives grossissent à chaque remise à zéro, donc à chaque nouvelle image du serveur sur la preprod : le **ménage revient à l'opérateur**, rien ne les supprime seul.
+Le serveur écrit un instantané du monde toutes les 5 minutes sur son volume (`state`, monté sur le dossier `--sauvegardes`) et garde les plus récents de ce monde. Une mise à jour du serveur remet le monde à zéro ([H-01](../OPEN-PROBLEMS.md#h-01--architecture--serveur-unique-faisant-autorité)) : le **dernier instantané du monde fini** est alors **archivé** dans le dossier `archives/` de ce même dossier, jamais repris ; c'est le corpus du rejeu et du rewrite ([H-07](../OPEN-PROBLEMS.md#h-07--remise-à-zéro-du-monde)). Les archives grossissent à chaque remise à zéro, donc à chaque nouvelle image du serveur : le **ménage revient à l'opérateur**, rien ne les supprime seul.
 
-### Preprod
+### Essais en prod
 
-À côté du monde officiel, une **preprod** tourne sur le même serveur : `preprod.labatailledefrance.fr`, namespace `labatailledefrance-preprod`, même chart `game`. Tout ce qui se développe y est essayé avant la prod, qui n'est mise à jour que par une décision explicite.
-
-- **Sans registre ni CI** : les images sont construites sur le poste du développeur depuis la branche en cours des clones (mêmes Dockerfile qu'en CI), exportées (`docker save`) et importées directement dans le containerd de k3s (`k3s ctr images import --base-name preprod.local/<image> --digests`), puis référencées **par digest**, comme en prod. Le chart vient du clone de `beta1-helm`. Ces images ne sont ni signées ni publiées : elles ne quittent pas srv.
-- **Un composant à la fois** : seul le composant reconstruit change d'image ; les autres gardent la leur. Une nouvelle image du serveur remet le monde de la preprod à zéro (et archive son dernier instantané) ; une nouvelle image de la chaîne ou des assets refait sa publication.
-- **Données copiées de la prod par reflink** : à la création, les volumes `sources`, `tiles`, `assets` et `meteo` de la prod ont été copiés en copie sur écriture (XFS, `cp --reflink=always`). C'est instantané, ça ne prend aucune place tant que rien ne change, et les deux copies restent isolées, comme un clone ZFS. Les publications de la prod (mêmes entrées, donc même identifiant) sont reconnues par les Jobs de la preprod, qui ne refont rien.
-- Le client compilé depuis un clone se connecte à la preprod avec `LBDF_SERVEUR=https://preprod.labatailledefrance.fr`.
+La beta s'essaie **en prod** (décision du 2026-12-22 : la beta n'a aucun joueur). Il n'y a plus de preprod (supprimée de srv le même jour) ni d'essais sur le poste du développeur : **la CI compile, lint et teste** chaque PR ; le jeu tourne seulement sur srv, mis à jour sur décision explicite (une mise à jour du serveur remet le monde à zéro), et s'essaie à l'écran avec la release du client ou par le pilote du serveur.
 
 ### Tiles et assets
 
@@ -205,7 +200,7 @@ Un **CronJob `meteo`** récupère toutes les heures les prévisions ouvertes de 
 
 Le serveur exporte ses journaux et ses métriques en OpenTelemetry (OTLP HTTP) quand `server.otel.actif` est vrai ; il est **éteint par défaut**. La destination est celle des variables `OTEL_*` de `server.otel.env`, au choix de l'administrateur ([H-08](../OPEN-PROBLEMS.md#h-08--observabilité-du-serveur)).
 
-Sur srv, la destination est **SigNoz**, dans le namespace `signoz`, installé par son propre chart avec les valeurs de `beta1-helm/observabilite/`. Ses NetworkPolicies et la sortie de chaque monde vers son collecteur (`sortie-otel.yaml`) sont appliquées à la main : le chart `game` ferme toutes les sorties. SigNoz est exposé sur https://signoz.labatailledefrance.fr par Traefik (HTTPS, débit limité, plus serré sur la connexion) ; seule l'interface l'est, le collecteur reste fermé. Son compte d'administration est tenu par sa configuration, le mot de passe dans un Secret. Le choix *environnement* des tableaux de bord sépare la prod et la preprod (`deployment.environment.name`).
+Sur srv, la destination est **SigNoz**, dans le namespace `signoz`, installé par son propre chart avec les valeurs de `beta1-helm/observabilite/`. Ses NetworkPolicies et la sortie de chaque monde vers son collecteur (`sortie-otel.yaml`) sont appliquées à la main : le chart `game` ferme toutes les sorties. SigNoz est exposé sur https://signoz.labatailledefrance.fr par Traefik (HTTPS, débit limité, plus serré sur la connexion) ; seule l'interface l'est, le collecteur reste fermé. Son compte d'administration est tenu par sa configuration, le mot de passe dans un Secret. Le choix *environnement* des tableaux de bord (`deployment.environment.name`) sépare les mondes ; il n'y a plus que la prod depuis la suppression de la preprod.
 
 Chaque ligne du journal porte l'heure et le **tick** ; le niveau se règle par `RUST_LOG`.
 
