@@ -26,7 +26,7 @@ La **liste complète**, un asset par ligne avec son nom servi et son état, est 
 Le jeu le génère lui-même à partir des données ou par le code :
 
 - **Bâtiments** : générés au chargement depuis la BD TOPO (B-02, P-08), avec des styles régionaux et des façades dessinées par le shader. Seuls les **monuments** fidèles (liste écrite à la main, dans un fichier de surcharges du mod `base`) et les **bâtiments de scénario** (dans le scénario), posés avec l'éditeur de scénario après la FOB Ouessant, demanderont des modèles, plus tard. Les **textures tuilables** de murs, de toits et du sol, elles, sont à trouver (voir la liste, *Textures du monde*).
-- **Relief, routes, voies ferrées, cours d'eau** : tirés de l'IGN. Les routes sont des rubans générés sur le relief, leurs marquages tracés par le shader, les ponts générés depuis leurs tabliers : seuls les grands ouvrages célèbres demandent des modèles ([C-09](../../OPEN-PROBLEMS.md#c-09--routes-et-ponts-à-lécran)).
+- **Relief, routes, voies ferrées, cours d'eau** : tirés de l'IGN. Les routes sont des rubans générés sur le relief, leurs marquages tracés par le shader, les ponts générés depuis les tronçons que portent leurs tabliers : seuls les grands ouvrages célèbres demandent des modèles, les autres ponts remarquables restent plats ([C-09](../../OPEN-PROBLEMS.md#c-09--routes-et-ponts-à-lécran)).
 - **Gravats** des bâtiments effondrés : un relief généré sur l'emprise.
 - **Dégâts des bâtiments** (vitres soufflées, toit arraché, façade roussie) : dessinés par le shader des façades ; **sol roussi** et **ombres portées de l'éclair** d'une explosion nucléaire : rendus d'après la fluence (2026-12-17, B-02, G-05).
 - **Symboles militaires** (APP-6) en vue stratégique : générables par code.
