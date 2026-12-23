@@ -900,7 +900,10 @@ Principe général proposé : **ne simuler finement que là où ça compte**, et
   - **Ouvrir** : sur ordre, au dépôt ; les palettes en sortent, le conteneur vide redevient une ressource. Rien ne se distribue depuis un conteneur, ni aux unités, ni aux chantiers.
   - **Pas de transvasement** de camion à camion, ni de largage, pour un conteneur ; ni chargement dans une cale, tant que la manutention des ports n'est pas faite.
 - **Décision** (2026-12-22) : l'**inventaire individuel** du soldat, limité en masse et en volume et augmenté par le sac à dos, entre lui aussi **dans la beta 1**. Il contient les munitions des armes du soldat, des vivres, de l'eau et du matériel médical, et se remplit seul au dépôt, sans ordre (recommandation adoptée).
-- **Statut** : Décidé (2026-12-02, 2026-12-03 ; emballage et inventaire individuel en beta 1, 2026-12-22).
+- **Dépôts à l'écran** (2026-12-23) : un dépôt au sol se voit par ses **piles** : caisses, cartons, sacs, planches, obus, conteneurs, sur palettes si le stock l'est, en vrac sinon ; des deux côtés d'une allée, sans franchir les murs ni les routes autour. Une pile vaut une palette ; les gros stocks en montrent moins. **Pour l'œil seul** : ni obstacle, ni cible ; le panneau de cargaison garde les quantités exactes.
+  - La **famille de modèles** d'une ressource est au catalogue (mod `base`), dans l'affichage ([E-02](#e-02--format-des-données)) ; une ressource sans famille ne se voit pas : les liquides (fûts, jerricans et citernes à modéliser), les métaux, les barbelés, les pneus et les chenilles.
+  - Rien dehors pour un dépôt à l'intérieur d'un bâtiment (mairie), dans une soute, ou sur une plateforme de largage, dont le modèle montre déjà le stock.
+- **Statut** : Décidé (2026-12-02, 2026-12-03 ; emballage et inventaire individuel en beta 1, 2026-12-22 ; dépôts à l'écran, 2026-12-23).
 
 ### D-06 — Équilibrage
 
