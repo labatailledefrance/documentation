@@ -26,7 +26,7 @@ La **liste complète**, un asset par ligne avec son nom servi et son état, est 
 
 Le jeu le génère lui-même à partir des données ou par le code :
 
-- **Bâtiments** : générés au chargement depuis la BD TOPO (B-02, P-08), avec des styles régionaux et des façades dessinées par le shader. Seuls les **monuments** fidèles (liste écrite à la main, dans un fichier de surcharges du mod `base`) et les **bâtiments de scénario** (dans le scénario), posés avec l'éditeur de scénario après la FOB Ouessant, demanderont des modèles, plus tard. Les **textures tuilables** de murs, de toits et du sol, elles, sont à trouver (voir la liste, *Textures du monde*).
+- **Bâtiments** : générés au chargement depuis la BD TOPO (B-02, P-08), avec des styles régionaux ; de près, modèles bâtis par le code du client et matières de `matieres.p24m` (2026-12-23) ; de loin, façades dessinées par le shader. Seuls les **monuments** fidèles (liste écrite à la main, dans un fichier de surcharges du mod `base`) et les **bâtiments de scénario** (dans le scénario), posés avec l'éditeur de scénario après la FOB Ouessant, demanderont des modèles, plus tard. Les **textures tuilables** de murs, de toits et du sol, elles, sont à trouver (voir la liste, *Textures du monde*).
 - **Relief, routes, voies ferrées, cours d'eau** : tirés de l'IGN. Les routes sont des rubans générés sur le relief, leurs marquages tracés par le shader, les ponts générés depuis les tronçons que portent leurs tabliers : les grands ouvrages célèbres sont décrits en données dans le mod `base` et maillés par le client, les autres ponts remarquables restent plats ; aucun ne demande de modèle ([C-09](../../OPEN-PROBLEMS.md#c-09--routes-et-ponts-à-lécran)).
 - **Gravats** des bâtiments effondrés : un relief généré sur l'emprise.
 - **Dégâts des bâtiments** (vitres soufflées, toit arraché, façade roussie) : dessinés par le shader des façades ; **sol roussi** et **ombres portées de l'éclair** d'une explosion nucléaire : rendus d'après la fluence (2026-12-17, B-02, G-05).
@@ -281,7 +281,7 @@ Les arbres sont placés au chargement depuis les données ([B-04](../../OPEN-PRO
 
 ### Textures du monde
 
-Textures **tuilables**, ramenées autour de leur moyenne (la teinte vient du jeu, E-01) : les façades sont dessinées par le shader, les styles régionaux choisissent les textures (B-02).
+Textures **tuilables**, ramenées autour de leur moyenne (la teinte vient du jeu, E-01) : de loin, les façades sont dessinées par le shader ; de près, les bâtiments ont leurs matières (`modeles/matieres.p24m`) ; les styles régionaux choisissent les textures (B-02).
 
 | Asset | Variantes à couvrir | Priorité | Statut |
 |---|---|---|---|
