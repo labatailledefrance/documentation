@@ -238,12 +238,12 @@ Le modèle de données emballe les ressources : conteneurs, palettes, caisses, l
 | Asset | Priorité | Statut |
 |---|---|---|
 | Caisse de munitions (fermée, ouverte), boîte métallique de cartouches | 1 | Modélisées par le projet (CC-BY-SA-4.0, [blender/objets.py](https://github.com/labatailledefrance/beta1-assets/blob/main/blender/objets.py), écrites par une IA, sans source tierce, 2026-12-23 ; intégrées) ; dimensions et contenu accordés aux emballages du mod `base` ; marquages relevés sur photos (à vérifier) |
-| Palette vide, et piles des dépôts ([D-05](../../OPEN-PROBLEMS.md#d-05--inspection-de-la-cargaison)), sur palettes ou en tas : caisses de 5,56 mm et d'autres munitions, caisses longues de bombes et de missiles, obus de 155 mm, rations, cartons, sacs, planches, gabions pliés, palettes | 1 | Modélisées par le projet (CC-BY-SA-4.0, [blender/objets.py](https://github.com/labatailledefrance/beta1-assets/blob/main/blender/objets.py), écrites par une IA, sans source tierce, 2026-12-23 ; intégrées) |
+| Palette vide, et piles des dépôts ([D-05](../../OPEN-PROBLEMS.md#d-05--inspection-de-la-cargaison)), sur palettes ou en tas : caisses de 5,56 mm et d'autres munitions, caisses longues de bombes et de missiles, obus de 155 mm, rations, cartons, sacs, planches, gabions pliés, palettes, fûts, jerricans d'essence et d'eau potable, barbelés et piquets | 1 | Modélisées par le projet (CC-BY-SA-4.0, [blender/objets.py](https://github.com/labatailledefrance/beta1-assets/blob/main/blender/objets.py), écrites par une IA, sans source tierce, 2026-12-23 ; intégrées) |
 | Conteneur maritime (20 et 40 pieds) | 1 | Retenu : pack de conteneurs de drcrazzie (Sketchfab, CC-BY-4.0), réduit à environ 1 500 triangles, `modeles/constructions.p24v` |
-| Fût, jerrican | 1 | À trouver |
+| Fût, jerrican d'essence, jerrican d'eau potable | 1 | Modélisés par le projet (CC-BY-SA-4.0, [blender/objets.py](https://github.com/labatailledefrance/beta1-assets/blob/main/blender/objets.py), écrits par une IA, sans source tierce, 2026-12-23 ; intégrés) ; marquages à vérifier |
 | Plateforme de largage lourd, avec sa voile affalée (pleine, vide ; opération Roscanvel, 2026-12-08) | 1 | Modélisées par le projet (CC-BY-SA-4.0, [blender/constructions.py](https://github.com/labatailledefrance/beta1-assets/blob/main/blender/constructions.py), écrites par une IA, sans source tierce, 2026-12-23 ; intégrées) : plateforme pleine et vide, élingues, voile en vol et voile affalée |
 | Citerne souple | 3 | À trouver |
-| Piles de barbelés et de piquets, d'éléments métalliques, de pneus et de chenilles (dépôts, D-05) | 2 | À trouver |
+| Piles d'éléments métalliques, de pneus et de chenilles (dépôts, D-05) | 2 | À trouver |
 | Sacs (vivres, sable) | 2 | À trouver |
 | Sac mortuaire | 2 | À trouver |
 | Parachute de personnel, ouvert | 2 | À trouver |
