@@ -15,7 +15,8 @@ La **liste complète**, un asset par ligne avec son nom servi et son état, est 
 - **Passe pixel art** ([E-01](../../OPEN-PROBLEMS.md#e-01--volume-de-contenu)) : **adoucie** (2026-12-11) : pixel de 1, palette à 30 %, contours à moitié, sans tramage. Premiers assets intégrés à P-24 (Charles de Gaulle, Leclerc, Rafale, VBCI, personnages de Quaternius, textures de Poly Haven) : attributions dans le manifeste de [beta1-assets](https://github.com/labatailledefrance/beta1-assets) et son `ATTRIBUTIONS.md`.
 - **Assets dans les mods** (2026-11-30, [F-03](../../OPEN-PROBLEMS.md#f-03--modding)) : chaque mod déclare ses assets dans un `assets.toml` (fichier du dossier ou source externe), avec leur licence ; le manifeste de `beta1-assets` deviendra l'`assets.toml` du mod `base`, en sources externes et fichiers fournis seulement (le projet ne redistribue rien), et `beta1-assets` gardera les outils de conversion. Les crédits du client sont générés depuis ces manifestes. La liste ci-dessous reste celle du mod `base`.
 - **Modèles extraits de jeux commerciaux** (2026-12-04) : refusés, quelle que soit la licence affichée par celui qui les dépose (elle ne vaut rien) ; on regarde la page (tag « ripped », nom d'un jeu dans le titre, nomenclature interne). Écartés ainsi : un A400M (Turboprop Flight Simulator) et une AASM (War Thunder).
-- **Modèles provisoires** (2026-12-09, décision de l'utilisateur) : un asset qui manque est remplacé, en attendant le vrai, par un modèle **provisoire** modélisé par script Blender ([blender/provisoires.py](https://github.com/labatailledefrance/beta1-assets/blob/main/blender/provisoires.py) de beta1-assets), sans IA ni source (CC-BY-SA-4.0) : volumes simples aux dimensions réelles ou à celles de l'emprise du catalogue, et une texture qui le signale, un **damier magenta** et d'une teinte de la pièce. Navires, avions et munitions en vol en `modeles/vehicules/<nom>.p24v`, constructions en `modeles/constructions-provisoires.p24v` ; le vrai modèle trouvé, sa ligne du script est retirée. Statut « provisoire » dans les tableaux ci-dessous (l'asset reste à trouver).
+- **Plus de modèle provisoire** (2026-12-23) : tous les modèles 3D de l'inventaire sont faits, tiers ou modélisés par le projet ; le script des provisoires est retiré, et l'inventaire refuse un modèle provisoire. Un modèle nouveau est fait pour de bon. Les provisoires restent pour les sons, les icônes, les effets et les textures.
+- **Modèles provisoires** (2026-12-09, décision de l'utilisateur) **(abandonnée)** : un asset qui manque est remplacé, en attendant le vrai, par un modèle **provisoire** modélisé par script Blender (`blender/provisoires.py` de beta1-assets), sans IA ni source (CC-BY-SA-4.0) : volumes simples aux dimensions réelles ou à celles de l'emprise du catalogue, et une texture qui le signale, un **damier magenta** et d'une teinte de la pièce. Navires, avions et munitions en vol en `modeles/vehicules/<nom>.p24v`, constructions en `modeles/constructions-provisoires.p24v` ; le vrai modèle trouvé, sa ligne du script est retirée. Statut « provisoire » dans les tableaux ci-dessous (l'asset reste à trouver).
 - **Bombes** (2026-12-04, décision de l'utilisateur) : pas de modèle d'AASM ; les bombes en vol restent dessinées en traits. **(abandonnée)**
 - **Munitions en vol** (2026-12-10, décision de l'utilisateur ; remplace la précédente) : les **bombes**, les **missiles** et les **obus de 155 mm** en vol ont un **modèle 3D**, comme les véhicules ; les traits ne servent qu'en attendant ce modèle. Formes simples (corps, ailettes, empennage) : à défaut d'une source permise, ils sont **modélisés par le projet** dans Blender (CC-BY-SA-4.0) ; un modèle extrait d'un jeu reste refusé. Liste dans *Munitions en vol*.
 - **Inventaire et provisoires partout** (2026-12-13, demande de l'utilisateur) : l'[inventaire](https://github.com/labatailledefrance/beta1-assets/blob/main/inventaire.toml) recense tous les assets dont le jeu a besoin quand la documentation est entièrement en jeu (609 au 2026-12-13 : 95 intégrés, 17 en attendant, 497 provisoires). **Chaque asset qui manque a un provisoire** fait par le projet, sans IA ni source tierce hors les enregistrements CC0 déjà au manifeste (CC-BY-SA-4.0), marqué d'un damier magenta : modèles (gabarits paramétrés aux dimensions publiques, à vérifier ; rotors d'hélicoptère animés), personnages (corps de Quaternius aux teintes du rôle), animations (celle de Quaternius la plus proche), sons (tirés des coups et explosions CC0, ou synthétisés), icônes (carré étiqueté), planches d'effets et textures. Le jeu peut ainsi tout afficher dès qu'une fonction est codée ; le vrai asset trouvé remplace son provisoire, et `cargo test` de beta1-assets vérifie que l'inventaire et les provisoires concordent.
@@ -38,7 +39,7 @@ Le jeu le génère lui-même à partir des données ou par le code :
 
 - **Priorité** : **1** = nécessaire au premier prototype jouable ; **2** = cœur du jeu ; **3** = plus tard.
 - **Variantes** : les versions d'une unité partagent en général **un modèle de base** ; une variante ne change que des pièces (tourelle, armement, cabine). Il vaut mieux trouver un modèle de base propre que dix modèles disparates.
-- **Statut** : *À trouver*, *Trouvé* (candidat repéré), *Retenu*, *Intégré* (en jeu). *Provisoire* : damier magenta en attendant (voir les décisions) ; *en attendant* : un asset intégré mais en dessous du niveau visé (bouche-trou de Quaternius, effet du shader) sert jusqu'au vrai, qui reste à trouver. Depuis le 2026-12-13, **tout ce qui est à trouver a son provisoire** ; l'état exact de chaque asset est dans l'[inventaire](https://github.com/labatailledefrance/beta1-assets/blob/main/inventaire.toml).
+- **Statut** : *À trouver*, *Trouvé* (candidat repéré), *Retenu*, *Intégré* (en jeu). *Provisoire* : damier magenta en attendant (sons, icônes, effets, textures ; plus aucun modèle) ; *en attendant* : un asset intégré mais en dessous du niveau visé (bouche-trou de Quaternius, effet du shader) sert jusqu'au vrai, qui reste à trouver. Depuis le 2026-12-13, **tout ce qui est à trouver a son provisoire** ; l'état exact de chaque asset est dans l'[inventaire](https://github.com/labatailledefrance/beta1-assets/blob/main/inventaire.toml).
 - Pour chaque asset retenu, noter : **source, auteur, licence, URL, modifications**. Dans le mod `base` (vérifié en CI), seules les licences **CC0-1.0, CC-BY-3.0, CC-BY-4.0, CC-BY-NC-4.0 et OFL-1.1** sont acceptées (CC-BY-NC-4.0 : le projet n'a aucun usage commercial, un fork commercial devrait remplacer ces assets) : le jeu déployé sert les assets aux joueurs ; tout autre asset est éliminé, sauf **autorisation de son auteur** (`LicenseRef-autorisation-auteur` au manifeste, licence d'origine notée : cas des modèles militaires de rran81, Sketchfab) ([F-05](../../OPEN-PROBLEMS.md#f-05--licence)).
 
 ----
@@ -49,16 +50,16 @@ Un seul squelette humain partagé par tous les personnages permet de réutiliser
 
 | Asset | Variantes à couvrir | Priorité | Statut |
 |---|---|---|---|
-| Soldat | Tenue de combat, casque, gilet ; sac ; Légion étrangère (képi blanc hors combat, à vérifier) ; forces spéciales ; équipements des fiches d'infanterie : poste radio dorsal (opérateur radio / JTAC), tenue de camouflage (tireurs de précision et d'élite), lance-roquettes (grenadier antichar), lance-flammes porté (spécialiste incendiaire), drone et sa station (télépilote) | 1 | À trouver ; en attendant, « SWAT » de Quaternius (poly.pizza, CC0-1.0), treillis reteint, intégré pour toute l'infanterie (fusilier, chef de groupe, mitrailleur, sapeur, équipier sanitaire) |
-| Zombie | Plusieurs silhouettes (homme, femme, tenues civiles déchirées) ; zombie en feu | 1 | Trouvé : quatre tenues d'homme de Quaternius (Casual, Worker, Farmer, Adventurer ; poly.pizza, CC0-1.0), en jeu dans le client (animations précalculées en textures) ; femmes et zombie en feu à trouver ; à confronter au niveau de Project Zomboid |
-| Civil (colon) | Hommes, femmes ; tenue civile, vêtements chauds | 2 | À trouver |
-| Ouvrier du génie civil | Gilet de chantier, casque | 2 | À trouver |
-| Gendarme, policier | Uniformes | 2 | À trouver |
-| Sapeur-pompier | Tenue de feu, casque | 2 | À trouver |
-| Équipe sanitaire | Combinaison de protection, masque | 2 | À trouver ; en attendant, l'équipier sanitaire a le modèle du soldat |
-| Personnel de santé | Blouse, tenue de bloc | 3 | À trouver |
-| Milicien | Tenue civile, brassard, arme sommaire | 3 | À trouver |
-| Blessé, amputé | Pansements ; béquilles | 3 | À trouver |
+| Soldat | Tenue de combat, casque, gilet ; sac ; Légion étrangère (képi blanc hors combat, à vérifier) ; forces spéciales ; équipements des fiches d'infanterie : poste radio dorsal (opérateur radio / JTAC), tenue de camouflage (tireurs de précision et d'élite), lance-roquettes (grenadier antichar), lance-flammes porté (spécialiste incendiaire), drone et sa station (télépilote) | 1 | Modélisés par le projet (CC-BY-SA-4.0, [blender/personnages.py](https://github.com/labatailledefrance/beta1-assets/blob/main/blender/personnages.py), écrits par une IA, sans source tierce, 2026-12-23 ; intégrés) : fusilier, chef de groupe, mitrailleur, sapeur, infirmier, légionnaire, forces spéciales, radio, camouflé, tireur d'élite, antichar, incendiaire, télépilote |
+| Zombie | Plusieurs silhouettes (homme, femme, tenues civiles déchirées) ; zombie en feu | 1 | Modélisés par le projet (CC-BY-SA-4.0, [blender/personnages.py](https://github.com/labatailledefrance/beta1-assets/blob/main/blender/personnages.py), écrits par une IA, sans source tierce, 2026-12-23 ; intégrés) : quatre hommes, deux femmes, et le zombie en feu |
+| Civil (colon) | Hommes, femmes ; tenue civile, vêtements chauds | 2 | Modélisés, comme les soldats : homme et femme ; intégrés |
+| Ouvrier du génie civil | Gilet de chantier, casque | 2 | Modélisé, comme les soldats ; intégré |
+| Gendarme, policier | Uniformes | 2 | Modélisés, comme les soldats ; intégrés |
+| Sapeur-pompier | Tenue de feu, casque | 2 | Modélisé, comme les soldats ; intégré |
+| Équipe sanitaire | Combinaison de protection, masque | 2 | Modélisée, comme les soldats ; intégrée |
+| Personnel de santé | Blouse, tenue de bloc | 3 | Modélisé, comme les soldats ; intégré |
+| Milicien | Tenue civile, brassard, arme sommaire | 3 | Modélisé, comme les soldats ; intégré |
+| Blessé, amputé | Pansements ; béquilles | 3 | Blessé modélisé, comme les soldats ; intégré ; amputé à faire |
 
 ### Animations
 
@@ -87,31 +88,34 @@ Petits modèles accrochés à la main du personnage.
 
 | Asset | Priorité | Statut |
 |---|---|---|
-| Fusil d'assaut HK416F (avec et sans lance-grenades de 40 mm) | 1 | À trouver ; en attendant, « Assault Rifle » de Quaternius (poly.pizza, CC0-1.0), intégré, porté par toute l'infanterie (mitrailleur compris) |
-| Pistolet Glock 17 | 3 | À trouver |
-| Mitrailleuse légère Minimi | 2 | À trouver |
-| Mitrailleuse MAG 58 sur trépied | 2 | À trouver |
-| Fusil de précision SCAR-H PR ou HK417 | 2 | À trouver |
-| Fusil anti-matériel PGM Hécate II | 2 | À trouver |
-| Lance-roquettes AT4 CS | 2 | À trouver |
-| Poste de tir Akeron MP | 3 | Retenu |
-| Lance-flammes (fabriqué) | 3 | À trouver |
-| Grenade à main | 3 | À trouver |
-| Drone léger (télépilote) | 3 | À trouver |
-| Outils : pelle, masse, brancard | 2 | À trouver |
+| Fusil d'assaut HK416F (avec et sans lance-grenades de 40 mm) | 1 | Modélisés par le projet (CC-BY-SA-4.0, [blender/armement.py](https://github.com/labatailledefrance/beta1-assets/blob/main/blender/armement.py), écrits par une IA, sans source tierce, 2026-12-23 ; intégrés) : seul, avec lance-grenades, à silencieux ; vu seul dans l'encyclopédie ; dans les mains des soldats, ceux de `armes.py`, faits avec leur corps |
+| Pistolet Glock 17 | 3 | Modélisé, comme le HK416F ; intégré |
+| Mitrailleuse légère Minimi | 2 | Modélisée, comme le HK416F ; intégrée |
+| Mitrailleuse MAG 58 sur trépied | 2 | Modélisée, comme le HK416F ; intégrée |
+| Mitrailleuse de 12,7 mm sur trépied | 2 | Modélisée, comme le HK416F ; intégrée |
+| Fusil de précision SCAR-H PR ou HK417 | 2 | Modélisés tous les deux, comme le HK416F ; intégrés |
+| Fusil anti-matériel PGM Hécate II | 2 | Modélisé, comme le HK416F ; intégré |
+| Lance-roquettes AT4 CS | 2 | Modélisé, comme le HK416F ; intégré |
+| Poste de tir Akeron MP | 3 | Modélisé, comme le HK416F ; intégré |
+| Lance-flammes (fabriqué) | 3 | Modélisé, comme le HK416F ; intégré |
+| Grenade à main, explosive et incendiaire | 3 | Modélisées, comme le HK416F ; intégrées |
+| Drone léger (télépilote) | 3 | Modélisé, comme le HK416F ; intégré |
+| Outils : pelle, masse, brancard | 2 | Modélisés, comme le HK416F ; intégrés |
+| Fusil de chasse (civils, milices) | 3 | Modélisé, comme le HK416F ; intégré |
+| Maintien de l'ordre : lanceur de balles de défense, bouclier | 3 | Modélisés, comme le HK416F ; intégrés ; bouclier peint opaque (le format n'a pas de transparence) |
 
 ## 3. Véhicules terrestres
 
 | Asset | Variantes à couvrir | Priorité | Statut |
 |---|---|---|---|
-| Griffon (6×6) | VTT, EPC, VOA, VSS, MEPAC, génie | 1 | Retenu : VTT, EPC, VOA, MEPAC ; VSS et génie à trouver |
-| VBCI (8×8) | VCI, VPC | 1 | Retenu : VCI ; VPC à trouver |
-| Camion logistique | PPLOG (8×8, bras pour conteneur) ; TRM 10000, GBC 180 ; citerne | 1 | Retenu : GBC 180. PPLOG : modélisé par le projet (CC-BY-SA-4.0, [blender/terrestres.py](https://github.com/labatailledefrance/beta1-assets/blob/main/blender/terrestres.py), écrit par une IA, sans source tierce, 2026-12-23 ; intégré) ; détails à vérifier ; les autres à trouver |
+| Griffon (6×6) | VTT, EPC, VOA, VSS, MEPAC, génie | 1 | Retenu : VTT, EPC, VOA, MEPAC ; VSS et génie modélisés, comme le VBL ; intégrés |
+| VBCI (8×8) | VCI, VPC | 1 | Retenu : VCI ; VPC modélisé, comme le VBL ; intégré |
+| Camion logistique | PPLOG (8×8, bras pour conteneur) ; TRM 10000, GBC 180 ; citerne | 1 | Retenu : GBC 180. PPLOG : modélisé par le projet (CC-BY-SA-4.0, [blender/terrestres.py](https://github.com/labatailledefrance/beta1-assets/blob/main/blender/terrestres.py), écrit par une IA, sans source tierce, 2026-12-23 ; intégré) ; détails à vérifier ; TRM 10000 et citerne modélisés de même ; intégrés |
 | Serval (4×4) | VPB, MCT, LAD, sol-air Mistral, génie, NRBC, guerre électronique | 2 | Modélisés par le projet (CC-BY-SA-4.0, [blender/terrestres.py](https://github.com/labatailledefrance/beta1-assets/blob/main/blender/terrestres.py), écrits par une IA, sans source tierce, 2026-12-23 ; intégrés), les sept ; tourelleaux et lanceurs mobiles ; équipements des versions à vérifier |
 | VBL | Base, Ultima, porte-missiles, VB2L | 2 | Modélisés par le projet (CC-BY-SA-4.0, [blender/terrestres.py](https://github.com/labatailledefrance/beta1-assets/blob/main/blender/terrestres.py), écrits par une IA, sans source tierce, 2026-12-23 ; intégrés), les quatre |
 | Jaguar (6×6) | Version unique | 2 | Retenu |
 | Leclerc | XLR, non rénové | 2 | Retenu |
-| CAESAR | Mk I, Mk II | 2 | Retenu : une version (à vérifier) |
+| CAESAR | Mk I, Mk II | 2 | Mk I retenu ; Mk II modélisé, comme le VBL ; intégré |
 | LRU | Version unique | 3 | Modélisé par le projet (CC-BY-SA-4.0, [blender/terrestres.py](https://github.com/labatailledefrance/beta1-assets/blob/main/blender/terrestres.py), écrit par une IA, sans source tierce, 2026-12-23 ; intégré) ; lanceur mobile |
 | VLTP-NP (pick-up tactique) | VT4 | 2 | Retenu |
 | PVP | — | 3 | Retenu |
@@ -119,16 +123,16 @@ Petits modèles accrochés à la main du personnage.
 | VCP (commandement, à vérifier) | — | 3 | Retenu |
 | Crotale NG | — | 3 | Retenu |
 | SAMP/T Mamba | Lanceur | 3 | Retenu |
-| Fardier, quad, moto | À recenser | 3 | À trouver |
-| Dépanneurs et porte-chars | DCL (sur base Leclerc), dépanneur à roues, tracteur porte-char | 3 | À trouver |
-| EBG VT | — | 2 | À trouver |
-| EGAME (pelle mécanique) | — | 2 | À trouver |
-| SPRAT (poseur de pont) | Avec et sans travure | 3 | À trouver |
-| PFM (pont flottant) | Modules à l'eau, sur camion | 3 | À trouver |
-| SOUVIM | Détection, neutralisation | 3 | À trouver |
-| Buffalo | — | 3 | À trouver |
-| Train de fret | Locomotive électrique ; wagons plats, conteneurs, citernes | 2 | À trouver |
-| Train de passagers | Rame électrique | 2 | À trouver |
+| Fardier, quad, moto | À recenser | 3 | Modélisés par le projet (CC-BY-SA-4.0, [blender/terrestres.py](https://github.com/labatailledefrance/beta1-assets/blob/main/blender/terrestres.py), écrits par une IA, sans source tierce, 2026-12-23 ; intégrés) |
+| Dépanneurs et porte-chars | DCL (sur base Leclerc), dépanneur à roues, tracteur porte-char | 3 | Modélisés par le projet (CC-BY-SA-4.0, [blender/terrestres.py](https://github.com/labatailledefrance/beta1-assets/blob/main/blender/terrestres.py), écrits par une IA, sans source tierce, 2026-12-23 ; intégrés), les trois |
+| EBG VT | — | 2 | Modélisé par le projet (CC-BY-SA-4.0, [blender/terrestres.py](https://github.com/labatailledefrance/beta1-assets/blob/main/blender/terrestres.py), écrit par une IA, sans source tierce, 2026-12-23 ; intégré) |
+| EGAME (bouteur à roues) | — | 2 | Modélisé par le projet (CC-BY-SA-4.0, [blender/terrestres.py](https://github.com/labatailledefrance/beta1-assets/blob/main/blender/terrestres.py), écrit par une IA, sans source tierce, 2026-12-23 ; intégré) : bouteur à roues, comme l'engin réel |
+| SPRAT (poseur de pont) | Avec et sans travure | 3 | Modélisé, avec et sans travure, comme l'EBG ; intégré ; dimensions à vérifier |
+| PFM (pont flottant) | Modules à l'eau, sur camion | 3 | Modélisé, à l'eau et sur camion, comme l'EBG ; intégré ; dimensions à vérifier |
+| SOUVIM | Détection, neutralisation | 3 | Modélisé, comme l'EBG ; intégré |
+| Buffalo | — | 3 | Modélisé, comme l'EBG ; intégré |
+| Train de fret | Locomotive électrique ; wagons plats, conteneurs, citernes | 2 | Modélisé par le projet (CC-BY-SA-4.0, [blender/trains.py](https://github.com/labatailledefrance/beta1-assets/blob/main/blender/trains.py), écrit par une IA, sans source tierce, 2026-12-23 ; intégré), sans marque d'exploitant |
+| Train de passagers | Rame électrique | 2 | Modélisé, comme le train de fret ; intégré |
 
 ### Véhicules civils et de soutien
 
@@ -140,11 +144,11 @@ Récupérés sur les routes, ou épaves (barricades, routes encombrées). Une ve
 | Utilitaires | Fourgonnette, fourgon | 2 | Modélisés, comme les voitures ; épaves comprises ; intégrés |
 | Camions civils | Porteur, semi-remorque, citerne | 2 | Modélisés, comme les voitures ; épaves comprises ; intégrés |
 | Bus, car | — | 2 | Modélisés, comme les voitures ; épaves comprises ; intégrés |
-| Engins agricoles | Tracteur, remorque | 3 | À trouver |
-| Engins de chantier | Pelle, chargeuse, bulldozer, grue mobile | 2 | À trouver |
-| Moto, scooter | — | 3 | À trouver |
-| Gendarmerie, police | Voiture de patrouille, fourgon, blindé Centaure | 2 | Voiture et fourgon modélisés, comme les voitures ; intégrés ; Centaure à trouver |
-| Pompiers | Fourgon-pompe, camion-citerne, échelle | 3 | À trouver |
+| Engins agricoles | Tracteur, remorque | 3 | Modélisés, comme les voitures ; intégrés |
+| Engins de chantier | Pelle, chargeuse, bulldozer, grue mobile | 2 | Modélisés, comme les voitures ; épaves comprises ; intégrés |
+| Moto, scooter | — | 3 | Modélisés, comme les voitures ; intégrés |
+| Gendarmerie, police | Voiture de patrouille, fourgon, blindé Centaure | 2 | Voiture et fourgon modélisés, comme les voitures ; intégrés ; Centaure modélisé, comme le VBL ; intégré |
+| Pompiers | Fourgon-pompe, camion-citerne, échelle | 3 | Modélisés, comme les voitures ; intégrés |
 | Ambulance | — | 3 | Modélisée, comme les voitures ; intégrée |
 
 ## 4. Aéronefs
@@ -153,19 +157,19 @@ Avec le train rentré et sorti, et les rotors animés pour les hélicoptères.
 
 | Asset | Variantes à couvrir | Priorité | Statut |
 |---|---|---|---|
-| Rafale | B (biplace), C, M (crosse d'appontage) | 2 | Retenu : C (cinq configurations d'emport) ; B et M à trouver |
+| Rafale | B (biplace), C, M (crosse d'appontage) | 2 | C, B et M modélisés par le projet (CC-BY-SA-4.0, [blender/rafale.py](https://github.com/labatailledefrance/beta1-assets/blob/main/blender/rafale.py), écrits par une IA, sans source tierce, 2026-12-23 ; intégrés) ; les C retenus (cinq configurations d'emport) restent au manifeste |
 | Mirage 2000 | 2000D, 2000-5F | 3 | Retenu |
 | Tigre | HAP, HAD | 2 | Retenu : HAP, HAD (antichar, Mistral) |
-| NH90 Caïman | TTH (Terre), NFH (Marine) | 1 | Retenu : TTH, portes ouvertes, avec deux mitrailleuses de sabord modélisées par le projet ; NFH à trouver |
-| Caracal (H225M) | — | 3 | À trouver |
-| Gazelle | Canon, HOT, Viviane, Mistral | 3 | À trouver |
-| Guépard (H160M) | Terre, Air, Marine | 3 | À trouver |
+| NH90 Caïman | TTH (Terre), NFH (Marine) | 1 | Retenu : TTH, portes ouvertes, avec deux mitrailleuses de sabord modélisées par le projet ; NFH modélisé, comme le Caracal ; intégré |
+| Caracal (H225M) | — | 3 | Modélisé par le projet (CC-BY-SA-4.0, [blender/helicos.py](https://github.com/labatailledefrance/beta1-assets/blob/main/blender/helicos.py), écrit par une IA, sans source tierce, 2026-12-23 ; intégré) |
+| Gazelle | Canon, HOT, Viviane, Mistral | 3 | Modélisées par le projet (CC-BY-SA-4.0, [blender/helicos.py](https://github.com/labatailledefrance/beta1-assets/blob/main/blender/helicos.py), écrites par une IA, sans source tierce, 2026-12-23 ; intégrées), les quatre |
+| Guépard (H160M) | Terre, Air, Marine | 3 | Modélisés par le projet (CC-BY-SA-4.0, [blender/helicos.py](https://github.com/labatailledefrance/beta1-assets/blob/main/blender/helicos.py), écrits par une IA, sans source tierce, 2026-12-23 ; intégrés), les trois |
 | A400M | — | 2 | Modélisé par le projet (CC-BY-SA-4.0, [blender/a400m.py](https://github.com/labatailledefrance/beta1-assets/blob/main/blender/a400m.py), écrit par une IA, sans source tierce, 2026-12-22 ; intégré) ; il remplace le candidat de Spark_Customs (Sketchfab) ; un premier modèle, extrait d'un jeu commercial, écarté |
-| C-130 | H, J, KC-130J | 3 | À trouver |
-| Drones MALE | MQ-9 Reaper, Patroller | 3 | À trouver |
+| C-130 | H, J, KC-130J | 3 | Modélisés par le projet (CC-BY-SA-4.0, [blender/avions.py](https://github.com/labatailledefrance/beta1-assets/blob/main/blender/avions.py), écrits par une IA, sans source tierce, 2026-12-23 ; intégrés), les trois |
+| Drones MALE | MQ-9 Reaper, Patroller | 3 | Modélisés par le projet (CC-BY-SA-4.0, [blender/avions.py](https://github.com/labatailledefrance/beta1-assets/blob/main/blender/avions.py), écrits par une IA, sans source tierce, 2026-12-23 ; intégrés), les deux |
 | Spy'Ranger | — | 3 | Retenu |
-| Canadair CL-415 | — | 3 | À trouver |
-| Dash 8 Q400 MR | — | 3 | À trouver |
+| Canadair CL-415 | — | 3 | Modélisé par le projet (CC-BY-SA-4.0, [blender/avions.py](https://github.com/labatailledefrance/beta1-assets/blob/main/blender/avions.py), écrit par une IA, sans source tierce, 2026-12-23 ; intégré) |
+| Dash 8 Q400 MR | — | 3 | Modélisé par le projet (CC-BY-SA-4.0, [blender/avions.py](https://github.com/labatailledefrance/beta1-assets/blob/main/blender/avions.py), écrit par une IA, sans source tierce, 2026-12-23 ; intégré) |
 
 ## 5. Navires
 
@@ -175,13 +179,13 @@ Les navires de la Marine sont nommés individuellement, mais un modèle par **cl
 |---|---|---|---|
 | PHA classe Mistral | — | 1 | Modélisé par le projet (CC-BY-SA-4.0, [blender/pha-mistral.py](https://github.com/labatailledefrance/beta1-assets/blob/main/blender/pha-mistral.py), écrit par une IA, sans source tierce, 2026-12-22 ; intégré) ; pont d'envol à environ 22 m de la flottaison et six spots, relevés sur photos (à vérifier) |
 | Engins de débarquement | EDA-R, EDA-S, CTM | 1 | Modélisés par le projet (CC-BY-SA-4.0, [blender/eda-r.py](https://github.com/labatailledefrance/beta1-assets/blob/main/blender/eda-r.py), [eda-s.py](https://github.com/labatailledefrance/beta1-assets/blob/main/blender/eda-s.py) et [ctm.py](https://github.com/labatailledefrance/beta1-assets/blob/main/blender/ctm.py), écrits par une IA, sans source tierce, 2026-12-22 ; intégrés) ; rampes relevées, formes relevées sur photos (à vérifier) |
-| FREMM | ASM, DA | 2 | À trouver |
-| FDI | — | 3 | À trouver |
+| FREMM | ASM, DA | 2 | Modélisées par le projet (CC-BY-SA-4.0, [blender/flotte.py](https://github.com/labatailledefrance/beta1-assets/blob/main/blender/flotte.py), écrites par une IA, sans source tierce, 2026-12-23 ; intégrées), les deux |
+| FDI | — | 3 | Modélisée, comme les FREMM ; intégrée |
 | Porte-avions Charles de Gaulle | — | 1 | Intégré (opération Roscanvel) : modèle de Muhamad Mirza Arrafi (CC-BY-4.0), converti avec les autres navires |
-| BRF (classe Jacques Chevallier) | — | 3 | À trouver |
+| BRF (classe Jacques Chevallier) | — | 3 | Modélisé, comme les FREMM ; intégré ; passerelle à vérifier |
 | SNA classe Suffren | — | 3 | Retenu : coque seule |
-| Chasseurs de mines | Tripartite, drones SLAM-F | 3 | À trouver |
-| Patrouilleurs et vedettes | Océanique, côtière, gendarmerie maritime, fluviale | 2 | À trouver |
+| Chasseurs de mines | Tripartite, drones SLAM-F | 3 | Modélisés, comme les FREMM : Tripartite et drone de surface (d'après un drone britannique, à vérifier) ; intégrés |
+| Patrouilleurs et vedettes | Océanique, côtière, gendarmerie maritime, fluviale | 2 | Modélisés, comme les FREMM : patrouilleur de 80 m (classe Félix Éboué), vedettes côtière, de gendarmerie maritime et fluviale ; intégrés |
 | SNLE classe Triomphant | Invisibles en jeu | — | Au manifeste (Le Triomphant de MaTte0, Sketchfab, CC-BY-4.0), sans usage tant que les SNLE restent invisibles |
 
 ### Navires civils
@@ -191,11 +195,11 @@ Navires de colons et d'importations, chargés et déchargés à la main par le j
 | Asset | Variantes à couvrir | Priorité | Statut |
 |---|---|---|---|
 | Ferry (passagers et véhicules) | — | 1 | Modélisé par le projet (CC-BY-SA-4.0, [blender/ferry.py](https://github.com/labatailledefrance/beta1-assets/blob/main/blender/ferry.py), écrit par une IA, sans source tierce, 2026-12-22 ; intégré) ; gabarit du *Pont-Aven*, sans nom ni marque ; formes relevées sur photos (à vérifier) |
-| Paquebot | — | 3 | À trouver |
-| Cargo | Porte-conteneurs, vraquier | 2 | Porte-conteneurs : « Low Poly Cargo Ship » de Javier_Fernandez (Sketchfab, CC BY), intégré, visible quand les porte-conteneurs seront simulés ; vraquier à trouver |
-| Pétrolier | — | 2 | À trouver |
+| Paquebot | — | 3 | Modélisé, comme les FREMM ; intégré ; largeur réduite à celle d'un canal, à vérifier |
+| Cargo | Porte-conteneurs, vraquier | 2 | Porte-conteneurs : « Low Poly Cargo Ship » de Javier_Fernandez (Sketchfab, CC BY), intégré, visible quand les porte-conteneurs seront simulés ; vraquier modélisé, comme les FREMM ; intégré |
+| Pétrolier | — | 2 | Modélisé, comme les FREMM ; intégré |
 | Navire roulier | — | 1 | Modélisé par le projet (CC-BY-SA-4.0, [blender/roulier.py](https://github.com/labatailledefrance/beta1-assets/blob/main/blender/roulier.py), écrit par une IA, sans source tierce, 2026-12-22 ; intégré) ; gabarit des *MN Calao* et *MN Tangara*, sans nom ni marque ; formes relevées sur photos (à vérifier) ; abris de passagers sur le pont : hypothèse du catalogue |
-| Bateaux de pêche et de plaisance | Épaves dans les ports | 3 | À trouver |
+| Bateaux de pêche et de plaisance | Épaves dans les ports | 3 | Modélisés, comme les FREMM : chalutier et voilier, leurs épaves aussi ; intégrés |
 
 ## 6. Constructions
 
@@ -209,27 +213,27 @@ Chaque construction a une barre de vie : prévoir un état **endommagé** si le 
 | Bastion de gabions (type HESCO) | 2 | Retenu : HESCO de KIDosn (Sketchfab, CC-BY-NC-4.0), `modeles/constructions.p24v` |
 | Mur en béton préfabriqué | 2 | Retenu : mur en T « Bremer » de endbored (Sketchfab, CC-BY-4.0), `modeles/constructions.p24v` |
 | Fossé, talus / merlon, cratère | 2 | Généré (modification du relief, B-05) |
-| Champ de mines / pièges (signalisation) | 3 | À trouver |
+| Champ de mines / pièges (signalisation) | 3 | Modélisé, comme les barbelés ; intégré |
 | Poste de tir surélevé / tour de guet | 1 | Modélisé par le projet (CC-BY-SA-4.0, [blender/constructions.py](https://github.com/labatailledefrance/beta1-assets/blob/main/blender/constructions.py), écrit par une IA, sans source tierce, 2026-12-23 ; intégré) ; mirador en bois, à sacs de sable |
-| Projecteur d'éclairage de périmètre | 3 | À trouver |
-| Point de contrôle (barrière, guérite) | 2 | À trouver |
-| Pont d'assaut posé (travure du SPRAT) | 3 | À trouver |
-| Pont flottant : module à l'eau (PFM) | 3 | À trouver |
+| Projecteur d'éclairage de périmètre | 3 | Modélisé, comme les barbelés ; intégré |
+| Point de contrôle (barrière, guérite) | 2 | Modélisé, comme les barbelés ; intégré |
+| Pont d'assaut posé (travure du SPRAT) | 3 | Modélisé, comme les barbelés ; intégré ; dimensions à vérifier |
+| Pont flottant : module à l'eau (PFM) | 3 | Modélisé, comme les barbelés ; intégré ; dimensions à vérifier |
 | Zone de poser hélicoptère (balisage) | 3 | Modélisée par le projet (CC-BY-SA-4.0, [blender/constructions.py](https://github.com/labatailledefrance/beta1-assets/blob/main/blender/constructions.py), écrite par une IA, sans source tierce, 2026-12-23 ; intégrée) ; tapis d'aire de poser, panneaux, balises, manche à air |
 | Dépôt de carburant (citernes souples ou fixes ; FOB Ouessant) | 1 | Modélisé par le projet (CC-BY-SA-4.0, [blender/constructions.py](https://github.com/labatailledefrance/beta1-assets/blob/main/blender/constructions.py), écrit par une IA, sans source tierce, 2026-12-23 ; intégré) ; deux citernes souples dans leur cuvette, aire de distribution |
 | Dépôt de munitions (conteneurs dans un merlon ; FOB Ouessant) | 1 | Modélisé par le projet (CC-BY-SA-4.0, [blender/constructions.py](https://github.com/labatailledefrance/beta1-assets/blob/main/blender/constructions.py), écrit par une IA, sans source tierce, 2026-12-23 ; intégré) ; deux conteneurs et une cour dans un merlon de gabions |
-| Atelier de maintenance (hangar) | 3 | À trouver |
+| Atelier de maintenance (hangar) | 3 | Modélisé, comme les barbelés ; intégré |
 | Hôpital de campagne (tentes, conteneurs ; FOB Ouessant) | 1 | Modélisé par le projet (CC-BY-SA-4.0, [blender/constructions.py](https://github.com/labatailledefrance/beta1-assets/blob/main/blender/constructions.py), écrit par une IA, sans source tierce, 2026-12-23 ; intégré) ; deux abris et une tente de soins |
 | Tente (FOB Ouessant ; bâtie aussi en jeu par l'infanterie) | 1 | Modélisée par le projet (CC-BY-SA-4.0, [blender/constructions.py](https://github.com/labatailledefrance/beta1-assets/blob/main/blender/constructions.py), écrite par une IA, sans source tierce, 2026-12-23 ; intégrée) |
 | Filet de camouflage (FOB Ouessant) | 1 | Modélisé par le projet (CC-BY-SA-4.0, [blender/constructions.py](https://github.com/labatailledefrance/beta1-assets/blob/main/blender/constructions.py), écrit par une IA, sans source tierce, 2026-12-23 ; intégré) |
 | Abri modulaire : conteneur aménagé (FOB Ouessant) | 1 | Modélisé par le projet (CC-BY-SA-4.0, [blender/constructions.py](https://github.com/labatailledefrance/beta1-assets/blob/main/blender/constructions.py), écrit par une IA, sans source tierce, 2026-12-23 ; intégré) ; se pose bord à bord et s'empile |
 | Emplacement d'avion : dalle et marquage au sol (FOB Ouessant) ; chasseur et gros porteur | 1 | Modélisés par le projet (CC-BY-SA-4.0, [blender/constructions.py](https://github.com/labatailledefrance/beta1-assets/blob/main/blender/constructions.py), écrits par une IA, sans source tierce, 2026-12-23 ; intégrés) ; un modèle par gabarit |
-| Groupe électrogène | 3 | À trouver |
-| Point de traitement de l'eau | 3 | À trouver |
-| Fosse commune | 3 | Peut-être généré (relief) |
+| Groupe électrogène | 3 | Modélisé, comme les barbelés ; intégré |
+| Point de traitement de l'eau | 3 | Modélisé, comme les barbelés ; intégré ; dimensions à vérifier |
+| Fosse commune | 3 | Modélisée, comme les barbelés ; intégrée |
 | Site d'incinération (incinérateur) | 2 | Modélisé par le projet (CC-BY-SA-4.0, [blender/constructions.py](https://github.com/labatailledefrance/beta1-assets/blob/main/blender/constructions.py), écrit par une IA, sans source tierce, 2026-12-23 ; intégré) : incinérateur à rideau d'air |
 | Barricade d'épaves | 2 | Épaves des véhicules civils (section 3), modélisées ; la barricade elle-même reste à composer |
-| Piste sommaire (terre compactée, pour A400M et C-130) | 3 | À trouver : texture ou dalle |
+| Piste sommaire (terre compactée, pour A400M et C-130) | 3 | Dalle modélisée, comme les barbelés ; intégrée |
 
 ## 7. Cargaisons et objets
 
@@ -246,7 +250,7 @@ Le modèle de données emballe les ressources : conteneurs, palettes, caisses, l
 | Autres stocks des dépôts ([D-05](../../OPEN-PROBLEMS.md#d-05--inspection-de-la-cargaison)) : cuves d'eau non potable et de retardant, acier, cuivre, laiton, plomb, pneus, chenilles, tubes de canon, corps en housses | 2 | Modélisés par le projet (CC-BY-SA-4.0, [blender/objets.py](https://github.com/labatailledefrance/beta1-assets/blob/main/blender/objets.py), écrits par une IA, sans source tierce, 2026-12-23 ; intégrés) |
 | Sacs (vivres, sable) | 2 | Modélisés, comme la citerne souple ; intégrés |
 | Sac mortuaire | 2 | Modélisé, comme la citerne souple ; intégré |
-| Parachute de personnel, ouvert | 2 | À trouver |
+| Parachute de personnel, ouvert | 2 | Modélisé par le projet (CC-BY-SA-4.0, [blender/objets.py](https://github.com/labatailledefrance/beta1-assets/blob/main/blender/objets.py), écrit par une IA, sans source tierce, 2026-12-23 ; intégré) |
 | Mobilier urbain : lampadaire, abribus, poubelle, banc (semé par le client le long des rues, par hachage, comme les arbres ; sans effet en jeu) | 3 | Modélisés par le projet (CC-BY-SA-4.0, [blender/objets.py](https://github.com/labatailledefrance/beta1-assets/blob/main/blender/objets.py), écrits par une IA, sans source tierce, 2026-12-23 ; intégrés) ; pas encore semés par le client |
 | Signalisation : feu tricolore, panneaux stop, cédez le passage, danger, sens interdit, route prioritaire, limitation à 50 km/h, direction (posés par le client là où la chaîne les a rangés dans les tiles, [C-09](../../OPEN-PROBLEMS.md#c-09--routes-et-ponts-à-lécran) ; sans effet en jeu) | 3 | Modélisés, comme le mobilier urbain ; intégrés ; pas encore posés par le client |
 | Tête de tunnel générique, à chaque entrée de tunnel ([C-09](../../OPEN-PROBLEMS.md#c-09--routes-et-ponts-à-lécran)) | 3 | À modéliser par le projet |

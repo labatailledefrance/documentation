@@ -21,7 +21,7 @@ Chaque occupant est un soldat individuel, commandable une fois descendu (à bord
 
 ## Équipement
 
-- Godet de chargement, pelle arrière.
+- Lame de bouteur à l'avant ; autres équipements à vérifier.
 
 ## Besoins logistiques
 
