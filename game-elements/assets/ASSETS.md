@@ -237,8 +237,8 @@ Le modèle de données emballe les ressources : conteneurs, palettes, caisses, l
 
 | Asset | Priorité | Statut |
 |---|---|---|
-| Caisse de munitions | 1 | À trouver |
-| Palette (vide, chargée) | 1 | À trouver |
+| Caisse de munitions (fermée, ouverte), boîte métallique de cartouches | 1 | Modélisées par le projet (CC-BY-SA-4.0, [blender/objets.py](https://github.com/labatailledefrance/beta1-assets/blob/main/blender/objets.py), écrites par une IA, sans source tierce, 2026-12-23 ; intégrées) ; dimensions et contenu accordés aux emballages du mod `base` ; marquages relevés sur photos (à vérifier) |
+| Palette (vide ; chargée de caisses de munitions, de rations ou d'obus de 155 mm) | 1 | Modélisées par le projet (CC-BY-SA-4.0, [blender/objets.py](https://github.com/labatailledefrance/beta1-assets/blob/main/blender/objets.py), écrites par une IA, sans source tierce, 2026-12-23 ; intégrées) |
 | Conteneur maritime (20 et 40 pieds) | 1 | Retenu : pack de conteneurs de drcrazzie (Sketchfab, CC-BY-4.0), réduit à environ 1 500 triangles, `modeles/constructions.p24v` |
 | Fût, jerrican | 1 | À trouver |
 | Plateforme de largage lourd, avec sa voile affalée (pleine, vide ; opération Roscanvel, 2026-12-08) | 1 | Modélisées par le projet (CC-BY-SA-4.0, [blender/constructions.py](https://github.com/labatailledefrance/beta1-assets/blob/main/blender/constructions.py), écrites par une IA, sans source tierce, 2026-12-23 ; intégrées) : plateforme pleine et vide, élingues, voile en vol et voile affalée |
