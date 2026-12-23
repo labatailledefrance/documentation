@@ -216,13 +216,13 @@ Chaque construction a une barre de vie : prévoir un état **endommagé** si le 
 | Pont d'assaut posé (travure du SPRAT) | 3 | À trouver |
 | Pont flottant : module à l'eau (PFM) | 3 | À trouver |
 | Zone de poser hélicoptère (balisage) | 3 | Modélisée par le projet (CC-BY-SA-4.0, [blender/constructions.py](https://github.com/labatailledefrance/beta1-assets/blob/main/blender/constructions.py), écrite par une IA, sans source tierce, 2026-12-23 ; intégrée) ; tapis d'aire de poser, panneaux, balises, manche à air |
-| Dépôt de carburant (citernes souples ou fixes ; FOB Ouessant) | 1 | À trouver |
-| Dépôt de munitions (conteneurs dans un merlon ; FOB Ouessant) | 1 | À composer : conteneurs maritimes dans un merlon de gabions (voir ci-dessus et section 7) |
+| Dépôt de carburant (citernes souples ou fixes ; FOB Ouessant) | 1 | Modélisé par le projet (CC-BY-SA-4.0, [blender/constructions.py](https://github.com/labatailledefrance/beta1-assets/blob/main/blender/constructions.py), écrit par une IA, sans source tierce, 2026-12-23 ; intégré) ; deux citernes souples dans leur cuvette, aire de distribution |
+| Dépôt de munitions (conteneurs dans un merlon ; FOB Ouessant) | 1 | Modélisé par le projet (CC-BY-SA-4.0, [blender/constructions.py](https://github.com/labatailledefrance/beta1-assets/blob/main/blender/constructions.py), écrit par une IA, sans source tierce, 2026-12-23 ; intégré) ; deux conteneurs et une cour dans un merlon de gabions |
 | Atelier de maintenance (hangar) | 3 | À trouver |
 | Hôpital de campagne (tentes, conteneurs ; FOB Ouessant) | 1 | Modélisé par le projet (CC-BY-SA-4.0, [blender/constructions.py](https://github.com/labatailledefrance/beta1-assets/blob/main/blender/constructions.py), écrit par une IA, sans source tierce, 2026-12-23 ; intégré) ; deux abris et une tente de soins |
 | Tente (FOB Ouessant ; bâtie aussi en jeu par l'infanterie) | 1 | Modélisée par le projet (CC-BY-SA-4.0, [blender/constructions.py](https://github.com/labatailledefrance/beta1-assets/blob/main/blender/constructions.py), écrite par une IA, sans source tierce, 2026-12-23 ; intégrée) |
 | Filet de camouflage (FOB Ouessant) | 1 | Modélisé par le projet (CC-BY-SA-4.0, [blender/constructions.py](https://github.com/labatailledefrance/beta1-assets/blob/main/blender/constructions.py), écrit par une IA, sans source tierce, 2026-12-23 ; intégré) |
-| Abri modulaire : conteneur aménagé (FOB Ouessant) | 1 | À trouver |
+| Abri modulaire : conteneur aménagé (FOB Ouessant) | 1 | Modélisé par le projet (CC-BY-SA-4.0, [blender/constructions.py](https://github.com/labatailledefrance/beta1-assets/blob/main/blender/constructions.py), écrit par une IA, sans source tierce, 2026-12-23 ; intégré) ; se pose bord à bord et s'empile |
 | Emplacement d'avion : dalle et marquage au sol (FOB Ouessant) ; chasseur et gros porteur | 1 | Modélisés par le projet (CC-BY-SA-4.0, [blender/constructions.py](https://github.com/labatailledefrance/beta1-assets/blob/main/blender/constructions.py), écrits par une IA, sans source tierce, 2026-12-23 ; intégrés) ; un modèle par gabarit |
 | Groupe électrogène | 3 | À trouver |
 | Point de traitement de l'eau | 3 | À trouver |
