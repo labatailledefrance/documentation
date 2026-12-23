@@ -58,5 +58,5 @@ Chaque occupant est un soldat individuel, commandable une fois descendu (à bord
 ## Décisions
 
 - Toutes les versions sont incluses (règle générale : chaque version de chaque véhicule).
-- Au catalogue (2026-12-10, mise en œuvre de la beta 1) : la version **VPB** seule (tourelleau téléopéré de 12,7, un groupe réduit à bord), avec un modèle provisoire ; les autres versions suivront.
+- Au catalogue (2026-12-10, mise en œuvre de la beta 1) : la version **VPB** seule (tourelleau téléopéré de 12,7, un groupe réduit à bord), les autres versions suivront (modèles 3D prêts).
 - (2026-12-14) SCORPION, et la version renseignement / guerre électronique : **aucun effet en jeu** dans la beta 1 ([UNITS](../UNITS.md#équipements-sans-effet-en-beta-1)).
