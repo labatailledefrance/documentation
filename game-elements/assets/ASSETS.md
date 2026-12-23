@@ -98,7 +98,7 @@ Petits modèles accrochés à la main du personnage.
 | Lance-flammes (fabriqué) | 3 | À trouver |
 | Grenade à main | 3 | À trouver |
 | Drone léger (télépilote) | 3 | À trouver |
-| Outils : pelle, masse, brancard, sac mortuaire | 2 | À trouver |
+| Outils : pelle, masse, brancard | 2 | À trouver |
 
 ## 3. Véhicules terrestres
 
@@ -106,13 +106,13 @@ Petits modèles accrochés à la main du personnage.
 |---|---|---|---|
 | Griffon (6×6) | VTT, EPC, VOA, VSS, MEPAC, génie | 1 | Retenu : VTT, EPC, VOA, MEPAC ; VSS et génie à trouver |
 | VBCI (8×8) | VCI, VPC | 1 | Retenu : VCI ; VPC à trouver |
-| Camion logistique | PPLOG (8×8, bras pour conteneur) ; TRM 10000, GBC 180 ; citerne | 1 | Retenu : GBC 180 ; PPLOG **provisoire** en attendant (damier), pistes sur Sketchfab en CC BY : « Military Kamaz 63501 8x8 » de dzik, « Tatra T Force 815-7 » de dugito03, à adapter ; les autres à trouver |
-| Serval (4×4) | VPB, MCT, LAD, sol-air Mistral, génie, NRBC, guerre électronique | 2 | À trouver ; VPB **provisoire** en attendant (damier) |
-| VBL | Base, Ultima, porte-missiles, VB2L | 2 | À trouver ; base **provisoire** en attendant (damier) |
+| Camion logistique | PPLOG (8×8, bras pour conteneur) ; TRM 10000, GBC 180 ; citerne | 1 | Retenu : GBC 180. PPLOG : modélisé par le projet (CC-BY-SA-4.0, [blender/terrestres.py](https://github.com/labatailledefrance/beta1-assets/blob/main/blender/terrestres.py), écrit par une IA, sans source tierce, 2026-12-23 ; intégré) ; détails à vérifier ; les autres à trouver |
+| Serval (4×4) | VPB, MCT, LAD, sol-air Mistral, génie, NRBC, guerre électronique | 2 | Modélisés par le projet (CC-BY-SA-4.0, [blender/terrestres.py](https://github.com/labatailledefrance/beta1-assets/blob/main/blender/terrestres.py), écrits par une IA, sans source tierce, 2026-12-23 ; intégrés), les sept ; tourelleaux et lanceurs mobiles ; équipements des versions à vérifier |
+| VBL | Base, Ultima, porte-missiles, VB2L | 2 | Modélisés par le projet (CC-BY-SA-4.0, [blender/terrestres.py](https://github.com/labatailledefrance/beta1-assets/blob/main/blender/terrestres.py), écrits par une IA, sans source tierce, 2026-12-23 ; intégrés), les quatre |
 | Jaguar (6×6) | Version unique | 2 | Retenu |
 | Leclerc | XLR, non rénové | 2 | Retenu |
 | CAESAR | Mk I, Mk II | 2 | Retenu : une version (à vérifier) |
-| LRU | Version unique | 3 | À trouver ; **provisoire** en attendant (damier) |
+| LRU | Version unique | 3 | Modélisé par le projet (CC-BY-SA-4.0, [blender/terrestres.py](https://github.com/labatailledefrance/beta1-assets/blob/main/blender/terrestres.py), écrit par une IA, sans source tierce, 2026-12-23 ; intégré) ; lanceur mobile |
 | VLTP-NP (pick-up tactique) | VT4 | 2 | Retenu |
 | PVP | — | 3 | Retenu |
 | VPS (forces spéciales) | — | 3 | Retenu |
@@ -136,16 +136,16 @@ Récupérés sur les routes, ou épaves (barricades, routes encombrées). Une ve
 
 | Asset | Variantes à couvrir | Priorité | Statut |
 |---|---|---|---|
-| Voitures | Citadine, berline, break, SUV | 1 | À trouver |
-| Utilitaires | Fourgonnette, fourgon | 2 | À trouver |
-| Camions civils | Porteur, semi-remorque, citerne | 2 | À trouver |
-| Bus, car | — | 2 | À trouver |
+| Voitures | Citadine, berline, break, SUV | 1 | Modélisées par le projet (CC-BY-SA-4.0, [blender/civils.py](https://github.com/labatailledefrance/beta1-assets/blob/main/blender/civils.py), écrites par une IA, sans source tierce, 2026-12-23 ; intégrées), sans marque ; épaves comprises |
+| Utilitaires | Fourgonnette, fourgon | 2 | Modélisés, comme les voitures ; épaves comprises ; intégrés |
+| Camions civils | Porteur, semi-remorque, citerne | 2 | Modélisés, comme les voitures ; épaves comprises ; intégrés |
+| Bus, car | — | 2 | Modélisés, comme les voitures ; épaves comprises ; intégrés |
 | Engins agricoles | Tracteur, remorque | 3 | À trouver |
 | Engins de chantier | Pelle, chargeuse, bulldozer, grue mobile | 2 | À trouver |
 | Moto, scooter | — | 3 | À trouver |
-| Gendarmerie, police | Voiture de patrouille, fourgon, blindé Centaure | 2 | À trouver |
+| Gendarmerie, police | Voiture de patrouille, fourgon, blindé Centaure | 2 | Voiture et fourgon modélisés, comme les voitures ; intégrés ; Centaure à trouver |
 | Pompiers | Fourgon-pompe, camion-citerne, échelle | 3 | À trouver |
-| Ambulance | — | 3 | À trouver |
+| Ambulance | — | 3 | Modélisée, comme les voitures ; intégrée |
 
 ## 4. Aéronefs
 
@@ -227,8 +227,8 @@ Chaque construction a une barre de vie : prévoir un état **endommagé** si le 
 | Groupe électrogène | 3 | À trouver |
 | Point de traitement de l'eau | 3 | À trouver |
 | Fosse commune | 3 | Peut-être généré (relief) |
-| Site d'incinération (incinérateur) | 2 | À trouver ; **provisoire** en attendant (damier) : incinérateur à rideau d'air |
-| Barricade d'épaves | 2 | Épaves des véhicules civils (section 3) |
+| Site d'incinération (incinérateur) | 2 | Modélisé par le projet (CC-BY-SA-4.0, [blender/constructions.py](https://github.com/labatailledefrance/beta1-assets/blob/main/blender/constructions.py), écrit par une IA, sans source tierce, 2026-12-23 ; intégré) : incinérateur à rideau d'air |
+| Barricade d'épaves | 2 | Épaves des véhicules civils (section 3), modélisées ; la barricade elle-même reste à composer |
 | Piste sommaire (terre compactée, pour A400M et C-130) | 3 | À trouver : texture ou dalle |
 
 ## 7. Cargaisons et objets
@@ -242,13 +242,13 @@ Le modèle de données emballe les ressources : conteneurs, palettes, caisses, l
 | Conteneur maritime (20 et 40 pieds) | 1 | Retenu : pack de conteneurs de drcrazzie (Sketchfab, CC-BY-4.0), réduit à environ 1 500 triangles, `modeles/constructions.p24v` |
 | Fût, jerrican d'essence, jerrican d'eau potable | 1 | Modélisés par le projet (CC-BY-SA-4.0, [blender/objets.py](https://github.com/labatailledefrance/beta1-assets/blob/main/blender/objets.py), écrits par une IA, sans source tierce, 2026-12-23 ; intégrés) ; marquages à vérifier |
 | Plateforme de largage lourd, avec sa voile affalée (pleine, vide ; opération Roscanvel, 2026-12-08) | 1 | Modélisées par le projet (CC-BY-SA-4.0, [blender/constructions.py](https://github.com/labatailledefrance/beta1-assets/blob/main/blender/constructions.py), écrites par une IA, sans source tierce, 2026-12-23 ; intégrées) : plateforme pleine et vide, élingues, voile en vol et voile affalée |
-| Citerne souple | 3 | À trouver |
-| Piles d'éléments métalliques, de pneus et de chenilles (dépôts, D-05) | 2 | À trouver |
-| Sacs (vivres, sable) | 2 | À trouver |
-| Sac mortuaire | 2 | À trouver |
+| Citerne souple | 3 | Modélisée par le projet (CC-BY-SA-4.0, [blender/objets.py](https://github.com/labatailledefrance/beta1-assets/blob/main/blender/objets.py), écrite par une IA, sans source tierce, 2026-12-23 ; intégrée) |
+| Autres stocks des dépôts ([D-05](../../OPEN-PROBLEMS.md#d-05--inspection-de-la-cargaison)) : cuves d'eau non potable et de retardant, acier, cuivre, laiton, plomb, pneus, chenilles, tubes de canon, corps en housses | 2 | Modélisés par le projet (CC-BY-SA-4.0, [blender/objets.py](https://github.com/labatailledefrance/beta1-assets/blob/main/blender/objets.py), écrits par une IA, sans source tierce, 2026-12-23 ; intégrés) |
+| Sacs (vivres, sable) | 2 | Modélisés, comme la citerne souple ; intégrés |
+| Sac mortuaire | 2 | Modélisé, comme la citerne souple ; intégré |
 | Parachute de personnel, ouvert | 2 | À trouver |
-| Mobilier urbain : lampadaire, abribus, poubelle, banc (semé par le client le long des rues, par hachage, comme les arbres ; sans effet en jeu) | 3 | À trouver |
-| Signalisation : feu tricolore, panneau STOP, panneau cédez-le-passage (posés par le client là où la chaîne les a rangés dans les tiles, [C-09](../../OPEN-PROBLEMS.md#c-09--routes-et-ponts-à-lécran) ; sans effet en jeu) | 3 | À trouver |
+| Mobilier urbain : lampadaire, abribus, poubelle, banc (semé par le client le long des rues, par hachage, comme les arbres ; sans effet en jeu) | 3 | Modélisés par le projet (CC-BY-SA-4.0, [blender/objets.py](https://github.com/labatailledefrance/beta1-assets/blob/main/blender/objets.py), écrits par une IA, sans source tierce, 2026-12-23 ; intégrés) ; pas encore semés par le client |
+| Signalisation : feu tricolore, panneaux stop, cédez le passage, danger, sens interdit, route prioritaire, limitation à 50 km/h, direction (posés par le client là où la chaîne les a rangés dans les tiles, [C-09](../../OPEN-PROBLEMS.md#c-09--routes-et-ponts-à-lécran) ; sans effet en jeu) | 3 | Modélisés, comme le mobilier urbain ; intégrés ; pas encore posés par le client |
 | Tête de tunnel générique, à chaque entrée de tunnel ([C-09](../../OPEN-PROBLEMS.md#c-09--routes-et-ponts-à-lécran)) | 3 | À modéliser par le projet |
 
 ## Munitions en vol

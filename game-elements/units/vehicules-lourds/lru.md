@@ -52,4 +52,4 @@ Chaque occupant est un soldat individuel, commandable une fois descendu (à bord
 
 - (2026-12-19, [G-05](../../../OPEN-PROBLEMS.md#g-05--effets-des-armes-nucléaires)) Ses roquettes sont des explosions décrites par leur **rendement** : souffle selon la surpression, éclats dans un rayon au catalogue (humains, et tête des zombies depuis le 2026-12-20), cratère au sol ; la distance de sécurité de tir est tirée du rendement ([Explosions](../../systemes/SYSTEMES.md#explosions)).
 - Son successeur FLP-T n'est pas inclus dans le jeu.
-- Au catalogue (2026-12-10, mise en œuvre de la beta 1) : roquettes guidées en **mission de feu**, comme le [CAESAR](caesar.md) : guidées par GPS, elles s'écartent peu sans JTAC, encore moins avec ; modèle provisoire.
+- Au catalogue (2026-12-10, mise en œuvre de la beta 1) : roquettes guidées en **mission de feu**, comme le [CAESAR](caesar.md) : guidées par GPS, elles s'écartent peu sans JTAC, encore moins avec.
