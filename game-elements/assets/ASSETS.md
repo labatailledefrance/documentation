@@ -257,14 +257,16 @@ Une bombe, un missile ou un obus de 155 mm apparaît en vol comme une unité, qu
 
 | Asset | Variantes à couvrir | Priorité | Statut |
 |---|---|---|---|
-| Bombe AASM Hammer | AASM Hammer, AASM Hammer incendiaire (arme fictive : même corps, marquage propre) ; kit à vérifier | 1 | À trouver ou à modéliser par le projet ; **provisoire** (damier, bande jaune ou rouge), pas encore dessiné par le client : traits en attendant ; une AASM extraite d'un jeu, écartée |
-| Obus de 155 mm | Obus de 155 mm explosif, fumigène, éclairant, BONUS, guidé | 1 | À trouver ou à modéliser par le projet ; explosif **provisoire** (damier), pas encore dessiné par le client : traits en attendant |
-| Bombe GBU | Modèles à vérifier | 3 | À trouver |
-| Roquette de 227 mm (GMLRS) | LRU | 3 | À trouver |
-| Missiles antichars | Akeron MP, Hellfire, HOT | 2 | À trouver |
-| Missiles sol-air et air-air | Mistral, VT1, MICA, Meteor, Aster 15, Aster 30 | 2 | À trouver |
-| Missiles antinavires et de croisière | Exocet, MdCN, SCALP | 3 | À trouver |
-| Armes nucléaires | ASMP-A, M51 | 3 | À trouver |
+| Bombe AASM Hammer | AASM Hammer, AASM Hammer incendiaire (arme fictive : même corps, marquage propre) ; kit à vérifier | 1 | Modélisée par le projet (CC-BY-SA-4.0, [blender/munitions.py](https://github.com/labatailledefrance/beta1-assets/blob/main/blender/munitions.py), écrite par une IA, sans source tierce ; intégrée) |
+| Obus de 155 mm | Obus de 155 mm explosif, fumigène, éclairant, BONUS, guidé | 1 | Modélisés, comme la bombe ; intégrés |
+| Bombe GBU | GBU-12, modèle à vérifier | 3 | Modélisée, comme la bombe AASM ; intégrée |
+| Roquette de 227 mm (GMLRS) | LRU | 3 | Modélisée, de même ; intégrée |
+| Missiles antichars | Akeron MP, Hellfire, HOT | 2 | Modélisés, de même ; intégrés |
+| Missiles sol-air et air-air | Mistral, VT1, MICA, Meteor, Aster 15, Aster 30 | 2 | Modélisés, de même ; intégrés |
+| Missiles antinavires et de croisière | Exocet, MdCN, SCALP | 3 | Modélisés, de même ; intégrés |
+| Armes nucléaires | ASMP-A, M51 | 3 | Modélisées, de même ; intégrées |
+
+Formes et marquages relevés sur des photographies, aux dimensions publiques : à vérifier. Le client affiche le modèle des munitions que le catalogue connaît (AASM Hammer et son incendiaire, obus explosif, roquette, ASMP-A) ; les autres attendent leur place dans le jeu.
 
 ## 8. Végétation
 
