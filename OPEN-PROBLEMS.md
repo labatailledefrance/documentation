@@ -263,7 +263,10 @@ Principe général proposé : **ne simuler finement que là où ça compte**, et
 - **Décision** (P-03) : dans les flow fields, chaque obstacle a un **coût de franchissement** qui lui est propre (barbelés faible, mur, gravats et arbres abattus élevés ; 40 fois une rue pour une barricade de référence, à régler à l'équilibrage, D-06). La foule attaque l'obstacle quand le détour est plus long que ce coût.
 - **Décision** (P-03) : on ne construit **ni sur des zombies, ni sur des corps** : la place doit d'abord être dégagée ([A-16](#a-16--gestion-des-corps)).
 - **Décision** : les **corps** des zombies abattus au pied d'un obstacle s'y accumulent et servent de **rampe** aux suivants. Comme ils ne se décomposent pas, la rampe reste tant qu'ils ne sont pas évacués ([A-16](#a-16--gestion-des-corps)).
-- **Statut** : Décidé.
+- **Décision** (2026-12-24, beta 1, recommandations adoptées par défaut, révisables) : le **tas** au pied d'un obstacle compte les zombies et les corps sur 100 m² ; pour monter, il en faut une quantité **proportionnelle au carré de la hauteur** à franchir (un tas deux fois plus haut, à la même pente, en demande quatre fois plus) : un seul nombre au catalogue, par type de zombie. Une case tient trois zombies : un mur plus haut que l'œil ne se franchit que par-dessus des corps, d'où l'intérêt de les évacuer. Le zombie qui monte est ralenti, passe d'un obstacle à un autre de même hauteur, redescend de l'autre côté. Barbelés et chevaux de frise n'arrêtent pas : on les **traverse** au ralenti, quel que soit le nombre. Seuls les zombies qui courent vers un but s'y attaquent ; en errance, un obstacle les arrête. Ceux qui franchissent une construction l'écrasent comme ceux qu'elle arrête.
+- **Décision** (2026-12-24, beta 1) : dans les flow fields, une construction bâtie ne ferme plus le passage, elle le renchérit de son coût de franchissement, au catalogue, multiplié par le nombre de niveaux.
+- **Limite** (beta 1) : un zombie debout sur une construction plus haute que l'œil reste caché aux tireurs, sa case coupant la vue.
+- **Statut** : Décidé ; en beta 1 pour les constructions, reste les gravats, les arbres abattus et les fossés.
 
 ### A-06 — Feu
 
