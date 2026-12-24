@@ -21,6 +21,11 @@ Chaque occupant est un soldat individuel, commandable une fois descendu (à bord
 - Chef d'engin.
 - Mécaniciens.
 
+## Ordres possibles
+
+- **Dépanner** : aller chercher un véhicule arrêté, endommagé ou à sec, et le remorquer jusqu'à l'atelier de maintenance le plus proche (clic droit sur lui).
+- **Dételer** : laisser là le véhicule remorqué.
+
 ## Armement
 
 - Mitrailleuse d'autodéfense (selon le modèle).
@@ -43,7 +48,8 @@ Chaque occupant est un soldat individuel, commandable une fois descendu (à bord
 
 ## Interactions
 
-- Dépanne : chars, engins du génie, tous véhicules lourds.
+- Dépanne : chars, engins du génie, tous véhicules lourds. Le DCL remorque tout ; un dépanneur à roues, tout sauf les chenillés lourds.
+- Dégage les épaves d'une route : une épave remorquée ne se répare pas, on la laisse où l'on veut.
 - Économise le carburant et l'usure des chenilles sur les longs trajets.
 
 ## Face aux zombies
@@ -53,3 +59,4 @@ Chaque occupant est un soldat individuel, commandable une fois descendu (à bord
 ## Décisions
 
 - Les réparations se font en atelier ou dans une base militaire reprise, pas sur place : les dépanneurs ramènent les véhicules. Voir l'atelier de maintenance dans [CONSTRUCTIONS.md](../../constructions/CONSTRUCTIONS.md).
+- (2026-12-24, recommandation adoptée par défaut, révisable) En beta 1 : le **DCL** et le **dépanneur à roues**, quelques-uns par régiment du matériel ; un ordre de remorquage, sans treuil ni grue. Règles dans [SYSTEMES](../../systemes/SYSTEMES.md#véhicules). Pas encore : les porte-chars.
