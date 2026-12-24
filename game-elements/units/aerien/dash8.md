@@ -18,9 +18,9 @@
 
 ## Ordres possibles
 
-- Trajet par waypoints, avec terrain de remplissage.
-- Axe de largage : droite de longueur arbitraire le long de laquelle l'eau ou le retardant est largué.
-- Patrouille stationnaire (surveillance de zone à risque).
+- Axe de largage : droite de longueur arbitraire le long de laquelle l'eau ou le retardant est largué, tracée comme un axe de frappe ; l'avion rentre ensuite refaire son plein.
+- Chargement : eau ou retardant, choisi posé, servi par un dépôt à portée.
+- Ordres communs des avions : rejoindre, patrouiller (surveillance d'une zone à risque), se poser.
 
 ## Armement
 
@@ -51,4 +51,5 @@
 
 ## Décisions
 
+- (2026-12-24) En beta 1, bombardier d'eau et de retardant seulement ; le transport de personnel et de fret viendra ensuite.
 - Fiche distincte de celle des Canadair.

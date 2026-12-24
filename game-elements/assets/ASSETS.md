@@ -314,7 +314,7 @@ Planches animées (flipbooks) rendues par le projet dans Blender, depuis des sim
 | Feu de bâtiment | flammes aux fenêtres et au toit, fumée | 2 | À rendre |
 | Explosion nucléaire | double éclair, boule de feu, champignon (ASMP-A, M51) | 2 | Pas de planche : dessinée par le client, champignon dans le moteur volumétrique des nuages ([E-01](../../OPEN-PROBLEMS.md#e-01--volume-de-contenu)) ; prototype P-27 |
 | Jet du lance-flammes | spécialiste incendiaire | 3 | À rendre |
-| Largage d'eau, de retardant | Canadair, Dash 8 | 3 | À rendre |
+| Largage d'eau, de retardant ; jet d'une lance | Canadair, Dash 8, engins de pompiers | 3 | À rendre ; en attendant, dessinés en traits par le client |
 
 ## 9. Sons
 
@@ -328,7 +328,7 @@ Planches animées (flipbooks) rendues par le projet dans Blender, depuis des sim
 | Zombies | Cris isolés, râles, rumeur de foule, course | 1 | Dix cris et râles intégrés (OpenGameArt, CC0-1.0) ; rumeur de foule et course à trouver |
 | Moteurs | Véhicule à roues, chenillé, camion, hélicoptère, avion à réaction (et postcombustion), turbopropulseur, navire | 2 | Un moteur pour tous les véhicules (OpenGameArt, CC0-1.0), rotor et réacteur synthétisés par le projet, intégrés ; chenillé, camion, postcombustion, turbopropulseur et navire à trouver |
 | Chantier | Pelle, marteau, engin, scie | 3 | À trouver |
-| Feu | Incendie, lance-flammes | 3 | À trouver |
+| Feu | Incendie, lance-flammes, lance à incendie (jet, motopompe) | 3 | À trouver |
 | Ambiance | Vent, pluie, ville vide, mer, oiseaux | 2 | Vent et mer intégrés (OpenGameArt, CC0-1.0) ; pluie, ville vide et oiseaux à trouver |
 | Radio | Bruits de transmission | 3 | À trouver |
 | Interface | Clic, ordre donné, alerte, vote | 2 | À trouver |
