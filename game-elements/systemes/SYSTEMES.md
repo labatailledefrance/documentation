@@ -239,8 +239,9 @@ Décidé avec [P-06](https://github.com/labatailledefrance/prototypes/blob/main/
 ## Météo et marées
 
 - La météo est **lue** (Météo-France), les marées sont **calculées** ; aucune n'est générée au hasard.
-- **Météo réelle** : celle de Météo-France, lue en direct ; les prévisions officielles (environ 2 à 4 jours) sont affichées aux joueurs. Données ouvertes de Météo-France, sans jeton (modèle ARPEGE) ; sans fichier de prévisions, météo calme.
-- **Marées** calculées par le projet depuis FES2022, astronomiques donc prévisibles : annuaire des marées et phases de la lune en jeu. On planifie un débarquement sur les marées et la lune à plusieurs semaines, sur la météo à quelques jours ([A-11](../../OPEN-PROBLEMS.md#a-11--météo-et-marées)).
+- **Météo réelle** : celle de Météo-France, lue en direct ; la prévision des deux jours qui viennent est affichée aux joueurs, par tranches de trois heures, au centre de la vue (menu Prévisions). Données ouvertes de Météo-France, sans jeton (modèle ARPEGE) ; sans fichier de prévisions, météo calme.
+- **Marées** calculées par le projet depuis FES2022, astronomiques donc prévisibles : annuaire des marées de la côte la plus proche et phases de la lune en jeu, sur quinze jours (menu Prévisions). On planifie un débarquement sur les marées et la lune à plusieurs semaines, sur la météo à quelques jours ([A-11](../../OPEN-PROBLEMS.md#a-11--météo-et-marées)).
+- **Unités surprises par la marée** : une unité qui tient sa place sur l'estran remonte seule au sec avant que la mer ne vienne ; sans place ni chemin, elle est cernée, et une alerte le dit. Prise par la mer, une personne qui n'a plus pied finit par se noyer ; un véhicule passe à gué jusqu'à une profondeur propre à son type, au-delà de laquelle son moteur est noyé pour de bon ([A-11](../../OPEN-PROBLEMS.md#a-11--météo-et-marées), [D-02](../../OPEN-PROBLEMS.md#d-02--ia-des-unités-amies)).
 - Là où FES2022 se trompe (rade de Brest : marée en avance), les constantes de marée sont **surchargées dans le mod `base`**, reprises d'un point voisin juste (Le Conquet) ([A-11](../../OPEN-PROBLEMS.md#a-11--météo-et-marées)).
 - Les débarquements ne sont possibles que sur les plages, et seulement en conditions favorables.
 - Dans un port à marée, les navires de fort tirant d'eau n'entrent et ne sortent qu'à certaines heures ([ports](../locations/ports.md)).
