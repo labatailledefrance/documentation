@@ -9,6 +9,7 @@
 ## Ordres possibles
 
 - **Incinérer** (2026-12-12) : clic droit sur un incinérateur ; l'équipe y est affectée et va d'elle-même chercher les corps, le plus proche d'abord, pour les y brûler. Avec un camion affecté au même incinérateur, elle le charge d'un maximum de corps avant de le ramener ([A-16](../../../OPEN-PROBLEMS.md#a-16--gestion-des-corps)).
+- **Enterrer** (2026-12-24) : clic droit sur une fosse commune ; de même, jusqu'à ce qu'elle soit pleine ([A-16](../../../OPEN-PROBLEMS.md#a-16--gestion-des-corps)).
 - **Décontaminer** : voir les décisions.
 
 ## Armement
@@ -30,7 +31,7 @@
 ## Interactions
 
 - Travaillent avec les sites de traitement des corps : fosses communes et incinération ([CONSTRUCTIONS.md](../../constructions/CONSTRUCTIONS.md#logistique-et-soutien)).
-- Une fosse commune est creusée par des engins du génie, ou par la brigade d'évacuation des corps elle-même, avec ses engins de terrassement ([EGAME](../vehicules-lourds/genie/egame.md), [EBG](../vehicules-lourds/genie/ebg.md)).
+- Une fosse commune est creusée par des engins du génie, ou par la brigade d'évacuation des corps elle-même, avec ses engins de terrassement ([EGAME](../vehicules-lourds/genie/egame.md), [EBG](../vehicules-lourds/genie/ebg.md)) ; en beta 1, à la pelle, par des sapeurs ou des équipiers sanitaires (2026-12-24).
 
 ## Face aux zombies
 

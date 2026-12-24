@@ -29,7 +29,7 @@ Chaque occupant est un soldat individuel, commandable une fois descendu (à bord
 - **Tenir ce groupe ravitaillé** (ordre permanent) : suivre le groupe à distance, s'arrêter près de lui quand il en a besoin, retourner au dépôt une fois vide ([D-03](../../../OPEN-PROBLEMS.md#d-03--logistique-automatisée)).
 - **Approvisionner les chantiers de cette zone** (ordre permanent, 2026-12-13 ; clic droit sur un chantier) : charger ce qui manque aux chantiers de la zone (60 m autour du point, comme Bâtir) au dépôt le plus proche qui l'a, le livrer dans la zone, et recommencer ; l'ordre **prend fin** quand plus aucun chantier n'y attend de matériaux, et le camion tient sur place ([D-03](../../../OPEN-PROBLEMS.md#d-03--logistique-automatisée), [CONSTRUCTIONS.md](../../constructions/CONSTRUCTIONS.md#décisions)).
 - **Vider les corps de ce secteur vers ce site** (ordre permanent, [A-16](../../../OPEN-PROBLEMS.md#a-16--gestion-des-corps)).
-- **Affecté à un incinérateur** (2026-12-12, clic droit sur l'incinérateur, avec les équipes sanitaires) : les [équipes sanitaires](../soutien/equipes-sanitaires.md) affectées au même incinérateur le chargent d'un maximum de corps, puis il les y ramène ([A-16](../../../OPEN-PROBLEMS.md#a-16--gestion-des-corps)).
+- **Affecté à un incinérateur ou à une fosse commune** (2026-12-12, clic droit dessus, avec les équipes sanitaires) : les [équipes sanitaires](../soutien/equipes-sanitaires.md) affectées au même endroit le chargent d'un maximum de corps, puis il les y ramène ([A-16](../../../OPEN-PROBLEMS.md#a-16--gestion-des-corps)).
 
 ## Armement
 
