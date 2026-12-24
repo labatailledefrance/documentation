@@ -162,7 +162,7 @@ Le monde officiel tourne sur `srv.labatailledefrance.fr` (k3s, ingress Traefik),
 
 ### Instantanés et archives
 
-Le serveur écrit un instantané du monde toutes les 5 minutes sur son volume (`state`, monté sur le dossier `--sauvegardes`) et garde les plus récents de ce monde. Une mise à jour du serveur remet le monde à zéro ([H-01](../OPEN-PROBLEMS.md#h-01--architecture--serveur-unique-faisant-autorité)) : le **dernier instantané du monde fini** est alors **archivé** dans le dossier `archives/` de ce même dossier, jamais repris ; c'est le corpus du rejeu et du rewrite ([H-07](../OPEN-PROBLEMS.md#h-07--remise-à-zéro-du-monde)). Les archives grossissent à chaque remise à zéro, donc à chaque nouvelle image du serveur : le **ménage revient à l'opérateur**, rien ne les supprime seul.
+Le serveur écrit un instantané du monde toutes les 5 minutes sur son volume (`state`, monté sur le dossier `--sauvegardes`), un dernier à l'arrêt demandé (SIGTERM, deux minutes de délai de grâce), et garde les plus récents de ce monde. Une mise à jour du serveur remet le monde à zéro ([H-01](../OPEN-PROBLEMS.md#h-01--architecture--serveur-unique-faisant-autorité)) : le **dernier instantané du monde fini** est alors **archivé** dans le dossier `archives/` de ce même dossier, jamais repris ; c'est le corpus du rejeu et du rewrite ([H-07](../OPEN-PROBLEMS.md#h-07--remise-à-zéro-du-monde)). Les archives grossissent à chaque remise à zéro, donc à chaque nouvelle image du serveur : le **ménage revient à l'opérateur**, rien ne les supprime seul.
 
 ### Essais en prod
 
