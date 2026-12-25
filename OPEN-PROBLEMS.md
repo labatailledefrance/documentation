@@ -941,7 +941,13 @@ Principe général proposé : **ne simuler finement que là où ça compte**, et
   - le joueur choisit les **ressources** ; par défaut, **tout le dépôt** (sauf les corps) ; l'avion remplit des plateformes entières, une ressource chacune, **à tour de rôle**, et le voyage suivant reprend où s'est arrêté celui-ci ;
   - il se pose au dépôt, charge, largue, rentre et recommence, son plein fait pendant le chargement, jusqu'à ce que le dépôt n'ait **plus rien** de demandé ou qu'un **autre ordre** arrive ; déjà chargé, il commence par larguer ; sans emplacement libre près du dépôt, la navette s'arrête ;
   - du **fret** seulement ; les parachutistes plus tard.
-- **Statut** : Décidé (2026-11-27 ; fret aérien, 2026-12-04 ; largage de fret, 2026-12-08 ; approvisionnement des chantiers, 2026-12-13 ; navette de débarquement et navette de largage, 2026-12-15).
+- **Décision** (2026-12-25, recommandations adoptées par défaut, révisables) : ordre de **fret d'un navire**, d'un [port](game-elements/locations/ports.md) à un autre, une fois ou en **navette** :
+  - pour tout navire qui a des **cales** (roulier, ferry, PHA), sauf les engins de débarquement, qui ont leur navette ; le joueur choisit le port où charger, celui où décharger, et les **ressources** (par défaut, tout ce que le port a, sauf les corps) ; un seul des deux ports suffit pour charger et rester à quai, ou pour vider ce qu'il a à bord ;
+  - il mouille au plus près du port et n'y travaille que si le port est **tenu** par sa garnison ; sinon il attend, et le dit ; un port trop peu profond pour lui est signalé de même ;
+  - il prend la **même part** de chaque ressource demandée, au débit du port (dix fois moindre dans un petit port), et part **plein**, ou quand le port n'a plus rien ; déjà chargé, il commence par décharger ;
+  - les stocks déchargés vont au dépôt du port ; un autre ordre met fin au fret, et la cargaison reste à bord ;
+  - ni palettes, ni conteneurs à bord d'un navire, ni carburant de navire pour l'instant.
+- **Statut** : Décidé (2026-11-27 ; fret aérien, 2026-12-04 ; largage de fret, 2026-12-08 ; approvisionnement des chantiers, 2026-12-13 ; navette de débarquement et navette de largage, 2026-12-15 ; fret maritime, 2026-12-25).
 
 ### D-04 — Alertes et information
 
@@ -1270,7 +1276,7 @@ Principe général proposé : **ne simuler finement que là où ça compte**, et
 - **Décision** : les ressources importées apparaissent dans les **ports d'outre-mer**. Le joueur doit les faire traverser jusqu'en métropole.
 - **Décision** (2026-11-27) : la quantité de chaque incrément est une donnée du mod `base`, fixée en tests de jeu ([D-06](#d-06--équilibrage)).
 - **Décision** (2026-12-25, recommandations adoptées par défaut, révisables) : les arrivages vont au dépôt d'**un grand port par territoire** d'outre-mer (Jarry, Fort-de-France, Dégrad des Cannes, Port Est de La Réunion, Longoni, Saint-Pierre) : le premier au début de la partie, puis un **tous les quatorze jours**. Une alerte les annonce, et la carte dit quand vient le prochain. Ils apportent aussi l'**acier**, le **cuivre** et le **plomb**, qu'aucun site du jeu ne produit.
-- **Statut** : Décidé ; codé en beta 1 (arrivages, traversée des navires : [G-01](#g-01--frontières-avec-les-zones-non-simulées)) ; reste à charger un navire au dépôt d'un port, et à le décharger dans un autre.
+- **Statut** : Décidé ; codé en beta 1 : arrivages, traversée des navires ([G-01](#g-01--frontières-avec-les-zones-non-simulées)), chargement dans un port et déchargement dans un autre ([D-03](#d-03--logistique-automatisée)).
 
 ### G-04 — Énergie
 
