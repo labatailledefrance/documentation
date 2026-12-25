@@ -1374,6 +1374,13 @@ Principe général proposé : **ne simuler finement que là où ça compte**, et
 - **Décision** (2026-11-29) : trois premières **poches de survivants** : Mont-Saint-Michel, château de Chambord, Cité de Carcassonne ([survivants](game-elements/locations/survivants.md)).
 - **Décision** (2026-11-29) : les **forces de souveraineté** (Antilles, Guyane, océan Indien), les **patrouilleurs d'outre-mer** et les **SNLE** restent sur leur territoire ou en patrouille au début de la partie, hors de la force d'invasion.
 - **Décision** (2026-11-29) : les unités se forment dans un **camp d'entraînement** tenu ([bases militaires](game-elements/locations/bases-militaires.md)).
+- **Décision** (2026-12-25, recommandations adoptées par défaut, révisables) : l'**instruction** est un ordre donné à des unités à pied **présentes dans un camp** ; on choisit la formation qu'elles deviennent :
+  - les **recrues** sont des gens qui existent déjà : miliciens et ouvriers mobilisés parmi les [colons](#a-15--civils-en-métropole--colonies), ou soldats qui changent de métier. Personne n'apparaît ;
+  - **chacune apprend pour elle** ; appelée ailleurs, elle garde ce qu'elle a appris, et le reprend au retour ; changer d'instruction le fait perdre ;
+  - le temps ne court que si le camp a sa **garnison du génie** ; quand elle revient, l'instruction reprend où elle en était ;
+  - dès qu'assez d'instruites sont au même camp, elles font une **formation neuve**, la plus aguerrie à sa tête ; les autres attendent la suite ;
+  - expérience, santé et inventaire gardés ([A-18](#a-18--chaîne-sanitaire--blessures-et-usure)) ; armes neuves, à approvisionner. **Aucune ressource** propre à l'instruction : les recrues mangent, boivent et occupent une garnison ;
+  - tout métier **à pied** s'apprend, chacun avec sa durée et l'expérience qu'il exige (catalogue). Les équipages de véhicules, plus tard.
 - **Décision** (2026-11-29) : **pas de fiche** pour les navires civils réquisitionnés de la flotte de transport : ce niveau de détail n'est pas retenu. Les fiches aériennes ne changent pas pour la chasse réduite.
 - **Décision** (2026-12-03) : le scénario du mod `base` s'écrit avec un **éditeur de scénario** (dépôt [beta1-editor](https://github.com/labatailledefrance/beta1-editor) jusqu'au 2026-12-12, puis dans le client, [F-03](#f-03--modding)) : on pose les objets à l'écran, sur le vrai relief, et l'éditeur écrit le fichier TOML du scénario ([F-03](#f-03--modding)). Premier usage : peupler la FOB Ouessant.
 - **Décision** (2026-12-03) : évolutions du **format du scénario** pour une vraie base :
