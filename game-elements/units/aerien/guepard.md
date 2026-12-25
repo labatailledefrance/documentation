@@ -54,4 +54,5 @@
 
 ## Décisions
 
+- (2026-12-25, recommandations adoptées par défaut, révisables) Il fait un peu de tout : **reconnaissance** en vol, quelques passagers, deux mitrailleuses de sabord qui tirent sans ordre, un panier de roquettes sur un ordre d'axe de frappe ([D-02](../../../OPEN-PROBLEMS.md#d-02--ia-des-unités-amies)). Les trois versions ne diffèrent que par le carburant : celle de la Marine est au F-44, ou au F-34 à défaut.
 - Fiche distincte de celle de la [Gazelle](gazelle.md).

@@ -265,12 +265,13 @@ Une bombe, un missile ou un obus de 155 mm apparaît en vol comme une unité, qu
 | Obus de 155 mm | Obus de 155 mm explosif, fumigène, éclairant, BONUS, guidé | 1 | Modélisés, comme la bombe ; intégrés |
 | Bombe GBU | GBU-12, modèle à vérifier | 3 | Modélisée, comme la bombe AASM ; intégrée |
 | Roquette de 227 mm (GMLRS) | LRU | 3 | Modélisée, de même ; intégrée |
+| Roquette de 68 mm | Tigre, Guépard | 3 | À modéliser par le projet ; dessinée au trait en attendant |
 | Missiles antichars | Akeron MP, Hellfire, HOT | 2 | Modélisés, de même ; intégrés |
 | Missiles sol-air et air-air | Mistral, VT1, MICA, Meteor, Aster 15, Aster 30 | 2 | Modélisés, de même ; intégrés |
 | Missiles antinavires et de croisière | Exocet, MdCN, SCALP | 3 | Modélisés, de même ; intégrés |
 | Armes nucléaires | ASMP-A, M51 | 3 | Modélisées, de même ; intégrées |
 
-Formes et marquages relevés sur des photographies, aux dimensions publiques : à vérifier. Le client affiche le modèle des munitions que le catalogue connaît (AASM Hammer et son incendiaire, obus explosif, roquette, ASMP-A) ; les autres attendent leur place dans le jeu.
+Formes et marquages relevés sur des photographies, aux dimensions publiques : à vérifier. Le client affiche le modèle des munitions que le catalogue connaît (AASM Hammer et son incendiaire, GBU, obus explosif et éclairant, roquette de 227 mm, Hellfire, HOT, ASMP-A, M51) ; les autres attendent leur place dans le jeu.
 
 ## 8. Végétation
 

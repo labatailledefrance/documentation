@@ -34,5 +34,6 @@
 
 - Les frappes restent possibles sans JTAC, avec une précision dégradée.
 - (2026-12-10, mise en œuvre de la beta 1) Une frappe (bombe, obus, roquette) dont le **point visé** est à sa portée de guidage a la précision de sa munition ; sinon, son écart est plus grand. Il doit être au sol et apte.
+- (2026-12-25, recommandations adoptées par défaut, révisables) Un **aéronef en vol** qui désigne au laser fait le même travail : [drones MALE](../aerien/drones-male.md), [Mirage 2000D](../aerien/mirage-2000.md), [Tigre](../aerien/tigre.md) ([D-02](../../../OPEN-PROBLEMS.md#d-02--ia-des-unités-amies)).
 - **Ligne de vue** (2026-12-10, décision de l'utilisateur) : le JTAC ne guide une frappe que s'il **voit son point visé** (bâti, relief) ; **à coder plus tard** : en attendant, la portée seule compte.
 - (2026-12-14) Terminal de partage de situation tactique (SCORPION) : **aucun effet en jeu** dans la beta 1 ([UNITS](../UNITS.md#équipements-sans-effet-en-beta-1)).

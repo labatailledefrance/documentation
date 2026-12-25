@@ -52,4 +52,5 @@
 
 ## Décisions
 
+- (2026-12-25, recommandations adoptées par défaut, révisables) Une unité aérienne comme une autre, sans équipe au sol à protéger : il décolle d'une **piste en dur**, depuis un emplacement de gabarit gros porteur (son envergure). En vol, il **reconnaît** loin autour de lui et **guide les frappes** à sa portée comme un [JTAC](../infanterie/operateur-radio-jtac.md) ([D-02](../../../OPEN-PROBLEMS.md#d-02--ia-des-unités-amies)). On ne l'entend pas du sol. Le Reaper frappe aussi ; il lui faut une longue piste, le Patroller se contente d'une courte.
 - Les pièces de rechange américaines du Reaper sont **importées** (G-03) : il faut les acheminer par navire, comme toute importation.

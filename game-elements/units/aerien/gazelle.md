@@ -55,4 +55,5 @@
 
 ## Décisions
 
+- (2026-12-25, recommandations adoptées par défaut, révisables) En vol, elle **reconnaît** : elle montre les zombies autour d'elle, comme un drone. Canon fixe : il tire sans ordre, droit devant. HOT : sur un ordre d'axe de frappe ([D-02](../../../OPEN-PROBLEMS.md#d-02--ia-des-unités-amies)). Mistral : sans effet en jeu.
 - Fiche distincte de celle du Guépard.
