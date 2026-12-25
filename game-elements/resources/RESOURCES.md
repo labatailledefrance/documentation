@@ -27,7 +27,7 @@ Les quantités et les taux de consommation seront définis dans le mod `base`, e
 | **F-44** | Aéronefs embarqués (Rafale M, hélicoptères de la Marine) | Kérosène à point éclair élevé (équivalent JP-5), exigé à bord des navires. En beta 1, la soute d'aviation des PHA porte du F-34, celui des hélicoptères de l'armée de Terre. |
 | **F-76** | Navires à propulsion classique | Gazole marine ; produit par les raffineries, livré aussi en outre-mer avec les importations. |
 | **Gazole routier** | Véhicules civils, groupes électrogènes (dont ceux du CTM de Rosnay, des hôpitaux, des usines, des raffineries et des usines d'eau potable hors région alimentée, et des centrales à redémarrer) | Stocks civils récupérables dans les stations et les dépôts. Utilisable en dépannage par certains véhicules militaires. |
-| **Essence** | Motos, quads, petits moteurs, engins civils | Également matière première des armes incendiaires improvisées. |
+| **Essence** | Motos, quads, petits moteurs, engins civils, voitures récupérées | Également matière première des armes incendiaires improvisées. |
 | **Jet A-1** | Aviation civile, Canadair | Proche du F-34 ; stocks dans les aéroports civils. |
 | **Combustible nucléaire** | Charles de Gaulle, SNA | Rechargement très rare, hors logistique courante. |
 
