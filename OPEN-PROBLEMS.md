@@ -173,6 +173,7 @@ Principe général proposé : **ne simuler finement que là où ça compte**, et
   - **chauffage** : par temps froid, qui est logé ou dans un bâtiment demande seul sa part de **Bois** au dépôt à portée, heure par heure. Un abri chauffé protège bien mieux qu'un abri froid ;
   - **usure** : le froid use les vêtements chauds et les couvertures, au hasard, en quelques mois passés dehors ; usés, ils sont redemandés au dépôt ;
   - **chaleur** : au-dessus d'une température ressentie qui tient compte de l'humidité (l'**humidex** canadien, qui pèse surtout outre-mer), on boit et on se fatigue davantage. Elle ne rend pas malade.
+  - **repas chaud** (2026-12-25) : logé près d'un dépôt de **Vivres frais et en vrac**, on y mange avant d'entamer ses rations, avec un peu de moral en plus ([CONSTRUCTIONS](game-elements/constructions/CONSTRUCTIONS.md#décisions)).
 - **Constat** (P-05, [résultats](https://github.com/labatailledefrance/prototypes/blob/main/p05-civils/README.md#4-hiver)) : la carte de risque par tile (cases de 100 m, une tile par tick, chacune une fois par minute) et le froid calculé par personne coûtent moins de 0,01 ms par tick. En hiver à −5 °C, sans chauffage, sur 100 000 colons et 7 jours :
   - sans vêtements chauds, couvertures ni médicaments : 5,2 % de morts et 17,5 % de main-d'œuvre disponible en moins ;
   - avec vêtements et couvertures, sans médicaments : 3 fois moins de morts ;
@@ -454,7 +455,16 @@ Principe général proposé : **ne simuler finement que là où ça compte**, et
   - **Brouillard, pluie, neige** : ils voilent la vue de tous, optiques de nuit comprises, d'autant plus qu'elle porte loin : une averse gêne peu de près, un brouillard épais ne laisse presque rien.
   - **Tir** : une arme ne vise pas plus loin que ne voit son tireur, même si elle porte plus loin. Les tirs sur ordre (artillerie sur une zone, frappes) n'en dépendent pas.
   - **Allure** : chaque classe d'itinéraire a au catalogue ce que lui laissent une forte pluie hors des chaussées revêtues (chemins compris) et la neige ou le verglas sur la chaussée. Les chenilles s'en sortent mieux que les roues, les fantassins ne ralentissent pas. Le verglas est de la pluie sur un sol gelé.
-  - Reste à faire : plafond, état de la mer, batteries de la vision nocturne et obus éclairants. Froid et chaleur : [A-17](#a-17--maladies).
+  - Reste à faire : plafond, état de la mer. Froid et chaleur : [A-17](#a-17--maladies).
+- **Décision** (2026-12-25, recommandations adoptées par défaut, révisables) : **piles des optiques de nuit** ([D-05](#d-05--inspection-de-la-cargaison), [G-04](#g-04--énergie)).
+  - Un soldat à optique de nuit porte des Batteries et piles dans son inventaire. L'optique ne les use que la nuit, au sol ; à bord, ou au repos dans une tile sûre, elle est éteinte. Celle d'un véhicule marche sur sa batterie.
+  - Sans piles, il voit la nuit comme qui n'a pas d'optique.
+  - À l'arrêt là où il y a du **courant**, celui de la région ou d'un groupe électrogène d'une base, elles se rechargent peu à peu ; un groupe à portée démarre pour elles. Ailleurs, à moitié vides, il les change à un dépôt ou à un véhicule logistique. Un navire les lui rend pleines.
+  - Les radios, les désignateurs laser et les drones n'en consomment pas encore.
+- **Décision** (2026-12-25, recommandations adoptées par défaut, révisables) : **obus éclairants** ([D-02](#d-02--ia-des-unités-amies)).
+  - Une mission de feu choisit le genre de ses obus, **explosifs** (par défaut) ou **éclairants**. Une pièce ne tire que le genre demandé et s'arrête quand elle n'en a plus.
+  - Un obus éclairant s'ouvre au-dessus de son point visé ; sa fusée descend sous un parachute et brûle jusqu'au sol. Elle éclaire comme un éclairage de périmètre, sur un disque bien plus large, et attire les zombies de plus loin. Elle n'explose pas.
+  - En beta 1, le [CAESAR](game-elements/units/vehicules-lourds/caesar.md) seul en tire ; les mortiers viendront avec les armes servies à plusieurs, les canons de marine n'en ont pas.
 - **Décision** (2026-12-24, recommandation adoptée par défaut, révisable) : **prévisions affichées au joueur**, dans un seul menu de la barre des affichages, « Prévisions » (F8, [D-04](#d-04--alertes-et-information)) :
   - la **météo** au centre de la vue, heure par heure jusqu'au bout de la prévision d'ARPEGE (deux jours) : le serveur l'envoie quand elle change ; elle est montrée par tranches de trois heures, avec les plus fortes pluies et rafales de chacune ;
   - l'**annuaire des marées** de la côte la plus proche (à moins de 50 km) et la **lune**, sur quinze jours, d'une vive-eau à la suivante : calculés par le client, comme l'estran.
@@ -718,7 +728,8 @@ Principe général proposé : **ne simuler finement que là où ça compte**, et
 - **Constat** (2026-12-04, tiles de production) : un emplacement ne voit que les pistes des **tiles actives** ; le scénario active donc celles de chaque aérodrome où il en pose. À Roland-Garros (La Réunion), la BD TOPO ne donne qu'une piste en dur de 3 354 m (la 12/30, fondue avec ses abords) et deux de 199 m et 364 m, pas de 14/32 à part : les aires de stationnement sont trop loin de toute piste pour y rattacher un emplacement.
 - **Décision** (2026-12-25, beta 1, recommandations adoptées par défaut, révisables ; [B-05](#b-05--destructions-et-modifications-du-terrain)) : un cratère près de l'axe **raccourcit** la piste à son **plus long tronçon intact**, plutôt que de la fermer d'office : un avion qui roule peu s'y pose encore, un A400M peut-être plus. Trop court, elle est coupée jusqu'au comblement. Un avion en approche d'une piste coupée **attend en cercle**, un avion posé reste sur son emplacement ; l'ordre de se poser est refusé d'avance. La bande libre qu'il faut de part et d'autre de l'axe est au catalogue. Les emplacements restent rattachés à la piste entière.
 - **Décision** (2026-12-25, recommandation adoptée par défaut, révisable) : l'**axe** d'une piste passe à mi-chemin de ses **deux grands côtés parallèles**, et non d'un coin à l'autre de son emprise, ce qui mettait les avions de travers. Une emprise ne donne qu'**une** piste, même quand deux s'y croisent.
-- **Statut** : Décidé (emplacements en constructions ; gabarits, 2026-12-04 ; piste raccourcie par un cratère, 2026-12-25) ; Piste (données des aérodromes réels).
+- **Décision** (2026-12-25, beta 1, recommandations adoptées par défaut, révisables) : **pistes sommaires**. Les tronçons bâtis alignés bout à bout sont assemblés en une piste par le serveur et par le client, avec le même code. Elle porte le numéro de son plus ancien tronçon ; quand elle en change (tronçon perdu ou ajouté), les emplacements se rattachent de nouveau et les avions suivent la piste qui garde le plus de ses tronçons. Un emplacement préfère toujours une piste en dur à sa portée.
+- **Statut** : Décidé (emplacements en constructions ; gabarits, 2026-12-04 ; piste raccourcie par un cratère, pistes sommaires, 2026-12-25) ; Piste (données des aérodromes réels).
 
 ## C. Rendu et caméra
 
@@ -833,6 +844,7 @@ Principe général proposé : **ne simuler finement que là où ça compte**, et
 - **Décision** (2026-12-03, **abandonnée** le 2026-12-08) : un **filet de camouflage** est rendu transparent au-dessus des unités, comme un bâtiment.
 - **Décision** (2026-12-03, **abandonnée** le 2026-12-08) : un zombie n'a de silhouette que s'il fait au moins **8 pixels** de haut à l'écran, et pour les **1 000** plus proches de la caméra au plus : chacune est un objet transparent dessiné seul, et 11 400 à Brest coûtaient 17 ms de GPU (F-02). Les véhicules gardent toutes les leurs.
 - **Décision** (2026-12-08) : **une unité cachée l'est**. Ni silhouette (véhicules et zombies), ni teinte, ni transparence des obstacles : bâtiments, filets de camouflage, arbres et véhicules masquent ce qui est derrière. Le damier des silhouettes et les plaques des bâtiments tramés gâchaient l'image ; la caméra se déplace pour voir. Appliqué dans [beta1-client#97](https://github.com/labatailledefrance/beta1-client/pull/97) : bâtiments opaques, sans prépasse dédiée. P-12 n'a plus d'objet.
+- **Décision** (2026-12-25, recommandation adoptée par défaut, révisable) : un **bâtiment occupé** ([B-02](#b-02--génération-des-bâtiments)) porte une étiquette au-dessus de son toit, en vue 3D : combien des nôtres y sont, combien de zombies y sont entrés. Des bâtiments proches à l'écran n'en ont qu'une, à leur total. Le texte dit tout, la couleur ne fait que le souligner ([C-08](#c-08--accessibilité)). Le filtre des cercles d'unités l'éteint avec eux.
 - **Statut** : Décidé.
 
 ### C-07 — Feu et fumée à grande échelle
@@ -1328,7 +1340,8 @@ Principe général proposé : **ne simuler finement que là où ça compte**, et
 - **Décision** (2026-11-27, recommandation adoptée par défaut, révisable) : dans une région éteinte, un hôpital, une usine, une raffinerie ou une usine d'eau potable peut tourner sur **groupes électrogènes** (Gazole routier), comme le CTM de Rosnay. Une usine d'eau potable dessert un découpage de Voronoï fixe, comme une centrale ; l'outre-mer a l'eau potable d'office.
 - **Décision** (2026-12-25, recommandations adoptées par défaut, révisables) : **redémarrer** une centrale tenue consomme peu à peu le Gazole routier des dépôts et des véhicules logistiques de son emprise. L'avancement suit ce qui a été **livré** : sans gazole ou sans garnison, il s'arrête, et rien n'est perdu. En marche, la centrale n'a plus besoin de personne.
 - **Décision** (2026-12-25, recommandations adoptées par défaut, révisables) : dans une région éteinte, un lieu tenu passe **de lui-même** sur ses groupes électrogènes s'il a du Gazole routier à portée ; à sec, il ne rend plus son service et une **alerte** le dit. La région d'un lieu est celle de la commune dont la mairie est la plus proche.
-- **Statut** : Décidé ; codé en beta 1 (centrales, barrages, hôpitaux, eau potable, CTM, usines, raffineries, traction des trains) ; reste la recharge des batteries.
+- **Décision** (2026-12-25, recommandations adoptées par défaut, révisables) : une **base** a ses propres installations électriques, bâties : [groupe électrogène, éclairage de périmètre, point de traitement de l'eau](game-elements/constructions/CONSTRUCTIONS.md). Elles prennent le courant de leur région, sinon celui d'un groupe à portée. Un groupe ne brûle que si une installation compte sur lui. Pas de câbles à tirer, ni de puissance à répartir.
+- **Statut** : Décidé ; codé en beta 1 (centrales, barrages, hôpitaux, eau potable, CTM, usines, raffineries, traction des trains, installations d'une base) ; reste la recharge des batteries.
 
 ### G-05 — Effets des armes nucléaires
 
