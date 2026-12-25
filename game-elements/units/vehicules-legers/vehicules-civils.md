@@ -48,4 +48,6 @@ Chaque occupant est un soldat ou un civil individuel, commandable une fois desce
 
 - Chaque véhicule trouvé a un état : batterie à plat, réservoir vide ou partiellement plein, clés absentes, dégâts. Il peut falloir le remettre en état avant de l'utiliser.
 - Le carburant ne peut pas être siphonné d'un véhicule pour en remplir un autre.
-- (2026-12-25, recommandation adoptée par défaut, révisable) En beta 1, d'abord les **épaves** : elles encombrent les routes, se dégagent et font des barricades, mais ne roulent plus ([SYSTEMES](../../systemes/SYSTEMES.md#véhicules)). Pas encore : les véhicules qu'on remet en route.
+- (2026-12-25, recommandation adoptée par défaut, révisable) En beta 1, d'abord les **épaves** : elles encombrent les routes, se dégagent et font des barricades, mais ne roulent plus ([SYSTEMES](../../systemes/SYSTEMES.md#véhicules)).
+- (2026-12-25, recommandation adoptée par défaut, révisable) Une petite part des épaves au bord des routes se **remet en route**, par toute unité à pied, dans l'état où on la trouve ([SYSTEMES](../../systemes/SYSTEMES.md#véhicules)). Onze modèles en beta 1 : citadine, berline, break, SUV, fourgonnette, fourgon, camion porteur, semi-remorque, camion-citerne, bus et car. Pas encore : motos, engins agricoles et de chantier.
+- (2026-12-25, recommandation adoptée par défaut, révisable) Un véhicule civil n'a pas d'équipage : un de ses passagers le conduit. Vide, il reste où il est.
