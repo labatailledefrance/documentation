@@ -19,7 +19,7 @@ Bâtisseurs possibles : [sapeurs](../units/infanterie/sapeur.md), engins du gén
 | Talus / merlon | Terre, prise sur place | EGAME, EBG (seuls) | Moyen | Souvent combiné au fossé ; coupe la vue. Modifie le relief (B-05). |
 | Comblement de cratère | Terre | EGAME, EBG, sapeurs, ouvriers | Faible | Rouvre une chaussée ou une piste coupée par un cratère (B-05). |
 | Réparation de voie ferrée | Acier, matériaux de construction | Régiment de chemin de fer seul | Moyen | Se pose sur la coupure ; rouvre la voie et comble son cratère (B-05, 2026-12-25). |
-| Barricade d'épaves | Véhicules épaves | EBG, dépanneurs | Faible | Utilise les épaves des routes. |
+| Barricade d'épaves | Véhicules épaves | EBG, dépanneurs | Faible | Les épaves dégagées des routes, bout à bout, sur deux hauteurs : basse, on tire par-dessus ; haute, elle coupe la vue. Reprise, elle rend ses épaves. |
 | Champ de mines / pièges | Mines et pièges, explosifs | Sapeurs | Moyen | Usage unique. |
 | Poste de tir surélevé / tour de guet | Bois ou acier | Sapeurs, ouvriers | Moyen | Améliore la vue des tireurs. |
 | Éclairage de périmètre | Projecteurs, électricité | Ouvriers (électriciens) | Moyen | Consomme de l'énergie. |
@@ -33,7 +33,7 @@ Bâtisseurs possibles : [sapeurs](../units/infanterie/sapeur.md), engins du gén
 | Réparation de route ou de pont | Matériaux de construction | Ouvriers, engins | Variable | Rouvre un axe logistique. |
 | Déblaiement | — | EBG, EGAME, sapeurs, ouvriers | Moyen | Posé sur les gravats d'un bâtiment effondré ou sur des arbres abattus, seul ou en ligne pour ouvrir un passage ; rend le sol nu et rouvre la route qu'ils coupaient. |
 | Reconstruction de mairie | Matériaux de construction, bois, acier | Sapeurs, ouvriers | Élevé | Posée devant la porte d'une [mairie](../locations/mairies.md) brûlée ou effondrée : seul bâtiment qui se relève, à l'identique, avec son stock. |
-| Déblaiement d'itinéraire | — | EBG, EGAME, dépanneurs | Moyen | Dégage les épaves. |
+| Déblaiement d'itinéraire | — | EBG, EGAME, dépanneurs (seuls) | Moyen | Posé sur les épaves d'une route, une à une ou en ligne ; rouvre la route qu'elles barraient et les laisse au sol, de quoi faire une barricade ([B-05](../../OPEN-PROBLEMS.md#b-05--destructions-et-modifications-du-terrain)). |
 | Zone de poser hélicoptère | Balisage | Sapeurs | Faible | Doit être sécurisée. |
 | Piste sommaire | Terre compactée, matériaux | Engins, ouvriers | Élevé | Pour A400M et C-130. |
 

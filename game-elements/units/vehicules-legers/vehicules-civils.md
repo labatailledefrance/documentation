@@ -48,3 +48,4 @@ Chaque occupant est un soldat ou un civil individuel, commandable une fois desce
 
 - Chaque véhicule trouvé a un état : batterie à plat, réservoir vide ou partiellement plein, clés absentes, dégâts. Il peut falloir le remettre en état avant de l'utiliser.
 - Le carburant ne peut pas être siphonné d'un véhicule pour en remplir un autre.
+- (2026-12-25, recommandation adoptée par défaut, révisable) En beta 1, d'abord les **épaves** : elles encombrent les routes, se dégagent et font des barricades, mais ne roulent plus ([SYSTEMES](../../systemes/SYSTEMES.md#véhicules)). Pas encore : les véhicules qu'on remet en route.
