@@ -58,6 +58,6 @@ Chaque occupant est un soldat individuel, commandable une fois descendu (à bord
 
 ## Décisions
 
-- Les passagers peuvent tirer depuis l'intérieur, par les trappes.
+- Les passagers peuvent tirer depuis l'intérieur, par les trappes. (2026-12-25, recommandation adoptée par défaut, révisable) En jeu pour la version VTT : une partie d'entre eux seulement, autant que de trappes (nombre à vérifier, dans le catalogue), avec leurs armes à balles ([SYSTEMES](../../systemes/SYSTEMES.md#véhicules)).
 - Beta 1 (2026-12-01) : tourelleau simulé : mitrailleuse de 12,7 pour la version VTT, de 7,62 pour les autres ; le mortier de la version MEPAC viendra avec les tirs indirects. Dotations à vérifier, dans le catalogue.
 - (2026-12-14) SCORPION, détection de départs de coups et brouilleur : **aucun effet en jeu** dans la beta 1 ([UNITS](../UNITS.md#équipements-sans-effet-en-beta-1)).

@@ -26,9 +26,9 @@ Les quantités et les taux de consommation seront définis dans le mod `base`, e
 | **F-34** | Véhicules terrestres, aéronefs de l'armée de Terre et de l'armée de l'Air | Kérosène militaire (équivalent JP-8). Carburant unique terre-air. |
 | **F-44** | Aéronefs embarqués (Rafale M, hélicoptères de la Marine) | Kérosène à point éclair élevé (équivalent JP-5), exigé à bord des navires. En beta 1, la soute d'aviation des PHA porte du F-34, celui des hélicoptères de l'armée de Terre. |
 | **F-76** | Navires à propulsion classique | Gazole marine ; produit par les raffineries, livré aussi en outre-mer avec les importations. |
-| **Gazole routier** | Véhicules civils, groupes électrogènes (dont ceux du CTM de Rosnay, des hôpitaux, des usines, des raffineries et des usines d'eau potable hors région alimentée, et des centrales à redémarrer) | Stocks civils récupérables dans les stations et les dépôts. Utilisable en dépannage par certains véhicules militaires. |
+| **Gazole routier** | Véhicules civils, engins de pompiers (F-34 à défaut), groupes électrogènes (dont ceux du CTM de Rosnay, des hôpitaux, des usines, des raffineries et des usines d'eau potable hors région alimentée, et des centrales à redémarrer) | Stocks civils récupérables dans les stations et les dépôts. Utilisable en dépannage par certains véhicules militaires : véhicules légers, camions, dépanneurs à roues. Ils n'en prennent que là où le F-34 manque ; les blindés n'en prennent pas (2026-12-25). |
 | **Essence** | Motos, quads, petits moteurs, engins civils, voitures récupérées | Également matière première des armes incendiaires improvisées. |
-| **Jet A-1** | Aviation civile, Canadair | Proche du F-34 ; stocks dans les aéroports civils. |
+| **Jet A-1** | Aviation civile, Canadair | Proche du F-34 ; stocks dans les aéroports civils. Les bombardiers d'eau (Canadair, Dash 8) en prennent là où le F-34 manque (2026-12-25). |
 | **Combustible nucléaire** | Charles de Gaulle, SNA | Rechargement très rare, hors logistique courante. |
 
 ## Énergie
