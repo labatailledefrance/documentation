@@ -49,7 +49,7 @@ Chaque occupant est un soldat individuel, commandable une fois descendu (à bord
 ## Interactions
 
 - Dépanne : chars, engins du génie, tous véhicules lourds. Le DCL remorque tout ; un dépanneur à roues, tout sauf les chenillés lourds.
-- Dégage les épaves d'une route : une épave remorquée ne se répare pas, on la laisse où l'on veut.
+- Dégage les épaves d'une route et en fait des barricades : il compte pour autant de bâtisseurs, comme un engin du génie ([CONSTRUCTIONS](../../constructions/CONSTRUCTIONS.md#franchissement-et-circulation)). Une épave ne se répare pas.
 - Économise le carburant et l'usure des chenilles sur les longs trajets.
 
 ## Face aux zombies

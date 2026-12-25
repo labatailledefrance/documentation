@@ -232,7 +232,7 @@ Chaque construction a une barre de vie : prévoir un état **endommagé** si le 
 | Point de traitement de l'eau | 3 | Modélisé, comme les barbelés ; intégré ; dimensions à vérifier |
 | Fosse commune | 3 | Modélisée, comme les barbelés ; intégrée |
 | Site d'incinération (incinérateur) | 2 | Modélisé par le projet (CC-BY-SA-4.0, [blender/constructions.py](https://github.com/labatailledefrance/beta1-assets/blob/main/blender/constructions.py), écrit par une IA, sans source tierce, 2026-12-23 ; intégré) : incinérateur à rideau d'air |
-| Barricade d'épaves | 2 | Épaves des véhicules civils (section 3), modélisées ; la barricade elle-même reste à composer |
+| Barricade d'épaves | 2 | Une épave par élément (break, section 3) ; intégrée |
 | Piste sommaire (terre compactée, pour A400M et C-130) | 3 | Dalle modélisée, comme les barbelés ; intégrée |
 
 ## 7. Cargaisons et objets
