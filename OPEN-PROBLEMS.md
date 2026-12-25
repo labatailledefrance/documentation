@@ -675,7 +675,8 @@ Principe général proposé : **ne simuler finement que là où ça compte**, et
 - **Décision** (2026-12-25, beta 1, recommandations adoptées par défaut, révisables) : un cratère est gardé et envoyé comme une **recette**, son centre et son rayon, pas comme des nœuds de relief : sa forme (profondeur, bourrelet) vient de règles du catalogue, par le même code au serveur et au client. Une bombe pèse ainsi quelques octets, et une tile pilonnée reste légère. Les fossés et talus, dont la forme est libre, resteront des différences de nœuds.
 - **Décision** (2026-12-25, beta 1, recommandations adoptées par défaut, révisables) : la **grille de 2 m ne change pas** sous un cratère : piétons, chenillés et zombies le traversent. Un véhicule **à roues** le contourne hors des routes, comme un obstacle ; sur une route, il passe à côté s'il a la place, sinon la route lui est coupée. **Rien ne se bâtit** sur un cratère, sauf son comblement ; ce qui se pose par-dessus (réparation d'un pont) n'est pas gêné.
 - **Décision** (2026-12-25, beta 1, recommandations adoptées par défaut, révisables ; [C-09](#c-09--routes-et-ponts-à-lécran)) : **à l'écran**, le relief proche se creuse et la terre y est à nu, la chaussée disparaît au-dessus du trou, et un pont détruit perd une **travée au milieu** de son tablier (une part de sa longueur, bornée), le reste restant debout sur ses piles. De loin, ce sont les marques de la couche « Coupures » qui les montrent ([C-02](#c-02--niveaux-de-vue)).
-- **Constat** (beta 1, 2026-12-25) : les cratères et les ponts touchés étaient envoyés aux clients depuis la remise en état, sans que le client les lise : ni marque, ni aspect. Restent : les fossés et talus du génie, les voies ferrées coupées (avec les trains), et le relief des cratères vu de loin.
+- **Constat** (beta 1, 2026-12-25) : les cratères et les ponts touchés étaient envoyés aux clients depuis la remise en état, sans que le client les lise : ni marque, ni aspect. Restent : les fossés et talus du génie, et le relief des cratères vu de loin.
+- **Décision** (2026-12-25, recommandations adoptées par défaut, révisables) : une **voie ferrée coupée** par un cratère se répare par un **chantier** posé sur la coupure, à part du comblement ordinaire : seul le régiment de chemin de fer le bâtit, avec de l'acier et du ballast. Achevé, il comble aussi le cratère. Un cratère comblé par le génie ordinaire ne rouvre pas la voie. Une voie en tunnel ou sur un pont n'est pas coupée par le souffle.
 - **Statut** : Décidé (2026-11-27 ; ordre de la remise en état, 2026-12-21 ; 2026-12-22 ; cratères en recettes, 2026-12-25) ; remise en état codée côté serveur avant les routes de [C-09](#c-09--routes-et-ponts-à-lécran) ; cases d'eau sous les ponts détruits codées (2026-12-22) ; cratères et ponts détruits à l'écran (2026-12-25).
 
 ### B-06 — Licences des données
@@ -957,7 +958,11 @@ Principe général proposé : **ne simuler finement que là où ça compte**, et
   - **embarquer** : un clic droit sur lui y envoie les unités choisies, **véhicules compris**, ceux-ci avec leurs passagers ; elles vont au port et montent à bord à son **débit** (dix fois moindre dans un petit port), tant qu'il y a de la place ; un véhicule attelé attend d'être dételé ;
   - **débarquer** : l'ordre Débarquer donné au navire met à terre, au même débit, tous ceux qu'il porte, formation par formation, sur la terre ferme au plus près du port ; hors d'un port, il garde son sens : mettre les engins à l'eau ;
   - le jeu dit pourquoi on ne monte pas à bord : navire en route, hors d'un port, port sans garnison, plus de place.
-- **Statut** : Décidé (2026-11-27 ; fret aérien, 2026-12-04 ; largage de fret, 2026-12-08 ; approvisionnement des chantiers, 2026-12-13 ; navette de débarquement et navette de largage, 2026-12-15 ; fret maritime, embarquement et débarquement au port, 2026-12-25).
+- **Décision** (2026-12-25, recommandations adoptées par défaut, révisables) : les **trains** ([fiche](game-elements/units/vehicules-lourds/trains.md)) reprennent les règles des ports :
+  - le joueur désigne une **gare**, jamais un point de la voie ; l'itinéraire est calculé sur le réseau ferré national, à travers les seules régions alimentées et les voies sans coupure ;
+  - l'ordre de **fret** est celui des navires, de [gare](game-elements/locations/gares.md) en gare, une fois ou en navette ; un même ordre ne mêle pas navires et trains ;
+  - **monter à bord et descendre** se fait dans une gare tenue, comme dans un port tenu.
+- **Statut** : Décidé (2026-11-27 ; fret aérien, 2026-12-04 ; largage de fret, 2026-12-08 ; approvisionnement des chantiers, 2026-12-13 ; navette de débarquement et navette de largage, 2026-12-15 ; fret maritime, embarquement et débarquement au port, trains, 2026-12-25).
 
 ### D-04 — Alertes et information
 
@@ -1304,7 +1309,7 @@ Principe général proposé : **ne simuler finement que là où ça compte**, et
 - **Décision** (2026-11-27, recommandation adoptée par défaut, révisable) : dans une région éteinte, un hôpital, une usine, une raffinerie ou une usine d'eau potable peut tourner sur **groupes électrogènes** (Gazole routier), comme le CTM de Rosnay. Une usine d'eau potable dessert un découpage de Voronoï fixe, comme une centrale ; l'outre-mer a l'eau potable d'office.
 - **Décision** (2026-12-25, recommandations adoptées par défaut, révisables) : **redémarrer** une centrale tenue consomme peu à peu le Gazole routier des dépôts et des véhicules logistiques de son emprise. L'avancement suit ce qui a été **livré** : sans gazole ou sans garnison, il s'arrête, et rien n'est perdu. En marche, la centrale n'a plus besoin de personne.
 - **Décision** (2026-12-25, recommandations adoptées par défaut, révisables) : dans une région éteinte, un lieu tenu passe **de lui-même** sur ses groupes électrogènes s'il a du Gazole routier à portée ; à sec, il ne rend plus son service et une **alerte** le dit. La région d'un lieu est celle de la commune dont la mairie est la plus proche.
-- **Statut** : Décidé ; codé en beta 1 (centrales, barrages, hôpitaux, eau potable, CTM, usines, raffineries) ; restent la recharge des batteries et la traction des trains.
+- **Statut** : Décidé ; codé en beta 1 (centrales, barrages, hôpitaux, eau potable, CTM, usines, raffineries, traction des trains) ; reste la recharge des batteries.
 
 ### G-05 — Effets des armes nucléaires
 

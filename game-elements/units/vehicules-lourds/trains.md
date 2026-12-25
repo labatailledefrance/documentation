@@ -63,6 +63,14 @@ Chaque occupant est un individu commandable une fois descendu.
 - Au début de la partie, chaque gare a une chance sur cinq d'avoir un train.
 - (abandonnée) Voie obstruée ou coupée : le génie la dégage ou la répare.
 - Voie obstruée ou coupée : seul le **régiment de chemin de fer** la dégage ou la répare (2026-11-29, [G-06](../../../OPEN-PROBLEMS.md#g-06--état-initial-du-monde)).
+- (2026-12-25, recommandations adoptées par défaut, révisables) **Conduite** :
+  - il roule dès qu'une personne à pied et valide est à bord ; personne à désigner ;
+  - il **attend** quand il lui manque un conducteur, du courant ou une voie libre, le dit, et **repart seul** quand cela revient ; une alerte prévient quand il s'arrête en route ;
+  - il roule dans les **deux sens**, la locomotive tire ou pousse ; un nouvel ordre le fait d'abord stopper ;
+  - deux trains ne se gênent pas : pas de signalisation ni d'attente sur une voie occupée.
+- (2026-12-25, recommandations adoptées par défaut, révisables) **Hors d'une gare tenue**, seuls ceux qui sont à pied descendent, jamais sur un pont ni dans un tunnel ; personne n'y monte, et les véhicules restent sur leurs wagons.
+- (2026-12-25, recommandations adoptées par défaut, révisables) **Souffle** : le train a une seule barre de vie, wagons compris ; immobilisé, il ne roule plus ; détruit, il reste en épave sur la voie, son fret perdu. En **tunnel**, il est à l'abri.
+- (2026-12-25, recommandation adoptée par défaut, révisable) Un train est toujours visible sur la carte, comme un navire.
 
 ## Questions ouvertes
 
