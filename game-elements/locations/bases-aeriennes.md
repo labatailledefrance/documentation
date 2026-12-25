@@ -76,6 +76,9 @@
   - **Pas de déroutement automatique** (le serveur ne connaît que les pistes des tiles actives) : une alerte commune ([D-04](../../OPEN-PROBLEMS.md#d-04--alertes-et-information)) signale un avion qui attend une piste bloquée ; à sec, panne sèche.
   - **Scénario** : un avion posé par le scénario prend l'emplacement libre de son gabarit le plus proche de sa position ; sans emplacement libre de son gabarit, le scénario est refusé au démarrage, comme une construction sur une case occupée ([FOB Ouessant](fob-ouessant.md)).
 
+- **Sans garnison**, une base refuse l'ordre « se poser » et ses stocks sont fermés. Un avion déjà parti rentre toujours à la sienne : on ne perd pas un avion parce que la garde a reculé pendant son vol (2026-12-25, recommandation adoptée par défaut, révisable).
+- L'aérodrome d'Ouessant a sa garnison du génie dès le départ (2026-12-25, recommandation adoptée par défaut, révisable).
+
 ## Questions ouvertes
 
 - Aucune pour l'instant.

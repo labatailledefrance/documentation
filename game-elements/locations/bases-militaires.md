@@ -86,6 +86,7 @@ Restent à recenser : les unités de la sécurité civile (UIISC 1, 5 et 7), les
 - Les unités, [forces spéciales](../units/infanterie/forces-speciales.md) comprises, se forment dans un **camp d'entraînement** tenu (2026-11-29).
 - Les camps d'entraînement sont des bases comme les autres (2026-11-27, recommandation adoptée par défaut, révisable).
 - On s'instruit dans le quartier du camp et ses abords, pas dans tout le terrain de manœuvre (2026-12-25, recommandation adoptée par défaut, révisable). Camps ouverts à l'instruction en beta 1 : Coëtquidan, Canjuers, Suippes, Mailly et Mourmelon.
+- Une base navale est tenue par la seule brigade portuaire, un camp ou un quartier par le génie ; sans garnison, leurs stocks sont fermés (2026-12-25, recommandation adoptée par défaut, révisable).
 
 ## Questions ouvertes
 

@@ -30,6 +30,8 @@
 - Le personnel de santé est une compétence de militaires ou d'ouvriers, pas une ressource à part (2026-11-27, recommandation adoptée par défaut, révisable).
 - Groupes électrogènes possibles dans une région éteinte (2026-11-27, recommandation adoptée par défaut, révisable).
 
+- Le **personnel** fait la capacité : un hôpital tenu n'ouvre que les lits dont ses infirmiers présents peuvent s'occuper, jusqu'à la limite du catalogue. Les hôpitaux d'outre-mer ont le leur. Électricité, eau et sang ne sont pas encore demandés (2026-12-25, recommandations adoptées par défaut, révisables).
+
 ## Questions ouvertes
 
 - Aucune pour l'instant.
