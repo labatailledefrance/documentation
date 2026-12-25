@@ -33,7 +33,8 @@
 
 ## Décisions
 
-- La mort d'un civil à proximité d'une unité fait baisser le moral de cette unité.
+- La mort d'un civil à proximité d'une unité fait baisser le moral de cette unité, bien moins que celle d'un camarade.
+- Les survivants d'une [poche](../../locations/survivants.md) deviennent des civils dès que sa porte s'ouvre, là où ils sont.
 - Les blessés de guerre installés dans une colonie consomment comme des colons, sans agir sur leur moral ni leur usure ; ils peuvent être rapatriés en outre-mer ([A-18](../../../OPEN-PROBLEMS.md#a-18--chaîne-sanitaire--blessures-et-usure)).
 - Le coût réel d'un sacrifice est la perte de main-d'œuvre.
 - La légitimité politique n'est pas simulée.

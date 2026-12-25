@@ -7,8 +7,12 @@ Liste des rares poches isolées de survivants en métropole au début de la part
 - Chaque poche compte **moins de 1 000 personnes**.
 - Les poches sont **rares** et **connues dès le début** de la partie.
 - Une fois secourus, les survivants deviennent des [civils](../units/soutien/civils.md), au même titre que les colons.
-- Une poche non secourue peut tomber comme une colonie : la chute est émergente (règles normales d'infection).
-- Une poche est **simulée comme une colonie** : son stock est dans son bâtiment, comme un dépôt ; elle le consomme ; à épuisement, ses survivants tentent une sortie : ils deviennent des [civils](../units/soutien/civils.md) simulés, qui tombent ou survivent par les règles normales (on peut encore en sauver).
+- **Retranchée**, une poche vit sur le stock de son bâtiment : sa **durée de résistance**, c'est ce stock, divisé par ce que mangent et boivent ses survivants. La porte est close, et les zombies ne savent pas qu'il y a quelqu'un : ils n'y viennent pas.
+- **Secourue** : n'importe quelle unité arrive à la porte, et le lieu est **tenu** (aucun zombie autour). Pas d'ordre propre : on envoie l'unité sur place, comme ailleurs.
+- **Sortie** : le stock épuisé, ou leur bâtiment en feu, les survivants ouvrent d'eux-mêmes. Une alerte, **« survivants à bout de vivres »**, le dit un jour à l'avance.
+- **Ouverte**, d'une façon ou de l'autre, une poche est **une colonie comme une autre**, dans son bâtiment : la mairie de la commune la nourrit si elle est reprise, les zombies y viennent, et sa chute est émergente (règles normales d'infection) ; on peut encore les sauver. Ce qui reste de leur stock est laissé devant la porte, dans un dépôt au sol.
+- **Perdue** : leur bâtiment s'effondre, ou il n'y a plus personne.
+- **Sur la carte**, sous le nom de la poche : combien ils sont et pour combien de temps ils ont des vivres, ou ce qu'ils sont devenus.
 - **Une quinzaine** de poches en métropole, sur des sites plausibles (forts, îles, citadelles, prisons, bases militaires, monastères, phares), **dispersées** sur tout le territoire, dont plusieurs loin de la Bretagne.
 - Chaque poche a une **durée de résistance** qualitative (courte, moyenne, longue) ; la liste est dans le scénario du mod `base`, posée avec l'éditeur de scénario.
 
@@ -33,6 +37,7 @@ Les douze autres poches restent à choisir. Effectifs, ressources et durées de 
 - (2026-11-29) Trois premières poches : **Mont-Saint-Michel**, **château de Chambord**, **Cité de Carcassonne** (le « château de Carcassonne » : la Cité et son château comtal). Effectif, ressources et résistance de chacune : recommandation adoptée par défaut, révisable.
 - (2026-12-03) Les poches se posent avec l'**éditeur de scénario** ([G-06](../../OPEN-PROBLEMS.md#g-06--état-initial-du-monde)), **après les constructions**, **sur un bâtiment** de la BD TOPO : son identifiant porte le stock de la poche.
 - (2026-12-03) Les poches sont **retirées de la chaîne de données** (qui ignore les mods) : le serveur les envoie au client au handshake, d'après le scénario, comme la FOB Ouessant ([C-02](../../OPEN-PROBLEMS.md#c-02--niveaux-de-vue)).
+- (2026-12-25, recommandations adoptées par défaut, révisables) Une poche fermée est **ignorée des zombies** et tient tant que dure son stock ; elle s'ouvre à la première unité qui atteint sa porte dans un lieu tenu, ou d'elle-même quand le stock est épuisé ou que le bâtiment brûle ([A-10](../../OPEN-PROBLEMS.md#a-10--population-civile)).
 
 ## Questions ouvertes
 
