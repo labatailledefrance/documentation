@@ -19,7 +19,9 @@ L'équipage n'est pas commandable à bord.
 ## Ordres possibles
 
 - Trajet par waypoints.
-- Rendez-vous de ravitaillement avec un ou plusieurs navires.
+- Patrouille stationnaire (hippodrome).
+- Fret : charger dans un port tenu, décharger dans un autre.
+- Ravitailler un navire ne demande pas d'ordre : il suffit qu'il soit à portée.
 
 ## Armement
 
@@ -43,7 +45,7 @@ L'équipage n'est pas commandable à bord.
 ## Interactions
 
 - Ravitaille : [Charles de Gaulle](charles-de-gaulle.md), [PHA](pha-mistral.md), [FREMM](fremm.md), [FDI](fdi.md).
-- Doit lui-même se recharger dans un port ami ou auprès d'un dépôt.
+- Doit lui-même recharger ses cales dans un port tenu.
 
 ## Face aux zombies
 
@@ -52,3 +54,5 @@ L'équipage n'est pas commandable à bord.
 ## Décisions
 
 - Les pétroliers-ravitailleurs sont des unités à part entière.
+- (2026-12-25, recommandations adoptées par défaut, révisables) **Ravitaillement à la mer** : tout navire à sa portée fait son plein dans ses cales, sans ordre, l'un et l'autre en marche ou non : carburant, obus de canon, munitions et carburant d'aviation. Ses propres réservoirs sont à part ; il les remplit lui aussi de ses cales. Pas de ravitaillement en haute mer, qui n'est pas simulée ([G-01](../../../OPEN-PROBLEMS.md#g-01--frontières-avec-les-zones-non-simulées)).
+- (2026-12-25, recommandation adoptée par défaut, révisable) Le **Jacques Chevallier** est au mouillage avec la force d'invasion, cales pleines : F-76, F-44, F-34, obus de 76 mm, munitions d'aviation. Pièces détachées, vivres et eau potable viendront quand les navires en consommeront.

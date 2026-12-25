@@ -18,6 +18,7 @@ L'équipage n'est pas commandable à bord. Les troupes embarquées redeviennent 
 - Trajet par waypoints.
 - Patrouille stationnaire (zone de mouillage, hippodrome).
 - Débarquer : mettre ses engins à l'eau. **Navette** : les mettre à l'eau et débarquer ses unités, puis ses stocks, sur une grève ([engins de débarquement](engins-de-debarquement.md)).
+- Fret : charger dans un port tenu, décharger dans un autre, une fois ou en navette.
 
 ## Armement
 
@@ -53,6 +54,8 @@ L'équipage n'est pas commandable à bord. Les troupes embarquées redeviennent 
 ## Décisions
 
 - Le joueur voit et gère en détail la cargaison embarquée.
+- (2026-12-25, recommandation adoptée par défaut, révisable) Il a des **cales** : il porte aussi du fret d'un port à un autre, bien moins qu'un roulier ([D-03](../../../OPEN-PROBLEMS.md#d-03--logistique-automatisée)).
+- (2026-12-25, recommandations adoptées par défaut, révisables) Il fait son plein de F-76 et recomplète sa soute d'aviation sans ordre, dans un port tenu ou à portée d'un [BRF](brf.md) ; ses engins de débarquement prennent le leur dans ses réservoirs ([G-01](../../../OPEN-PROBLEMS.md#g-01--frontières-avec-les-zones-non-simulées)).
 - (2026-12-08, opération Roscanvel) Premier navire simulé avec le Charles de Gaulle : il porte des **EDA-R** et les met à l'eau au large d'une plage ([engins de débarquement](engins-de-debarquement.md)).
 - (2026-12-15) Les trois PHA sont en mer d'Iroise au départ, entre Brest et Ouessant, la première vague à bord ; au radier, deux EDA-R ou quatre EDA-S. Son panneau nomme les formations qu'il porte, et des engins en navette le vident ([G-06](../../../OPEN-PROBLEMS.md#g-06--état-initial-du-monde)).
 - (2026-12-15, demande de l'utilisateur ; détail : recommandations adoptées par défaut, révisables) **Pont d'envol** : un clic droit sur le navire avec des hélicoptères choisis les y envoie. Chacun réserve un **spot libre**, s'y pose même si le navire est **en marche**, et le suit ; pont plein, il attend à côté, en vol. Posé, il refait seul son **plein** et ses **munitions** dans la **soute d'aviation** du navire, séparée des stocks que les navettes débarquent ; **débarquer** fait passer ses passagers à bord du navire. En patrouille, un hélicoptère à sa réserve de carburant, ou à court de munitions, rentre au plus proche, dépôt ou pont. Reste : embarquer les troupes du navire dans un hélicoptère posé sur son pont, et les hélicoptères embarqués au départ.

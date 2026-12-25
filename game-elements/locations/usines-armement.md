@@ -31,9 +31,19 @@ Restent à recenser : Thales (optronique, radars, munitions de TDA), Safran (mot
 
 ## Rôle en jeu
 
-- Une usine remise en service **produit** ce que son site fabriquait, à partir de matières premières ([RESOURCES.md](../resources/RESOURCES.md#matières-premières-et-production)). Les chaînes de production sont à détailler.
-- Elle consomme de l'**Électricité** et de la main-d'œuvre qualifiée (ouvriers). Dans une région éteinte, elle peut tourner sur **groupes électrogènes**, alimentés en **Gazole routier**, comme le [CTM de Rosnay](ctm-rosnay.md).
-- Une usine de blindés, de navires ou d'aéronefs produit de **nouvelles unités** ; leur équipage est pris dans la main-d'œuvre.
+- Une usine remise en service **produit** ce que son site fabriquait, à partir de matières premières ([RESOURCES.md](../resources/RESOURCES.md#matières-premières-et-production)). Elle travaille **lot après lot**, une recette à la fois, choisie par n'importe quel joueur dans l'affichage Logistique ; matières et produits passent par ses dépôts ([A-09](../../OPEN-PROBLEMS.md#a-09--logistique-et-production)).
+- **Ce que fait chaque famille** en beta 1 (2026-12-25, recommandation adoptée par défaut, révisable) :
+
+| Famille | Sites | Fabrique |
+|---|---|---|
+| Munitions | KNDS La Chapelle-Saint-Ursin et Tarbes | Laiton, cartouches (dont calibre 12), grenades, obus et mortiers explosifs |
+| Explosifs et poudres | Eurenco | Explosifs, poudres et propergols, charges propulsives |
+| Missiles | MBDA | Akeron MP, Mistral |
+| Blindés | Arquus, KNDS Roanne, Tulle et Saint-Chamond | Pièces détachées, chenilles, tubes de canon |
+| Aéronautique et navale | Dassault Aviation, Airbus Helicopters, Naval Group | Pièces détachées |
+
+- Elle consomme de l'**Électricité** et de la main-d'œuvre : les sapeurs et les ouvriers de sa garnison. Le double de l'effectif exigé la fait aller deux fois plus vite. Dans une région éteinte, elle peut tourner sur **groupes électrogènes**, alimentés en **Gazole routier**, comme le [CTM de Rosnay](ctm-rosnay.md).
+- Une usine de blindés, de navires ou d'aéronefs produit de **nouvelles unités** ; leur équipage est pris dans la main-d'œuvre. En beta 1, elle ne fait encore que des pièces.
 - **Production adaptée** : une usine peut produire autre chose que ce que son site fabriquait, **dans sa famille** de production (des munitions anti-zombies dans une usine de munitions).
 - Les composants que la France ne fabrique pas restent importés ([G-03](../../OPEN-PROBLEMS.md#g-03--importations)).
 
@@ -43,7 +53,7 @@ Restent à recenser : Thales (optronique, radars, munitions de TDA), Safran (mot
 
 ## Remise en service
 
-- Une usine est intacte mais à l'arrêt ([G-06](../../OPEN-PROBLEMS.md#g-06--état-initial-du-monde)) : elle redémarre une fois tenue, alimentée en électricité et pourvue d'ouvriers.
+- Une usine est intacte mais à l'arrêt ([G-06](../../OPEN-PROBLEMS.md#g-06--état-initial-du-monde)) : elle redémarre une fois tenue, alimentée en électricité et pourvue de matières premières. Un **reste de matières premières** et de Gazole routier y attend (2026-12-25, recommandation adoptée par défaut, révisable).
 
 ## Données
 
@@ -57,6 +67,7 @@ Restent à recenser : Thales (optronique, radars, munitions de TDA), Safran (mot
 - Les usines de blindés, de navires et d'aéronefs produisent de nouvelles unités, avec un équipage pris dans la main-d'œuvre (2026-11-27, recommandation adoptée par défaut, révisable).
 - Production adaptée dans la famille de production du site (2026-11-27, recommandation adoptée par défaut, révisable).
 - Groupes électrogènes possibles dans une région éteinte (2026-11-27, recommandation adoptée par défaut, révisable).
+- Une recette à la fois, au choix des joueurs ; la garnison est le personnel de l'usine (2026-12-25, recommandations adoptées par défaut, révisables).
 
 ## Questions ouvertes
 

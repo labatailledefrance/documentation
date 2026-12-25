@@ -25,7 +25,7 @@ Les quantités et les taux de consommation seront définis dans le mod `base`, e
 |---|---|---|
 | **F-34** | Véhicules terrestres, aéronefs de l'armée de Terre et de l'armée de l'Air | Kérosène militaire (équivalent JP-8). Carburant unique terre-air. |
 | **F-44** | Aéronefs embarqués (Rafale M, hélicoptères de la Marine) | Kérosène à point éclair élevé (équivalent JP-5), exigé à bord des navires. En beta 1, la soute d'aviation des PHA porte du F-34, celui des hélicoptères de l'armée de Terre. |
-| **F-76** | Navires à propulsion classique | Gazole marine. |
+| **F-76** | Navires à propulsion classique | Gazole marine ; produit par les raffineries, livré aussi en outre-mer avec les importations. |
 | **Gazole routier** | Véhicules civils, groupes électrogènes (dont ceux du CTM de Rosnay, des hôpitaux, des usines, des raffineries et des usines d'eau potable hors région alimentée, et des centrales à redémarrer) | Stocks civils récupérables dans les stations et les dépôts. Utilisable en dépannage par certains véhicules militaires. |
 | **Essence** | Motos, quads, petits moteurs, engins civils | Également matière première des armes incendiaires improvisées. |
 | **Jet A-1** | Aviation civile, Canadair | Proche du F-34 ; stocks dans les aéroports civils. |
@@ -149,13 +149,13 @@ Pris par les chantiers à un dépôt, ou à un véhicule logistique à l'arrêt,
 
 ## Matières premières et production
 
-Chaînes de production à détailler plus tard. Premières briques :
+Ce que prend et donne chaque lot est une donnée du mod `base` ([A-09](../../OPEN-PROBLEMS.md#a-09--logistique-et-production)). Les briques :
 
 - **Pétrole brut** → raffinage ([raffineries](../locations/raffineries.md)) → carburants.
-- **Acier**, **cuivre**, **laiton**, **plomb** → corps d'obus, douilles, balles.
+- **Acier**, **cuivre**, **laiton**, **plomb** → corps d'obus, douilles, balles. Le laiton se fait du cuivre dans une usine de munitions ; aucun site du jeu ne produit les trois autres, qui viennent avec les importations (2026-12-25, recommandation adoptée par défaut, révisable).
 - **Nitrocellulose, poudres et propergols** → charges propulsives.
 - **Explosifs** (TNT, hexogène…) → chargement des obus et des charges du génie.
-- **Produits chimiques et électronique** → fusées d'obus, munitions guidées.
+- **Produits chimiques et électronique** → explosifs, poudres, fusées d'obus, munitions guidées ; importés.
 - **Sites de production** : [usines d'armement](../locations/usines-armement.md), [raffineries](../locations/raffineries.md), arsenaux. Ils doivent être reconquis, alimentés en énergie et en main-d'œuvre.
 
 ## Main-d'œuvre

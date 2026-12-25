@@ -184,7 +184,7 @@ La politique n'est pas simulée. L'arme nucléaire est utilisable comme une arme
 - [Engins de débarquement](naval/engins-de-debarquement.md)
 - [SNA Suffren](naval/sna-suffren.md)
 - [SNLE Triomphant](naval/snle-triomphant.md)
-- Navires civils réquisitionnés (flotte de transport, navires de colons : ferries, rouliers, porte-conteneurs, pétroliers) : sans fiche, décrits dans le catalogue seulement ; le **ferry** et le **roulier** portent la force d'invasion (2026-12-15) ([G-06](../../OPEN-PROBLEMS.md#g-06--état-initial-du-monde)).
+- Navires civils réquisitionnés (flotte de transport, navires de colons : ferries, rouliers, porte-conteneurs, pétroliers) : sans fiche, décrits dans le catalogue seulement ; le **ferry** et le **roulier** portent la force d'invasion (2026-12-15) ([G-06](../../OPEN-PROBLEMS.md#g-06--état-initial-du-monde)), puis du fret d'un port à l'autre ; deux rouliers vides attendent les importations devant la Martinique et La Réunion (2026-12-25, [D-03](../../OPEN-PROBLEMS.md#d-03--logistique-automatisée)).
 - [Chasseurs de mines](naval/chasseurs-de-mines.md)
 - [Patrouilleurs et vedettes](naval/patrouilleurs.md)
 
