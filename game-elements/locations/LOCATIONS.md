@@ -64,6 +64,13 @@ Identité, Rôle en jeu, Prise de contrôle, Remise en service (s'il y a lieu), 
 - (2026-11-29) Tous les lieux répertoriés sont affichés en vue carte **et sur le globe**, un bouton par catégorie. Nouveau lieu : la **FOB Ouessant**, tenue dès le début, dans sa propre catégorie.
 - (2026-11-29) Sur le globe aussi, les **catégories denses** (mairies, gares, aérodromes, ports de plaisance) n'affichent que leurs **sites principaux** au dézoom ; certaines catégories sont **masquées par défaut** : les **mairies** (environ 35 000), les autres visibles (recommandation adoptée par défaut, révisable).
 
+- **Ce qui compte et ce qui ferme** (2026-12-25, recommandations adoptées par défaut, révisables) :
+  - comptent les personnes **à pied, aptes, dans l'emprise** du lieu : pas celles d'un véhicule, ni les blessés graves, ni les soldats en débandade. Un chef de groupe d'infanterie n'est pas du génie : il faut dix sapeurs ou ouvriers, pas un groupe de dix ;
+  - sous l'effectif, tout ferme aussitôt, **stocks compris** : rien ne se prend ni ne se dépose dans un lieu sans garnison ;
+  - l'**outre-mer** est tenu d'office par ses habitants ;
+  - la carte cerne d'un **anneau** les lieux à garder, entier quand ils sont tenus ; sous le curseur, une **bulle** dit qui il manque.
+- Les types de lieux (emprise, effectif, qui les tient) sont des objets `lieu` du mod `base` ; un grand port, une base navale et un aéroport sont reconnus à leur **nom**, en attendant que les données disent leur nature. Ont leur garnison en beta 1 : CTM, bases militaires et navales, camps, ports, aérodromes et aéroports, hôpitaux, raffineries et dépôts pétroliers. Gares, centrales, barrages, usines et eau potable l'auront avec ce qu'ils apportent (2026-12-25, recommandation adoptée par défaut, révisable).
+
 ## Questions ouvertes
 
 - Aucune pour l'instant.

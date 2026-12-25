@@ -48,6 +48,8 @@
 - Une raffinerie peut tourner sur groupes électrogènes dans une région éteinte (2026-11-27, recommandation adoptée par défaut, révisable).
 - Oléoducs (réseau TRAPIL, oléoduc de défense commune) : **absents de la beta 1**, à reprendre plus tard (2026-11-27, recommandation adoptée par défaut, révisable).
 
+- Sans garnison, les stocks d'un dépôt pétrolier ou d'une raffinerie sont fermés (2026-12-25, recommandation adoptée par défaut, révisable).
+
 ## Questions ouvertes
 
 - Aucune pour l'instant.

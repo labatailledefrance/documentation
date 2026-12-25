@@ -26,6 +26,8 @@
 
 - Les ports permettent une logistique navale.
 - Un port reconquis est un port déminé et tenu par sa garnison.
+- Des colons, désarmés, ne débarquent que dans un port **tenu et sans zombie** ; pour tout le reste, la garnison suffit. Un navire de colons attend au large que la brigade portuaire soit en place. En attendant les chasseurs de mines, le déminage n'est pas exigé (2026-12-25, recommandation adoptée par défaut, révisable).
+- À la FOB Ouessant, le Port du Stiff est tenu dès le départ par un détachement du 519e GTM (2026-12-25, recommandation adoptée par défaut, révisable).
 - Tirant d'eau, longueur des quais et marée limitent les navires qui peuvent y accoster.
 - (abandonnée) Garnison du génie : 100 (commerce, militaire), 10 (pêche, plaisance).
 - Seule la **brigade portuaire** tient un port et le fait fonctionner : garnison de 100 (commerce, militaire) ou de 10 (pêche, plaisance), de ses soldats seulement, qui ne comptent comme génie que pour les ports, base navale comprise (2026-11-29, [G-06](../../OPEN-PROBLEMS.md#g-06--état-initial-du-monde)). Un port mixte est un grand port dès qu'il a un quai de commerce ou militaire.
