@@ -19,7 +19,7 @@
 
 ## Remise en service
 
-- **Électricité** : soit la région de Rosnay est alimentée par une [CNPE](cnpe.md) ou un [barrage](barrages.md) remis en service, soit le CTM tourne sur ses groupes électrogènes, avec du **Gazole routier** livré régulièrement. En beta 1 (2026-12-18), l'électricité régionale n'est pas simulée : il émet sur ses groupes, avec du Gazole routier pris aux dépôts de son emprise, une quantité par transmission.
+- **Électricité** : soit la région de Rosnay est alimentée par une [CNPE](cnpe.md) ou un [barrage](barrages.md) remis en service, soit le CTM tourne sur ses groupes électrogènes, avec du **Gazole routier** livré régulièrement.
 - **Personnel** : la garnison du génie.
 
 ## Données
@@ -34,7 +34,8 @@
 - Plusieurs tirs en parallèle, sur plusieurs cibles.
 - Pour émettre, il lui faut du personnel du génie, civil ou militaire, et de l'électricité : celle de sa région si elle est alimentée, sinon du gazole pour ses groupes électrogènes.
 
-- (2026-12-18, recommandations adoptées par défaut, révisables) **CTM tenu** : la garnison est comptée dans une emprise autour du lieu (rayon au catalogue) ; ses **groupes électrogènes** prennent du **Gazole routier** aux dépôts de l'emprise, une quantité par transmission (au catalogue). L'électricité régionale n'étant pas encore simulée ([G-04](../../OPEN-PROBLEMS.md#g-04--énergie)), il émet toujours sur ses groupes. Le CTM doit être tenu à la demande et au vote acquis ; perdu ensuite, le tir part quand même. Le panneau Dissuasion montre sa garnison et son carburant.
+- (2026-12-18, recommandations adoptées par défaut, révisables) **CTM tenu** : la garnison est comptée dans une emprise autour du lieu (rayon au catalogue) ; le CTM doit être tenu à la demande et au vote acquis ; perdu ensuite, le tir part quand même. Le panneau Dissuasion montre sa garnison et son courant.
+- **Courant** (2026-12-25, recommandation adoptée par défaut, révisable) : la même règle que tous les lieux ([G-04](../../OPEN-PROBLEMS.md#g-04--énergie)). Dans une région éteinte, ses **groupes électrogènes** brûlent le **Gazole routier** de l'emprise tant qu'il est tenu, non plus une quantité par transmission ; sans courant, aucun tir de M51 ne se demande.
 
 ## Questions ouvertes
 
