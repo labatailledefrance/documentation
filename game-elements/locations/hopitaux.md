@@ -30,7 +30,8 @@
 - Le personnel de santé est une compétence de militaires ou d'ouvriers, pas une ressource à part (2026-11-27, recommandation adoptée par défaut, révisable).
 - Groupes électrogènes possibles dans une région éteinte (2026-11-27, recommandation adoptée par défaut, révisable).
 
-- Le **personnel** fait la capacité : un hôpital tenu n'ouvre que les lits dont ses infirmiers présents peuvent s'occuper, jusqu'à la limite du catalogue. Les hôpitaux d'outre-mer ont le leur. Eau et sang ne sont pas encore demandés (2026-12-25, recommandations adoptées par défaut, révisables).
+- Le **personnel** fait la capacité : un hôpital tenu n'ouvre que les lits dont ses infirmiers présents peuvent s'occuper, jusqu'à la limite du catalogue. Les hôpitaux d'outre-mer ont le leur (2026-12-25, recommandations adoptées par défaut, révisables).
+- **Eau et sang** : chaque opération en consomme. L'eau vient du robinet si l'usine d'eau dessert la commune, du dépôt sinon (2026-12-25, recommandations adoptées par défaut, révisables, [A-18](../../OPEN-PROBLEMS.md#a-18--chaîne-sanitaire--blessures-et-usure)).
 - **Courant** (2026-12-25, recommandation adoptée par défaut, révisable) : sans l'électricité de sa région ni gazole pour ses groupes, un hôpital n'opère plus, même tenu ([G-04](../../OPEN-PROBLEMS.md#g-04--énergie)).
 
 ## Questions ouvertes

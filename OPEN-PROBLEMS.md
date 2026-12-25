@@ -210,6 +210,10 @@ Principe général proposé : **ne simuler finement que là où ça compte**, et
   - **Réaffectation** : le poste à l'arrière d'un amputé est un type d'unité désigné par le catalogue pour son métier ; sans poste, il devient blessé de guerre.
   - **Expérience** : temps de combat, zombies abattus, travail (chantier, corps) ; elle donne de la précision, de la résistance à l'usure et du rendement au chantier.
   - **Alertes** : blessé grave, blessé psychique, débandade, relève (usure au seuil), malade sans soin, faim ou soif.
+- **Décision** (2026-12-25, recommandations adoptées par défaut, révisables) : **hôpital de bord**, **sang**, **eau** et **rapatriement** :
+  - une opération consomme aussi du **sang** et de l'**eau**, en plus des médicaments et du matériel médical ; il manque l'un d'eux : on n'opère pas. Un hôpital fixe dont l'usine d'eau dessert la commune a l'eau du robinet ([G-04](#g-04--énergie)) ;
+  - le [PHA](game-elements/units/naval/pha-mistral.md) opère **à bord** : un blessé grave qui y est monté, ou qu'un hélicoptère y a déposé, y prend un lit, avec les fournitures que porte le navire ; opéré, il garde son lit jusqu'à la fin ;
+  - un **blessé de guerre** à bord d'un navire à quai **en outre-mer** y est rapatrié **sans ordre** : il quitte la partie, et une alerte le dit. Le conduire au port et le faire monter à bord suit les ordres communs ([D-03](#d-03--logistique-automatisée)).
 - **Statut** : Décidé (principes).
 
 ### A-19 — Suivi des zombies par commune
@@ -948,7 +952,12 @@ Principe général proposé : **ne simuler finement que là où ça compte**, et
   - il prend la **même part** de chaque ressource demandée, au débit du port (dix fois moindre dans un petit port), et part **plein**, ou quand le port n'a plus rien ; déjà chargé, il commence par décharger ;
   - les stocks déchargés vont au dépôt du port ; un autre ordre met fin au fret, et la cargaison reste à bord ;
   - ni palettes, ni conteneurs à bord d'un navire pour l'instant ; sans de quoi traverser, il attend un plein au port, puis part ([G-01](#g-01--frontières-avec-les-zones-non-simulées)).
-- **Statut** : Décidé (2026-11-27 ; fret aérien, 2026-12-04 ; largage de fret, 2026-12-08 ; approvisionnement des chantiers, 2026-12-13 ; navette de débarquement et navette de largage, 2026-12-15 ; fret maritime, 2026-12-25).
+- **Décision** (2026-12-25, recommandations adoptées par défaut, révisables) : **embarquer et débarquer dans un port**, sans engin de débarquement :
+  - un navire arrêté dans un port **tenu** y est **à quai**, même s'il mouille au plus près : les quais et leur longueur ne sont pas encore simulés ;
+  - **embarquer** : un clic droit sur lui y envoie les unités choisies, **véhicules compris**, ceux-ci avec leurs passagers ; elles vont au port et montent à bord à son **débit** (dix fois moindre dans un petit port), tant qu'il y a de la place ; un véhicule attelé attend d'être dételé ;
+  - **débarquer** : l'ordre Débarquer donné au navire met à terre, au même débit, tous ceux qu'il porte, formation par formation, sur la terre ferme au plus près du port ; hors d'un port, il garde son sens : mettre les engins à l'eau ;
+  - le jeu dit pourquoi on ne monte pas à bord : navire en route, hors d'un port, port sans garnison, plus de place.
+- **Statut** : Décidé (2026-11-27 ; fret aérien, 2026-12-04 ; largage de fret, 2026-12-08 ; approvisionnement des chantiers, 2026-12-13 ; navette de débarquement et navette de largage, 2026-12-15 ; fret maritime, embarquement et débarquement au port, 2026-12-25).
 
 ### D-04 — Alertes et information
 
