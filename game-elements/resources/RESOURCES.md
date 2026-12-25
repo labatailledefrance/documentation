@@ -26,7 +26,7 @@ Les quantités et les taux de consommation seront définis dans le mod `base`, e
 | **F-34** | Véhicules terrestres, aéronefs de l'armée de Terre et de l'armée de l'Air | Kérosène militaire (équivalent JP-8). Carburant unique terre-air. |
 | **F-44** | Aéronefs embarqués (Rafale M, hélicoptères de la Marine) | Kérosène à point éclair élevé (équivalent JP-5), exigé à bord des navires. En beta 1, la soute d'aviation des PHA porte du F-34, celui des hélicoptères de l'armée de Terre. |
 | **F-76** | Navires à propulsion classique | Gazole marine ; produit par les raffineries, livré aussi en outre-mer avec les importations. |
-| **Gazole routier** | Véhicules civils, engins de pompiers (F-34 à défaut), groupes électrogènes (dont ceux du CTM de Rosnay, des hôpitaux, des usines, des raffineries et des usines d'eau potable hors région alimentée, et des centrales à redémarrer) | Stocks civils récupérables dans les stations et les dépôts. Utilisable en dépannage par certains véhicules militaires : véhicules légers, camions, dépanneurs à roues. Ils n'en prennent que là où le F-34 manque ; les blindés n'en prennent pas (2026-12-25). |
+| **Gazole routier** | Véhicules civils, engins de pompiers (F-34 à défaut), groupes électrogènes (dont ceux du CTM de Rosnay, des hôpitaux, des usines, des raffineries et des usines d'eau potable hors région alimentée, des centrales à redémarrer et ceux que bâtit une base) | Stocks civils récupérables dans les stations et les dépôts. Utilisable en dépannage par certains véhicules militaires : véhicules légers, camions, dépanneurs à roues. Ils n'en prennent que là où le F-34 manque ; les blindés n'en prennent pas (2026-12-25). |
 | **Essence** | Motos, quads, petits moteurs, engins civils, voitures récupérées | Également matière première des armes incendiaires improvisées. |
 | **Jet A-1** | Aviation civile, Canadair | Proche du F-34 ; stocks dans les aéroports civils. Les bombardiers d'eau (Canadair, Dash 8) en prennent là où le F-34 manque (2026-12-25). |
 | **Combustible nucléaire** | Charles de Gaulle, SNA | Rechargement très rare, hors logistique courante. |
@@ -34,7 +34,7 @@ Les quantités et les taux de consommation seront définis dans le mod `base`, e
 ## Énergie
 
 - **Électricité** : réseau, groupes électrogènes, centrales. Une [centrale nucléaire](../locations/cnpe.md) ou un [barrage](../locations/barrages.md) remis en service alimente sa région indéfiniment, sans approvisionnement. Pas de centrales thermiques dans le jeu. L'outre-mer a l'électricité d'office. Indispensable aux [usines d'armement](../locations/usines-armement.md), aux [raffineries](../locations/raffineries.md), aux [hôpitaux](../locations/hopitaux.md), aux [usines d'eau potable](../locations/eau-potable.md) et à la recharge des batteries.
-- **Batteries et piles** : radios, vision nocturne, drones, désignateurs laser.
+- **Batteries et piles** : radios, vision nocturne, drones, désignateurs laser. Elles se rechargent là où il y a du courant. En beta 1, l'optique de nuit des soldats en consomme ; les radios et les désignateurs, pas encore ([A-11](../../OPEN-PROBLEMS.md#a-11--météo-et-marées)).
 - **Bois** : combustible de l'incinération des corps et du chauffage.
 
 ## Munitions
@@ -107,7 +107,7 @@ Munitions absentes ou rares dans les stocks réels, que le joueur peut produire 
 ## Vivres et eau
 
 - **Rations de combat**.
-- **Vivres frais et en vrac** : cuisines de campagne, cantines des usines.
+- **Vivres frais et en vrac** : cuisines de campagne (repas chaud des soldats logés près d'un dépôt), cantines des usines.
 - **Eau potable**.
 - **Eau non potable** : lutte contre les incendies, décontamination, industrie.
 - **Retardant** : produit de lutte contre les incendies, chargé au sol (Dash 8).
