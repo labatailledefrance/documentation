@@ -33,7 +33,7 @@ Chaque membre du personnel est commandable individuellement.
 ## Interactions
 
 - Reçoit les blessés graves conduits dans son rayon (à pied, en véhicule ou en hélicoptère, avec les ordres communs) ; les [infirmiers](../infanterie/infirmier.md) les stabilisent avant.
-- Le [PHA Mistral](../naval/pha-mistral.md) dispose d'un hôpital embarqué.
+- Le [PHA Mistral](../naval/pha-mistral.md) dispose d'un hôpital embarqué, qui opère les blessés graves montés à bord.
 - Les [hôpitaux](../../locations/hopitaux.md) fixes repris opèrent aussi les blessés graves : ils valent par leur capacité, l'hôpital de campagne par sa distance au front.
 
 ## Face aux zombies
@@ -48,4 +48,4 @@ Chaque membre du personnel est commandable individuellement.
 - Un blessé grave meurt s'il n'est pas opéré à temps : l'hôpital vaut par sa **distance au front**, ce qui pousse à l'avancer, donc à le protéger et à l'approvisionner ([A-18](../../../OPEN-PROBLEMS.md#a-18--chaîne-sanitaire--blessures-et-usure)).
 - Les blessures viennent des humains et des accidents (appuis-feux trop proches, tirs amis, véhicules, chantier, corps, brûlures, effondrements pour les humains proches du bâtiment), jamais des zombies.
 - Pas d'unité de quarantaine : avec 10 secondes entre exposition et zombification, elle n'aurait aucun rôle.
-- (2026-12-05, beta 1) Il opère les blessés graves qui sont dans son rayon, autant à la fois qu'il a de **lits** (au catalogue), avec les médicaments et le matériel médical du **dépôt à portée** ; on y entre : il ne ferme pas le passage. En attendant le personnel de santé et les ouvriers, les sapeurs le bâtissent ; sans personnel simulé, il opère dès qu'il est bâti et approvisionné.
+- (2026-12-05, beta 1) Il opère les blessés graves qui sont dans son rayon, autant à la fois qu'il a de **lits** (au catalogue), avec les médicaments, le matériel médical, le sang et l'eau potable du **dépôt à portée** (sang et eau : 2026-12-25) ; on y entre : il ne ferme pas le passage. En attendant le personnel de santé et les ouvriers, les sapeurs le bâtissent ; sans personnel simulé, il opère dès qu'il est bâti et approvisionné.
