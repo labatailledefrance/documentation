@@ -59,3 +59,6 @@ L'équipage n'est pas commandable à bord.
 ## Décisions
 
 - Fiche distincte de celle des [FDI](fdi.md).
+- (2026-12-25, recommandations adoptées par défaut, révisables) **Appui-feu naval** : mission de feu au canon de 76 mm, comme l'artillerie ; elle s'arrête, tire sur la zone, et refait ses obus dans un port tenu ou d'un [BRF](brf.md) ([D-02](../../../OPEN-PROBLEMS.md#d-02--ia-des-unités-amies)). Missiles, torpilles et sonar ne sont pas simulés : aucun navire ennemi, et rien à en faire contre des zombies.
+- (2026-12-25, recommandation adoptée par défaut, révisable) Son pont d'envol reçoit un hélicoptère, qui s'y ravitaille comme sur un [PHA](pha-mistral.md) ; elle n'en a pas au départ.
+- (2026-12-25, recommandation adoptée par défaut, révisable) Une seule en jeu au départ, la **Normandie** (lutte anti-sous-marine), avec la force d'invasion.

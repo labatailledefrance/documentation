@@ -64,6 +64,7 @@ Liste vérifiée pour 2030 (2026-11-27) : aucune fermeture n'est prévue avant 2
 - Outre-mer : électricité disponible d'office.
 - Pas d'accident nucléaire : la radioactivité n'est pas simulée dans le jeu ([G-05](../../OPEN-PROBLEMS.md#g-05--effets-des-armes-nucléaires)).
 - La liste des CNPE est écrite à la main (identifiants BD TOPO), la BD TOPO ne distinguant pas les CNPE des petites centrales (P-07).
+- **Redémarrage** (2026-12-25, recommandations adoptées par défaut, révisables) : le gazole est pris aux dépôts et aux véhicules logistiques de l'emprise, et l'avancement suit ce qui a été livré ; il s'interrompt sans gazole ou sans garnison, sans rien perdre ([G-04](../../OPEN-PROBLEMS.md#g-04--énergie)). Sur la carte, un second anneau montre l'avancement ; une alerte annonce la mise en marche.
 
 ## Questions ouvertes
 

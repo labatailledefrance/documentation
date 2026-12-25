@@ -28,6 +28,7 @@
 - L'usine couvre directement le besoin des communes desservies, sans passer par la mairie (2026-11-27, recommandation adoptée par défaut, révisable).
 - Zone desservie : Voronoï fixe, comme les régions électriques (2026-11-27, recommandation adoptée par défaut, révisable).
 - Outre-mer : eau potable d'office (2026-11-27, recommandation adoptée par défaut, révisable).
+- **En service** (2026-12-25, recommandations adoptées par défaut, révisables) : une usine tenue et alimentée, par sa région ou par ses groupes, donne l'eau aux colons des communes desservies. Sa garnison est son personnel : pas d'ouvriers en plus.
 
 ## Questions ouvertes
 

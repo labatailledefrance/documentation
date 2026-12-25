@@ -47,6 +47,7 @@
 - Tout ordre de frappe visant un barrage est soumis au **vote des joueurs** ([H-04](../../OPEN-PROBLEMS.md#h-04--vote-sur-les-actions-irréversibles)) ; depuis le 2026-12-20 (recommandation de Claude adoptée, révisable), aussi tout ordre de frappe (bombe, mission de feu, arme nucléaire) dont le souffle atteindrait le seuil d'un barrage, même sans le viser ; une unité ne le vise jamais d'elle-même.
 - La rupture d'un barrage d'amont (Grandval, Bort-les-Orgues) ne rompt **pas** le barrage d'aval (Sarrans, L'Aigle) : la crue s'arrête à la retenue d'aval (2026-11-27, recommandation adoptée par défaut, révisable).
 - La liste des barrages est écrite à la main (identifiants BD TOPO), la BD TOPO classant aussi les seuils en « Barrage » (P-07).
+- **Redémarrage** (2026-12-25, recommandations adoptées par défaut, révisables) : comme une [CNPE](cnpe.md#décisions), avec moins de monde, moins de gazole et en moins de temps ; c'est le courant le plus facile à rendre. La rupture n'est pas encore jouée.
 
 ## Questions ouvertes
 
