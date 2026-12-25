@@ -17,7 +17,8 @@ Bâtisseurs possibles : [sapeurs](../units/infanterie/sapeur.md), engins du gén
 | Mur en béton préfabriqué | Blocs de béton | Engins de levage | Élevé | Durable ; nécessite des camions et une grue. |
 | Fossé | — | EGAME, EBG, ouvriers | Moyen | Canalise les hordes ; consomme du carburant pour les engins. Modifie le relief ([B-05](../../OPEN-PROBLEMS.md#b-05--destructions-et-modifications-du-terrain)). |
 | Talus / merlon | Terre | EGAME, EBG | Moyen | Souvent combiné au fossé. Modifie le relief (B-05). |
-| Comblement de cratère | Terre | EGAME, EBG, sapeurs, ouvriers ; régiment de chemin de fer seul sur une voie ferrée, avec ses propres engins | Faible | Rouvre une chaussée, une voie ferrée ou une piste coupée par un cratère (B-05). |
+| Comblement de cratère | Terre | EGAME, EBG, sapeurs, ouvriers | Faible | Rouvre une chaussée ou une piste coupée par un cratère (B-05). |
+| Réparation de voie ferrée | Acier, matériaux de construction | Régiment de chemin de fer seul | Moyen | Se pose sur la coupure ; rouvre la voie et comble son cratère (B-05, 2026-12-25). |
 | Barricade d'épaves | Véhicules épaves | EBG, dépanneurs | Faible | Utilise les épaves des routes. |
 | Champ de mines / pièges | Mines et pièges, explosifs | Sapeurs | Moyen | Usage unique. |
 | Poste de tir surélevé / tour de guet | Bois ou acier | Sapeurs, ouvriers | Moyen | Améliore la vue des tireurs. |

@@ -30,6 +30,7 @@
 - (abandonnée) Le réseau ferré est intact au début de la partie. Voies obstruées ou coupées ensuite : dégagées ou réparées par le génie.
 - Le réseau ferré est intact au début de la partie. Seul le **régiment de chemin de fer** répare les voies et rend une gare opérationnelle : garnison de 10, de ses soldats seulement, qui ne comptent comme génie que pour les gares ; il comble les cratères des voies avec ses propres engins (2026-11-29, [G-06](../../OPEN-PROBLEMS.md#g-06--état-initial-du-monde)).
 - Une gare sur cinq, tirée au hasard, a un train disponible au début de la partie.
+- (2026-12-25, recommandations adoptées par défaut, révisables) Une gare s'utilise comme un port ([D-03](../../OPEN-PROBLEMS.md#d-03--logistique-automatisée)) : à un train **arrêté** dans une gare **tenue**, on monte et on descend, véhicules compris, à un débit propre à la gare, et son fret se charge ou se décharge dans les dépôts de la gare. Une gare trop loin d'une voie où un train roule n'en reçoit pas.
 
 ## Questions ouvertes
 

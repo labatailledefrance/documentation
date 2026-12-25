@@ -69,7 +69,7 @@ Identité, Rôle en jeu, Prise de contrôle, Remise en service (s'il y a lieu), 
   - sous l'effectif, tout ferme aussitôt, **stocks compris** : rien ne se prend ni ne se dépose dans un lieu sans garnison ;
   - l'**outre-mer** est tenu d'office par ses habitants ;
   - la carte cerne d'un **anneau** les lieux à garder, entier quand ils sont tenus ; sous le curseur, une **bulle** dit qui il manque.
-- Les types de lieux (emprise, effectif, qui les tient) sont des objets `lieu` du mod `base` ; un grand port, une base navale et un aéroport sont reconnus à leur **nom**, en attendant que les données disent leur nature. Ont leur garnison en beta 1 : CTM, bases militaires et navales, camps, ports, aérodromes et aéroports, hôpitaux, raffineries et dépôts pétroliers, centrales, barrages, usines d'eau potable et usines d'armement. Les gares l'auront avec les trains (2026-12-25, recommandation adoptée par défaut, révisable).
+- Les types de lieux (emprise, effectif, qui les tient) sont des objets `lieu` du mod `base` ; un grand port, une base navale et un aéroport sont reconnus à leur **nom**, en attendant que les données disent leur nature. Ont leur garnison en beta 1 : CTM, bases militaires et navales, camps, ports, aérodromes et aéroports, hôpitaux, raffineries et dépôts pétroliers, centrales, barrages, usines d'eau potable, usines d'armement et gares (2026-12-25, recommandation adoptée par défaut, révisable).
 
 ## Questions ouvertes
 
