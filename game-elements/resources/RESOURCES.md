@@ -149,13 +149,13 @@ Pris par les chantiers à un dépôt, ou à un véhicule logistique à l'arrêt,
 
 ## Matières premières et production
 
-Chaînes de production à détailler plus tard. Premières briques :
+Ce que prend et donne chaque lot est une donnée du mod `base` ([A-09](../../OPEN-PROBLEMS.md#a-09--logistique-et-production)). Les briques :
 
 - **Pétrole brut** → raffinage ([raffineries](../locations/raffineries.md)) → carburants.
-- **Acier**, **cuivre**, **laiton**, **plomb** → corps d'obus, douilles, balles.
+- **Acier**, **cuivre**, **laiton**, **plomb** → corps d'obus, douilles, balles. Le laiton se fait du cuivre dans une usine de munitions ; aucun site du jeu ne produit les trois autres, qui viennent avec les importations (2026-12-25, recommandation adoptée par défaut, révisable).
 - **Nitrocellulose, poudres et propergols** → charges propulsives.
 - **Explosifs** (TNT, hexogène…) → chargement des obus et des charges du génie.
-- **Produits chimiques et électronique** → fusées d'obus, munitions guidées.
+- **Produits chimiques et électronique** → explosifs, poudres, fusées d'obus, munitions guidées ; importés.
 - **Sites de production** : [usines d'armement](../locations/usines-armement.md), [raffineries](../locations/raffineries.md), arsenaux. Ils doivent être reconquis, alimentés en énergie et en main-d'œuvre.
 
 ## Main-d'œuvre

@@ -376,7 +376,12 @@ Principe général proposé : **ne simuler finement que là où ça compte**, et
 - **Pistes** : regrouper les objets identiques en lots (une caisse de 1 000 cartouches, pas 1 000 objets) ; détailler à l'inspection seulement.
 - **Décision** : objets identiques regroupés en lots, avec une mécanique « emballer / déballer » : on emballe des objets en caisses, palettes ou conteneurs pour le transport, et on les déballe à l'arrivée ou pour les distribuer ; l'inspection se fait dans le panneau de cargaison ([D-05](#d-05--inspection-de-la-cargaison)). Après la beta 1 : en beta 1, lots seulement (abandonnée le 2026-12-22, voir ci-dessous).
 - **Décision** (2026-12-22) : emballer et déballer en caisses, palettes et conteneurs entre **dans la beta 1** ([D-05](#d-05--inspection-de-la-cargaison)). Les lots seuls, emballage compris dans le volume, sont l'état du jeu en attendant.
-- **Statut** : Décidé (emballage en beta 1, 2026-12-22).
+- **Décision** (2026-12-25, recommandations adoptées par défaut, révisables) : une usine ou une raffinerie **tenue et alimentée en courant** travaille **lot après lot**.
+  - Une **recette** dit ce qu'un lot prend, ce qu'il donne et combien il dure. Les recettes et les sites qui savent les faire sont des données du mod `base` ([D-06](#d-06--équilibrage)).
+  - Un site fait **une recette à la fois**, choisie par n'importe quel joueur, sans envoyer d'unité ; en changer perd le lot entamé. Une raffinerie, qui n'en a qu'une, s'y met d'elle-même.
+  - Les matières se prennent dans les dépôts et les véhicules logistiques du site **à mesure** que le lot avance ; ses produits vont au dépôt du site quand il est fini. Une matière qui manque l'arrête sans rien perdre, et une **alerte** le dit.
+  - Le **personnel** du site est sa garnison du génie, militaire ou civil : à l'effectif exigé, il va à l'allure de la recette ; au double, deux fois plus vite, comme un chantier ; au-delà, pas davantage.
+- **Statut** : Décidé ; codé en beta 1 (lots, emballage, production des usines et des raffineries) ; restent les usines qui produisent des véhicules, des navires et des aéronefs neufs, et les compétences des ouvriers.
 
 ### A-10 — Population civile
 
@@ -1255,7 +1260,8 @@ Principe général proposé : **ne simuler finement que là où ça compte**, et
 - **Décision** : la livraison par les pays étrangers **n'est pas simulée**. Les ressources importées sont ajoutées aux ressources disponibles environ **toutes les deux semaines** (réelles : le temps de jeu est le temps réel, A-02). Le joueur les achemine ensuite par ses propres navires.
 - **Décision** : les ressources importées apparaissent dans les **ports d'outre-mer**. Le joueur doit les faire traverser jusqu'en métropole.
 - **Décision** (2026-11-27) : la quantité de chaque incrément est une donnée du mod `base`, fixée en tests de jeu ([D-06](#d-06--équilibrage)).
-- **Statut** : Décidé.
+- **Décision** (2026-12-25, recommandations adoptées par défaut, révisables) : les arrivages vont au dépôt d'**un grand port par territoire** d'outre-mer (Jarry, Fort-de-France, Dégrad des Cannes, Port Est de La Réunion, Longoni, Saint-Pierre) : le premier au début de la partie, puis un **tous les quatorze jours**. Une alerte les annonce, et la carte dit quand vient le prochain. Ils apportent aussi l'**acier**, le **cuivre** et le **plomb**, qu'aucun site du jeu ne produit.
+- **Statut** : Décidé ; codé en beta 1 (arrivages) ; reste la traversée vers la métropole ([G-01](#g-01--frontières-avec-les-zones-non-simulées)).
 
 ### G-04 — Énergie
 
@@ -1268,7 +1274,7 @@ Principe général proposé : **ne simuler finement que là où ça compte**, et
 - **Décision** (2026-11-27, recommandation adoptée par défaut, révisable) : dans une région éteinte, un hôpital, une usine, une raffinerie ou une usine d'eau potable peut tourner sur **groupes électrogènes** (Gazole routier), comme le CTM de Rosnay. Une usine d'eau potable dessert un découpage de Voronoï fixe, comme une centrale ; l'outre-mer a l'eau potable d'office.
 - **Décision** (2026-12-25, recommandations adoptées par défaut, révisables) : **redémarrer** une centrale tenue consomme peu à peu le Gazole routier des dépôts et des véhicules logistiques de son emprise. L'avancement suit ce qui a été **livré** : sans gazole ou sans garnison, il s'arrête, et rien n'est perdu. En marche, la centrale n'a plus besoin de personne.
 - **Décision** (2026-12-25, recommandations adoptées par défaut, révisables) : dans une région éteinte, un lieu tenu passe **de lui-même** sur ses groupes électrogènes s'il a du Gazole routier à portée ; à sec, il ne rend plus son service et une **alerte** le dit. La région d'un lieu est celle de la commune dont la mairie est la plus proche.
-- **Statut** : Décidé ; codé en beta 1 (centrales, barrages, hôpitaux, eau potable, CTM) ; restent la recharge des batteries, les usines, les raffineries et la traction des trains.
+- **Statut** : Décidé ; codé en beta 1 (centrales, barrages, hôpitaux, eau potable, CTM, usines, raffineries) ; restent la recharge des batteries et la traction des trains.
 
 ### G-05 — Effets des armes nucléaires
 

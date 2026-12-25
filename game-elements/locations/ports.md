@@ -8,6 +8,7 @@
 ## Rôle en jeu
 
 - Un port tenu permet une **logistique navale** : déchargement des navires venus d'outre-mer (dont les importations, [G-03](../../OPEN-PROBLEMS.md#g-03--importations)) et liaisons maritimes entre ports de métropole. La force d'invasion, elle, débarque aussi sans port, par les navettes des [engins de débarquement](../units/naval/engins-de-debarquement.md) (2026-12-15).
+- **Importations** : un grand port par territoire d'outre-mer reçoit un arrivage au début de la partie, puis tous les quatorze jours ([G-03](../../OPEN-PROBLEMS.md#g-03--importations)). Tenu d'office par ses habitants, il n'attend pas de garnison (2026-12-25, recommandation adoptée par défaut, révisable).
 - Les colons débarquent par Brest, puis par tout port reconquis ([SYSTEMES.md](../systemes/SYSTEMES.md#colonisation)). Le joueur ne choisit pas le port : il montre où installer les colons, et leur navire prend le port repris le plus proche que la route relie à cet endroit (2026-12-25, [A-15](../../OPEN-PROBLEMS.md#a-15--civils-en-métropole--colonies)).
 - Le **tirant d'eau** et la **longueur des quais** limitent les navires qui peuvent y accoster, comme la longueur de piste pour les avions.
 - La **marée** limite l'accès : dans un port à marée, un navire de fort tirant d'eau n'entre ou ne sort qu'à certaines heures.
