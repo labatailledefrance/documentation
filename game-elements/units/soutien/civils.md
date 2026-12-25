@@ -22,7 +22,7 @@
 
 ## Interactions
 
-- Peuvent devenir [ouvriers](equipes-genie-civil.md) ou [miliciens](milices.md).
+- Peuvent devenir [ouvriers](equipes-genie-civil.md) ou [miliciens](milices.md) : la **mobilisation**, un ordre donné depuis la fiche de leur logement.
 - Débarqués par navire à Brest, puis dans tout port reconquis ; installés n'importe où sur le territoire reconquis ([SYSTEMES.md](../../systemes/SYSTEMES.md#colonisation)).
 - Un seul ordre, donné à leur navire : installer ses colons autour d'un point. Ils débarquent au port repris le plus proche et se logent seuls.
 
@@ -43,6 +43,7 @@
 - Une colonie peut être installée n'importe où sur le territoire reconquis, dans l'habitat encore debout, là où il n'y a pas de zombie, ni juste à côté.
 - **Privation** (2026-12-25, recommandations adoptées par défaut, révisables) : la faim et la soif ne tuent pas seules ; elles rendent malade et empêchent de guérir ([A-15](../../../OPEN-PROBLEMS.md#a-15--civils-en-métropole--colonies)).
 - **Incendie** (2026-12-25) : un logement en feu est évacué vers les logements libres les plus proches ; faute de place, ses habitants meurent avec lui.
+- **Mobilisation** (2026-12-25, recommandations adoptées par défaut, révisables) : les colons valides les plus proches du point choisi sortent de chez eux et s'y rassemblent en une formation entière, ou pas du tout ; un malade reste chez lui. Chacun garde sa faim, sa fatigue et son expérience ([A-15](../../../OPEN-PROBLEMS.md#a-15--civils-en-métropole--colonies)).
 - **Population** : pas d'âge modélisé ; ni vieillissement ni naissances.
 - **Représentation** : chaque colon a son dossier, rangé dans celui du bâtiment où il se trouve ; il ne devient une entité que dehors, sous la caméra ou dans la rue d'une tile active ([A-15](../../../OPEN-PROBLEMS.md#a-15--civils-en-métropole--colonies)).
 - **Assaut** : les occupants d'un bâtiment ne sont jamais individualisés ; le combat s'y auto-résout, munitions consommées dans le dépôt de la [mairie](../../locations/mairies.md) de la commune ; sans munitions, ils ne se battent plus ([B-02](../../../OPEN-PROBLEMS.md#b-02--génération-des-bâtiments)).
