@@ -345,7 +345,7 @@ Planches animées (flipbooks) rendues par le projet dans Blender, depuis des sim
 | Icônes des ressources (une par ressource de [RESOURCES.md](../resources/RESOURCES.md)) | 2 | À trouver |
 | Icônes des lieux (CTM, FOB, CNPE, barrage, base aérienne, aérodrome, gare, port, mairie, survivants, base et dépôt militaires, raffinerie et dépôt pétrolier, usine d'armement, hôpital, eau potable) | 2 | À trouver ; en attendant, disques de couleur dessinés par le client |
 | Symboles des couches dynamiques (coupures, ponts à charge limitée, ports minés, alertes, météo, régions électriques) | 2 | À trouver |
-| Icônes des alertes (unité attaquée, munitions basses, carburant bas, colonie menacée, pont détruit, avion qui attend une piste bloquée, chantier bloqué) et du vote | 2 | À trouver |
+| Icônes des alertes (unité attaquée, munitions basses, carburant bas, colonie menacée, colonie affamée, pont détruit, avion qui attend une piste bloquée, chantier bloqué) et du vote | 2 | À trouver |
 | Pictogrammes des chantiers bloqués (matériaux, bâtisseurs, emprise occupée), au-dessus du chantier (2026-12-13) | 2 | À trouver |
 | Curseurs | 2 | À trouver |
 

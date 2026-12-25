@@ -24,10 +24,11 @@
 
 - Peuvent devenir [ouvriers](equipes-genie-civil.md) ou [miliciens](milices.md).
 - Débarqués par navire à Brest, puis dans tout port reconquis ; installés n'importe où sur le territoire reconquis ([SYSTEMES.md](../../systemes/SYSTEMES.md#colonisation)).
+- Un seul ordre, donné à leur navire : installer ses colons autour d'un point. Ils débarquent au port repris le plus proche et se logent seuls.
 
 ## Face aux zombies
 
-- Très vulnérables.
+- Très vulnérables : un logement habité attire les zombies, et chaque colon mordu se relève devant sa porte.
 - Les sacrifier (servir d'appât, abandonner une zone) peut faire gagner du temps, mais avec un coût réel : main-d'œuvre perdue, moral des unités proches, nouveaux zombies.
 
 ## Décisions
@@ -38,7 +39,9 @@
 - La légitimité politique n'est pas simulée.
 - Les colons fournissent la main-d'œuvre de la production locale.
 - **Chute d'une colonie** : ses civils deviennent des zombies (perte totale).
-- Une colonie peut être installée n'importe où sur le territoire reconquis.
+- Une colonie peut être installée n'importe où sur le territoire reconquis, dans l'habitat encore debout, là où il n'y a pas de zombie, ni juste à côté.
+- **Privation** (2026-12-25, recommandations adoptées par défaut, révisables) : la faim et la soif ne tuent pas seules ; elles rendent malade et empêchent de guérir ([A-15](../../../OPEN-PROBLEMS.md#a-15--civils-en-métropole--colonies)).
+- **Incendie** (2026-12-25) : un logement en feu est évacué vers les logements libres les plus proches ; faute de place, ses habitants meurent avec lui.
 - **Population** : pas d'âge modélisé ; ni vieillissement ni naissances.
 - **Représentation** : chaque colon a son dossier, rangé dans celui du bâtiment où il se trouve ; il ne devient une entité que dehors, sous la caméra ou dans la rue d'une tile active ([A-15](../../../OPEN-PROBLEMS.md#a-15--civils-en-métropole--colonies)).
 - **Assaut** : les occupants d'un bâtiment ne sont jamais individualisés ; le combat s'y auto-résout, munitions consommées dans le dépôt de la [mairie](../../locations/mairies.md) de la commune ; sans munitions, ils ne se battent plus ([B-02](../../../OPEN-PROBLEMS.md#b-02--génération-des-bâtiments)).
