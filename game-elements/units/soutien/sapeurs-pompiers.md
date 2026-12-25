@@ -23,7 +23,7 @@
 ## Besoins logistiques
 
 - Eau non potable, en grande quantité : la citerne se refait comme une dotation de munitions, à un dépôt ou près d'un véhicule logistique.
-- Carburant : gazole routier — consommation : moyenne.
+- Carburant : gazole routier (F-34 en dépannage) — consommation : moyenne.
 - Santé : matériel médical.
 - Vivres : rations de combat, eau potable.
 

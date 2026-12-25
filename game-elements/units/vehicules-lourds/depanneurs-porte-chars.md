@@ -37,7 +37,7 @@ Chaque occupant est un soldat individuel, commandable une fois descendu (à bord
 
 ## Besoins logistiques
 
-- Carburant : F-34 — consommation : élevée.
+- Carburant : F-34 (gazole routier en dépannage) — consommation : élevée.
 - Maintenance : pièces détachées ; transporte aussi des pièces détachées pour les autres véhicules.
 - Vivres de l'équipage.
 
