@@ -22,7 +22,7 @@ Chaque occupant est un soldat individuel, commandable une fois descendu (à bord
 
 ## Équipement
 
-- Travures (éléments de pont) posées et récupérées par le véhicule.
+- Travures de pont, posées et récupérées par le véhicule.
 
 ## Besoins logistiques
 
@@ -44,6 +44,10 @@ Chaque occupant est un soldat individuel, commandable une fois descendu (à bord
 ## Face aux zombies
 
 - Permet de franchir une coupure, mais aussi de la refermer derrière soi ; les zombies franchissent toutefois les cours d'eau.
+
+## Décisions
+
+- **Beta 1** (2026-12-25, recommandations adoptées par défaut, révisables) : le SPRAT part avec les travures d'un pont d'assaut, qu'il pose seul, sur un chantier, comme les autres engins du génie. Le pont repose sur la terre ferme par ses deux bouts. Repris, il rend ses travures en dépôt au sol, du côté où est le SPRAT, qui les recharge par l'ordre Charger. Trois par compagnie de franchissement, aux 3e et 31e régiments du génie ; un au parc de la [FOB Ouessant](../../../locations/fob-ouessant.md) ([A-08](../../../../OPEN-PROBLEMS.md#a-08--eau-et-franchissement-des-cours-deau)).
 
 ## Questions ouvertes
 

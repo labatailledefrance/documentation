@@ -28,8 +28,8 @@ Bâtisseurs possibles : [sapeurs](../units/infanterie/sapeur.md), engins du gén
 
 | Construction | Matériaux | Bâtisseurs | Coût | Notes |
 |---|---|---|---|---|
-| Pont d'assaut | Travures | [SPRAT](../units/vehicules-lourds/genie/sprat.md) | Moyen | Pose et récupération rapides. Sur un pont détruit, il rouvre la route ; ailleurs, il crée une nouvelle traversée du réseau routier ([A-07](../../OPEN-PROBLEMS.md#a-07--recherche-de-chemin)). |
-| Pont flottant / bac | Modules flottants | [PFM](../units/vehicules-lourds/genie/pfm.md) | Élevé | Grands cours d'eau. |
+| Pont d'assaut | Travures de pont | [SPRAT](../units/vehicules-lourds/genie/sprat.md) | Moyen | Pose et récupération rapides. Ses deux bouts reposent sur la terre ferme ; il enjambe une petite rivière, un fossé, la travée d'un pont détruit. Les convois le prennent quand il raccourcit leur trajet ([A-07](../../OPEN-PROBLEMS.md#a-07--recherche-de-chemin)). |
+| Pont flottant | Modules de pont flottant | [PFM](../units/vehicules-lourds/genie/pfm.md), sapeurs | Élevé | Grands cours d'eau. Une ligne de modules tracée depuis la berge : chacun se bâtit quand celui d'avant l'est, et le pont se replie par la fin. Pas de bac. |
 | Réparation de route ou de pont | Matériaux de construction | Ouvriers, engins | Variable | Rouvre un axe logistique. |
 | Déblaiement | — | EBG, EGAME, sapeurs, ouvriers | Moyen | Posé sur les gravats d'un bâtiment effondré ou sur des arbres abattus, seul ou en ligne pour ouvrir un passage ; rend le sol nu et rouvre la route qu'ils coupaient. |
 | Reconstruction de mairie | Matériaux de construction, bois, acier | Sapeurs, ouvriers | Élevé | Posée devant la porte d'une [mairie](../locations/mairies.md) brûlée ou effondrée : seul bâtiment qui se relève, à l'identique, avec son stock. |

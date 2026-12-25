@@ -3,7 +3,7 @@
 ## Identité
 
 - Catégorie : véhicule lourd (génie) — Contrôle : [O]
-- Rôle : franchissement des grands cours d'eau par pont flottant ou bac motorisé.
+- Rôle : franchissement des grands cours d'eau par pont flottant.
 
 ## Versions
 
@@ -21,7 +21,7 @@ Chaque occupant est un soldat individuel, commandable une fois descendu (à bord
 
 ## Équipement
 
-- Modules flottants motorisés, assemblables en pont ou en bac.
+- Modules de pont flottant, motorisés, assemblables en pont ou en bac.
 - Camions porteurs.
 
 ## Besoins logistiques
@@ -44,6 +44,10 @@ Chaque occupant est un soldat individuel, commandable une fois descendu (à bord
 ## Face aux zombies
 
 - Indispensable pour faire passer les chars sur la Seine ou la Loire.
+
+## Décisions
+
+- **Beta 1** (2026-12-25, recommandations adoptées par défaut, révisables) : chaque porteur arrive avec un module. Le pont se trace en ligne depuis la berge et avance module après module ; les sapeurs y travaillent avec les PFM. Replié par la fin, il rend ses modules en dépôt au sol, à recharger. **Pas de bac.** Douze par compagnie de franchissement, aux 3e et 31e régiments du génie ; un au parc de la [FOB Ouessant](../../../locations/fob-ouessant.md) ([A-08](../../../../OPEN-PROBLEMS.md#a-08--eau-et-franchissement-des-cours-deau)).
 
 ## Questions ouvertes
 

@@ -146,6 +146,8 @@ Pris par les chantiers à un dépôt, ou à un véhicule logistique à l'arrêt,
 - **Barbelés et piquets**, **Sacs de sable** (vides, remplis sur place).
 - **Tentes et filets de camouflage** : tentes militaires et filets, montés par l'infanterie (2026-12-03).
 - **Matériaux de construction** : bois, tôles, ciment, quincaillerie (réparations, abris de fortune).
+- **Travures de pont** : éléments du pont d'assaut, portés et posés par le [SPRAT](../units/vehicules-lourds/genie/sprat.md) ; rendues entières quand on reprend le pont (2026-12-25).
+- **Modules de pont flottant** : flotteurs motorisés, portés par le [PFM](../units/vehicules-lourds/genie/pfm.md) et mis à l'eau l'un après l'autre ; rendus entiers quand on replie le pont (2026-12-25).
 
 ## Matières premières et production
 
