@@ -30,7 +30,7 @@
 ## Décisions
 
 - (2026-12-25, recommandations adoptées par défaut, révisables) Une milice sait tenir des sacs de sable, des barbelés et des tentes, comme toute l'infanterie ; elle ne remplace pas le génie. Le fusil de chasse vient avec le milicien : ce n'est pas une ressource.
-- Une milice formée peut devenir une unité régulière ; ses miliciens gardent l'expérience acquise ([A-18](../../../OPEN-PROBLEMS.md#a-18--chaîne-sanitaire--blessures-et-usure)).
+- Une milice formée dans un [camp d'entraînement](../../locations/bases-militaires.md) tenu devient une unité régulière : groupe ou section d'infanterie, sapeurs, équipe spécialisée ([G-06](../../../OPEN-PROBLEMS.md#g-06--état-initial-du-monde)) ; ses miliciens gardent l'expérience acquise ([A-18](../../../OPEN-PROBLEMS.md#a-18--chaîne-sanitaire--blessures-et-usure)).
 
 ## Questions ouvertes
 

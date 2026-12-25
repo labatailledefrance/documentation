@@ -62,6 +62,7 @@ Restent à recenser : les unités de la sécurité civile (UIISC 1, 5 et 7), les
 
 - **Stocks** : une base garde une **partie de ses stocks** d'avant l'effondrement (armes, munitions, carburant, pièces), à reprendre ([G-06](../../OPEN-PROBLEMS.md#g-06--état-initial-du-monde)). Un dépôt de munitions est le plus gros gisement de munitions de métropole au début de la partie. Niveau qualitatif dans le mod `base`.
 - **Logement** : les bâtiments d'une base logent des soldats, selon la règle commune du logement ([SYSTEMES.md](../systemes/SYSTEMES.md#colonisation)).
+- **Instruction** : dans un camp d'entraînement tenu, des miliciens deviennent soldats, et des soldats changent de métier ([G-06](../../OPEN-PROBLEMS.md#g-06--état-initial-du-monde)). Sans sa garnison, le camp n'instruit plus personne ; ce qui est appris n'est pas perdu.
 - **Atelier de maintenance** : une base reprise répare les véhicules, comme un [atelier de maintenance](../constructions/CONSTRUCTIONS.md).
 - **Bases navales** : elles ouvrent en plus la logistique navale d'un [port](ports.md) militaire. L'**Île Longue** est la base des [SNLE](../units/naval/snle-triomphant.md).
 
@@ -84,6 +85,7 @@ Restent à recenser : les unités de la sécurité civile (UIISC 1, 5 et 7), les
 - Garnison d'une base navale : brigade portuaire seule, comme un port (2026-11-29, [G-06](../../OPEN-PROBLEMS.md#g-06--état-initial-du-monde)).
 - Les unités, [forces spéciales](../units/infanterie/forces-speciales.md) comprises, se forment dans un **camp d'entraînement** tenu (2026-11-29).
 - Les camps d'entraînement sont des bases comme les autres (2026-11-27, recommandation adoptée par défaut, révisable).
+- On s'instruit dans le quartier du camp et ses abords, pas dans tout le terrain de manœuvre (2026-12-25, recommandation adoptée par défaut, révisable). Camps ouverts à l'instruction en beta 1 : Coëtquidan, Canjuers, Suippes, Mailly et Mourmelon.
 
 ## Questions ouvertes
 
