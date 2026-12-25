@@ -157,7 +157,7 @@ Décidé avec [P-06](https://github.com/labatailledefrance/prototypes/blob/main/
 - **Vitesse hors des routes revêtues** (2026-12-16, recommandation adoptée par défaut, révisable) : chemins et routes empierrées se roulent à la vitesse du type de véhicule sur ce genre de voie, pas à celle que la BD TOPO donne aux voitures. Un but enfermé (cour, recoin) est ramené au point accessible le plus proche ([A-07](../../OPEN-PROBLEMS.md#a-07--recherche-de-chemin)).
 - **Évitement** (2026-12-01, même demande) : un véhicule en marche **contourne** les véhicules arrêtés sur son chemin, par le terrain praticable, à sa vitesse hors route. Faute de passage (route barrée, point visé occupé), il s'arrête derrière la gêne et réessaie.
 - **Croisement et dépassement** (2026-12-25, recommandations adoptées par défaut, révisables) : seul, un véhicule roule au milieu de la chaussée ; il s'en écarte le temps d'une rencontre, sans ralentir.
-  - **De face**, chacun serre à droite. Celui dont la droite est prise (mur, eau, épave, véhicule arrêté) garde le milieu, et l'autre s'écarte pour deux.
+  - **De face**, chacun serre à droite. Celui dont la droite est prise (mur, eau, épave, véhicule arrêté) garde le milieu, et l'autre s'écarte pour deux. Hors des routes, deux véhicules dont les chemins sont assez loin l'un de l'autre peuvent se croiser par la gauche.
   - **Dans le même sens**, le plus rapide double par la gauche, si elle est libre et si personne n'arrive en face ; le plus lent serre à droite. Sinon, il suit. Les véhicules d'une même colonne ne se doublent pas.
   - **À un croisement**, l'un des deux laisse passer l'autre, toujours le même.
   - **À pied**, on s'écarte de quelques pas devant un véhicule en marche, puis on reprend sa route.
