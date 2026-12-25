@@ -60,7 +60,8 @@
 
 - Dans le catalogue, une configuration d'emport est un type d'aéronef (2026-12-01).
 - Scénario officiel : trois Tigre (HAP, HAD antichar, HAD Mistral) à la [FOB Ouessant](../../locations/fob-ouessant.md) (2026-12-01).
-- Beta 1 : sans armes pour l'instant (armes de bord à venir).
+- (2026-12-25, recommandations adoptées par défaut, révisables) **Canon** : il tire sans ordre, dans tout le secteur avant, sur ce que l'équipage choisit. **Roquettes et Hellfire** : seulement sur un ordre d'axe de frappe, de loin, puis l'appareil rentre se réarmer ([D-02](../../../OPEN-PROBLEMS.md#d-02--ia-des-unités-amies)). **Mistral** : sans effet en jeu, il n'y a rien à abattre.
+- (2026-12-25, recommandations adoptées par défaut, révisables) Son viseur **guide les frappes** des autres comme un [JTAC](../infanterie/operateur-radio-jtac.md).
 - (2026-12-14) Contre-mesures : **aucun effet en jeu** dans la beta 1 ([UNITS](../UNITS.md#équipements-sans-effet-en-beta-1)).
 
 ## Questions ouvertes

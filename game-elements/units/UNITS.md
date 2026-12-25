@@ -62,8 +62,8 @@ Un véhicule est un contenant : chaque membre d'équipage et chaque passager est
 
 Règles transverses, valables pour toutes les fiches ([SYSTEMES](../systemes/SYSTEMES.md#météo-et-marées)) :
 
-- **Aéronefs** : le plafond et la visibilité limitent frappes, drones et appui aérien.
-- **Navires** : au-delà d'un état de la mer donné, ni débarquement sur plage, ni petites embarcations, ni appontage d'hélicoptère.
+- **Aéronefs** : le plafond et la visibilité limitent frappes, largages, drones et appui aérien ; chaque type a le plafond qu'il lui faut. Trop bas, l'aéronef garde son ordre et attend.
+- **Navires** : au-delà d'un état de la mer donné, ni débarquement sur plage, ni petites embarcations, ni appontage d'hélicoptère ; l'ordre attend que la mer tombe.
 - **Véhicules** : la pluie les ralentit hors route, les roues bien plus que les chenilles ; neige et verglas les ralentissent tous sur route.
 - **Nuit** : seules les unités dont la fiche cite une **vision nocturne** ou une optique de nuit voient normalement ; les autres voient moins loin, et ne visent pas plus loin qu'elles ne voient. Le brouillard voile la vue de toutes.
 

@@ -92,6 +92,7 @@
 - (2026-12-18, demande de l'utilisateur) **Armement par chargements** (presets) : on **clique sur l'avion**, son panneau d'armement montre chacun de ses chargements, avec le **stock à portée** (dépôt, ou soute de son navire) ; un clic le lui fait prendre. Posé, il rend les bombes de l'ancien au dépôt ou à la soute et charge les nouvelles une à une, comme pour se réarmer. Les avions posés sur le pont du porte-avions **se cliquent** (avant le navire).
 - (2026-12-18, demande de l'utilisateur) Un **ASMP-A** vise **un point** : l'avion vole vers lui et tire dès qu'il est à portée de son missile, sans le survoler ; l'explosion est fixée au tir (temps de vol du missile).
 - (2026-12-18, recommandations adoptées par défaut, révisables) : les deux versions du Rafale C deviennent **un seul type à deux chargements** ; le Rafale M a le même avion, du F-44 et un troisième chargement, l'ASMP-A ; un ordre de frappe ordinaire est **refusé** à un avion qui porte une arme nucléaire (seul un vote acquis le fait tirer) ; douze Rafale M sur le pont du Charles de Gaulle dans le scénario officiel, six AASM chacun au départ (nombre à vérifier).
+- (2026-12-26, recommandations adoptées par défaut, révisables) Il a une **perche** : à court de carburant, il rejoint seul un ravitailleur en patrouille, fait le plein et reprend son ordre ([D-03](../../../OPEN-PROBLEMS.md#d-03--logistique-automatisée)).
 
 ## Questions ouvertes
 
