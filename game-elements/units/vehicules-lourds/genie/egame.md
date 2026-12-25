@@ -43,6 +43,10 @@ Chaque occupant est un soldat individuel, commandable une fois descendu (à bord
 
 - Creuse les fossés et monte les talus qui canalisent les hordes.
 
+## Décisions
+
+- **Beta 1** (2026-12-25, recommandations adoptées par défaut, révisables) : envoyé sur un chantier d'un clic droit, l'EGAME y vaut plusieurs bâtisseurs et brûle du carburant à l'ouvrage ; il rejoint seul son chantier par la route. Il creuse les [fossés](../../../constructions/CONSTRUCTIONS.md#décisions) et lève les talus, comble les cratères, déblaie les gravats, creuse les fosses communes et remplit les HESCO. Trois par régiment du génie, dans une section d'appui ; un au parc de la [FOB Ouessant](../../../locations/fob-ouessant.md).
+
 ## Questions ouvertes
 
 - Caractéristiques à vérifier.

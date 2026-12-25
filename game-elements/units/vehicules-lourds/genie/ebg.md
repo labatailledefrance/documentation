@@ -46,6 +46,10 @@ Chaque occupant est un soldat individuel, commandable une fois descendu (à bord
 
 - Ouvre et ferme des rues sous la pression des hordes, à l'abri du blindage.
 
+## Décisions
+
+- **Beta 1** (2026-12-25, recommandations adoptées par défaut, révisables) : l'EBG bâtit les mêmes ouvrages que l'[EGAME](egame.md), un peu moins vite, à l'abri de son blindage et de sa mitrailleuse. Deux par régiment du génie, dans la même section d'appui ; un au parc de la [FOB Ouessant](../../../locations/fob-ouessant.md). Le lance-charges et le treuil ne servent pas encore.
+
 ## Questions ouvertes
 
 - Caractéristiques à vérifier.

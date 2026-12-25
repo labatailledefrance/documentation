@@ -15,8 +15,8 @@ Bâtisseurs possibles : [sapeurs](../units/infanterie/sapeur.md), engins du gén
 | Mur de sacs de sable | Sacs, terre ou sable | Sapeurs, ouvriers, infanterie | Faible | Protège les tireurs. |
 | Bastion de gabions (type HESCO) | Gabions, terre | Sapeurs avec engin | Moyen | Mur rapide et solide. |
 | Mur en béton préfabriqué | Blocs de béton | Engins de levage | Élevé | Durable ; nécessite des camions et une grue. |
-| Fossé | — | EGAME, EBG, ouvriers | Moyen | Canalise les hordes ; consomme du carburant pour les engins. Modifie le relief ([B-05](../../OPEN-PROBLEMS.md#b-05--destructions-et-modifications-du-terrain)). |
-| Talus / merlon | Terre | EGAME, EBG | Moyen | Souvent combiné au fossé. Modifie le relief (B-05). |
+| Fossé | — | EGAME, EBG, sapeurs, ouvriers | Moyen | Canalise les hordes ; on voit et on tire par-dessus ; coupe la route où il passe ; consomme du carburant pour les engins. Modifie le relief ([B-05](../../OPEN-PROBLEMS.md#b-05--destructions-et-modifications-du-terrain)). |
+| Talus / merlon | Terre, prise sur place | EGAME, EBG (seuls) | Moyen | Souvent combiné au fossé ; coupe la vue. Modifie le relief (B-05). |
 | Comblement de cratère | Terre | EGAME, EBG, sapeurs, ouvriers | Faible | Rouvre une chaussée ou une piste coupée par un cratère (B-05). |
 | Réparation de voie ferrée | Acier, matériaux de construction | Régiment de chemin de fer seul | Moyen | Se pose sur la coupure ; rouvre la voie et comble son cratère (B-05, 2026-12-25). |
 | Barricade d'épaves | Véhicules épaves | EBG, dépanneurs | Faible | Utilise les épaves des routes. |
@@ -31,7 +31,7 @@ Bâtisseurs possibles : [sapeurs](../units/infanterie/sapeur.md), engins du gén
 | Pont d'assaut | Travures | [SPRAT](../units/vehicules-lourds/genie/sprat.md) | Moyen | Pose et récupération rapides. Sur un pont détruit, il rouvre la route ; ailleurs, il crée une nouvelle traversée du réseau routier ([A-07](../../OPEN-PROBLEMS.md#a-07--recherche-de-chemin)). |
 | Pont flottant / bac | Modules flottants | [PFM](../units/vehicules-lourds/genie/pfm.md) | Élevé | Grands cours d'eau. |
 | Réparation de route ou de pont | Matériaux de construction | Ouvriers, engins | Variable | Rouvre un axe logistique. |
-| Déblaiement | — | Sapeurs, ouvriers (EBG et EGAME plus tard) | Moyen | Posé sur les gravats d'un bâtiment effondré ou sur des arbres abattus, seul ou en ligne pour ouvrir un passage ; rend le sol nu et rouvre la route qu'ils coupaient. |
+| Déblaiement | — | EBG, EGAME, sapeurs, ouvriers | Moyen | Posé sur les gravats d'un bâtiment effondré ou sur des arbres abattus, seul ou en ligne pour ouvrir un passage ; rend le sol nu et rouvre la route qu'ils coupaient. |
 | Reconstruction de mairie | Matériaux de construction, bois, acier | Sapeurs, ouvriers | Élevé | Posée devant la porte d'une [mairie](../locations/mairies.md) brûlée ou effondrée : seul bâtiment qui se relève, à l'identique, avec son stock. |
 | Déblaiement d'itinéraire | — | EBG, EGAME, dépanneurs | Moyen | Dégage les épaves. |
 | Zone de poser hélicoptère | Balisage | Sapeurs | Faible | Doit être sécurisée. |
@@ -54,7 +54,7 @@ Bâtisseurs possibles : [sapeurs](../units/infanterie/sapeur.md), engins du gén
 | Conteneur maritime posé | Conteneurs maritimes 20 pieds ou 40 pieds | Sapeurs, engin de levage | Faible | Abri, stockage, logement, élément de mur ; empilable sur deux niveaux. |
 | Point de contrôle | Barrières, sacs de sable | Sapeurs, gendarmerie | Faible | Filtre les entrées d'une zone. |
 | Point de traitement de l'eau | Matériel de purification | Ouvriers | Moyen | Produit de l'eau potable. |
-| Fosse commune | — | EGAME, EBG (génie, brigade d'évacuation des corps) ; en beta 1, à la pelle : sapeurs, équipes sanitaires | Moyen | Reçoit les corps ; capacité limitée ; consomme du carburant pour les engins. Autant qu'on veut par commune ; les équipes sanitaires qu'on y affecte (clic droit) y portent seules les corps ; creusée, elle ne se démonte pas (2026-12-24, [A-16](../../OPEN-PROBLEMS.md#a-16--gestion-des-corps)). |
+| Fosse commune | — | EGAME, EBG (génie, brigade d'évacuation des corps), ou à la pelle : sapeurs, ouvriers, équipes sanitaires | Moyen | Reçoit les corps ; capacité limitée ; consomme du carburant pour les engins. Autant qu'on veut par commune ; les équipes sanitaires qu'on y affecte (clic droit) y portent seules les corps ; creusée, elle ne se démonte pas (2026-12-24, [A-16](../../OPEN-PROBLEMS.md#a-16--gestion-des-corps)). |
 | Site d'incinération | Bois | Équipes sanitaires, brigade d'évacuation des corps, ouvriers | Faible | Brûle les corps ; consomme du bois. Ne se remplit jamais, mais sa fumée attire les zombies et le moral en souffre plus qu'avec une fosse. **Un par commune au plus** ; les équipes sanitaires qu'on y affecte (clic droit) y portent seules les corps (2026-12-12). |
 
 ## Infrastructures à remettre en service
@@ -97,7 +97,10 @@ Sites existants à reconquérir puis à remettre en route plutôt qu'à construi
 - **Filet par-dessus** (2026-12-03) : le filet se pose par-dessus des véhicules garés, des hélicoptères posés ou une autre construction, sans fermer le passage ; son chantier accepte des unités dans son emprise. Au rendu, il reste opaque et cache ce qui est dessous ([C-06](../../OPEN-PROBLEMS.md#c-06--lisibilité-en-ville) : une unité cachée l'est).
 - **Constructions du scénario sur une case occupée** (2026-12-03) : une construction du scénario posée sur une case occupée (bâtiment, eau, autre construction sans accroche valable) est **refusée au démarrage du serveur**, avec un message qui la désigne (validation stricte, [E-02](../../OPEN-PROBLEMS.md#e-02--format-des-données)). Elle n'est jamais décalée : cela casserait ses accroches. L'éditeur de scénario la montre **en rouge** avant d'enregistrer ; il enregistre quand même, en avertissant, mais refuse de poser un nouvel élément en rouge. La vérification se fait au démarrage avec une publication de tiles et dans l'éditeur ; la CI ne charge pas de tiles.
 - **Emplacement d'avion** (2026-12-04, demande de l'utilisateur) : construction de soutien où stationne un avion ; **Matériaux de construction**, bâtie par les **sapeurs**, coût moyen ; **franchissable** et sans coupure de vue, comme le filet ; rattachée **à la pose** à la piste en dur la plus proche, à une portée fixée au catalogue, et refusée sans piste à portée ; elle ne change jamais de piste. Gabarit chasseur ; l'emplacement gros porteur accueille aussi les chasseurs, pas l'inverse (gabarit sur l'emplacement et sur l'avion, 2026-12-05) ; modèle fait par le projet (dalle et marquage au sol). Ses règles d'usage : [bases aériennes](../locations/bases-aeriennes.md#décisions).
-- **Beta 1, simplifications** : les sapeurs bâtissent seuls HESCO, murs Bremer et conteneurs, sans engin du génie ni engin de levage, qui viendront avec leurs véhicules ; pas encore de dégâts des tirs sur les constructions.
+- **Engins du génie** (2026-12-25, codés en beta 1 ; recommandations de Claude adoptées par défaut, révisables) : l'EGAME et l'EBG bâtissent sur le même ordre que les sapeurs (clic droit sur un chantier). Un engin **vaut plusieurs bâtisseurs** (nombre au catalogue), sans le plafond du double du minimum, qui ne tient que pour les personnes ; il s'arrête au bord du chantier, brûle du **carburant** à l'ouvrage et son moteur attire les zombies. À sec, immobilisé ou remorqué, il ne travaille pas. Ils sont **plus rapides, pas exigés**, pour les fossés, les comblements, les déblaiements, les fosses communes et les HESCO ; **exigés** pour les talus.
+- **Fossé et talus** (2026-12-25, codés en beta 1 ; recommandations de Claude adoptées par défaut, révisables ; [B-05](../../OPEN-PROBLEMS.md#b-05--destructions-et-modifications-du-terrain)) : ils se posent comme un mur, un élément ou une ligne d'un glisser, sans matériau ; une ligne est un seul fossé, sans marche entre ses éléments. Démontés, ils sont comblés ou aplanis.
+- **Sur une route** (2026-12-25, recommandation adoptée par défaut, révisable) : toute construction qui ferme le passage sur l'axe d'une route la **coupe à tous**, convois compris, jusqu'à son démontage ou sa destruction ([A-07](../../OPEN-PROBLEMS.md#a-07--recherche-de-chemin)).
+- **Beta 1, simplifications** : les sapeurs bâtissent seuls murs Bremer et conteneurs, sans engin de levage, qui viendra avec son véhicule ; pas encore de dégâts des tirs sur les constructions.
 - **Barre de vie, réparation et démontage** (2026-12-24, codés en beta 1 ; recommandations de Claude adoptées par défaut, révisables) :
   - **Qui l'entame** : le souffle de toute explosion, selon les seuils du type ; les zombies **en chasse** que la construction arrête (ils ont vu un humain ou reçu une alerte, et n'avancent plus). Des zombies errants n'y touchent pas.
   - **Destruction** : à zéro, la construction disparaît avec ce qui est empilé dessus ; le passage se rouvre, sauf là où une voisine le ferme encore.
@@ -136,6 +139,6 @@ Sites existants à reconquérir puis à remettre en route plutôt qu'à construi
 
 ## Questions ouvertes
 
-- Les engins (EBG, EGAME, engin de levage) sont-ils exigés, ou seulement plus rapides ? (Recommandation : exigés pour le Bremer et les conteneurs, plus rapides pour le HESCO.)
+- L'engin de levage est-il exigé pour les murs Bremer et les conteneurs, ou seulement plus rapide ? (Recommandation : exigé, une fois l'engin en jeu. L'EBG et l'EGAME sont tranchés plus haut.)
 - Le remblai doit-il allonger le chantier (et consommer du carburant d'engin) selon son volume ?
 - Quantités des dépôts : à régler en tests de jeu (D-06).

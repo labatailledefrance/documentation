@@ -31,7 +31,7 @@
 ## Interactions
 
 - Travaillent avec les sites de traitement des corps : fosses communes et incinération ([CONSTRUCTIONS.md](../../constructions/CONSTRUCTIONS.md#logistique-et-soutien)).
-- Une fosse commune est creusée par des engins du génie, ou par la brigade d'évacuation des corps elle-même, avec ses engins de terrassement ([EGAME](../vehicules-lourds/genie/egame.md), [EBG](../vehicules-lourds/genie/ebg.md)) ; en beta 1, à la pelle, par des sapeurs ou des équipiers sanitaires (2026-12-24).
+- Une fosse commune est creusée par des engins du génie, ou par la brigade d'évacuation des corps elle-même, avec ses engins de terrassement ([EGAME](../vehicules-lourds/genie/egame.md), [EBG](../vehicules-lourds/genie/ebg.md)), ou à la pelle, par des sapeurs ou des équipiers sanitaires (2026-12-24).
 
 ## Face aux zombies
 
