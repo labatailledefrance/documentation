@@ -184,9 +184,9 @@ Les navires de la Marine sont nommés individuellement, mais un modèle par **cl
 | Porte-avions Charles de Gaulle | — | 1 | Intégré (opération Roscanvel) : modèle de Muhamad Mirza Arrafi (CC-BY-4.0), converti avec les autres navires |
 | BRF (classe Jacques Chevallier) | — | 3 | Modélisé, comme les FREMM ; intégré ; passerelle à vérifier |
 | SNA classe Suffren | — | 3 | Retenu : coque seule ; en jeu |
-| Canot pneumatique de commandos | — | 3 | À faire : le jeu dessine son contour en attendant |
+| Canot pneumatique de commandos | — | 3 | Modélisé par le projet (CC-BY-SA-4.0, [blender/pneumatique.py](https://github.com/labatailledefrance/beta1-assets/blob/main/blender/pneumatique.py), écrit par une IA, sans source tierce ; intégré) ; type exact à vérifier |
 | Chasseurs de mines | Tripartite, drones SLAM-F | 3 | Modélisés, comme les FREMM : Tripartite et drone de surface (d'après un drone britannique, à vérifier) ; intégrés |
-| Patrouilleurs et vedettes | Océanique, côtière, gendarmerie maritime, fluviale | 2 | Modélisés, comme les FREMM : patrouilleur de 80 m (classe Félix Éboué), vedettes côtière, de gendarmerie maritime et fluviale ; intégrés ; reste le patrouilleur Antilles-Guyane de 60 m, dessiné comme celui de 80 m |
+| Patrouilleurs et vedettes | Océaniques, côtière, gendarmerie maritime, fluviale | 2 | Modélisés, comme les FREMM : patrouilleurs de 80 m (classe Félix Éboué) et de 60 m (Antilles-Guyane), vedettes côtière, de gendarmerie maritime et fluviale ; intégrés |
 | SNLE classe Triomphant | Invisibles en jeu | — | Au manifeste (Le Triomphant de MaTte0, Sketchfab, CC-BY-4.0), sans usage tant que les SNLE restent invisibles |
 
 ### Navires civils
@@ -266,13 +266,14 @@ Une bombe, un missile ou un obus de 155 mm apparaît en vol comme une unité, qu
 | Obus de 155 mm | Obus de 155 mm explosif, fumigène, éclairant, BONUS, guidé | 1 | Modélisés, comme la bombe ; intégrés |
 | Bombe GBU | GBU-12, modèle à vérifier | 3 | Modélisée, comme la bombe AASM ; intégrée |
 | Roquette de 227 mm (GMLRS) | LRU | 3 | Modélisée, de même ; intégrée |
-| Roquette de 68 mm | Tigre, Guépard | 3 | À modéliser par le projet ; dessinée au trait en attendant |
+| Roquette de 68 mm | Tigre, Guépard | 3 | Modélisée, de même ; intégrée |
+| Obus de 76 mm | Frégates | 3 | Modélisé, de même ; intégré |
 | Missiles antichars | Akeron MP, Hellfire, HOT | 2 | Modélisés, de même ; intégrés |
 | Missiles sol-air et air-air | Mistral, VT1, MICA, Meteor, Aster 15, Aster 30 | 2 | Modélisés, de même ; intégrés |
 | Missiles antinavires et de croisière | Exocet, MdCN, SCALP | 3 | Modélisés, de même ; intégrés |
 | Armes nucléaires | ASMP-A, M51 | 3 | Modélisées, de même ; intégrées |
 
-Formes et marquages relevés sur des photographies, aux dimensions publiques : à vérifier. Le client affiche le modèle des munitions que le catalogue connaît (AASM Hammer et son incendiaire, GBU, obus explosif et éclairant, roquette de 227 mm, Hellfire, HOT, ASMP-A, M51) ; les autres attendent leur place dans le jeu.
+Formes et marquages relevés sur des photographies, aux dimensions publiques : à vérifier. Le client affiche le modèle des munitions que le catalogue connaît (AASM Hammer et son incendiaire, GBU, obus de 155 mm explosif et éclairant, obus de 76 mm, roquettes de 68 et 227 mm, Hellfire, HOT, ASMP-A, M51) ; les autres attendent leur place dans le jeu.
 
 ## 8. Végétation
 
@@ -280,10 +281,10 @@ Les arbres sont placés au chargement depuis les données ([B-04](../../OPEN-PRO
 
 | Asset | Variantes à couvrir | Priorité | Statut |
 |---|---|---|---|
-| Arbre feuillu | Chêne, hêtre, frêne, châtaignier, platane, bouleau, tilleul, peuplier ; fruitiers : pommier, poirier, olivier ; brûlé | 1 | Modélisé par le projet (CC-BY-SA-4.0, [blender/arbres.py](https://github.com/labatailledefrance/beta1-assets/blob/main/blender/arbres.py), sans source ni IA ; décision du 2026-12-03, rendu validé, format v2 ; intégré) ; état brûlé : une version par essence (même squelette, sans feuillage ni rameaux fins, écorce calcinée) |
-| Conifère | Sapin, épicéa, pin maritime, pin sylvestre ; brûlé | 1 | Modélisé par le projet (CC-BY-SA-4.0, [blender/arbres.py](https://github.com/labatailledefrance/beta1-assets/blob/main/blender/arbres.py), sans source ni IA ; décision du 2026-12-03, rendu validé, format v2 ; intégré) ; état brûlé : une version par essence (même squelette, sans feuillage ni rameaux fins, écorce calcinée) |
-| Haie, buisson | Noisetier | 2 | Modélisé par le projet (CC-BY-SA-4.0, [blender/arbres.py](https://github.com/labatailledefrance/beta1-assets/blob/main/blender/arbres.py), sans source ni IA ; décision du 2026-12-03, rendu validé, format v2 ; intégré) ; état brûlé : une version par essence (même squelette, sans feuillage ni rameaux fins, écorce calcinée) |
-| Végétation tropicale (outre-mer) | Fromager, manguier, flamboyant, arbre de forêt tropicale, cocotier, palmier royal, bananier, palmier en éventail | 3 | Modélisé par le projet (CC-BY-SA-4.0, [blender/arbres.py](https://github.com/labatailledefrance/beta1-assets/blob/main/blender/arbres.py), sans source ni IA ; décision du 2026-12-03, rendu validé, format v2 ; intégré) ; état brûlé : une version par essence (même squelette, sans feuillage ni rameaux fins, écorce calcinée) |
+| Arbre feuillu | Chêne, hêtre, frêne, châtaignier, platane, bouleau, tilleul, peuplier ; fruitiers : pommier, poirier, olivier ; brûlé | 1 | Modélisé par le projet (CC-BY-SA-4.0, [blender/arbres.py](https://github.com/labatailledefrance/beta1-assets/blob/main/blender/arbres.py), sans source ni IA ; décision du 2026-12-03, rendu validé, format v3 ; intégré) ; hiver : rameaux nus, pour les essences à feuilles caduques ([A-11](../../OPEN-PROBLEMS.md#a-11--météo-et-marées)) ; état brûlé : une version par essence (même squelette, sans feuillage ni rameaux fins, écorce calcinée) |
+| Conifère | Sapin, épicéa, pin maritime, pin sylvestre ; brûlé | 1 | Modélisé par le projet (CC-BY-SA-4.0, [blender/arbres.py](https://github.com/labatailledefrance/beta1-assets/blob/main/blender/arbres.py), sans source ni IA ; décision du 2026-12-03, rendu validé, format v3 ; intégré) ; état brûlé : une version par essence (même squelette, sans feuillage ni rameaux fins, écorce calcinée) |
+| Haie, buisson | Noisetier | 2 | Modélisé par le projet (CC-BY-SA-4.0, [blender/arbres.py](https://github.com/labatailledefrance/beta1-assets/blob/main/blender/arbres.py), sans source ni IA ; décision du 2026-12-03, rendu validé, format v3 ; intégré) ; hiver : rameaux nus, pour les essences à feuilles caduques ([A-11](../../OPEN-PROBLEMS.md#a-11--météo-et-marées)) ; état brûlé : une version par essence (même squelette, sans feuillage ni rameaux fins, écorce calcinée) |
+| Végétation tropicale (outre-mer) | Fromager, manguier, flamboyant, arbre de forêt tropicale, cocotier, palmier royal, bananier, palmier en éventail | 3 | Modélisé par le projet (CC-BY-SA-4.0, [blender/arbres.py](https://github.com/labatailledefrance/beta1-assets/blob/main/blender/arbres.py), sans source ni IA ; décision du 2026-12-03, rendu validé, format v3 ; intégré) ; état brûlé : une version par essence (même squelette, sans feuillage ni rameaux fins, écorce calcinée) |
 
 ### Textures du monde
 
