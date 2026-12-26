@@ -19,6 +19,8 @@
 
 ## Ordres possibles
 
+- Se poser, ou se tenir au treuil au-dessus d'un bâtiment ou d'un point sans place où se poser.
+- Emporter un véhicule léger sous élingue.
 - Trajet par waypoints, avec point de poser.
 - Patrouille stationnaire (cercle, huit, hippodrome).
 - Ravitaillement en vol (longue distance).
@@ -30,7 +32,8 @@
 ## Équipement
 
 - Perche de ravitaillement en vol.
-- Treuil, contre-mesures.
+- Treuil, élingue pour charge suspendue.
+- Contre-mesures.
 
 ## Besoins logistiques
 
@@ -53,7 +56,7 @@
 
 ## Décisions
 
-- (2026-12-25, recommandations adoptées par défaut, révisables) Mêmes règles que le [NH90](nh90-caiman.md#décisions) : transport, **deux mitrailleuses de sabord** de 7,62 mm qui tirent sans ordre. Il se ravitaille en vol auprès d'un ravitailleur en patrouille, qui descend à sa hauteur (2026-12-26, [D-03](../../../OPEN-PROBLEMS.md#d-03--logistique-automatisée)). Le treuil viendra plus tard.
+- (2026-12-25, recommandations adoptées par défaut, révisables) Mêmes règles que le [NH90](nh90-caiman.md#décisions) : transport, **deux mitrailleuses de sabord** de 7,62 mm qui tirent sans ordre. Il se ravitaille en vol auprès d'un ravitailleur en patrouille, qui descend à sa hauteur (2026-12-26, [D-03](../../../OPEN-PROBLEMS.md#d-03--logistique-automatisée)). Il a un treuil et une élingue, aux règles du NH90 (2026-12-26, [D-03](../../../OPEN-PROBLEMS.md#d-03--logistique-automatisée)).
 - (2026-12-14) Contre-mesures : **aucun effet en jeu** dans la beta 1 ([UNITS](../UNITS.md#équipements-sans-effet-en-beta-1)).
 
 ## Questions ouvertes

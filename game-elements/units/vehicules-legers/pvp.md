@@ -40,7 +40,7 @@ Chaque occupant est un soldat individuel, commandable une fois descendu (à bord
 ## Mobilité
 
 - 4×4, rapide sur route.
-- Transportable par : hélicoptère lourd (à vérifier), A400M, C-130.
+- Transportable par : A400M, C-130 (trop lourd pour l'élingue d'un hélicoptère).
 - Classe d'itinéraire : véhicule léger ([classes d'itinéraire](../UNITS.md#classes-ditinéraire)).
 
 ## Interactions
