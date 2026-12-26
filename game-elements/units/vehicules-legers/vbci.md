@@ -58,6 +58,7 @@ Chaque occupant est un soldat individuel, commandable une fois descendu (à bord
 - (2026-12-08, opération Roscanvel) Le VBCI **n'est pas amphibie** (à vérifier) : il débarque d'un **EDA-R** échoué sur une plage, mis à l'eau par un [PHA](../naval/pha-mistral.md) ([engins de débarquement](../naval/engins-de-debarquement.md)).
 - (2026-12-25, recommandation adoptée par défaut, révisable) Une partie des passagers tire par les trappes de toit, sans descendre (nombre à vérifier, dans le catalogue) ([SYSTEMES](../../systemes/SYSTEMES.md#véhicules)).
 - (2026-12-14) SCORPION : **aucun effet en jeu** dans la beta 1 ([UNITS](../UNITS.md#équipements-sans-effet-en-beta-1)).
+- **VPC** (2026-12-26, recommandations adoptées par défaut, révisables) : poste de commandement de la compagnie sur VBCI. L'état-major embarqué fait partie de l'équipage, le véhicule n'emmène personne ; un tourelleau de 12,7 remplace le canon.
 
 ## Questions ouvertes
 
