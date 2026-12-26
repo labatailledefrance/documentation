@@ -130,8 +130,8 @@ Munitions absentes ou rares dans les stocks réels, que le joueur peut produire 
 ## Maintenance
 
 - **Pièces détachées** : moteurs, transmissions, électronique. Les pièces américaines (Reaper notamment) ne sont pas produites en France : elles sont importées (voir *Importations*).
-- Les réparations se font en atelier.
-- **Pneus** et **chenilles**.
+- Les réparations se font en atelier ou dans une base militaire tenue, l'entretien des aéronefs dans une base aérienne tenue ou sur un navire ([SYSTEMES](../systemes/SYSTEMES.md#véhicules)).
+- **Pneus** et **chenilles** : pris par la réparation d'un véhicule à roues, ou chenillé.
 - **Tubes de canon** : pièce de rechange des canons, gardée pour la production ([A-09](../../OPEN-PROBLEMS.md#a-09--logistique-et-production)). **Pas d'usure en beta 1** (2026-12-14) : un tube ne s'use pas au tir, comme la surchauffe et le changement de canon, non simulés ([SYSTEMES](../systemes/SYSTEMES.md#périmètre)).
 - **Lubrifiants et liquides techniques**.
 
