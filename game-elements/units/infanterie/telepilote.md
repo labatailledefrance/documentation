@@ -35,4 +35,5 @@
 
 - Les drones restent un **équipement** du télépilote : pas d'unité à part, pas d'ordres propres ([UNITS](../UNITS.md#pas-de-pilotage-manuel)).
 - Les drones n'attirent pas les zombies.
-- (2026-12-10, mise en œuvre de la beta 1) Ses drones activent les tiles autour de lui dans leur rayon, plus loin que celles d'un soldat : les zombies y sont simulés un à un et visibles. Leur consommation de batteries n'est pas encore simulée.
+- (2026-12-10, mise en œuvre de la beta 1) Ses drones activent les tiles autour de lui dans leur rayon, plus loin que celles d'un soldat : les zombies y sont simulés un à un et visibles.
+- **Piles** (2026-12-26, recommandations adoptées par défaut, révisables) : ses drones se relaient en l'air dès qu'il est au sol, et usent les piles qu'il porte. À plat, ils ne volent plus : il ne voit pas plus loin qu'un autre soldat. Il les recharge à l'arrêt là où il y a du courant, ou les change à un dépôt ([A-11](../../../OPEN-PROBLEMS.md#a-11--météo-et-marées)).
