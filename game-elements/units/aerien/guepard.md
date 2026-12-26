@@ -23,6 +23,7 @@
 ## Ordres possibles
 
 - Se poser, ou se tenir au treuil au-dessus d'un bâtiment ou d'un point sans place où se poser.
+- Héliportage (ordre Navette) : déposer à terre, par rotations, les formations à pied d'un navire à pont d'envol.
 - Trajet par waypoints, avec point de poser.
 - Patrouille stationnaire (cercle, huit, hippodrome).
 - Axe de frappe : droite de longueur arbitraire.
@@ -57,4 +58,5 @@
 
 - (2026-12-25, recommandations adoptées par défaut, révisables) Il fait un peu de tout : **reconnaissance** en vol, quelques passagers, deux mitrailleuses de sabord qui tirent sans ordre, un panier de roquettes sur un ordre d'axe de frappe ([D-02](../../../OPEN-PROBLEMS.md#d-02--ia-des-unités-amies)). Les trois versions ne diffèrent que par le carburant : celle de la Marine est au F-44, ou au F-34 à défaut.
 - (2026-12-26, recommandation adoptée par défaut, révisable) Il a un **treuil**, aux règles du NH90, mais **pas d'élingue** ([D-03](../../../OPEN-PROBLEMS.md#d-03--logistique-automatisée)).
+- (2026-12-26, recommandation adoptée par défaut, révisable) Il fait l'**héliportage**, avec peu de places à chaque rotation ; un Guépard de la Marine est sur le pont de chaque frégate au départ ([D-03](../../../OPEN-PROBLEMS.md#d-03--logistique-automatisée), [G-06](../../../OPEN-PROBLEMS.md#g-06--état-initial-du-monde)).
 - Fiche distincte de celle de la [Gazelle](gazelle.md).
