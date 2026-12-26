@@ -20,11 +20,13 @@
 
 ## Ordres possibles
 
-- **Aller se poser** au plus près d'un point : sur une zone dégagée assez large pour le rotor ; à défaut, vol stationnaire au-dessus.
+- **Aller se poser** au plus près d'un point : sur une zone dégagée assez large pour le rotor ; à défaut, vol stationnaire bas, au treuil.
 - **Se poser sur un [PHA](../naval/pha-mistral.md)** : clic droit sur le navire ; il s'y ravitaille.
 - **Vol stationnaire** (tenir, en vol).
-- **Débarquer** ses passagers, posé.
-- Trajet par waypoints, avec point de poser ou d'hélitreuillage.
+- **Se tenir au-dessus d'un bâtiment** : clic droit dessus ; on y entre et on en sort par le toit, au treuil.
+- **Débarquer** ses passagers, posé, ou un par un au treuil.
+- **Emporter un véhicule léger** sous élingue : clic droit sur l'appareil posé, le véhicule choisi.
+- Trajet par waypoints, avec point de poser.
 - Patrouille stationnaire (cercle, huit, hippodrome).
 
 ## Armement
@@ -60,7 +62,7 @@
 
 Recommandations adoptées par défaut, révisables (2026-12-01, premier aéronef de la beta 1) :
 
-- **Aller se poser** : il monte à sa hauteur de croisière, vole en ligne droite au-dessus du point, s'y pose sur la **zone dégagée la plus proche** (assez large pour le rotor, sans eau ni bâti, à l'écart des autres aéronefs, à faible distance du point) ; sans zone dégagée, **vol stationnaire** au-dessus. Posé, l'ordre est rempli : il tient. Waypoints et patrouilles viendront ensuite.
+- **Aller se poser** : il monte à sa hauteur de croisière, vole en ligne droite au-dessus du point, s'y pose sur la **zone dégagée la plus proche** (assez large pour le rotor, sans eau ni bâti, à l'écart des autres aéronefs, à faible distance du point) ; sans zone dégagée, **vol stationnaire** au-dessus (bas, au treuil, depuis le 2026-12-26). Posé, l'ordre est rempli : il tient. Waypoints et patrouilles viendront ensuite.
 - **Transport** : les soldats à qui l'on ordonne d'**embarquer** (clic droit sur l'appareil posé) le rejoignent puis montent à bord ; **débarquer**, posé, fait descendre tous les passagers à côté de lui, ou à bord du navire s'il est sur son pont (2026-12-15). Règles communes des véhicules : [SYSTEMES](../../systemes/SYSTEMES.md#véhicules).
 - **Carburant** : consommé en vol, vol stationnaire compris ; posé à portée d'un **dépôt** qui a du F-34, il fait le plein seul, sans ordre. **Panne sèche** en vol : il descend en autorotation là où il est ; sur terre, il reste au sol, à sec ; en mer, il est perdu avec ses passagers.
 - **Bruit** : en vol, son rotor attire les zombies, comme un tir ([ZOMBIES](../../zombies/ZOMBIES.md)).
@@ -71,6 +73,11 @@ Décisions du 2026-12-15 (demande de l'utilisateur ; détail : recommandations a
 
 - **Mitrailleuses de sabord** : deux, de 7,62 mm, une à chaque porte, portes ouvertes. L'équipage tire **seul, sans ordre**, en vol comme posé, chacun dans le **secteur de son bord** : en patrouille, l'hélicoptère tire du côté qu'il présente. En vol, il tire par-dessus le bâti, et aussi sur les zombies qui errent, que le rotor a déjà réveillés. Les munitions se refont au dépôt à portée ou sur le pont d'un PHA ; à court en patrouille, il rentre seul au plus proche dépôt tenu, ou pont, qui en a ; s'il n'y en a nulle part, il continue.
 - **Appui** : armé, il **active les tiles** autour de lui en vol stationnaire et en patrouille, pour y trouver des cibles ; en transit, non.
+
+Décisions du 2026-12-26 (recommandations adoptées par défaut, révisables) :
+
+- **Treuil** : il en descend vite à la corde lisse, on y remonte lentement au câble, un par un. Au treuil, il reste en l'air et brûle du carburant ; à sa réserve, il se replie.
+- **Élingue** : un seul véhicule léger, accroché posé. Règles communes : [D-03](../../../OPEN-PROBLEMS.md#d-03--logistique-automatisée).
 
 Décisions du 2026-12-14 :
 

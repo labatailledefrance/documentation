@@ -40,7 +40,7 @@ Chaque occupant est un soldat individuel, commandable une fois descendu (à bord
 ## Mobilité
 
 - 4×4, rapide, bon tout-terrain.
-- Transportable par : hélicoptère lourd (à vérifier), A400M, C-130.
+- Transportable par : [NH90](../aerien/nh90-caiman.md) et [Caracal](../aerien/caracal.md) (sous élingue), A400M, C-130.
 - Classe d'itinéraire : véhicule léger ([classes d'itinéraire](../UNITS.md#classes-ditinéraire)).
 
 ## Interactions
