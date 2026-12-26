@@ -11,7 +11,7 @@ Bâtisseurs possibles : [sapeurs](../units/infanterie/sapeur.md), engins du gén
 | Construction | Matériaux | Bâtisseurs | Coût | Notes |
 |---|---|---|---|---|
 | Réseau de barbelés | Barbelés et piquets | Infanterie, sapeurs, ouvriers | Faible | Ralentit les zombies sans les arrêter ; ils l'écrasent en passant. Ferme le passage aux unités. |
-| Chevaux de frise | Acier ou bois | Infanterie, sapeurs, ouvriers | Faible | Ralentit les zombies sans les arrêter, un peu moins que les barbelés. Mobile, réutilisable : vite relevé, il rend tout son acier. |
+| Chevaux de frise | Acier ou bois | Infanterie, sapeurs, ouvriers | Faible | Ralentit les zombies sans les arrêter, un peu moins que les barbelés. Mobile, réutilisable : vite relevé, il rend tout son acier ; il se déplace en bloc (outil **Déplacer**, ci-dessous). |
 | Mur de sacs de sable | Sacs, terre ou sable | Sapeurs, ouvriers, infanterie | Faible | Protège les tireurs. |
 | Bastion de gabions (type HESCO) | Gabions, terre | Sapeurs avec engin | Moyen | Mur rapide et solide. |
 | Mur en béton préfabriqué | Blocs de béton | Engins de levage | Élevé | Durable ; nécessite des camions et une grue. |
@@ -124,6 +124,8 @@ Sites existants à reconquérir puis à remettre en route plutôt qu'à construi
   - **Destruction** : à zéro, la construction disparaît avec ce qui est empilé dessus ; le passage se rouvre, sauf là où une voisine le ferme encore.
   - **Réparation** : par l'ordre Bâtir, comme un chantier de la zone, par les mêmes bâtisseurs ; matériaux et travail au prorata des dégâts. La barre de vie remonte à mesure du travail.
   - **Démontage** : outil Démonter de l'affichage Construction, sans unité ou par les bâtisseurs choisis, annulable. Une pile se démonte par le haut, en deux fois moins de temps qu'il n'en faut pour la bâtir. Les 25 % de matériaux sont laissés au sol ; un chantier où personne n'a encore travaillé rend tout ce qui y a été livré.
+  - **Déplacement en bloc** (2026-12-26, recommandation adoptée par défaut, révisable) : outil Déplacer de l'affichage Construction, pour ce qui se relève sans perte (les chevaux de frise). Un clic prend l'élément et tous ceux du même type qui se touchent (Maj : lui seul), R les pivote, un second clic les pose. Les anciens sont à démonter, les nouveaux sont des chantiers, dans une seule zone de travail : les bâtisseurs choisis relèvent d'abord, et les matériaux rendus au sol resservent. On ne déplace donc pas plus loin que la portée où un chantier prend ses matériaux, ni sur une place encore occupée ; un élément refusé reste où il est.
+  - **Un démontage passe avant un chantier vide** : dans une zone où les bâtisseurs ont les deux, ils démontent d'abord, pour que les matériaux rendus resservent.
   - **Dépôt** : celui d'une construction détruite ou démontée reste au sol, avec son contenu.
   - **Emplacement d'avion** : l'avion qui y stationnait peut encore rejoindre sa piste et partir.
   - **Alertes** : construction attaquée, construction détruite ; une seule de chaque par tile, pour qu'une longue ligne ne noie pas les autres.
