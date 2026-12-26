@@ -1116,7 +1116,10 @@ Principe général proposé : **ne simuler finement que là où ça compte**, et
   - il ne prend que les **formations à pied** : une formation qui a un véhicule à bord débarque entière par la mer. Un hélicoptère finit une formation avant d'en commencer une autre, dans l'ordre de l'organigramme ;
   - les **blessés graves** restent à l'hôpital du bord ; les engins de débarquement non plus ne les mettent pas à terre ;
   - à terre, chacun prend la consigne de sa formation, comme après un débarquement par la mer.
-- **Statut** : Décidé (2026-11-27 ; fret aérien, 2026-12-04 ; largage de fret, 2026-12-08 ; approvisionnement des chantiers, 2026-12-13 ; navette de débarquement et navette de largage, 2026-12-15 ; fret maritime, embarquement et débarquement au port, trains, chargement sans destination, 2026-12-25 ; véhicules en soute, parachutistes, ravitaillement en vol, treuil et élingue des hélicoptères, héliportage, 2026-12-26).
+- **Décision** (2026-12-26, recommandations adoptées par défaut, révisables) : l'affichage **Logistique** a un volet **Transports**, replié en une ligne :
+  - par type de véhicule, d'aéronef, de navire et de train de transport, combien il y en a, et combien **attendent un ordre** : en état de marche, vides de consigne, pas eux-mêmes transportés. Un clic mène au plus proche et le choisit, un autre clic au suivant ;
+  - les **flux** en cours, regroupés quand ils vont du même endroit au même endroit : ce qui voyage, d'où, vers où, une fois ou en permanence, et combien de transports y travaillent. Un clic mène à l'arrivée.
+- **Statut** : Décidé (2026-11-27 ; fret aérien, 2026-12-04 ; largage de fret, 2026-12-08 ; approvisionnement des chantiers, 2026-12-13 ; navette de débarquement et navette de largage, 2026-12-15 ; fret maritime, embarquement et débarquement au port, trains, chargement sans destination, 2026-12-25 ; véhicules en soute, parachutistes, ravitaillement en vol, treuil et élingue des hélicoptères, héliportage, volet des transports, 2026-12-26).
 
 ### D-04 — Alertes et information
 
@@ -1182,6 +1185,10 @@ Principe général proposé : **ne simuler finement que là où ça compte**, et
   - **Distribution** : ce qui est en caisses se distribue sans déballer ; ce qui est sur palettes se déballe d'abord, et ne se livre pas à une unité.
   - **Largage** : une cargaison larguée sur palettes arrive en vrac.
   - **Ordre de réalisation** : caisses et palettes, puis l'inventaire du soldat, puis le [camion à bras](game-elements/units/vehicules-legers/camions-logistiques.md) et les conteneurs.
+- **Décision** (2026-12-26, recommandations adoptées par défaut, révisables) : **l'arbre à l'écran**, sur la carte des unités choisies et dans la liste des dépôts :
+  - tout est **replié** d'abord : le total de chaque ressource, conteneurs compris, avec ses colis en mots, puis le nombre de conteneurs pleins et leur masse ;
+  - une ressource se déplie en ce qu'elle a en conteneurs, sur palettes, en caisses et en vrac ; les conteneurs, un par un, en leurs palettes ; les stocks d'un navire ou d'un train, d'abord une seule masse, en ce que contiennent ses cales ou ses wagons ;
+  - un « + » dit ce qui se déplie ; ce qu'on a déplié le reste d'une sélection à l'autre.
 - **Règles des conteneurs** (2026-12-22, recommandations adoptées par défaut, révisables) :
   - **20 pieds seulement** : celui de 40 pieds reste une construction ; aucun véhicule du jeu ne le porte.
   - **Remplir** : tout véhicule logistique met en conteneur les **palettes** d'un dépôt, jamais du vrac ni des caisses. Il complète d'abord un conteneur entamé, quoi qu'il contienne : deux ordres de suite, sur deux ressources, font un conteneur mélangé.
@@ -1192,7 +1199,7 @@ Principe général proposé : **ne simuler finement que là où ça compte**, et
 - **Dépôts à l'écran** (2026-12-23) : un dépôt au sol se voit par ses **piles** : caisses, cartons, sacs, planches, obus, fûts, jerricans, cuves, barbelés, métaux, pneus, chenilles, tubes de canon, corps en housses, conteneurs, sur palettes si le stock l'est, en vrac sinon ; des deux côtés d'une allée, sans franchir les murs ni les routes autour. Une pile vaut une palette ; les gros stocks en montrent moins. **Pour l'œil seul** : ni obstacle, ni cible ; le panneau de cargaison garde les quantités exactes.
   - La **famille de modèles** d'une ressource est au catalogue (mod `base`), dans l'affichage ([E-02](#e-02--format-des-données)) ; les carburants y sont en fûts, l'essence et l'eau potable en jerricans ; une ressource sans famille ne se voit pas : l'eau non potable et le retardant (citernes à modéliser), les métaux, les pneus et les chenilles.
   - Rien dehors pour un dépôt à l'intérieur d'un bâtiment (mairie), dans une soute, ou sur une plateforme de largage, dont le modèle montre déjà le stock.
-- **Statut** : Décidé (2026-12-02, 2026-12-03 ; emballage et inventaire individuel en beta 1, 2026-12-22 ; dépôts à l'écran, 2026-12-23 ; recherche par ressource, 2026-12-25).
+- **Statut** : Décidé (2026-12-02, 2026-12-03 ; emballage et inventaire individuel en beta 1, 2026-12-22 ; dépôts à l'écran, 2026-12-23 ; recherche par ressource, 2026-12-25 ; arbre à l'écran, 2026-12-26).
 
 ### D-06 — Équilibrage
 
