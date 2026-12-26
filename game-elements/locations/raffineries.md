@@ -20,7 +20,7 @@
 
 ## Rôle en jeu
 
-- **Raffinage** : une raffinerie remise en service transforme le **Pétrole brut** en carburants : **F-34**, **F-44**, **F-76**, **Gazole routier**, **Essence**, **Jet A-1** ([RESOURCES.md](../resources/RESOURCES.md#carburants)). Le pétrole brut est importé ([G-03](../../OPEN-PROBLEMS.md#g-03--importations)) : sans raffinerie tenue, les carburants sont des stocks finis.
+- **Raffinage** : une raffinerie remise en service transforme le **Pétrole brut** en carburants : **F-34**, **F-44**, **F-76**, **Gazole routier**, **Essence**, **Jet A-1** ([RESOURCES.md](../resources/RESOURCES.md#carburants)), et en un peu de **Lubrifiants et liquides techniques**, que demandent les engins neufs et la maintenance (2026-12-26, recommandation adoptée par défaut, révisable). Le pétrole brut est importé ([G-03](../../OPEN-PROBLEMS.md#g-03--importations)) : sans raffinerie tenue, les carburants sont des stocks finis.
 - Une raffinerie consomme de l'**Électricité** et de la main-d'œuvre : les sapeurs et les ouvriers de sa garnison. Tenue et alimentée, elle raffine **d'elle-même**, lot après lot, le brut livré à ses dépôts, et donne tous les carburants à la fois (2026-12-25, recommandations adoptées par défaut, révisables).
 - Les raffineries sont toutes **portuaires ou au bord d'un fleuve** : le brut arrive par navire.
 - **Dépôts pétroliers** : ils gardent une **partie de leurs stocks** de carburant, à reprendre, comme les bases militaires ([G-06](../../OPEN-PROBLEMS.md#g-06--état-initial-du-monde)) ; ce sont eux qui font tenir les premières semaines. Aucun n'a de brut : il vient des ports d'outre-mer.
