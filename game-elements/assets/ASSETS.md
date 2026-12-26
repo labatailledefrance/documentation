@@ -183,9 +183,10 @@ Les navires de la Marine sont nommés individuellement, mais un modèle par **cl
 | FDI | — | 3 | Modélisée, comme les FREMM ; intégrée |
 | Porte-avions Charles de Gaulle | — | 1 | Intégré (opération Roscanvel) : modèle de Muhamad Mirza Arrafi (CC-BY-4.0), converti avec les autres navires |
 | BRF (classe Jacques Chevallier) | — | 3 | Modélisé, comme les FREMM ; intégré ; passerelle à vérifier |
-| SNA classe Suffren | — | 3 | Retenu : coque seule |
+| SNA classe Suffren | — | 3 | Retenu : coque seule ; en jeu |
+| Canot pneumatique de commandos | — | 3 | À faire : le jeu dessine son contour en attendant |
 | Chasseurs de mines | Tripartite, drones SLAM-F | 3 | Modélisés, comme les FREMM : Tripartite et drone de surface (d'après un drone britannique, à vérifier) ; intégrés |
-| Patrouilleurs et vedettes | Océanique, côtière, gendarmerie maritime, fluviale | 2 | Modélisés, comme les FREMM : patrouilleur de 80 m (classe Félix Éboué), vedettes côtière, de gendarmerie maritime et fluviale ; intégrés |
+| Patrouilleurs et vedettes | Océanique, côtière, gendarmerie maritime, fluviale | 2 | Modélisés, comme les FREMM : patrouilleur de 80 m (classe Félix Éboué), vedettes côtière, de gendarmerie maritime et fluviale ; intégrés ; reste le patrouilleur Antilles-Guyane de 60 m, dessiné comme celui de 80 m |
 | SNLE classe Triomphant | Invisibles en jeu | — | Au manifeste (Le Triomphant de MaTte0, Sketchfab, CC-BY-4.0), sans usage tant que les SNLE restent invisibles |
 
 ### Navires civils
