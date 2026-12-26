@@ -283,6 +283,7 @@ Décidé avec [P-06](https://github.com/labatailledefrance/prototypes/blob/main/
   - la **pluie** ralentit les roues hors route ; **neige et verglas** ralentissent les routes ;
   - le **froid** augmente le besoin en vêtements chauds et couvertures, la **chaleur** celui en eau potable.
 - **Jour et nuit** : cycle réel, soleil et lune calculés pour l'heure et le lieu réels. La nuit réduit la vue des humains sans vision nocturne et celle des zombies ; leur ouïe est inchangée. De nuit, les lumières des communes alimentées en électricité sont visibles : lampadaires et fenêtres ([A-11](../../OPEN-PROBLEMS.md#a-11--météo-et-marées)).
+- **Orages** (2026-12-26) : sous une forte averse, hors de l'hiver, la foudre tombe et le tonnerre suit à la vitesse du son ; les mêmes éclairs pour tous. C'est un affichage : elle n'allume rien et ne blesse personne ([A-11](../../OPEN-PROBLEMS.md#a-11--météo-et-marées)).
 - **Nuages** (2026-12-17) : **volumétriques**, là où ARPEGE les place (nébulosité basse, moyenne et haute), avec leur ombre au sol ; le **vent en altitude** les pousse, comme le champignon nucléaire et la fumée des grands incendies ([A-11](../../OPEN-PROBLEMS.md#a-11--météo-et-marées), [E-01](../../OPEN-PROBLEMS.md#e-01--volume-de-contenu)).
 - **Précisions** (révisables) :
   - le **plafond** limite l'appui aérien, l'artillerie observée par drone, les **largages** (A400M, C-130) et les **bombardiers d'eau** (Canadair, Dash 8) ; pas l'artillerie sur coordonnées ni l'appui naval ; les munitions guidées par satellite passent au travers des nuages ;
