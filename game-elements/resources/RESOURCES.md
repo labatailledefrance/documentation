@@ -34,7 +34,7 @@ Les quantités et les taux de consommation seront définis dans le mod `base`, e
 ## Énergie
 
 - **Électricité** : réseau, groupes électrogènes, centrales. Une [centrale nucléaire](../locations/cnpe.md) ou un [barrage](../locations/barrages.md) remis en service alimente sa région indéfiniment, sans approvisionnement. Pas de centrales thermiques dans le jeu. L'outre-mer a l'électricité d'office. Indispensable aux [usines d'armement](../locations/usines-armement.md), aux [raffineries](../locations/raffineries.md), aux [hôpitaux](../locations/hopitaux.md), aux [usines d'eau potable](../locations/eau-potable.md) et à la recharge des batteries.
-- **Batteries et piles** : radios, vision nocturne, drones, désignateurs laser. Elles se rechargent là où il y a du courant. En beta 1, l'optique de nuit des soldats en consomme ; les radios et les désignateurs, pas encore ([A-11](../../OPEN-PROBLEMS.md#a-11--météo-et-marées)).
+- **Batteries et piles** : radios, vision nocturne, drones, désignateurs laser. Elles se rechargent là où il y a du courant. En beta 1, l'optique de nuit des soldats et les drones du télépilote en consomment ; les radios et les désignateurs, non ([A-11](../../OPEN-PROBLEMS.md#a-11--météo-et-marées)).
 - **Bois** : combustible de l'incinération des corps et du chauffage.
 
 ## Munitions

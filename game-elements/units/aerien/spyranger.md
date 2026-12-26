@@ -46,7 +46,8 @@
 ## Décisions
 
 - Contrairement aux micro-drones du [télépilote](../infanterie/telepilote.md), qui sont son équipement, le Spy'Ranger, système plus lourd (catapulte, station sol), est une **unité aérienne** commandée par ordres.
-- Beta 1 : simulé comme un aéronef qui se pose et qui tient en vol stationnaire (son orbite) ; le lancement par catapulte et le parachute viendront plus tard. Il fait le plein de batteries posé, à un dépôt qui en a.
+- Beta 1 : simulé comme un aéronef qui se pose et qui tient en vol stationnaire (son orbite). Il fait le plein de batteries posé, à un dépôt qui en a.
+- **Catapulte et parachute** (2026-12-26, recommandations adoptées par défaut, révisables) : lancé, il monte en avançant vers son point ; récupéré, il descend sous son parachute, sur toute case dégagée. La catapulte elle-même n'est pas dessinée.
 - (2026-12-11, décision de l'utilisateur) En vol, il **active les tiles** autour de lui (son point d'observation, à l'aller comme sur place), dans le rayon de sa reconnaissance, comme les drones du [télépilote](../infanterie/telepilote.md) : les zombies y sont simulés un à un et visibles.
 
 ## Questions ouvertes

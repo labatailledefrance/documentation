@@ -70,7 +70,7 @@ Restent à recenser : les unités de la sécurité civile (UIISC 1, 5 et 7), les
 
 - Y installer une **garnison du génie** de 10, civil ou militaire (règle commune, voir [LOCATIONS.md](LOCATIONS.md#règles-communes)).
 - Une **base navale** et son port militaire forment **un seul lieu**, avec la garnison d'un grand port : 100, de la **brigade portuaire** seule ([ports](ports.md)).
-- Une base de l'**ALAT** (Phalsbourg, Étain, Pau-Uzein) est à la fois une base militaire et une [base aérienne](bases-aeriennes.md) : **un seul lieu**, avec la garnison la plus forte, 100.
+- Une base de l'**ALAT** (Phalsbourg, Étain, Pau-Uzein) est à la fois une base militaire et une [base aérienne](bases-aeriennes.md) : **un seul lieu**, avec la garnison la plus forte, 100. Tenue, elle répare les véhicules et entretient les aéronefs posés sur son aérodrome (2026-12-26, recommandation adoptée par défaut, révisable).
 
 ## Données
 
