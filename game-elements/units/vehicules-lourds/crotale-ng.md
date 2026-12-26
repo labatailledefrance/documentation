@@ -53,7 +53,7 @@ Chaque occupant est un soldat individuel, commandable une fois descendu (à bord
 
 ## Décisions
 
-- Présent parce que son modèle 3D existe ; aucune menace aérienne n'est simulée.
+- Présent parce que son modèle 3D existe ; aucune menace aérienne n'est simulée. Il en va de même du [Serval Mistral](../vehicules-legers/serval.md), qui équipe les sections sol-air de l'armée de Terre (2026-12-26, recommandations adoptées par défaut, révisables).
 
 ## Questions ouvertes
 

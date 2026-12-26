@@ -85,7 +85,7 @@ Le manque de pertinence d'une grande partie de l'arsenal face aux zombies est vo
 
 ### Équipements sans effet en beta 1
 
-Décision du 2026-12-14 : le **brouilleur**, la **détection des départs de coups**, les **contre-mesures** des aéronefs et le système de partage d'information **SCORPION** (terminal de partage de situation tactique compris) n'ont **aucun effet en jeu** dans la beta 1. Les zombies ne tirent pas, ne guident rien et ne communiquent pas : ces équipements n'ont rien à contrer. Les fiches les gardent dans **Équipement**, pour l'exactitude et pour plus tard.
+Décision du 2026-12-14 : le **brouilleur**, la **détection des départs de coups**, les **contre-mesures** des aéronefs et le système de partage d'information **SCORPION** (terminal de partage de situation tactique compris) n'ont **aucun effet en jeu** dans la beta 1. Les zombies ne tirent pas, ne guident rien et ne communiquent pas : ces équipements n'ont rien à contrer. Les fiches les gardent dans **Équipement**, pour l'exactitude et pour plus tard. De même (2026-12-26, recommandation adoptée par défaut, révisable) pour le **radar** du Serval de lutte anti-drones, les **détecteurs NRBC** et l'équipement de **guerre électronique** : le véhicule est en jeu, pas son capteur.
 
 ### Logistique complète
 
