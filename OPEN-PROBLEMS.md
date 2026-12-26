@@ -484,7 +484,12 @@ Principe général proposé : **ne simuler finement que là où ça compte**, et
   - On n'apponte plus au-delà de la hauteur de vagues du navire, plus haute pour le Charles de Gaulle que pour un PHA ; à sa réserve de carburant, un aéronef apponte quand même.
   - Reste à faire : vedettes et petites embarcations ; nuages entre une explosion nucléaire et le sol.
 - **Constat** (2026-12-26, beta 1) : les **nuages bas** sont dessinés en volume, à la hauteur du plafond et à la couverture que donne la météo, poussés par le vent de leur altitude ; les étages moyen et haut restent peints sur le ciel ([E-01](#e-01--volume-de-contenu)). Par ciel partiel, ils font de l'ombre au sol ; par ciel couvert, la lumière est déjà diffuse.
-- **Statut** : Décidé (sources, architecture, effets, jour et nuit, calcul de la vue et de l'allure, prévisions affichées, unités surprises par la marée, licence de FES2022, surcharge de la rade de Brest, estran par le relief, format v2, plafond, état de la mer) ; Ouvert (marnage du fond de la baie du Mont-Saint-Michel, à vérifier).
+- **Décision** (2026-12-26, recommandations adoptées par défaut, révisables) : **saisons** des arbres, à la date réelle, comme le jour et la nuit.
+  - Les essences à feuilles caduques jaunissent ou roussissent à l'automne, perdent leurs feuilles, passent l'hiver nues et reverdissent au printemps, chacune à ses dates et dans sa couleur. Dans une même forêt, chaque arbre a un peu d'avance ou de retard.
+  - Conifères, oliviers et arbres tropicaux gardent leur feuillage.
+  - **Affichage seul** : un arbre nu cache la vue et brûle comme en été.
+  - Les dates sont les mêmes dans toute la métropole ; couleurs et dates sont indicatives.
+- **Statut** : Décidé (sources, architecture, effets, jour et nuit, calcul de la vue et de l'allure, prévisions affichées, unités surprises par la marée, licence de FES2022, surcharge de la rade de Brest, estran par le relief, format v2, plafond, état de la mer, saisons des arbres) ; Ouvert (marnage du fond de la baie du Mont-Saint-Michel, à vérifier).
 
 ### A-12 — Déterminisme et multijoueur
 
@@ -676,7 +681,8 @@ Principe général proposé : **ne simuler finement que là où ça compte**, et
 - **Décision** (2026-12-03, rendu validé par l'utilisateur) : les arbres sont **modélisés par le projet** dans Blender ([blender/arbres.py](https://github.com/labatailledefrance/beta1-assets/blob/main/blender/arbres.py) de beta1-assets, CC-BY-SA-4.0, sans source ni IA, format v2) : feuillus (chêne, hêtre, frêne, châtaignier, platane, bouleau, tilleul), peuplier, conifères (sapin, épicéa, pin maritime, pin sylvestre), fruitiers (pommier, poirier, olivier), noisetier ; outre-mer : fromager, manguier, flamboyant, arbre de forêt tropicale, cocotier, palmier royal, bananier, palmier en éventail. **État brûlé** : une version par essence (même squelette, sans feuillage ni rameaux fins, écorce calcinée). Les arbres « Poly by Google » et les arbres morts de Quaternius sortent du manifeste.
 - **Conséquence** (2026-12-17, [G-05](#g-05--effets-des-armes-nucléaires)) : le souffle nucléaire (de toute explosion depuis le 2026-12-19) abat les arbres selon un seuil par essence : le serveur a besoin des arbres. Densités et essences passent au catalogue, avec la **même fonction de semis** au serveur et au client.
 - **Constat** (beta 1, 2026-12-25) : c'est fait. Le mod `base` décrit chaque **essence** (ce qui l'abat, ce qu'elle barre une fois au sol) et le **peuplement** de chaque classe de végétation (pas, densité, rangs, sous-étage, essences et hauteurs) ; le semis est dans `beta1-common`, le client et le serveur en tirent les mêmes arbres au même endroit. Le serveur ne sème une tile que lorsqu'un souffle y abat des arbres.
-- **Statut** : Décidé (2026-11-27) ; arbres modélisés par le projet (2026-12-03) ; essences et peuplements au catalogue (2026-12-25).
+- **Constat** (beta 1, 2026-12-26) : les onze essences à feuilles caduques ont un **feuillage d'hiver** dans leur modèle (format v3 : rameaux nus à la place des feuilles), et changent avec la date ([A-11](#a-11--météo-et-marées)).
+- **Statut** : Décidé (2026-11-27) ; arbres modélisés par le projet (2026-12-03) ; essences et peuplements au catalogue (2026-12-25) ; saisons (2026-12-26).
 
 ### B-05 — Destructions et modifications du terrain
 
