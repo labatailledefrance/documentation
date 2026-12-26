@@ -1119,7 +1119,15 @@ Principe général proposé : **ne simuler finement que là où ça compte**, et
 - **Décision** (2026-12-26, recommandations adoptées par défaut, révisables) : l'affichage **Logistique** a un volet **Transports**, replié en une ligne :
   - par type de véhicule, d'aéronef, de navire et de train de transport, combien il y en a, et combien **attendent un ordre** : en état de marche, vides de consigne, pas eux-mêmes transportés. Un clic mène au plus proche et le choisit, un autre clic au suivant ;
   - les **flux** en cours, regroupés quand ils vont du même endroit au même endroit : ce qui voyage, d'où, vers où, une fois ou en permanence, et combien de transports y travaillent. Un clic mène à l'arrivée.
-- **Statut** : Décidé (2026-11-27 ; fret aérien, 2026-12-04 ; largage de fret, 2026-12-08 ; approvisionnement des chantiers, 2026-12-13 ; navette de débarquement et navette de largage, 2026-12-15 ; fret maritime, embarquement et débarquement au port, trains, chargement sans destination, 2026-12-25 ; véhicules en soute, parachutistes, ravitaillement en vol, treuil et élingue des hélicoptères, héliportage, volet des transports, 2026-12-26).
+- **Décision** (2026-12-26, recommandations adoptées par défaut, révisables) : **rembarquement** depuis une grève, sans port. C'est la navette des engins de débarquement dans l'autre sens :
+  - le joueur choisit des unités à terre, clique droit sur un navire au **mouillage**, puis sur la **grève** ; les engins choisis avec elles y vont, sinon ceux du navire. À quai dans un port tenu, le même clic fait monter à bord, comme avant ;
+  - les unités vont à la grève et y attendent ; la mer qui monte les fait reculer sans leur faire perdre l'ordre ;
+  - un engin n'appelle que des **formations dont tous ceux qui attendent sont arrivés**, dans l'ordre de l'organigramme ; elles viennent à sa rampe et y montent à son débit. Il attend les retardataires deux fois la durée d'un chargement, puis part sans eux ; ils prennent le suivant ;
+  - **rien ne quitte la grève sans une place à bord** : ceux qui sont en route comptent déjà. Quand le navire est plein, ses engins attendent et une **alerte** le dit ;
+  - plus personne n'attend : l'engin rentre au **radier** s'il y a une place, sinon il reste à flot ;
+  - pas encore de rembarquement par **hélicoptère**, ni des **stocks** laissés sur une grève.
+- **Décision** (2026-12-26, recommandations adoptées par défaut, révisables) : ce qu'un engin de débarquement porte se compte et se **pèse**, dans les deux sens ; et sur une plage en **pente douce**, où il s'échoue loin du sable sec, on gagne la terre **à gué** au lieu d'attendre la marée, sauf si un chenal coupe le passage ([engins de débarquement](game-elements/units/naval/engins-de-debarquement.md)).
+- **Statut** : Décidé (2026-11-27 ; fret aérien, 2026-12-04 ; largage de fret, 2026-12-08 ; approvisionnement des chantiers, 2026-12-13 ; navette de débarquement et navette de largage, 2026-12-15 ; fret maritime, embarquement et débarquement au port, trains, chargement sans destination, 2026-12-25 ; véhicules en soute, parachutistes, ravitaillement en vol, treuil et élingue des hélicoptères, héliportage, rembarquement depuis une grève, volet des transports, 2026-12-26).
 
 ### D-04 — Alertes et information
 

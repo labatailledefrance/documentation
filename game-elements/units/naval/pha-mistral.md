@@ -17,7 +17,7 @@ L'équipage n'est pas commandable à bord. Les troupes embarquées redeviennent 
 
 - Trajet par waypoints.
 - Patrouille stationnaire (zone de mouillage, hippodrome).
-- Débarquer : dans un port tenu, mettre à terre ceux qu'il porte ; ailleurs, mettre ses engins à l'eau. **Navette** : les mettre à l'eau et débarquer ses unités, puis ses stocks, sur une grève ([engins de débarquement](engins-de-debarquement.md)).
+- Débarquer : dans un port tenu, mettre à terre ceux qu'il porte ; ailleurs, mettre ses engins à l'eau. **Navette** : les mettre à l'eau et débarquer ses unités, puis ses stocks, sur une grève ([engins de débarquement](engins-de-debarquement.md)). **Rembarquement** : ses engins vont prendre à une grève des unités à terre.
 - **Héliportage** : des hélicoptères de transport choisis, ordre **Navette**, puis un point à terre ; ils y déposent ses formations à pied, par rotations.
 - Fret : charger dans un port tenu, décharger dans un autre, une fois ou en navette.
 
