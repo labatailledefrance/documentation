@@ -62,6 +62,8 @@ L'état est une simple fonction de la situation, recalculée à chaque changemen
 - Vivres, eau potable, médicaments, vêtements chauds et couvertures : toujours à la mairie pour l'approvisionnement des bâtiments de la commune ; les dépôts posés par le scénario sont à part.
 - Une mairie effondrée se reconstruit avec les règles d'une construction.
 - (2026-12-25, recommandations adoptées par défaut, révisables) Une mairie brûlée ou effondrée garde son stock sous elle ; un seul chantier la rebâtit, par le génie ou des ouvriers, et emporte ses gravats. Rebâtie, elle se reprend comme une autre.
+- (2026-12-26, recommandation adoptée par défaut, révisable) Une mairie seulement **endommagée** (vitres, toit, façade) sert comme avant : comme tout bâtiment, elle garde sa capacité tant qu'elle est debout ([B-02](../../OPEN-PROBLEMS.md#b-02--génération-des-bâtiments)).
+- (2026-12-26, recommandation adoptée par défaut, révisable) Un blessé de guerre qui se tient près d'une mairie reprise est logé chez l'habitant, sans ordre, et y mange et boit comme un colon ([A-18](../../OPEN-PROBLEMS.md#a-18--chaîne-sanitaire--blessures-et-usure)).
 - On libère la commune : elle est libérée si au moins 10 colons habitent sa mairie et qu'aucun zombie ne se trouve sur sa surface (abandonné le 2026-12-12).
 - Couleurs en vue dézoomée : rouge (zombie), jaune (contestée), bleu (libérée) (abandonné le 2026-12-12).
 - État = fonction de la situation : moins de 10 colons dans la mairie → rouge ; sinon un zombie sur la surface → jaune ; sinon bleu (abandonné le 2026-12-12).
