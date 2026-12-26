@@ -109,7 +109,7 @@ Munitions absentes ou rares dans les stocks réels, que le joueur peut produire 
 - **Rations de combat**.
 - **Vivres frais et en vrac** : cuisines de campagne (repas chaud des soldats logés près d'un dépôt), cantines des usines.
 - **Eau potable**.
-- **Eau non potable** : lutte contre les incendies, décontamination, industrie.
+- **Eau non potable** : lutte contre les incendies, décontamination, industrie ; bue faute d'**Eau potable**, elle rend parfois malade.
 - **Retardant** : produit de lutte contre les incendies, chargé au sol (Dash 8).
 
 ## Santé

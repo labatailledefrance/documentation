@@ -35,14 +35,15 @@
 
 - La mort d'un civil à proximité d'une unité fait baisser le moral de cette unité, bien moins que celle d'un camarade.
 - Les survivants d'une [poche](../../locations/survivants.md) deviennent des civils dès que sa porte s'ouvre, là où ils sont.
-- Les blessés de guerre installés dans une colonie consomment comme des colons, sans agir sur leur moral ni leur usure ; ils peuvent être rapatriés en outre-mer ([A-18](../../../OPEN-PROBLEMS.md#a-18--chaîne-sanitaire--blessures-et-usure)).
+- Les blessés de guerre installés dans une colonie, près de sa mairie, y sont logés sans ordre et consomment comme des colons, sans agir sur leur moral ni leur usure ; ils peuvent être rapatriés en outre-mer ([A-18](../../../OPEN-PROBLEMS.md#a-18--chaîne-sanitaire--blessures-et-usure)).
 - Le coût réel d'un sacrifice est la perte de main-d'œuvre.
 - La légitimité politique n'est pas simulée.
 - Les colons fournissent la main-d'œuvre de la production locale.
 - **Chute d'une colonie** : ses civils deviennent des zombies (perte totale).
 - Une colonie peut être installée n'importe où sur le territoire reconquis, dans l'habitat encore debout, là où il n'y a pas de zombie, ni juste à côté.
 - **Privation** (2026-12-25, recommandations adoptées par défaut, révisables) : la faim et la soif ne tuent pas seules ; elles rendent malade et empêchent de guérir ([A-15](../../../OPEN-PROBLEMS.md#a-15--civils-en-métropole--colonies)).
-- **Incendie** (2026-12-25) : un logement en feu est évacué vers les logements libres les plus proches ; faute de place, ses habitants meurent avec lui.
+- **Incendie** (2026-12-25) : un logement en feu est évacué vers les logements libres les plus proches ; faute de place, on se serre chez les voisins, et ceux qui n'y tiennent pas meurent avec lui.
+- **Hygiène** (2026-12-26, recommandations adoptées par défaut, révisables) : les eaux usées là où l'eau courante n'arrive pas, l'eau non potable bue faute d'autre et les logements trop pleins rendent malade ; ceux qui sont de trop se répartissent seuls dès que des logements se libèrent ([A-17](../../../OPEN-PROBLEMS.md#a-17--maladies)).
 - **Mobilisation** (2026-12-25, recommandations adoptées par défaut, révisables) : les colons valides les plus proches du point choisi sortent de chez eux et s'y rassemblent en une formation entière, ou pas du tout ; un malade reste chez lui. Chacun garde sa faim, sa fatigue et son expérience ([A-15](../../../OPEN-PROBLEMS.md#a-15--civils-en-métropole--colonies)).
 - **Population** : pas d'âge modélisé ; ni vieillissement ni naissances.
 - **Représentation** : chaque colon a son dossier, rangé dans celui du bâtiment où il se trouve ; il ne devient une entité que dehors, sous la caméra ou dans la rue d'une tile active ([A-15](../../../OPEN-PROBLEMS.md#a-15--civils-en-métropole--colonies)).
