@@ -19,7 +19,7 @@ L'équipage n'est pas commandable à bord.
 ## Armement
 
 - Missiles sol-air Aster 15 et Mistral.
-- Défense rapprochée (20 mm).
+- Défense rapprochée (20 mm, 12,7×99 mm).
 - En soute : missiles nucléaires ASMP-A (têtes TNA de 300 kt), tirés par les Rafale M.
 
 ## Équipement
@@ -42,7 +42,7 @@ L'équipage n'est pas commandable à bord.
 ## Interactions
 
 - Base des [Rafale M](../aerien/rafale.md).
-- Escorté par des frégates ([FREMM](fremm.md), [FDI](fdi.md) ; une de chaque au départ, 2026-12-25) et un [SNA](sna-suffren.md) (pas encore dans le scénario).
+- Escorté par des frégates ([FREMM](fremm.md), [FDI](fdi.md) ; une de chaque au départ, 2026-12-25) et un [SNA](sna-suffren.md), le Suffren (au départ, 2026-12-26).
 
 ## Face aux zombies
 
@@ -55,3 +55,4 @@ L'équipage n'est pas commandable à bord.
 - (2026-12-08, opération Roscanvel) Beta 1 : d'abord une **simple présence au large**, en soutien (il navigue, sans armes ni avions) ; les **Rafale M** catapultés depuis son pont viendront plus tard. (Remplacée le 2026-12-18 : décision suivante.)
 - (2026-12-18, demande de l'utilisateur) **Groupe aérien embarqué** : des [Rafale M](../aerien/rafale.md) sur son **pont d'envol** (des spots de parking, au catalogue), catapultés, appontage aux brins d'arrêt ; ils se cliquent sur le pont. Sa **soute d'aviation** (un dépôt qui le suit) porte leur F-44, leurs bombes et les **ASMP-A** ; elle ne sert que les aéronefs de son pont. Toujours sans armes de bord ni escorte.
 - (2026-12-18, recommandation adoptée par défaut, révisable) Scénario officiel : douze Rafale M sur le pont ; soute : F-44, AASM Hammer, AASM Hammer incendiaires, et une cinquantaine d'ASMP-A (à vérifier).
+- (2026-12-26, recommandations adoptées par défaut, révisables) **Armes de bord** : un canon de 20 mm et une mitrailleuse de 12,7 mm par bord (à vérifier), qui tirent sans ordre dans leur secteur ([D-02](../../../OPEN-PROBLEMS.md#d-02--ia-des-unités-amies)). Ses missiles ne sont pas simulés.

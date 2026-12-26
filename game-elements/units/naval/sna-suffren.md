@@ -48,6 +48,11 @@ L'équipage n'est pas commandable à bord. Les commandos embarqués redeviennent
 
 - Aucun effet direct ; renseignement et insertion discrète sur la côte.
 
+## Décisions
+
+- (2026-12-26, recommandations adoptées par défaut, révisables) En jeu en beta 1 comme un navire de surface **sans bruit** : ni plongée, ni torpilles, ni missiles, ni renseignement simulés. Il porte un **canot** qu'il met à l'eau près d'une côte (ordre Débarquer) : le canot s'échoue sur la grève et y dépose les commandos à pied. Il ne les y reprend pas, comme les autres engins de débarquement : ils repartent par un port ou en hélicoptère.
+- (2026-12-26, recommandations adoptées par défaut, révisables) Un seul au départ, le **Suffren**, avec la force d'invasion et un groupe de forces spéciales à bord ([G-06](../../../OPEN-PROBLEMS.md#g-06--état-initial-du-monde)).
+
 ## Questions ouvertes
 
 - Aucune pour l'instant.
