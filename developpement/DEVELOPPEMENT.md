@@ -11,12 +11,12 @@ Tous publics, dans l'organisation [`labatailledefrance`](https://github.com/laba
 | Dépôt | Rôle |
 |---|---|
 | [.github](https://github.com/labatailledefrance/.github) | CONTRIBUTING, SECURITY, modèles d'issues et de PR ; **workflows réutilisables** appelés par les autres dépôts |
-| [beta1-common](https://github.com/labatailledefrance/beta1-common) | Bibliothèque partagée : positions (`geo`), `Reader` et `Writer` binaires (`codec`), messages et handshake (`protocol`), aléatoire déterministe (`rng`), formats des tiles, du graphe routier, de la carte et des lieux, catalogue et affichage envoyés au handshake, emprise des constructions |
+| [beta1-common](https://github.com/labatailledefrance/beta1-common) | Bibliothèque partagée : positions (`geo`), `Reader` et `Writer` binaires (`codec`), messages et handshake (`protocol`), aléatoire déterministe (`rng`), formats des tiles, du graphe routier, de la carte et des lieux, catalogue et affichage envoyés au handshake, emprise des constructions. Sa crate `beta1-mods` lit les mods (`mod.toml`, ordre de chargement, `assets.toml`) pour le serveur et l'outil d'assets |
 | [beta1-server](https://github.com/labatailledefrance/beta1-server) | Serveur de simulation : Bevy sans rendu, 20 Hz, WebSocket ; il fait autorité |
 | [beta1-client](https://github.com/labatailledefrance/beta1-client) | Client natif (Linux, Windows, macOS) : Bevy, plusieurs threads ; il affiche et envoie des ordres ; contient l'**éditeur de scénario** (entrée du menu principal, `--editeur`) : on pose les objets du catalogue sur le relief, il écrit le TOML du scénario d'un mod, et ses plans de construction ; distribué en releases signées et attestées |
 | [beta1-editor](https://github.com/labatailledefrance/beta1-editor) | **Archivé** : l'ancien éditeur de scénario, dépôt à part qui embarquait le client ; l'éditeur est maintenant dans le client |
 | [beta1-datachain](https://github.com/labatailledefrance/beta1-datachain) | Chaîne de données, portée de P-07 et P-26 : IGN et INSEE vers tiles de 1 km, graphe routier, carte et lieux ; prévisions de Météo-France ; image lancée par le chart `game` (Job `datachain`, CronJob `meteo`) |
-| [beta1-assets](https://github.com/labatailledefrance/beta1-assets) | Manifeste des assets tiers (lockfile : URL, taille, SHA-256, licence) et outil `assets` (téléchargement, vérification, conversion : Blender pour les maillages, Rust pour les textures et les sons), portés de P-24 à P-26 ; image lancée en Job `assets` par le chart `game` ; aucun asset dans git. Le manifeste deviendra l'`assets.toml` du mod `base`, l'outil servira aux assets de tout mod |
+| [beta1-assets](https://github.com/labatailledefrance/beta1-assets) | Manifeste des assets tiers (lockfile : URL, taille, SHA-256, licence) et outil `assets` (téléchargement, vérification, conversion : Blender pour les maillages, Rust pour les textures et les sons), portés de P-24 à P-26 ; image lancée en Job `assets` par le chart `game` ; aucun asset dans git. L'outil convertit aussi les assets des mods, déclarés dans leur `assets.toml` |
 | [beta1-helm](https://github.com/labatailledefrance/beta1-helm) | Chart `game` : un monde sur Kubernetes (serveur, tiles et assets avec leurs Jobs de production, serveur de données, ingress, NetworkPolicies) |
 | [documentation](https://github.com/labatailledefrance/documentation) | Conception du jeu (ce dépôt) |
 | [prototypes](https://github.com/labatailledefrance/prototypes) | Prototypes techniques jetables (P-00 à P-28 ; P-24 à P-28 restent en local, non versionnés), dont on porte le code |
@@ -97,7 +97,7 @@ beta1-server/src/
   etat/            registre de l'état : ce que chaque domaine inscrit est sauvé, repris et haché
   sauvegarde/      fichiers des instantanés, reprise, archives
   determinisme.rs  hash d'état
-mods/base/         le contenu de base : mod.toml, TOML, textes Fluent, assets.toml (à venir)
+mods/base/         le contenu de base : mod.toml, TOML, textes Fluent, assets.toml
 ```
 
 - Un **plugin par domaine** : il possède ses composants, ses systèmes et ses messages ; il lit les composants des autres, n'écrit que les siens (règle `ecriture-hors-domaine` d'`analyse`, en CI).
@@ -189,7 +189,7 @@ Les NetworkPolicies (tout fermé, sauf l'entrée depuis Traefik et la sortie en 
 
 Les mods d'un opérateur (`mods.liste` des values) sont des dossiers de la PVC `mods`, montés à côté de `base` ([F-03](../OPEN-PROBLEMS.md#f-03--modding)).
 
-À venir ([F-03](../OPEN-PROBLEMS.md#f-03--modding)) : le Job `assets` lira les `assets.toml` des mods chargés et le nginx des données servira leurs assets depuis un magasin adressé par hash.
+Le Job `assets` lit aussi les `assets.toml` de ces mods : il télécharge, vérifie et convertit leurs assets, et les range dans la même publication que ceux du jeu, avec leurs crédits. L'identifiant de la publication dépend alors aussi de `mods.liste` et de `mods.revision`, à changer avec les assets d'un mod installé.
 
 Commandes complètes : [README de beta1-helm](https://github.com/labatailledefrance/beta1-helm/blob/main/README.md). Une mise à jour du serveur remet le monde à zéro (H-01).
 
