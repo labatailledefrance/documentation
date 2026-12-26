@@ -55,6 +55,7 @@
 - Mêmes règles que le [Rafale](rafale.md#décisions) : piste en dur, emplacement de gabarit chasseur ([bases aériennes](../../locations/bases-aeriennes.md#décisions)). Les modèles 3D existent déjà (2000D en cinq configurations d'emport, 2000-5F).
 - (2026-12-25, recommandations adoptées par défaut, révisables) **2000D** : bombes guidées laser ou AASM ; sa nacelle **guide les frappes**, les siennes comprises ([D-02](../../../OPEN-PROBLEMS.md#d-02--ia-des-unités-amies)). **2000-5F** : il vole, mais n'a pas d'arme en jeu, ses missiles air-air n'ayant rien à abattre. Les canons des Mirage ne sont pas simulés.
 - (2026-12-26, recommandations adoptées par défaut, révisables) Il a une **perche** : à court de carburant, il rejoint seul un ravitailleur en patrouille, fait le plein et reprend son ordre ([D-03](../../../OPEN-PROBLEMS.md#d-03--logistique-automatisée)).
+- (2026-12-26, recommandations adoptées par défaut, révisables) **Éjection** : en panne sèche, l'équipage (un pilote, ou deux sur le 2000D) s'éjecte juste avant l'écrasement et descend sous voile, avec le vent. Au sol, ce sont des soldats comme les autres, sans arme ni vivres ; une unité peut les ramener par la route ou par les airs. Au-dessus de la mer, ils sont perdus. Une alerte montre le point de chute ([D-04](../../../OPEN-PROBLEMS.md#d-04--alertes-et-information)).
 
 ## Questions ouvertes
 
