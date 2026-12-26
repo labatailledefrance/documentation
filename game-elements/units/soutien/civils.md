@@ -25,6 +25,7 @@
 - Peuvent devenir [ouvriers](equipes-genie-civil.md) ou [miliciens](milices.md) : la **mobilisation**, un ordre donné depuis la fiche de leur logement.
 - Débarqués par navire à Brest, puis dans tout port reconquis ; installés n'importe où sur le territoire reconquis ([SYSTEMES.md](../../systemes/SYSTEMES.md#colonisation)).
 - Un seul ordre, donné à leur navire : installer ses colons autour d'un point. Ils débarquent au port repris le plus proche et se logent seuls.
+- Avant : des réfugiés de l'outre-mer, simplement comptés. Un navire aménagé pour eux va les chercher, en navette s'il est vide ([A-15](../../../OPEN-PROBLEMS.md#a-15--civils-en-métropole--colonies)).
 
 ## Face aux zombies
 
