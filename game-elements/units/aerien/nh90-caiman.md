@@ -25,6 +25,7 @@
 - **Vol stationnaire** (tenir, en vol).
 - **Se tenir au-dessus d'un bâtiment** : clic droit dessus ; on y entre et on en sort par le toit, au treuil.
 - **Débarquer** ses passagers, posé, ou un par un au treuil.
+- **Héliportage** (ordre Navette) : le navire à vider, puis un point à terre ; il y dépose par rotations ses formations à pied.
 - **Emporter un véhicule léger** sous élingue : clic droit sur l'appareil posé, le véhicule choisi.
 - Trajet par waypoints, avec point de poser.
 - Patrouille stationnaire (cercle, huit, hippodrome).
@@ -78,6 +79,7 @@ Décisions du 2026-12-26 (recommandations adoptées par défaut, révisables) :
 
 - **Treuil** : il en descend vite à la corde lisse, on y remonte lentement au câble, un par un. Au treuil, il reste en l'air et brûle du carburant ; à sa réserve, il se replie.
 - **Élingue** : un seul véhicule léger, accroché posé. Règles communes : [D-03](../../../OPEN-PROBLEMS.md#d-03--logistique-automatisée).
+- **Héliportage** : par rotations entre un [PHA](../naval/pha-mistral.md) et la terre, il en dépose les formations à pied ([D-03](../../../OPEN-PROBLEMS.md#d-03--logistique-automatisée)). Au départ, des NH90 sont sur le pont du Tonnerre et du Dixmude ([G-06](../../../OPEN-PROBLEMS.md#g-06--état-initial-du-monde)).
 
 Décisions du 2026-12-14 :
 

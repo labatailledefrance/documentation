@@ -18,6 +18,7 @@ L'équipage n'est pas commandable à bord. Les troupes embarquées redeviennent 
 - Trajet par waypoints.
 - Patrouille stationnaire (zone de mouillage, hippodrome).
 - Débarquer : dans un port tenu, mettre à terre ceux qu'il porte ; ailleurs, mettre ses engins à l'eau. **Navette** : les mettre à l'eau et débarquer ses unités, puis ses stocks, sur une grève ([engins de débarquement](engins-de-debarquement.md)).
+- **Héliportage** : des hélicoptères de transport choisis, ordre **Navette**, puis un point à terre ; ils y déposent ses formations à pied, par rotations.
 - Fret : charger dans un port tenu, décharger dans un autre, une fois ou en navette.
 
 ## Armement
@@ -44,7 +45,7 @@ L'équipage n'est pas commandable à bord. Les troupes embarquées redeviennent 
 
 ## Interactions
 
-- Reçoit et ravitaille sur son pont les hélicoptères (Tigre, NH90, Caracal) ; embarque : [engins de débarquement](engins-de-debarquement.md), véhicules, infanterie.
+- Reçoit et ravitaille sur son pont les hélicoptères (Tigre, NH90, Caracal, Guépard, Gazelle) ; embarque : [engins de débarquement](engins-de-debarquement.md), véhicules, infanterie.
 - Escorté par des frégates ([FREMM](fremm.md), [FDI](fdi.md)).
 
 ## Face aux zombies
@@ -59,4 +60,5 @@ L'équipage n'est pas commandable à bord. Les troupes embarquées redeviennent 
 - (2026-12-25, recommandations adoptées par défaut, révisables) **Hôpital de bord** : les blessés graves montés à bord, dans un port ou par hélicoptère, y sont opérés sans ordre, avec les médicaments, le matériel médical, le sang et l'eau potable qu'il porte ([A-18](../../../OPEN-PROBLEMS.md#a-18--chaîne-sanitaire--blessures-et-usure)). Dans un port tenu, unités et véhicules montent à bord et en descendent sans engin de débarquement ([D-03](../../../OPEN-PROBLEMS.md#d-03--logistique-automatisée)).
 - (2026-12-08, opération Roscanvel) Premier navire simulé avec le Charles de Gaulle : il porte des **EDA-R** et les met à l'eau au large d'une plage ([engins de débarquement](engins-de-debarquement.md)).
 - (2026-12-15) Les trois PHA sont en mer d'Iroise au départ, entre Brest et Ouessant, la première vague à bord ; au radier, deux EDA-R ou quatre EDA-S. Son panneau nomme les formations qu'il porte, et des engins en navette le vident ([G-06](../../../OPEN-PROBLEMS.md#g-06--état-initial-du-monde)).
-- (2026-12-15, demande de l'utilisateur ; détail : recommandations adoptées par défaut, révisables) **Pont d'envol** : un clic droit sur le navire avec des hélicoptères choisis les y envoie. Chacun réserve un **spot libre**, s'y pose même si le navire est **en marche**, et le suit ; pont plein, il attend à côté, en vol. Posé, il refait seul son **plein** et ses **munitions** dans la **soute d'aviation** du navire, séparée des stocks que les navettes débarquent ; **débarquer** fait passer ses passagers à bord du navire. En patrouille, un hélicoptère à sa réserve de carburant, ou à court de munitions, rentre au plus proche, dépôt ou pont. Reste : embarquer les troupes du navire dans un hélicoptère posé sur son pont, et les hélicoptères embarqués au départ.
+- (2026-12-15, demande de l'utilisateur ; détail : recommandations adoptées par défaut, révisables) **Pont d'envol** : un clic droit sur le navire avec des hélicoptères choisis les y envoie. Chacun réserve un **spot libre**, s'y pose même si le navire est **en marche**, et le suit ; pont plein, il attend à côté, en vol. Posé, il refait seul son **plein** et ses **munitions** dans la **soute d'aviation** du navire, séparée des stocks que les navettes débarquent ; **débarquer** fait passer ses passagers à bord du navire. En patrouille, un hélicoptère à sa réserve de carburant, ou à court de munitions, rentre au plus proche, dépôt ou pont. Depuis le 2026-12-26, ses troupes embarquent dans les hélicoptères posés sur son pont, par l'héliportage.
+- (2026-12-26, recommandations adoptées par défaut, révisables) **Héliportage** : ses formations à pied débarquent par les airs, celles qui ont un véhicule par la mer ; ses blessés graves restent à l'hôpital du bord ([D-03](../../../OPEN-PROBLEMS.md#d-03--logistique-automatisée)). Au départ, chaque PHA a des hélicoptères sur son pont : ceux de transport surtout sur le Tonnerre, qui porte un régiment à pied, les Tigre sur le Mistral, des Gazelle sur le Dixmude ([G-06](../../../OPEN-PROBLEMS.md#g-06--état-initial-du-monde)).
