@@ -54,7 +54,7 @@ Chaque occupant est un soldat individuel, commandable une fois descendu (à bord
 ## Décisions
 
 - Au catalogue (2026-12-10, mise en œuvre de la beta 1) : la version **de base** seule (mitrailleuse de 7,62, une place de passager : pilote et chef de bord forment l'équipage, implicite en beta 1) ; les autres sont entrées ensuite (ci-dessous).
-- **Toutes les versions en jeu** (2026-12-26, recommandations adoptées par défaut, révisables) : l'**Ultima** (mitrailleuse de 12,7), le **porte-missiles** (un poste Akeron MP sur le toit, un missile prêt au tir et quelques-uns en réserve), le **VB2L** (poste de commandement d'une petite unité : ses radios et leur opérateur font partie de l'équipage, il n'emmène personne). Une patrouille de reconnaissance associe un Ultima et un porte-missiles.
+- **Toutes les versions en jeu** (2026-12-26, recommandations adoptées par défaut, révisables) : l'**Ultima** (mitrailleuse de 12,7), le **porte-missiles** (un poste Akeron MP sur le toit, un missile prêt au tir et quelques-uns en réserve), le **VB2L** (poste de commandement d'une petite unité : ses radios et leur opérateur font partie de l'équipage ; le chef y monte). Une patrouille de reconnaissance associe un Ultima et un porte-missiles.
 
 ## Questions ouvertes
 

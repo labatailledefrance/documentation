@@ -52,7 +52,7 @@ Un véhicule est un contenant : chaque membre d'équipage et chaque passager est
 
 ### Chaîne de commandement et IA
 
-- **Échelons réels** : équipe, groupe, section, compagnie, régiment ; bâtiment, groupe naval ; patrouille aérienne. La brigade et au-dessus ne sont pas commandables. Décrits dans le catalogue ([D-01](../../OPEN-PROBLEMS.md#d-01--du-soldat-à-larmée)).
+- **Échelons réels** : équipe, groupe, section, compagnie, régiment ; bâtiment, groupe naval ; patrouille aérienne. La brigade et au-dessus ne sont pas commandables. À terre, décrits dans le catalogue ; à la mer et en vol, composés par le scénario et les joueurs ([D-01](../../OPEN-PROBLEMS.md#d-01--du-soldat-à-larmée)).
 - Un ordre donné à un échelon est **décomposé par l'IA du chef** en ordres aux échelons inférieurs (beta 1 : dispositif pour rejoindre un point, la consigne telle quelle à toutes les unités sinon). Si le chef est tué, le premier vivant de l'ordre de commandement (membres directs par rang, puis subordonnées dans l'ordre) prend le relais. Un ordre donné plus bas, ou un réflexe, tient jusqu'au prochain ordre donné au-dessus ; le chef ne repasse que quand on lui rattache une unité ou une formation.
 - Les joueurs peuvent **détacher ou rattacher** des unités : c'est un ordre comme un autre (révisable).
 - **Organigramme au catalogue** (2026-12-14) : un modèle par organisation (groupe de combat, section, compagnie, régiment : membres directs dans l'ordre de commandement, subordonnées d'un échelon plus petit, écart du dispositif) ; le scénario pose des formations entières. Pour `Rejoindre`, le chef place ses subordonnées en **dispositif** face à la marche ; les autres consignes vont à toutes ses unités. Un ordre donné plus bas (ou un réflexe) rend l'unité **propre** : son chef ne la touche plus jusqu'au prochain ordre donné au-dessus. Au client, la touche **E** choisit l'échelon au-dessus ([D-01](../../OPEN-PROBLEMS.md#d-01--du-soldat-à-larmée)).
@@ -112,6 +112,9 @@ La politique n'est pas simulée. L'arme nucléaire est utilisable comme une arme
 
 - [Fusilier](infanterie/fusilier.md)
 - [Chef de groupe](infanterie/chef-de-groupe.md)
+- [Chef de section](infanterie/chef-de-section.md)
+- [Commandant d'unité](infanterie/commandant-d-unite.md)
+- [Chef de corps](infanterie/chef-de-corps.md)
 - [Tireur de précision](infanterie/tireur-de-precision.md)
 - [Tireur d'élite](infanterie/tireur-elite.md)
 - [Mitrailleur](infanterie/mitrailleur.md)
