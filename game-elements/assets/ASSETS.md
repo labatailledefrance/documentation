@@ -54,6 +54,7 @@ Un seul squelette humain partagé par tous les personnages permet de réutiliser
 | Zombie | Plusieurs silhouettes (homme, femme, tenues civiles déchirées) ; zombie en feu | 1 | Modélisés par le projet (CC-BY-SA-4.0, [blender/personnages.py](https://github.com/labatailledefrance/beta1-assets/blob/main/blender/personnages.py), écrits par une IA, sans source tierce, 2026-12-23 ; intégrés) : quatre hommes, deux femmes, et le zombie en feu |
 | Civil (colon) | Hommes, femmes ; tenue civile, vêtements chauds | 2 | Modélisés, comme les soldats : homme et femme ; intégrés |
 | Ouvrier du génie civil | Gilet de chantier, casque | 2 | Modélisé, comme les soldats ; intégré |
+| Pilote éjecté | Combinaison de vol, pantalon anti-G, gilet de sauvetage, casque à visière | 2 | Modélisé, comme les soldats ; intégré |
 | Gendarme, policier | Uniformes | 2 | Modélisés, comme les soldats ; intégrés |
 | Sapeur-pompier | Tenue de feu, casque | 2 | Modélisé, comme les soldats ; intégré |
 | Équipe sanitaire | Combinaison de protection, masque | 2 | Modélisée, comme les soldats ; intégrée |
