@@ -39,6 +39,7 @@
 - Le coût réel d'un sacrifice est la perte de main-d'œuvre.
 - La légitimité politique n'est pas simulée.
 - Les colons fournissent la main-d'œuvre de la production locale.
+- **Travail** (2026-12-26, recommandations adoptées par défaut, révisables) : sans ordre, les colons valides, ni affamés ni assoiffés, travaillent dans l'usine, la raffinerie ou l'hôpital tenu et alimenté près de chez eux, ceux du métier d'abord. Personne ne sort si des zombies sont à côté. La fiche du site et l'étiquette de la commune disent combien travaillent ([A-15](../../../OPEN-PROBLEMS.md#a-15--civils-en-métropole--colonies)).
 - **Chute d'une colonie** : ses civils deviennent des zombies (perte totale).
 - Une colonie peut être installée n'importe où sur le territoire reconquis, dans l'habitat encore debout, là où il n'y a pas de zombie, ni juste à côté.
 - **Privation** (2026-12-25, recommandations adoptées par défaut, révisables) : la faim et la soif ne tuent pas seules ; elles rendent malade et empêchent de guérir ([A-15](../../../OPEN-PROBLEMS.md#a-15--civils-en-métropole--colonies)).

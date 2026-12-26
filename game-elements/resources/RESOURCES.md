@@ -164,6 +164,6 @@ Ce que prend et donne chaque lot est une donnée du mod `base` ([A-09](../../OPE
 ## Main-d'œuvre
 
 - **Militaires** : combattants et soutien.
-- **Ouvriers** : production, réparation, infrastructures. Compétences gérées lorsqu'elles sont liées aux ressources (électricien, soudeur, chimiste, santé…). Le personnel de santé d'un hôpital est une compétence de militaires ou d'ouvriers, pas une ressource à part.
-- **Civils** : colons débarqués de l'outre-mer, et survivants des rares poches secourues. Ils consomment des vivres et de l'eau, peuvent travailler ou être mobilisés, et peuvent être sacrifiés : la main-d'œuvre perdue est le vrai coût. Pas d'âge modélisé.
-- **Capacité** : la main-d'œuvre se loge et travaille dans les bâtiments : un colon logé par 35 m² de plancher, un poste de travail par 20 m² (valeurs de départ, [SYSTEMES.md](../systemes/SYSTEMES.md#colonisation)).
+- **Ouvriers** : production, réparation, infrastructures. Le personnel de santé d'un hôpital est une compétence de militaires ou de colons, pas une ressource à part.
+- **Civils** : colons débarqués de l'outre-mer, et survivants des rares poches secourues. Ils consomment des vivres et de l'eau, travaillent d'eux-mêmes dans les sites tenus près de chez eux, chacun selon son **métier** (chimiste, électricien, soignant, soudeur, ou aucun), peuvent être mobilisés, et peuvent être sacrifiés : la main-d'œuvre perdue est le vrai coût. Pas d'âge modélisé.
+- **Capacité** : la main-d'œuvre se loge et travaille dans les bâtiments : un colon logé par 35 m² de plancher, un poste de travail par 20 m² ; en attendant, les postes sont comptés par site (valeurs de départ, [SYSTEMES.md](../systemes/SYSTEMES.md#colonisation)).
