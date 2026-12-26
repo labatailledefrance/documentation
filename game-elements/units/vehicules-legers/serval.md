@@ -58,7 +58,7 @@ Chaque occupant est un soldat individuel, commandable une fois descendu (à bord
 ## Décisions
 
 - Toutes les versions sont incluses (règle générale : chaque version de chaque véhicule).
-- Au catalogue (2026-12-10, mise en œuvre de la beta 1) : la version **VPB** seule (tourelleau téléopéré de 12,7, un groupe réduit à bord) ; les autres sont entrées ensuite (ci-dessous).
+- Au catalogue (2026-12-10, mise en œuvre de la beta 1) : la version **VPB** seule (tourelleau téléopéré de 12,7, un groupe réduit à bord, avec de la place pour le commandement de la section) ; les autres sont entrées ensuite (ci-dessous).
 - (2026-12-14) SCORPION, et la version renseignement / guerre électronique : **aucun effet en jeu** dans la beta 1 ([UNITS](../UNITS.md#équipements-sans-effet-en-beta-1)).
 - **Toutes les versions en jeu** (2026-12-26, recommandations adoptées par défaut, révisables) :
   - **MCT** : deux Akeron MP prêts au tir sur le tourelleau, d'autres à bord, et une mitrailleuse ; peu de places, prises par l'équipe qui les sert ;
