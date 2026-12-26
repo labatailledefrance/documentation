@@ -46,7 +46,9 @@ Restent à recenser : Thales (optronique, radars, munitions de TDA), Safran (mot
 | Navires | Naval Group Lorient et Cherbourg | CTM, EDA-S, vedette côtière, patrouilleur outre-mer, frégate de défense et d'intervention, pièces détachées ; ni sous-marin, ni porte-avions |
 | Pièces | Les autres sites de Dassault Aviation, d'Airbus Helicopters et de Naval Group | Pièces détachées |
 
-- Elle consomme de l'**Électricité** et de la main-d'œuvre : les sapeurs et les ouvriers de sa garnison. Le double de l'effectif exigé la fait aller deux fois plus vite. Dans une région éteinte, elle peut tourner sur **groupes électrogènes**, alimentés en **Gazole routier**, comme le [CTM de Rosnay](ctm-rosnay.md).
+- Elle consomme de l'**Électricité** et de la main-d'œuvre : les sapeurs et les ouvriers de sa garnison. Le double de l'effectif exigé la fait aller deux fois plus vite.
+- Les **colons** des environs viennent y travailler d'eux-mêmes (2026-12-26, recommandations adoptées par défaut, révisables) : des **chimistes** pour les explosifs, des **électriciens** pour les missiles, des **soudeurs** pour le reste, puis qui veut, moins efficace. À pleins postes, elle va bien plus vite qu'avec sa seule garnison : une colonie à côté d'une usine vaut mieux qu'une garnison doublée ([A-15](../../OPEN-PROBLEMS.md#a-15--civils-en-métropole--colonies)).
+- Dans une région éteinte, elle peut tourner sur **groupes électrogènes**, alimentés en **Gazole routier**, comme le [CTM de Rosnay](ctm-rosnay.md).
 - Une usine de véhicules, de blindés, de navires ou d'aéronefs produit de **nouvelles unités** (2026-12-26, recommandations adoptées par défaut, révisables) :
   - l'engin sort **neuf, le plein fait, sans munitions** : son carburant fait partie des matières du lot ;
   - son **équipage** est pris dans la garnison de l'usine, **au-delà de l'effectif exigé** pour la tenir ; ces personnes montent à bord et ne comptent plus parmi les unités à pied ;
@@ -75,7 +77,7 @@ Restent à recenser : Thales (optronique, radars, munitions de TDA), Safran (mot
 - Les usines de blindés, de navires et d'aéronefs produisent de nouvelles unités, avec un équipage pris dans la main-d'œuvre (2026-11-27, recommandation adoptée par défaut, révisable) : dans la garnison, au-delà de l'effectif exigé ; sans équipage ou sans place, l'engin attend dans l'usine (2026-12-26, recommandation adoptée par défaut, révisable).
 - Production adaptée dans la famille de production du site (2026-11-27, recommandation adoptée par défaut, révisable).
 - Groupes électrogènes possibles dans une région éteinte (2026-11-27, recommandation adoptée par défaut, révisable).
-- Une recette à la fois, au choix des joueurs ; la garnison est le personnel de l'usine (2026-12-25, recommandations adoptées par défaut, révisables).
+- Une recette à la fois, au choix des joueurs ; la garnison est le personnel de l'usine (2026-12-25), avec les colons qui y travaillent (2026-12-26, recommandations adoptées par défaut, révisables).
 
 ## Questions ouvertes
 
