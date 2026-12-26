@@ -10,8 +10,9 @@
 
 - PPLOG (porteur polyvalent logistique) : 8×8 à **bras hydraulique**, qui prend et pose seul un plateau ou un conteneur de 20 pieds ([Soframe](https://www.soframe.com/us/catalogue/pplog-multi-purpose-logistic-carrier/)) ; non blindé ou à cabine blindée.
 - PPLD (porteur polyvalent lourd de dépannage) : la dépanneuse du même programme PPT (porteur polyvalent terrestre) ; elle ne porte pas de fret.
-- TRM 10000 et GBC 180 (anciens, en stock).
-- Camions-citernes.
+- GBC 180 (ancien, en stock) : soldats ou fret.
+- TRM 10000 (ancien, en stock) : le gros porteur bâché, pour le vrac et les palettes ; ni soldats dans la benne, ni conteneur.
+- Camion-citerne militaire : une cuve sur le châssis du TRM 10000, pour les carburants ou l'eau, et rien d'autre.
 - VLTP-NP (pick-up tactique) : fiche propre, [VT4](vt4.md).
 - Liste à vérifier et compléter.
 
@@ -67,4 +68,5 @@ Chaque occupant est un soldat individuel, commandable une fois descendu (à bord
 ## Décisions
 
 - **Ordres permanents** : un camion peut recevoir un ordre durable (« tenir ce groupe ravitaillé », « approvisionner les chantiers de cette zone », « vider les corps de ce secteur vers ce site ») et enchaîner seul trajets et chargements (P-24, révisable). Voir [SYSTEMES.md](../../systemes/SYSTEMES.md).
+- (2026-12-26, recommandation adoptée par défaut, révisable) Le peloton de transport mêle les quatre : GBC 180, PPLOG, un TRM 10000 et un camion-citerne ; chaque régiment de combat en a un. Le camion-citerne fait le plein des véhicules près desquels il s'arrête, sans ordre, comme tout dépôt mobile.
 - La cargaison est gérée au détail : chaque objet est visible, avec une masse et un volume. Palettes et conteneurs peuvent être inspectés (en beta 1, 2026-12-22 ; aussi une charge utile limitée en masse et en volume, une citerne à part pour les liquides, et le camion arrêté près d'une unité la ravitaille seul). Voir [SYSTEMES.md](../../systemes/SYSTEMES.md#cargaison-et-logistique).
