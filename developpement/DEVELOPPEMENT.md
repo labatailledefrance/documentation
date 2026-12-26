@@ -50,6 +50,7 @@ Les règles sont dans CONTRIBUTING ; voici ce qui les fait respecter.
 | Dépendances à leur dernière version (sans délai d'attente depuis le 2026-12-02) | revue de la PR ; Dependabot chaque semaine, sans `cooldown` |
 | Actions GitHub épinglées par SHA | zizmor |
 | Déterminisme (même hash d'état à 1 et 16 threads) | `--determinism` du serveur, en CI |
+| Même jeu d'une version à l'autre (mêmes ordres, même hash d'état) | `--rejeu` du serveur sur une partie enregistrée, à la main |
 | Le décodeur ne panique sur aucune entrée | fuzzing (`cargo fuzz`) de `beta1-common` |
 | Pas de secret dans l'historique | gitleaks |
 | Ordre des systèmes explicite (aucune ambiguïté) | détection d'ambiguïté de Bevy en erreur, au démarrage du serveur en CI |
@@ -74,7 +75,7 @@ Ce qui **décrit** le jeu est en données ; ce qui le **fait tourner** est en Ru
 - **Validation stricte au démarrage** : champs inconnus refusés, références et bornes vérifiées ; le serveur ne démarre pas sur une erreur. `beta1-server --check` en CI ; JSON Schema versionné dans le dépôt, vérifié à jour en CI, pour l'éditeur de texte.
 - **Compilation au chargement** en une ressource `Catalogue` indexée par entiers ; son hash entre dans le hash d'état. Le client le reçoit au handshake (types dans `beta1-common`).
 - **Pas de rechargement à chaud** : une donnée changée, c'est un redémarrage, donc un monde remis à zéro. Les assets, les styles régionaux et les nombres des marquages routiers et des ponts générés sont hors du hash d'état (hash d'affichage) : changer un pack de textures demande un redémarrage, sans remise à zéro.
-- **Tout est mod**, à la manière de Factorio : le contenu de base est le mod `base` (`beta1-server/mods/base/`, dans l'image), chargé comme les autres. Chaque mod a un `mod.toml` (identifiant, version, dépendances) ; l'ordre suit les dépendances, puis l'ordre déclaré. Les mods d'un opérateur arrivent par une PVC, listés dans les values du chart `game` ; la partie officielle ne charge que `base`. Pas de code de mod chargé à l'exécution ; un mod de comportement est un fork. Un mod est un dossier autonome, assets compris (`assets.toml` : fichier du dossier ou source externe, licence obligatoire, identifiants préfixés par le mod, surcharge par `remplace`, 10 Mo au plus par asset) ; la liste des licences permises ne s'impose qu'à `base`. Il peut aussi déclarer des surcharges de tiles : les monuments dans un fichier de surcharges, les bâtiments de scénario et les dégâts initiaux dans un scénario.
+- **Tout est mod**, à la manière de Factorio : le contenu de base est le mod `base` (`beta1-server/mods/base/`, dans l'image), chargé comme les autres. Chaque mod a un `mod.toml` (identifiant, version, dépendances) ; l'ordre suit les dépendances, puis l'ordre déclaré. Les mods d'un opérateur arrivent par une PVC, listés dans les values du chart `game` ; la partie officielle ne charge que `base`. Pas de code de mod chargé à l'exécution ; un mod de comportement est un fork. Un mod est un dossier autonome, assets compris (`assets.toml` : fichier du dossier ou source externe, licence obligatoire, identifiants préfixés par le mod, surcharge par `remplace`, 10 Mo au plus par asset) ; la liste des licences permises ne s'impose qu'à `base`. Il peut aussi déclarer des surcharges de tiles : les monuments dans un fichier de surcharges (objet `surcharge_batiments`), les bâtiments de scénario et les dégâts initiaux dans un scénario (`[[scenario.batiments.supprimes]]`, `ajoutes`, `endommages`). Elles sont dans le catalogue ; `beta1-common` (module `surcharges`) les applique à une tile, de la même façon au serveur et au client.
 - **Instantanés** : ils portent le hash du catalogue ; un hash différent empêche la reprise (A-13).
 
 ### Plugins et phases
@@ -162,7 +163,7 @@ Le monde officiel tourne sur `srv.labatailledefrance.fr` (k3s, ingress Traefik),
 
 ### Instantanés et archives
 
-Le serveur écrit un instantané du monde toutes les 5 minutes sur son volume (`state`, monté sur le dossier `--sauvegardes`), un dernier à l'arrêt demandé (SIGTERM, deux minutes de délai de grâce), et garde les plus récents de ce monde. Une mise à jour du serveur remet le monde à zéro ([H-01](../OPEN-PROBLEMS.md#h-01--architecture--serveur-unique-faisant-autorité)) : le **dernier instantané du monde fini** est alors **archivé** dans le dossier `archives/` de ce même dossier, jamais repris ; c'est le corpus du rejeu et du rewrite ([H-07](../OPEN-PROBLEMS.md#h-07--remise-à-zéro-du-monde)). Les archives grossissent à chaque remise à zéro, donc à chaque nouvelle image du serveur : le **ménage revient à l'opérateur**, rien ne les supprime seul.
+Le serveur écrit un instantané du monde toutes les 5 minutes sur son volume (`state`, monté sur le dossier `--sauvegardes`), un dernier à l'arrêt demandé (SIGTERM, deux minutes de délai de grâce), et garde les plus récents de ce monde. Une mise à jour du serveur remet le monde à zéro ([H-01](../OPEN-PROBLEMS.md#h-01--architecture--serveur-unique-faisant-autorité)) : le **dernier instantané du monde fini** est alors **archivé** dans le dossier `archives/` de ce même dossier, jamais repris ; c'est le corpus du rejeu et du rewrite ([H-07](../OPEN-PROBLEMS.md#h-07--remise-à-zéro-du-monde)). Les archives grossissent à chaque remise à zéro, donc à chaque nouvelle image du serveur : le **ménage revient à l'opérateur**, rien ne les supprime seul. Il en va de même du dossier `ordres/`, où chaque partie est **enregistrée** : tout ce qui entre dans la simulation, à rejouer avec `--rejeu` ([A-12](../OPEN-PROBLEMS.md#a-12--déterminisme-et-multijoueur)).
 
 ### Essais en prod
 
@@ -198,11 +199,15 @@ Un **CronJob `meteo`** récupère toutes les heures les prévisions ouvertes de 
 
 ### Télémétrie
 
-Le serveur exporte ses journaux et ses métriques en OpenTelemetry (OTLP HTTP) quand `server.otel.actif` est vrai ; il est **éteint par défaut**. La destination est celle des variables `OTEL_*` de `server.otel.env`, au choix de l'administrateur ([H-08](../OPEN-PROBLEMS.md#h-08--observabilité-du-serveur)).
+Le serveur exporte ses journaux, ses métriques et les traces de ses ticks lents en OpenTelemetry (OTLP HTTP) quand `server.otel.actif` est vrai ; il est **éteint par défaut**. La destination est celle des variables `OTEL_*` de `server.otel.env`, au choix de l'administrateur ([H-08](../OPEN-PROBLEMS.md#h-08--observabilité-du-serveur)).
 
 Sur srv, la destination est **SigNoz**, dans le namespace `signoz`, installé par son propre chart avec les valeurs de `beta1-helm/observabilite/`. Ses NetworkPolicies et la sortie de chaque monde vers son collecteur (`sortie-otel.yaml`) sont appliquées à la main : le chart `game` ferme toutes les sorties. SigNoz est exposé sur https://signoz.labatailledefrance.fr par Traefik (HTTPS, débit limité, plus serré sur la connexion) ; seule l'interface l'est, le collecteur reste fermé. Son compte d'administration est tenu par sa configuration, le mot de passe dans un Secret. Le choix *environnement* des tableaux de bord (`deployment.environment.name`) sépare les mondes ; il n'y a plus que la prod depuis la suppression de la preprod.
 
-Chaque ligne du journal porte l'heure et le **tick** ; le niveau se règle par `RUST_LOG`.
+Chaque ligne du journal porte l'heure et le **tick** ; le numéro de l'entité dont elle parle est dans le champ `numero`, un joueur n'y a qu'un pseudonyme du jour. Le niveau se règle par `RUST_LOG` ou, sans redémarrer le serveur, par `server.journal.filtre` du chart `game` : `info,beta1_server::sante=debug` suit un seul domaine de près. Le fichier que donne `LBDF_JOURNAL_SUIVI` contient les numéros des entités à suivre : le journal dit alors tout ce qui change chez elles, tick par tick.
+
+Pour savoir quel système coûte, démarrer le serveur avec `--profilage` : le temps de chacun va au bilan des ticks du journal, aux métriques et aux traces.
+
+Écrire une ligne de journal : une phrase courte, ses valeurs en champs (`info!(numero, "avion : piste accordée")`), pas le tick, déjà en tête de ligne. `info` : ce qui arrive rarement et compte pour la partie ; `debug` : ce qui revient sans cesse.
 
 ## Contribuer
 

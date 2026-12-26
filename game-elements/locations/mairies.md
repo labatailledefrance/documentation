@@ -18,7 +18,7 @@
 - **Mairie tombée aux zombies** : son stock reste sur place, à reprendre ; tant que des zombies l'occupent, aucun bâtiment n'y puise.
 - **Une mairie par commune** : la mairie principale (pas les mairies annexes des communes nouvelles). À Paris, Lyon et Marseille, chaque **arrondissement** compte comme une commune, pour le dépôt comme pour le statut, avec sa mairie d'arrondissement.
 - **Adjacence** : la chaîne de données précalcule, pour chaque commune, la liste des communes qui la touchent.
-- **Commune sans mairie dans les données** : la chaîne de données désigne le **plus grand bâtiment** de la commune, public ou privé.
+- **Commune sans mairie dans les données** : la chaîne de données désigne le **plus grand bâtiment** de la commune, public ou privé. C'est le cas d'une vingtaine de villages, et des arrondissements dont la mairie est chez un voisin : les premiers arrondissements de Paris, réunis en « Paris Centre », et une partie de ceux de Marseille, dont chaque mairie de secteur en sert deux. Un village sans aucun bâtiment (les villages détruits de la Meuse) n'a pas de mairie.
 - On reprend la **commune**, pas seulement la mairie : la mairie en est le point d'ancrage ; la commune est reprise (verte) quand **aucun zombie** et **aucun cadavre** ne restent sur sa surface et que sa **mairie est reprise** (2026-12-12 ; avant : au moins 10 colons dans la mairie, abandonné).
 
 ## États d'une commune
@@ -43,7 +43,7 @@ L'état est une simple fonction de la situation, recalculée à chaque changemen
 ## Données
 
 - Limites des communes : IGN (ADMIN EXPRESS ou BD TOPO) ; arrondissements municipaux pour Paris, Lyon et Marseille.
-- Position de la mairie : BD TOPO, zone « Mairie » sans détail ou « Hôtel de ville » (les mairies de communes déléguées sont écartées) ; bâtiment de la mairie : le plus grand dont le centroïde est dans la zone, sinon le plus proche à moins de 100 m. Dans la Manche, 444 communes sur 445 ont leur mairie dans la BD TOPO ([P-07](https://github.com/labatailledefrance/prototypes/blob/main/p07-chaine-manche/README.md#9-lieux-dintérêt-de-locations-dans-la-manche-resultats-lieuxcsv)). À Paris, Lyon et Marseille, la mairie d'arrondissement porte le code de la commune : elle est rattachée à son arrondissement par sa position. Sert aussi au découpage des régions électriques ([cnpe.md](cnpe.md)).
+- Position de la mairie : BD TOPO, zone « Mairie » sans détail, « Hôtel de ville » ou « Mairie d'arrondissement » (les mairies annexes et celles de communes déléguées sont écartées) ; bâtiment de la mairie : le plus grand dont le centroïde est dans la zone, sinon le plus proche à moins de 100 m. Dans la Manche, 444 communes sur 445 ont leur mairie dans la BD TOPO ([P-07](https://github.com/labatailledefrance/prototypes/blob/main/p07-chaine-manche/README.md#9-lieux-dintérêt-de-locations-dans-la-manche-resultats-lieuxcsv)). À Paris, Lyon et Marseille, la mairie d'arrondissement porte le code de la commune : elle est rattachée à son arrondissement par sa position. Sert aussi au découpage des régions électriques ([cnpe.md](cnpe.md)).
 
 ## Décisions
 
