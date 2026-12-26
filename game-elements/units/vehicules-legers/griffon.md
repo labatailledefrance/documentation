@@ -9,7 +9,7 @@
 
 - VTT (transport de troupes).
 - EPC (poste de commandement).
-- VOA (observation d'artillerie).
+- VOA (observation d'artillerie) : il guide les frappes, comme un [JTAC](../infanterie/operateur-radio-jtac.md).
 - VSS (sanitaire).
 - MEPAC (mortier de 120 mm embarqué).
 - Génie.
@@ -59,5 +59,7 @@ Chaque occupant est un soldat individuel, commandable une fois descendu (à bord
 ## Décisions
 
 - Les passagers peuvent tirer depuis l'intérieur, par les trappes. (2026-12-25, recommandation adoptée par défaut, révisable) En jeu pour la version VTT : une partie d'entre eux seulement, autant que de trappes (nombre à vérifier, dans le catalogue), avec leurs armes à balles ([SYSTEMES](../../systemes/SYSTEMES.md#véhicules)).
-- Beta 1 (2026-12-01) : tourelleau simulé : mitrailleuse de 12,7 pour la version VTT, de 7,62 pour les autres ; le mortier de la version MEPAC viendra avec les tirs indirects. Dotations à vérifier, dans le catalogue.
+- Beta 1 (2026-12-01) : tourelleau simulé : mitrailleuse de 12,7 pour la version VTT, de 7,62 pour les autres ; le mortier de la version MEPAC est entré en jeu ensuite (ci-dessous). Dotations à vérifier, dans le catalogue.
 - (2026-12-14) SCORPION, détection de départs de coups et brouilleur : **aucun effet en jeu** dans la beta 1 ([UNITS](../UNITS.md#équipements-sans-effet-en-beta-1)).
+- **MEPAC** (2026-12-26, recommandations adoptées par défaut, révisables) : son mortier de 120 mm tire en **mission de feu**, comme le [CAESAR](../vehicules-lourds/caesar.md), avec des obus explosifs ou éclairants. Il porte bien moins loin, mais il tire plus vite et de plus près. Les obus fumigènes ne sont pas simulés ([D-02](../../../OPEN-PROBLEMS.md#d-02--ia-des-unités-amies)).
+- **VOA** (2026-12-26, recommandations adoptées par défaut, révisables) : à l'arrêt comme en marche, il guide les frappes sur ce qu'il **voit**, comme un JTAC et de plus loin ; pas une épave, ni un véhicule que plus personne ne conduit.

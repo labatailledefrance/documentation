@@ -33,3 +33,4 @@
 ## Décisions
 
 - La surchauffe et le changement de canon ne sont pas simulés (trop bas niveau).
+- **Mitrailleuse servie à deux** (2026-12-26, recommandations adoptées par défaut, révisables) : la MAG 58 est portée par un tireur et son **pourvoyeur**, une équipe qui se rattache à un groupe. Le pourvoyeur porte la plupart des bandes et les passe à mesure ; il garde son fusil d'assaut. Seul, le tireur recharge bien plus lentement et tire moins juste. En marche, elle ne sert presque à rien. Le mitrailleur du groupe de combat garde sa Minimi ([D-02](../../../OPEN-PROBLEMS.md#d-02--ia-des-unités-amies)).
