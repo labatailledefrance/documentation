@@ -63,7 +63,7 @@ Restent à recenser : les unités de la sécurité civile (UIISC 1, 5 et 7), les
 - **Stocks** : une base garde une **partie de ses stocks** d'avant l'effondrement (armes, munitions, carburant, pièces), à reprendre ([G-06](../../OPEN-PROBLEMS.md#g-06--état-initial-du-monde)). Un dépôt de munitions est le plus gros gisement de munitions de métropole au début de la partie. Niveau qualitatif dans le mod `base`.
 - **Logement** : les bâtiments d'une base logent des soldats, selon la règle commune du logement ([SYSTEMES.md](../systemes/SYSTEMES.md#colonisation)).
 - **Instruction** : dans un camp d'entraînement tenu, des miliciens deviennent soldats, et des soldats changent de métier ([G-06](../../OPEN-PROBLEMS.md#g-06--état-initial-du-monde)). Sans sa garnison, le camp n'instruit plus personne ; ce qui est appris n'est pas perdu.
-- **Atelier de maintenance** : une base reprise répare les véhicules, comme un [atelier de maintenance](../constructions/CONSTRUCTIONS.md).
+- **Atelier de maintenance** : une base reprise répare les véhicules, comme un [atelier de maintenance](../constructions/CONSTRUCTIONS.md), avec les pièces de ses dépôts ; les dépanneurs les y ramènent ([SYSTEMES](../systemes/SYSTEMES.md#véhicules)).
 - **Bases navales** : elles ouvrent en plus la logistique navale d'un [port](ports.md) militaire. L'**Île Longue** est la base des [SNLE](../units/naval/snle-triomphant.md).
 
 ## Prise de contrôle

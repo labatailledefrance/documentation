@@ -23,7 +23,7 @@ Chaque occupant est un soldat individuel, commandable une fois descendu (à bord
 
 ## Ordres possibles
 
-- **Dépanner** : aller chercher un véhicule arrêté, endommagé ou à sec, et le remorquer jusqu'à l'atelier de maintenance le plus proche (clic droit sur lui).
+- **Dépanner** : aller chercher un véhicule arrêté, endommagé ou à sec, et le remorquer jusqu'à l'atelier de maintenance, ou la base militaire tenue, le plus proche (clic droit sur lui).
 - **Dételer** : laisser là le véhicule remorqué.
 
 ## Armement

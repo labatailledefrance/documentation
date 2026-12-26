@@ -43,7 +43,7 @@
 
 ## Rôle en jeu
 
-- On peut y **transférer des aéronefs** et y établir une **logistique aérienne** (ravitaillement, entretien, transport de fret).
+- On peut y **transférer des aéronefs** et y établir une **logistique aérienne** (ravitaillement, [entretien](../systemes/SYSTEMES.md#véhicules), transport de fret).
 - La **longueur de piste** est déterminante : les gros avions ne se posent pas partout. L'[A400M](../units/aerien/a400m.md) et le [C-130](../units/aerien/c130.md) acceptent des pistes courtes et sommaires ; le [Rafale](../units/aerien/rafale.md) exige une piste en dur (base aérienne, aéroport ; la piste d'Ouessant lui suffit dans le jeu, à vérifier).
 - Les aéroports civils ont de longues pistes et des stocks de **Jet A-1**.
 - Un avion stationne sur un **emplacement** rattaché à une piste ; une piste sans emplacement libre ne reçoit plus d'avion sans être bloquée ([décisions](#décisions)). Là où il n'y en a pas, le joueur en [construit](../constructions/CONSTRUCTIONS.md#logistique-et-soutien).
@@ -78,6 +78,7 @@
   - **Scénario** : un avion posé par le scénario prend l'emplacement libre de son gabarit le plus proche de sa position ; sans emplacement libre de son gabarit, le scénario est refusé au démarrage, comme une construction sur une case occupée ([FOB Ouessant](fob-ouessant.md)).
 
 - **Sans garnison**, une base refuse l'ordre « se poser » et ses stocks sont fermés. Un avion déjà parti rentre toujours à la sienne : on ne perd pas un avion parce que la garde a reculé pendant son vol (2026-12-25, recommandation adoptée par défaut, révisable).
+- **Entretien** (2026-12-26, recommandation adoptée par défaut, révisable) : toute base, tout aéroport et tout aérodrome tenus entretiennent les aéronefs posés dans leur emprise, avec les pièces de leurs dépôts. Une piste sommaire hors de tout lieu n'entretient rien.
 - L'aérodrome d'Ouessant a sa garnison du génie dès le départ (2026-12-25, recommandation adoptée par défaut, révisable).
 
 ## Questions ouvertes
