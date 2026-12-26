@@ -72,6 +72,7 @@ Un seul squelette humain partagé par tous les personnages permet de réutiliser
 | Lancer de grenade | Soldats | 2 | À trouver |
 | Tir au lance-roquettes, épaule | Grenadier / antichar | 2 | À trouver |
 | Mitrailleuse sur trépied, à deux | Mitrailleur | 2 | À trouver |
+| À bord d'un véhicule ouvert : passager assis, au volant, au guidon, servant d'une arme de bord | Tous les humains | 3 | Intégrée (postures du projet, [blender/tenues.py](https://github.com/labatailledefrance/beta1-assets/blob/main/blender/tenues.py)) |
 | Mort, chute ; corps au sol | Tous (les corps sont générés à l'affichage) | 1 | Mort intégrée (zombies, soldat) |
 | Course de zombie, bras tendus | Zombie | 1 | Intégrée (bras tendus ajoutés par `blender/personnages.py`) |
 | Attaque, agrippement | Zombie | 1 | Attaque intégrée (coup de poing de Quaternius) ; agrippement à trouver |
@@ -307,7 +308,7 @@ Planches animées (flipbooks) rendues par le projet dans Blender, depuis des sim
 | Flammes au sol | cases de végétation en feu | 1 | Intégrées : planche de flammes de [blender/effets.py](https://github.com/labatailledefrance/beta1-assets/blob/main/blender/effets.py) (Mantaflow) |
 | Flammes de cime | sommet des arbres des cases en feu | 1 | Intégrées (même planche) |
 | Fumée | panache des incendies, poussé par le vent | 1 | Intégrée : planche de fumée de `blender/effets.py` |
-| Fumée des grands incendies, pyrocumulus | grands feux, tempête de feu | 2 | Pas de planche : moteur volumétrique du client ([C-07](../../OPEN-PROBLEMS.md#c-07--feu-et-fumée-à-grande-échelle)) |
+| Fumée des grands incendies, pyrocumulus | grands feux, tempête de feu | 2 | Intégrés, sans planche : moteur volumétrique du client ([C-07](../../OPEN-PROBLEMS.md#c-07--feu-et-fumée-à-grande-échelle)) |
 | Braises | étincelles au vent | 1 | Intégrées : calculées et dessinées par le GPU, sans planche |
 | Explosion | bombe, bombe incendiaire, obus | 1 | Intégrée : planche d'explosion de `blender/effets.py` (boule de feu, puis fumée qui monte), jouée une fois à la taille du souffle (tirée du rendement, 2026-12-19), plus longue et plus rouge pour une munition incendiaire |
 | Départ du coup | tir du CAESAR (opération Roscanvel) | 1 | Intégré : la planche d'explosion, petite et brève, à la bouche du canon, fumée plus claire ; reste le recul de la pièce |

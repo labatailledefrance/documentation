@@ -8,7 +8,9 @@
 ## Versions
 
 - Fardier : petite plateforme aérolargable sans cabine, deux sièges et un plateau de charge.
-- Quads et motos en service : à recenser.
+- Quad : deux places, au guidon ; suit les forces spéciales.
+- Moto : deux places ; estafette d'un régiment de reconnaissance.
+- Modèles exacts en service : à vérifier.
 
 ## Postes
 
@@ -27,7 +29,7 @@ Chaque occupant est un soldat individuel, commandable une fois descendu (à bord
 
 ## Besoins logistiques
 
-- Carburant : F-34 ou essence selon le modèle — consommation : très faible.
+- Carburant : F-34, gazole routier à défaut — consommation : très faible.
 - Maintenance : pièces détachées, pneus.
 
 ## Mobilité
@@ -48,5 +50,6 @@ Chaque occupant est un soldat individuel, commandable une fois descendu (à bord
 ## Décisions
 
 - Les véhicules civils récupérés sont inclus : voir [Véhicules civils](vehicules-civils.md).
-- (2026-12-26, recommandation adoptée par défaut, révisable) En beta 1 : le **fardier**, un groupe par régiment parachutiste, qui porte les munitions là où un camion ne passe pas. Quad et moto attendent un pilote assis dessus, à l'écran.
+- (2026-12-26, recommandation adoptée par défaut, révisable) En beta 1 : le **fardier**, un groupe par régiment parachutiste, qui porte les munitions là où un camion ne passe pas.
+- (2026-12-26, recommandations adoptées par défaut, révisables) **Quad et moto** en beta 1 : deux quads par régiment de forces spéciales, deux motos par régiment de reconnaissance. Ils vont voir avant les autres : le quad à travers champs, la moto par la route. Au F-34, comme le reste du régiment, même si certains modèles réels roulent à l'essence : un carburant de moins à débarquer. Une place derrière le pilote : de quoi ramener quelqu'un, ou reprendre l'engin quand son pilote a été mordu.
 - (2026-12-14) Véhicules **ouverts** : leurs occupants **peuvent être mordus**. À l'arrêt, un zombie au contact les mord comme des fantassins à pied ; un passager mordu descend et se change comme à pied ([SYSTEMES](../../systemes/SYSTEMES.md#véhicules)).
