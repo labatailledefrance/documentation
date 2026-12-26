@@ -35,5 +35,5 @@
 ## Décisions
 
 - Fiche distincte de celle du [tireur de précision](tireur-de-precision.md).
-- Au catalogue (2026-12-10, mise en œuvre de la beta 1) : l'Hécate II, très précis au loin, cadence très faible, très bruyant (il attire les zombies de loin) ; comme tout le monde, sans expérience au départ ([A-18](../../../OPEN-PROBLEMS.md#a-18--chaîne-sanitaire--blessures-et-usure)). L'observateur du binôme n'a pas de fiche propre : c'est un autre soldat, détaché avec lui. Pistolet non simulé.
+- Au catalogue (2026-12-10, mise en œuvre de la beta 1) : l'Hécate II, très précis au loin, cadence très faible, très bruyant (il attire les zombies de loin) ; comme tout le monde, sans expérience au départ ([A-18](../../../OPEN-PROBLEMS.md#a-18--chaîne-sanitaire--blessures-et-usure)). L'observateur du binôme n'a pas de fiche propre : c'est un autre soldat, détaché avec lui (n'importe quel camarade de son groupe qui se tient à côté de lui ; sans lui, le tireur touche moins souvent, 2026-12-26, [D-02](../../../OPEN-PROBLEMS.md#d-02--ia-des-unités-amies)). Pistolet non simulé.
 - (2026-12-11, décision de l'utilisateur) Un soldat formé tireur pendant la partie **garde son expérience** ([A-18](../../../OPEN-PROBLEMS.md#a-18--chaîne-sanitaire--blessures-et-usure)).
