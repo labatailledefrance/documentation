@@ -39,11 +39,19 @@ Restent à recenser : Thales (optronique, radars, munitions de TDA), Safran (mot
 | Munitions | KNDS La Chapelle-Saint-Ursin et Tarbes | Laiton, cartouches (dont calibre 12), grenades, obus et mortiers explosifs |
 | Explosifs et poudres | Eurenco | Explosifs, poudres et propergols, charges propulsives |
 | Missiles | MBDA | Akeron MP, Mistral |
-| Blindés | Arquus, KNDS Roanne, Tulle et Saint-Chamond | Pièces détachées, chenilles, tubes de canon |
-| Aéronautique et navale | Dassault Aviation, Airbus Helicopters, Naval Group | Pièces détachées |
+| Véhicules légers et camions | Arquus | VT4, PVP, VBL, VPS, GBC 180, pièces détachées |
+| Blindés | KNDS Roanne, Tulle et Saint-Chamond | Griffon, Serval, Jaguar, VBCI, CAESAR, pièces détachées, chenilles, tubes de canon |
+| Avions | Dassault Aviation Mérignac | Rafale C et M, pièces détachées |
+| Hélicoptères | Airbus Helicopters Marignane | Guépard, NH90 Caïman, Caracal, Tigre HAD, pièces détachées |
+| Navires | Naval Group Lorient et Cherbourg | CTM, EDA-S, vedette côtière, patrouilleur outre-mer, frégate de défense et d'intervention, pièces détachées ; ni sous-marin, ni porte-avions |
+| Pièces | Les autres sites de Dassault Aviation, d'Airbus Helicopters et de Naval Group | Pièces détachées |
 
 - Elle consomme de l'**Électricité** et de la main-d'œuvre : les sapeurs et les ouvriers de sa garnison. Le double de l'effectif exigé la fait aller deux fois plus vite. Dans une région éteinte, elle peut tourner sur **groupes électrogènes**, alimentés en **Gazole routier**, comme le [CTM de Rosnay](ctm-rosnay.md).
-- Une usine de blindés, de navires ou d'aéronefs produit de **nouvelles unités** ; leur équipage est pris dans la main-d'œuvre. En beta 1, elle ne fait encore que des pièces.
+- Une usine de véhicules, de blindés, de navires ou d'aéronefs produit de **nouvelles unités** (2026-12-26, recommandations adoptées par défaut, révisables) :
+  - l'engin sort **neuf, le plein fait, sans munitions** : son carburant fait partie des matières du lot ;
+  - son **équipage** est pris dans la garnison de l'usine, **au-delà de l'effectif exigé** pour la tenir ; ces personnes montent à bord et ne comptent plus parmi les unités à pied ;
+  - un véhicule sort sur la route la plus proche qu'il peut prendre, et forme un groupe à lui seul ; un hélicoptère sort devant l'usine ; un avion prend l'emplacement libre à son gabarit le plus proche, un navire le mouillage libre le plus proche ;
+  - tant qu'il n'a pas d'équipage ou de place, l'engin fini **attend dans l'usine**, qui ne fait rien d'autre ; une alerte le dit.
 - **Production adaptée** : une usine peut produire autre chose que ce que son site fabriquait, **dans sa famille** de production (des munitions anti-zombies dans une usine de munitions).
 - Les composants que la France ne fabrique pas restent importés ([G-03](../../OPEN-PROBLEMS.md#g-03--importations)).
 
@@ -64,7 +72,7 @@ Restent à recenser : Thales (optronique, radars, munitions de TDA), Safran (mot
 - Liste écrite à la main des sites de production ; sièges et centres d'essais exclus.
 - Une usine produit ce que son site fabriquait ; elle a besoin d'électricité et d'ouvriers.
 - Garnison du génie : 10.
-- Les usines de blindés, de navires et d'aéronefs produisent de nouvelles unités, avec un équipage pris dans la main-d'œuvre (2026-11-27, recommandation adoptée par défaut, révisable).
+- Les usines de blindés, de navires et d'aéronefs produisent de nouvelles unités, avec un équipage pris dans la main-d'œuvre (2026-11-27, recommandation adoptée par défaut, révisable) : dans la garnison, au-delà de l'effectif exigé ; sans équipage ou sans place, l'engin attend dans l'usine (2026-12-26, recommandation adoptée par défaut, révisable).
 - Production adaptée dans la famille de production du site (2026-11-27, recommandation adoptée par défaut, révisable).
 - Groupes électrogènes possibles dans une région éteinte (2026-11-27, recommandation adoptée par défaut, révisable).
 - Une recette à la fois, au choix des joueurs ; la garnison est le personnel de l'usine (2026-12-25, recommandations adoptées par défaut, révisables).

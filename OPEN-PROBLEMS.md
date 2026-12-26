@@ -398,7 +398,8 @@ Principe général proposé : **ne simuler finement que là où ça compte**, et
   - Un site fait **une recette à la fois**, choisie par n'importe quel joueur, sans envoyer d'unité ; en changer perd le lot entamé. Une raffinerie, qui n'en a qu'une, s'y met d'elle-même.
   - Les matières se prennent dans les dépôts et les véhicules logistiques du site **à mesure** que le lot avance ; ses produits vont au dépôt du site quand il est fini. Une matière qui manque l'arrête sans rien perdre, et une **alerte** le dit.
   - Le **personnel** du site est sa garnison du génie, militaire ou civil : à l'effectif exigé, il va à l'allure de la recette ; au double, deux fois plus vite, comme un chantier ; au-delà, pas davantage.
-- **Statut** : Décidé ; codé en beta 1 (lots, emballage, production des usines et des raffineries) ; restent les usines qui produisent des véhicules, des navires et des aéronefs neufs, et les compétences des ouvriers.
+- **Décision** (2026-12-26, recommandations adoptées par défaut, révisables) : une usine monte aussi des **engins neufs**, véhicules, aéronefs et navires, un par lot. L'engin sort le plein fait, sans munitions, avec un équipage pris dans la garnison au-delà de l'effectif exigé ; faute d'équipage ou de place (emplacement d'avion, mouillage), il attend dans l'usine et une alerte le dit. Ce que fait chaque site : [usines d'armement](game-elements/locations/usines-armement.md#rôle-en-jeu).
+- **Statut** : Décidé ; codé en beta 1 (lots, emballage, production des usines et des raffineries, engins neufs) ; restent les compétences des ouvriers.
 
 ### A-10 — Population civile
 
@@ -1366,7 +1367,7 @@ Principe général proposé : **ne simuler finement que là où ça compte**, et
 - **Décision** : la livraison par les pays étrangers **n'est pas simulée**. Les ressources importées sont ajoutées aux ressources disponibles environ **toutes les deux semaines** (réelles : le temps de jeu est le temps réel, A-02). Le joueur les achemine ensuite par ses propres navires.
 - **Décision** : les ressources importées apparaissent dans les **ports d'outre-mer**. Le joueur doit les faire traverser jusqu'en métropole.
 - **Décision** (2026-11-27) : la quantité de chaque incrément est une donnée du mod `base`, fixée en tests de jeu ([D-06](#d-06--équilibrage)).
-- **Décision** (2026-12-25, recommandations adoptées par défaut, révisables) : les arrivages vont au dépôt d'**un grand port par territoire** d'outre-mer (Jarry, Fort-de-France, Dégrad des Cannes, Port Est de La Réunion, Longoni, Saint-Pierre) : le premier au début de la partie, puis un **tous les quatorze jours**. Une alerte les annonce, et la carte dit quand vient le prochain. Ils apportent aussi l'**acier**, le **cuivre** et le **plomb**, qu'aucun site du jeu ne produit, et du **F-76** : sans lui, un navire arrivé outre-mer à court de carburant n'en reviendrait pas.
+- **Décision** (2026-12-25, recommandations adoptées par défaut, révisables) : les arrivages vont au dépôt d'**un grand port par territoire** d'outre-mer (Jarry, Fort-de-France, Dégrad des Cannes, Port Est de La Réunion, Longoni, Saint-Pierre) : le premier au début de la partie, puis un **tous les quatorze jours**. Une alerte les annonce, et la carte dit quand vient le prochain. Ils apportent aussi l'**acier**, le **cuivre**, le **plomb** et les **pneus** (2026-12-26), qu'aucun site du jeu ne produit, et du **F-76** : sans lui, un navire arrivé outre-mer à court de carburant n'en reviendrait pas.
 - **Statut** : Décidé ; codé en beta 1 : arrivages, traversée des navires ([G-01](#g-01--frontières-avec-les-zones-non-simulées)), chargement dans un port et déchargement dans un autre ([D-03](#d-03--logistique-automatisée)).
 
 ### G-04 — Énergie
