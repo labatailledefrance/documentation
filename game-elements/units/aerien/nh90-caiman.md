@@ -79,6 +79,7 @@ Décisions du 2026-12-26 (recommandations adoptées par défaut, révisables) :
 
 - **Treuil** : il en descend vite à la corde lisse, on y remonte lentement au câble, un par un. Au treuil, il reste en l'air et brûle du carburant ; à sa réserve, il se replie.
 - **Élingue** : un seul véhicule léger, accroché posé. Règles communes : [D-03](../../../OPEN-PROBLEMS.md#d-03--logistique-automatisée).
+- **Version marine** : le NH90 NFH est en jeu, sur le pont d'une [FREMM](../naval/fremm.md) et en usine. Il transporte, treuille et élingue comme la version terrestre, avec moins de places (sa console de mission reste à bord) ; ni sonar ni torpilles, sans objet contre des zombies.
 - **Héliportage** : par rotations entre un [PHA](../naval/pha-mistral.md) et la terre, il en dépose les formations à pied ([D-03](../../../OPEN-PROBLEMS.md#d-03--logistique-automatisée)). Au départ, des NH90 sont sur le pont du Tonnerre et du Dixmude ([G-06](../../../OPEN-PROBLEMS.md#g-06--état-initial-du-monde)).
 
 Décisions du 2026-12-14 :
