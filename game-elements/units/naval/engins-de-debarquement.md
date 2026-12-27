@@ -10,7 +10,7 @@
 - EDA-R (engin de débarquement amphibie rapide).
 - EDA-S (engin de débarquement amphibie standard).
 - CTM (chaland de transport de matériel).
-- Dans la force d'invasion : 4 EDA-R, 14 EDA-S (commande complète, à vérifier en 2030) et 5 CTM gardés pour la reconquête (hypothèse).
+- Dans la force d'invasion : 4 EDA-R, 14 EDA-S (commande complète, notifiée en 2019 : huit pour la flottille amphibie de Toulon, six pour l'outre-mer et Djibouti, tous rassemblés pour la reconquête, [Janes](https://www.janes.com/defence-intelligence-insights/defence-news/france-orders-new-eda-s-landing-craft)) et 5 CTM gardés pour la reconquête (hypothèse).
 
 ## Postes
 

@@ -11,7 +11,7 @@
 - Armée de Terre.
 - Armée de l'Air et de l'Espace.
 - Marine.
-- Liste à vérifier et compléter.
+- Commande : 169 appareils, dont 80 pour l'armée de Terre, 49 pour la Marine et 40 pour l'armée de l'Air et de l'Espace. Premières livraisons annoncées en 2028 pour l'armée de Terre et en 2029 pour la Marine ; celles de l'armée de l'Air et de l'Espace viendraient après 2030 (à vérifier) ([ministère des Armées](https://www.defense.gouv.fr/dga/actualites/dga-conduit-succes-premiere-campagne-tirs-lhelicoptere-guepard)).
 
 ## Postes
 

@@ -7,7 +7,7 @@
 
 ## Versions
 
-- Spy'Ranger 330 (à vérifier).
+- Spy'Ranger 330, le drone du système SMDR de l'armée de Terre : trente-cinq systèmes de trois drones ([Thales](https://www.thalesgroup.com/en/spyranger-330-and-550-fixed-wing-drones)).
 
 ## Postes
 
@@ -33,7 +33,7 @@
 
 ## Mobilité
 
-- Voilure fixe, lancé par catapulte, récupéré sous parachute (à vérifier) ; endurance de quelques heures, portée de quelques dizaines de kilomètres (à vérifier).
+- Voilure fixe, lancé par catapulte, posé sur le ventre ; endurance de quelques heures, portée de quelques dizaines de kilomètres.
 
 ## Interactions
 

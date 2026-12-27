@@ -4,7 +4,7 @@
 
 - Catégorie : naval — Contrôle : [A]
 - Rôle : ravitaillement à la mer des navires de combat : carburants, munitions, vivres, pièces détachées.
-- Navires : Jacques Chevallier (en service en 2023), Jacques Stosskopf (admis au service actif le 7 mai 2026), Émile Bertin et Gustave Zédé (livraisons attendues avant 2030, dates à vérifier).
+- Navires : Jacques Chevallier (en service en 2023), Jacques Stosskopf (admis au service actif le 7 mai 2026), Émile Bertin (mis à l'eau en avril 2026, livraison en 2027), Gustave Zédé (repoussé de 2029 à 2032). En 2030 : trois BRF ([Mer et Marine](https://www.meretmarine.com/fr/defense/le-brf-emile-bertin-sera-bien-livre-en-2027)).
 
 ## Versions
 

@@ -7,7 +7,7 @@
 
 ## Versions
 
-- Version unique ; autonomie de 450 km sur route ou 10 h de travail (fiche de l'armée de Terre). À remplacer par l'EGC (8×8) ; date à vérifier.
+- Version unique ; autonomie de 450 km sur route ou 10 h de travail (fiche de l'armée de Terre). À remplacer par l'EGC (8×8), sans date publiée ([EBG](ebg.md)).
 
 ## Postes
 
@@ -21,7 +21,7 @@ Chaque occupant est un soldat individuel, commandable une fois descendu (à bord
 
 ## Équipement
 
-- Lame de bouteur à l'avant ; autres équipements à vérifier.
+- Lame de bouteur à l'avant ; quatre roues motrices et directrices, protection balistique amovible ([ministère des Armées](https://www.defense.gouv.fr/terre/nos-materiels/nos-equipements-terre/vehicules-larmee-terre/vehicules-equipement-du-genie/engin-du-genie-0)).
 
 ## Besoins logistiques
 
@@ -49,4 +49,4 @@ Chaque occupant est un soldat individuel, commandable une fois descendu (à bord
 
 ## Questions ouvertes
 
-- Caractéristiques à vérifier.
+- Aucune pour l'instant.

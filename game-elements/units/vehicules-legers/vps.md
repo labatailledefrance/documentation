@@ -8,7 +8,7 @@
 ## Versions
 
 - VPS (véhicule de patrouille spéciale, ouvert, très armé).
-- Remplacé par le VLFS (véhicule léger des forces spéciales) : à vérifier ; le modèle du jeu est celui du VPS.
+- VPS de première génération (51 livrés), puis VPS 2, acquis en urgence ([Army Recognition](https://armyrecognition.com/news/army-news/army-news-2019/new-vps-2-patrol-vehicle-now-in-service-with-french-special-forces)). Le VLFS (véhicule léger des forces spéciales, cinq places, 240 commandés en 2016) les remplace ([Army Recognition](https://armyrecognition.com/news/army-news/2017/prototype-of-vlfs-light-vehicle-special-forces-unveiled-by-renault-trucks-defense-at-sofins-2017-13003172)) ; le modèle du jeu est celui du VPS.
 
 ## Postes
 
@@ -24,7 +24,7 @@ Chaque occupant est un soldat individuel, commandable une fois descendu (à bord
 
 ## Armement
 
-- Mitrailleuses de 12,7×99 mm et de 7,62×51 mm OTAN sur affûts (à vérifier).
+- Mitrailleuses de 12,7×99 mm et de 7,62×51 mm OTAN sur affûts.
 - Lance-grenades automatique (à vérifier).
 
 ## Équipement
@@ -61,4 +61,4 @@ Chaque occupant est un soldat individuel, commandable une fois descendu (à bord
 
 ## Questions ouvertes
 
-- VPS ou VLFS en 2030 (à vérifier).
+- Aucune pour l'instant.

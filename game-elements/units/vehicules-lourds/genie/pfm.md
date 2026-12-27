@@ -7,7 +7,7 @@
 
 ## Versions
 
-- Version unique. Liste à vérifier.
+- PFM F2, rénové : modules de 10 m à deux moteurs hors-bord, sur semi-remorque ([CNIM](https://cnim.com/sites/default/files/media/Brochures/Brochure%20PFM_FR.pdf)).
 
 ## Postes
 
@@ -51,4 +51,4 @@ Chaque occupant est un soldat individuel, commandable une fois descendu (à bord
 
 ## Questions ouvertes
 
-- Caractéristiques à vérifier.
+- Aucune pour l'instant.

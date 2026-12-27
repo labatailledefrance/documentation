@@ -4,15 +4,14 @@
 
 - Catégorie : véhicule léger — Contrôle : [O]
 - Rôle : reconnaissance, liaison.
-- Statut 2030 : en cours de remplacement par le [Serval](serval.md) ; encore présent dans les stocks.
+- Statut 2030 : en service jusqu'en 2035 ; son successeur, le VBAE, arrive au milieu des années 2030 ([ministère des Armées](https://www.defense.gouv.fr/terre/nos-materiels/nos-equipements-terre/vehicules-larmee-terre/vehicules-reconnaissance/vbl-vehicule-blinde)).
 
 ## Versions
 
 - VBL de base.
-- VBL Ultima (rénové).
+- VBL Ultima (rénové jusqu'en 2028 : moteur plus puissant, plus lourd, plus amphibie).
 - VBL porte-missiles (antichar).
 - VB2L (version longue, poste de commandement).
-- Liste à vérifier et compléter.
 
 ## Postes
 
@@ -40,7 +39,7 @@ Chaque occupant est un soldat individuel, commandable une fois descendu (à bord
 ## Mobilité
 
 - 4×4, rapide et discret.
-- Transportable par : [NH90](../aerien/nh90-caiman.md) et [Caracal](../aerien/caracal.md) (sous élingue), A400M, C-130.
+- Transportable par : [NH90](../aerien/nh90-caiman.md) et [Caracal](../aerien/caracal.md) (sous élingue, sauf l'Ultima, trop lourd), A400M, C-130.
 - Classe d'itinéraire : véhicule léger ([classes d'itinéraire](../UNITS.md#classes-ditinéraire)).
 
 ## Interactions

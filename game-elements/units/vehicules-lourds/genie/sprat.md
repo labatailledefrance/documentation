@@ -7,7 +7,7 @@
 
 ## Versions
 
-- Version unique. Liste à vérifier.
+- Version unique : un ponteur (10×10) et une semi-remorque qui porte des travures de rechange ([ministère des Armées](https://www.defense.gouv.fr/terre/nos-materiels/nos-equipements-terre/vehicules-larmee-terre/vehicules-equipement-du-genie/sprat-systeme-pose)). Une dizaine de systèmes en service.
 
 ## Postes
 
@@ -22,7 +22,7 @@ Chaque occupant est un soldat individuel, commandable une fois descendu (à bord
 
 ## Équipement
 
-- Travures de pont, posées et récupérées par le véhicule.
+- Travures de pont, posées et récupérées par le véhicule sans que l'équipage descende : deux ponts courts de 14 m, ou un long de 26 m, pour des coupures jusqu'à 24 m.
 
 ## Besoins logistiques
 
@@ -51,4 +51,4 @@ Chaque occupant est un soldat individuel, commandable une fois descendu (à bord
 
 ## Questions ouvertes
 
-- Caractéristiques à vérifier.
+- Masse du ponteur chargé (à vérifier).

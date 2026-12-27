@@ -40,7 +40,7 @@ Décidé avec [H-01 à H-07](../../OPEN-PROBLEMS.md#h-multijoueur-et-serveur).
 
 Décidé avec [P-06](https://github.com/labatailledefrance/prototypes/blob/main/p06-origine-flottante/README.md) ([C-01](../../OPEN-PROBLEMS.md#c-01--précision-numérique)).
 
-- **Zones de projection** : Lambert-93 en métropole, Corse comprise ; UTM ou Lambert local pour chaque territoire (Antilles, Guyane, Réunion, Mayotte, Saint-Pierre-et-Miquelon). Le Pacifique n'est pas dans le jeu (voir *Monde*). Projection d'usage de chaque territoire à vérifier.
+- **Zones de projection** : Lambert-93 en métropole, Corse comprise ; UTM ou Lambert local pour chaque territoire (Antilles, Guyane, Réunion, Mayotte, Saint-Pierre-et-Miquelon). Le Pacifique n'est pas dans le jeu (voir *Monde*). Ce sont les projections légales de chaque territoire ([C-01](../../OPEN-PROBLEMS.md#c-01--précision-numérique)).
 - **Position dans la simulation** : une tile (zone, ix, iy) et une position locale en flottant 32 bits, **centrée** sur la tile (±500 m). Le calcul ne dépend pas de l'endroit du monde, et le passage d'une tile à l'autre est exact.
 - **Navires en haute mer** : hors des tiles, un navire n'a pas de position à lui : elle se déduit de sa route (des passages reliés par des grands cercles), de sa vitesse et de l'heure de son départ, au serveur comme au client. Il quitte les tiles et les retrouve à des **portes**, au large de chaque territoire ([G-01](../../OPEN-PROBLEMS.md#g-01--frontières-avec-les-zones-non-simulées)).
 - **Placement d'une tile sur la Terre** : au second ordre (courbure comprise) ; un plan tangent serait faux de 39 mm aux coins.

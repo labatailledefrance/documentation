@@ -7,7 +7,7 @@
 
 ## Versions
 
-- Dash 8 Q400 MR. Liste à vérifier.
+- Dash 8 Q400 MR et MRE : huit appareils, à Nîmes-Garons.
 
 ## Postes
 

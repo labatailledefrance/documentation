@@ -7,8 +7,8 @@
 
 ## Versions
 
-- Mirage 2000D (attaque, biplace ; rénové, RMV, à vérifier).
-- Mirage 2000-5F (défense aérienne, monoplace ; retrait en cours, à vérifier).
+- Mirage 2000D (attaque, biplace) : cinquante appareils rénovés (RMV), le dernier livré en juin 2026, en service jusqu'en 2035 au moins ([DGA](https://www.defense.gouv.fr/dga/actualites/dga-livre-larmee-lair-lespace-dernier-avion-mirage-2000d-renove-mi-vie)).
+- Mirage 2000-5F (défense aérienne, monoplace) : une vingtaine restait fin 2025, après les cessions à l'Ukraine ; date du retrait à vérifier.
 
 ## Postes
 
@@ -24,7 +24,7 @@
 
 ## Armement
 
-- 2000D : canon de 30 mm en nacelle (à vérifier), bombes guidées laser et AASM.
+- 2000D : canon de 30 mm en nacelle, bombes guidées laser et AASM.
 - 2000-5F : canon de 30 mm, missiles air-air MICA.
 
 ## Équipement
@@ -34,7 +34,7 @@
 ## Besoins logistiques
 
 - Carburant : F-34 — consommation : très élevée.
-- Munitions : 30 mm (calibre à vérifier), AASM Hammer, GBU, MICA.
+- Munitions : 30 mm, AASM Hammer, GBU, MICA.
 - Maintenance : exigeante.
 - Infrastructure : base aérienne.
 
@@ -59,4 +59,4 @@
 
 ## Questions ouvertes
 
-- Combien d'appareils en service en 2030 (à vérifier) ?
+- Reste-t-il des 2000-5F en service en 2030 (à vérifier) ? Les cinquante 2000D, oui.

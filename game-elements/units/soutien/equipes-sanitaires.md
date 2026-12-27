@@ -23,7 +23,7 @@
 
 ## Besoins logistiques
 
-- Sacs mortuaires.
+- Sacs mortuaires : un par corps ramassé.
 - Bois (incinération).
 - Carburant : gazole routier — consommation : faible.
 - Vivres : rations de combat, eau potable.
@@ -46,6 +46,7 @@
 - (2026-12-05, beta 1) Un type d'unité **équipier sanitaire**, sans arme ; ordre **Décontaminer** pour tous les fantassins : les corps de la zone vont au tas de son centre, que les camions chargent ensuite ([A-16](../../../OPEN-PROBLEMS.md#a-16--gestion-des-corps)). Une équipe sanitaire est posée à la FOB Ouessant.
 - **Moral** : manipuler les corps baisse le moral de tous, équipes sanitaires comprises, et augmente leur usure psychologique ; personne ne s'y habitue. Les équipes doivent donc être relevées comme les combattants ([A-18](../../../OPEN-PROBLEMS.md#a-18--chaîne-sanitaire--blessures-et-usure)).
 - (2026-12-12) **Affectation à un incinérateur** par clic droit : l'équipe ramasse seule les corps, le plus proche d'abord, et les brûle à l'incinérateur ; avec un camion affecté aussi, elle le charge au maximum avant de revenir ([A-16](../../../OPEN-PROBLEMS.md#a-16--gestion-des-corps)).
+- (2026-12-27, choix par défaut, révisables) **Sacs mortuaires** : chaque équipier en emporte quelques-uns et refait son plein au dépôt à portée. Mettre un corps en sac pèse moins sur son moral et l'use moins ; sans sac, il ramasse quand même ([A-16](../../../OPEN-PROBLEMS.md#a-16--gestion-des-corps)).
 
 ## Questions ouvertes
 

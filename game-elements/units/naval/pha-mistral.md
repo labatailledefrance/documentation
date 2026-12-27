@@ -27,9 +27,9 @@ L'équipage n'est pas commandable à bord. Les troupes embarquées redeviennent 
 
 ## Équipement
 
-- Pont d'envol pour hélicoptères : six spots (à vérifier).
+- Pont d'envol pour hélicoptères : six spots.
 - Radier (bassin) pour engins de débarquement.
-- Hôpital embarqué, plusieurs dizaines de lits (à vérifier).
+- Hôpital embarqué : deux blocs opératoires, 69 lits.
 - Centre de commandement.
 
 ## Besoins logistiques
