@@ -58,7 +58,7 @@ Un seul squelette humain partagé par tous les personnages permet de réutiliser
 | Gendarme, policier | Uniformes | 2 | Modélisés, comme les soldats ; intégrés |
 | Sapeur-pompier | Tenue de feu, casque | 2 | Modélisé, comme les soldats ; intégré |
 | Équipe sanitaire | Combinaison de protection, masque | 2 | Modélisée, comme les soldats ; intégrée |
-| Mécanicien | Combinaison de travail, casquette ou casque léger, gants | 3 | À faire ; en attendant, le modèle du sapeur |
+| Mécanicien | Combinaison de travail, casquette ou casque léger, gants | 3 | Modélisé, comme les soldats : combinaison tachée, casquette, casque antibruit au cou, ceinture à outils ; intégré |
 | Personnel de santé | Blouse, tenue de bloc | 3 | Modélisé, comme les soldats ; intégré |
 | Milicien | Tenue civile, brassard, arme sommaire | 3 | Modélisé, comme les soldats ; intégré |
 | Blessé, amputé | Pansements ; béquilles | 3 | Blessé modélisé, comme les soldats ; intégré ; amputé à faire |
@@ -74,17 +74,18 @@ Les gestes que le squelette de Quaternius n'a pas sont **calculés par le projet
 | Rechargement | Soldats | 2 | Intégré, un genou à terre (geste du projet) ; couché, le tireur ne bouge pas |
 | Lancer de grenade | Soldats | 2 | À trouver |
 | Tir au lance-roquettes, épaule | Grenadier / antichar | 2 | Intégré, un genou à terre (geste du projet) |
-| Mitrailleuse sur trépied, à deux | Mitrailleur | 2 | En partie : tireur et second couchés côte à côte (geste du projet) ; tenir la bande, à faire |
+| Mitrailleuse sur trépied, à deux | Mitrailleur | 2 | Intégrée : tireur et second couchés, le second tourné vers l'arme, dont il passe la bande (gestes du projet) |
+| Observer aux jumelles, à plat ventre | Second d'un tireur d'élite | 3 | Intégrée (geste du projet) |
 | À bord d'un véhicule ouvert : passager assis, au volant, au guidon, servant d'une arme de bord | Tous les humains | 3 | Intégrée (postures du projet, [blender/tenues.py](https://github.com/labatailledefrance/beta1-assets/blob/main/blender/tenues.py)) |
 | Mort, chute ; corps au sol | Tous (les corps sont générés à l'affichage) | 1 | Mort intégrée (zombies, soldat) |
 | Course de zombie, bras tendus | Zombie | 1 | Intégrée (bras tendus ajoutés par `blender/personnages.py`) |
 | Attaque, agrippement | Zombie | 1 | Intégrés : coup de poing de Quaternius ; agrippement, geste du projet ([blender/zombies.py](https://github.com/labatailledefrance/beta1-assets/blob/main/blender/zombies.py)) |
 | Escalade, entassement | Zombie (franchissement d'obstacles) | 2 | Intégrée : il griffe le mur, puis y monte des deux mains (geste du projet) |
 | Combustion (zombie qui avance en feu) | Zombie | 3 | Intégrée : il se débat, les bras battant l'air (geste du projet) |
-| Travail : pelle, mains à l'ouvrage un genou à terre, porter une charge | Tous les humains (bâtir, dépanner, emballer, ramasser, soigner) | 2 | Pelle et mains à l'ouvrage intégrées (gestes du projet) ; porter une charge à faire |
+| Travail : pelle, piquet planté à la masse, mains à l'ouvrage un genou à terre, porter une charge | Tous les humains (bâtir, dépanner, emballer, ramasser, soigner) | 2 | Pelle, masse et mains à l'ouvrage intégrées (gestes du projet) ; porter une charge, sans emploi : les bâtisseurs prennent leurs matériaux au dépôt sans qu'on les voie les porter |
 | Blessé étendu | Tous les humains | 2 | Intégrée (geste du projet) |
 | Porter un corps | Équipe sanitaire | 2 | Intégrée : une housse sur l'épaule, en marche ou à l'arrêt (geste du projet) |
-| Brancard à deux | Sanitaires, infirmiers | 2 | À faire |
+| Brancard à deux | Sanitaires, infirmiers | 2 | Sans emploi : aucun ordre ne porte un blessé |
 | Lance à incendie | Pompiers | 3 | Intégrée (geste du projet) |
 | Lance-flammes | Spécialiste incendiaire | 3 | Intégrée (tir à la hanche, geste du projet) |
 | Descente en parachute | Parachutistes largués (A400M, C-130), équipages éjectés | 2 | Intégrée (geste du projet) |

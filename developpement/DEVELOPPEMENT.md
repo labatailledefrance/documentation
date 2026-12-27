@@ -102,7 +102,7 @@ mods/base/         le contenu de base : mod.toml, TOML, textes Fluent, assets.to
 
 - Un **plugin par domaine** : il possède ses composants, ses systèmes et ses messages ; il lit les composants des autres, n'écrit que les siens (règle `ecriture-hors-domaine` d'`analyse`, en CI).
 - Les plugins ne s'appellent pas : ils échangent des **messages** (`combat` émet `ZombieAbattu`, `logistique` le consomme).
-- Un domaine **inscrit son état** dans son plugin, une ligne par donnée ([A-13](../OPEN-PROBLEMS.md#a-13--sauvegardes)) : une ressource (`inscrire_ressource`), des entités numérotées (`inscrire_entites`), un de leurs composants (`inscrire_composant`), un message lu au tick suivant (`inscrire_messages`). L'essai `tests/etat.rs` échoue sur ce qui n'est ni inscrit, ni déclaré hors de l'état.
+- Un domaine **inscrit son état** dans son plugin, une ligne par donnée ([A-13](../OPEN-PROBLEMS.md#a-13--sauvegardes)) : une ressource (`inscrire_ressource`), des entités numérotées (`inscrire_entites`), un de leurs composants (`inscrire_composant`), un message lu au tick suivant (`inscrire_messages`). L'essai `tests/essais/etat.rs` échoue sur ce qui n'est ni inscrit, ni déclaré hors de l'état.
 - Un tick suit des **phases** dans un ordre fixe : Entrees, Tiles, Perception, Decision, Mouvement, Combat, Logistique, Nettoyage, Sortie.
 
 ```rust
@@ -113,7 +113,7 @@ app.configure_sets(FixedUpdate, (Phase::Entrees, Phase::Tiles, /* … */ Phase::
 ```
 
 - **Détection d'ambiguïté** en erreur : deux systèmes qui touchent la même donnée sans ordre déclaré empêchent le démarrage.
-- Chaque plugin se teste seul, dans une `App` minimale avec un petit catalogue de test.
+- Chaque plugin se teste seul, dans une `App` minimale avec un petit catalogue de test. Les essais d'intégration tiennent en un binaire (`tests/essais/`, un fichier par sujet).
 
 ## Pipelines
 
@@ -121,7 +121,7 @@ app.configure_sets(FixedUpdate, (Phase::Entrees, Phase::Tiles, /* … */ Phase::
 
 | Workflow | Contrôles |
 |---|---|
-| `rust` | format, clippy, tests (`nextest`), `cargo deny`, test de déterminisme ; clippy aussi sous Windows et macOS pour le client (entrée `plateformes`) |
+| `rust` | format, clippy, tests (`nextest`), `cargo deny`, test de déterminisme ; clippy aussi sous Windows et macOS pour le client (entrée `plateformes`) ; essais répartis sur quatre machines pour le serveur (entrée `repartis`), le contrôle exigé est alors leur bilan ; données d'essai publiées par la chaîne, vérifiées par leur SHA-256 (entrées `donnees` et `donnees-sha256`) : un essai qui en a besoin échoue si elles manquent |
 | `securite` | zizmor (workflows), gitleaks (secrets, tout l'historique), Semgrep CE (SAST), hadolint et trivy (Dockerfiles, configuration) |
 | `codeql` | CodeQL (Rust, Actions) |
 | `analyse` | règles d'architecture du dépôt (`analyse regles` : index rust-analyzer, `analyse.toml`, dette) ; rapport dans le résumé du job |
@@ -137,10 +137,15 @@ Chaque dépôt appelle ceux qui le concernent, et son ruleset sur `main` les **e
 | `beta1-helm` | `chart`, `securite`, `codeql` (Actions), `dco` |
 | `.github`, `beta1-datachain`, `beta1-assets`, `documentation`, `prototypes`, `agent` | `securite`, `codeql` (Actions), `dco` |
 
+### À la demande
+
+- **Couverture** (`couverture`, `beta1-server`) : les essais et 2 000 ticks du scénario officiel, compilés avec les compteurs de LLVM ; `analyse couverture` ramène les passages aux fonctions du graphe d'appels et dit quels modules sont peu éprouvés et quelles fonctions rien ne fait tourner. Rapport dans le résumé du job, relevé LCOV en artefact. Trop lent pour chaque PR, il n'en bloque aucune.
+
 ### Après fusion ou sur un tag
 
 - **Images** (`image`) : construites sur une base `dhi.io` (Docker Hardened Images), publiées sur `ghcr.io/labatailledefrance/<dépôt>` (sauf `donnees`, le nginx des données, construite par `beta1-helm`) avec SBOM et provenance, scannées par trivy (les vulnérabilités critiques ou élevées corrigeables bloquent), **signées** par cosign sans clé (identité OIDC du workflow) et attestées (SLSA v1). Les PR n'en construisent pas : celles des forks n'ont pas les secrets de dhi.io.
 - **Binaire du client** (`binaire`, sur un tag `v*` de `beta1-client`) : une archive par système, Linux x86_64 (`tar.gz`), Windows x86_64 (`zip`) et macOS Apple Silicon (`.app` signée ad hoc dans un `zip`), chacune **signée** par cosign sans clé (bundle Sigstore) et attestée (SLSA), publiées dans la release GitHub ; les joueurs la vérifient avant de la lancer (`cosign verify-blob`, `gh attestation verify`). Pas de signature par le système (notarisation Apple, certificat Windows) pour l'instant ([F-04](../OPEN-PROBLEMS.md#f-04--plateformes-cibles)). Lancé à la main (`workflow_dispatch`) sur une branche, le même workflow produit des archives d'essai non signées, gardées 7 jours en artefacts. L'éditeur de scénario est dans ces archives (entrée du menu principal, `--editeur`).
+- **Jeu d'essai de Brest** (`beta1-datachain`) : les vingt-cinq vraies tiles que la CI de la chaîne calcule, leur graphe routier et leurs index, en release GitHub nommée d'après leurs empreintes ; les essais du serveur tournent dessus.
 - **Chart** (`chart`) : publié en OCI sur `ghcr.io/labatailledefrance/charts/game` et signé de la même façon.
 
 La signature tient lieu d'approbation : l'image a été produite par **notre** workflow, depuis **notre** dépôt. Elle est vérifiée au déploiement.
