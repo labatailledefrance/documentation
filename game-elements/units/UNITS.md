@@ -196,6 +196,7 @@ La politique n'est pas simulée. L'arme nucléaire est utilisable comme une arme
 - [Gendarmerie et police](soutien/gendarmerie-police.md)
 - [Sapeurs-pompiers](soutien/sapeurs-pompiers.md)
 - [Équipes sanitaires](soutien/equipes-sanitaires.md)
+- [Mécanicien](soutien/mecanicien.md)
 - [Hôpital de campagne](soutien/hopital-de-campagne.md) (construction, pas une unité)
 - [Civils](soutien/civils.md)
 - [Milices](soutien/milices.md)

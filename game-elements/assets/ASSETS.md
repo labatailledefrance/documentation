@@ -58,6 +58,7 @@ Un seul squelette humain partagé par tous les personnages permet de réutiliser
 | Gendarme, policier | Uniformes | 2 | Modélisés, comme les soldats ; intégrés |
 | Sapeur-pompier | Tenue de feu, casque | 2 | Modélisé, comme les soldats ; intégré |
 | Équipe sanitaire | Combinaison de protection, masque | 2 | Modélisée, comme les soldats ; intégrée |
+| Mécanicien | Combinaison de travail, casquette ou casque léger, gants | 3 | À faire ; en attendant, le modèle du sapeur |
 | Personnel de santé | Blouse, tenue de bloc | 3 | Modélisé, comme les soldats ; intégré |
 | Milicien | Tenue civile, brassard, arme sommaire | 3 | Modélisé, comme les soldats ; intégré |
 | Blessé, amputé | Pansements ; béquilles | 3 | Blessé modélisé, comme les soldats ; intégré ; amputé à faire |
