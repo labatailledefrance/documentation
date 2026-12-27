@@ -64,10 +64,12 @@ Un seul squelette humain partagé par tous les personnages permet de réutiliser
 
 ### Animations
 
+Les gestes que le squelette de Quaternius n'a pas sont **calculés par le projet** (os tournés par un script, bras et jambes par cinématique inverse), sans animation source (CC-BY-SA-4.0, [E-01](../../OPEN-PROBLEMS.md#e-01--volume-de-contenu)). Le client choisit le geste d'un soldat à l'arrêt d'après son ordre, son action en cours, sa santé et ses tirs.
+
 | Animation | Pour qui | Priorité | Statut |
 |---|---|---|---|
-| Attente, marche, course | Tous | 1 | Zombies : intégrées (Quaternius) ; soldat : attente et course intégrées, marche à trouver ; autres : à trouver |
-| Tir debout, accroupi, couché | Soldats, gendarmes, miliciens | 1 | Debout intégré (soldat, Quaternius) ; accroupi et couché à trouver |
+| Attente, marche, course | Tous | 1 | Intégrées (Quaternius, bras et appuis recalculés par le projet) |
+| Tir debout, un genou à terre, couché | Soldats, gendarmes, miliciens | 1 | Debout et un genou à terre intégrés (geste du projet, [blender/gestes.py](https://github.com/labatailledefrance/beta1-assets/blob/main/blender/gestes.py)) ; couché à faire |
 | Rechargement | Soldats | 2 | À trouver |
 | Lancer de grenade | Soldats | 2 | À trouver |
 | Tir au lance-roquettes, épaule | Grenadier / antichar | 2 | À trouver |
@@ -78,11 +80,12 @@ Un seul squelette humain partagé par tous les personnages permet de réutiliser
 | Attaque, agrippement | Zombie | 1 | Attaque intégrée (coup de poing de Quaternius) ; agrippement à trouver |
 | Escalade, entassement | Zombie (franchissement d'obstacles) | 2 | À trouver |
 | Combustion (zombie qui avance en feu) | Zombie | 3 | À trouver |
-| Travail : pelle, marteau, porter une charge | Sapeurs, ouvriers | 2 | À trouver |
-| Brancard à deux, porter un corps | Sanitaires, infirmiers | 2 | À trouver |
-| Lance à incendie | Pompiers | 3 | À trouver |
+| Travail : pelle, mains à l'ouvrage un genou à terre, porter une charge | Tous les humains (bâtir, dépanner, emballer, ramasser, soigner) | 2 | Pelle et mains à l'ouvrage intégrées (gestes du projet) ; porter une charge à faire |
+| Blessé étendu | Tous les humains | 2 | Intégrée (geste du projet) |
+| Brancard à deux, porter un corps | Sanitaires, infirmiers | 2 | À faire |
+| Lance à incendie | Pompiers | 3 | Intégrée (geste du projet) |
 | Lance-flammes | Spécialiste incendiaire | 3 | À trouver |
-| Descente en parachute | Parachutistes largués (A400M, C-130) | 2 | À trouver |
+| Descente en parachute | Parachutistes largués (A400M, C-130), équipages éjectés | 2 | Intégrée (geste du projet) |
 
 ## 2. Armes portées
 
