@@ -20,7 +20,7 @@ La **liste complète**, un asset par ligne avec son nom servi et son état, est 
 - **Bombes** (2026-12-04, décision de l'utilisateur) : pas de modèle d'AASM ; les bombes en vol restent dessinées en traits. **(abandonnée)**
 - **Munitions en vol** (2026-12-10, décision de l'utilisateur ; remplace la précédente) : les **bombes**, les **missiles** et les **obus de 155 mm** en vol ont un **modèle 3D**, comme les véhicules ; les traits ne servent qu'en attendant ce modèle. Formes simples (corps, ailettes, empennage) : à défaut d'une source permise, ils sont **modélisés par le projet** dans Blender (CC-BY-SA-4.0) ; un modèle extrait d'un jeu reste refusé. Liste dans *Munitions en vol*.
 - **Inventaire et provisoires partout** (2026-12-13, demande de l'utilisateur) : l'[inventaire](https://github.com/labatailledefrance/beta1-assets/blob/main/inventaire.toml) recense tous les assets dont le jeu a besoin quand la documentation est entièrement en jeu (609 au 2026-12-13 : 95 intégrés, 17 en attendant, 497 provisoires). **Chaque asset qui manque a un provisoire** fait par le projet, sans IA ni source tierce hors les enregistrements CC0 déjà au manifeste (CC-BY-SA-4.0), marqué d'un damier magenta : modèles (gabarits paramétrés aux dimensions publiques, à vérifier ; rotors d'hélicoptère animés), personnages (corps de Quaternius aux teintes du rôle), animations (celle de Quaternius la plus proche), sons (tirés des coups et explosions CC0, ou synthétisés), icônes (carré étiqueté), planches d'effets et textures. Le jeu peut ainsi tout afficher dès qu'une fonction est codée ; le vrai asset trouvé remplace son provisoire, et `cargo test` de beta1-assets vérifie que l'inventaire et les provisoires concordent.
-- **Client branché sur les provisoires** (2026-12-13, demande de l'utilisateur) : là où le jeu a déjà une place pour eux, le client affiche les provisoires et joue leurs sons. **Fantassins** en 3D : le personnage que nomme leur type au catalogue (champ `modele`, mod `base` : `soldat` en attendant, ou le provisoire de leur rôle), qui marche, court et tire selon ce qu'il fait ; un cercle tant qu'il n'est pas reçu. **Zombies** : six silhouettes (deux de femmes), et le zombie en feu dans une case qui brûle. **Munitions en vol** (bombes, obus de 155 mm, roquettes) : leur modèle, nommé comme la munition au catalogue des bombes, orienté sur leur trajectoire. **Sons** : celui de chaque arme (proche ou lointain), de chaque sorte d'explosion selon son souffle, le sifflement des obus qui arrivent, les moteurs des chenillés, des camions, des navires, des turbopropulseurs et la postcombustion à la montée, la rumeur et la course des zombies proches, les incendies, la pluie, les oiseaux, l'ordre donné, l'alerte, le clic, la musique du menu. **Icônes** : barre d'ordres, catégories de lieux et couches de la carte. Un asset absent de la publication garde l'affichage d'avant (son générique, cercle, traits, texte). Pas encore de place dans le jeu, donc pas encore affichés : épaves, mobilier urbain, cargaison, armes portées, trains, personnages civils, textures et effets provisoires, icônes des ressources et des alertes.
+- **Client branché sur les provisoires** (2026-12-13, demande de l'utilisateur) : là où le jeu a déjà une place pour eux, le client affiche les provisoires et joue leurs sons. **Fantassins** en 3D : le personnage que nomme leur type au catalogue (champ `modele`, mod `base` : `soldat` en attendant, ou le provisoire de leur rôle), qui marche, court et tire selon ce qu'il fait ; un cercle tant qu'il n'est pas reçu. **Zombies** : six silhouettes (deux de femmes), et le zombie en feu dans une case qui brûle. **Munitions en vol** (bombes, obus de 155 mm, roquettes) : leur modèle, nommé comme la munition au catalogue des bombes, orienté sur leur trajectoire. **Sons** : celui de chaque arme (proche ou lointain), de chaque sorte d'explosion selon son souffle, le sifflement des obus qui arrivent, les moteurs des chenillés, des camions, des navires, des turbopropulseurs et la postcombustion à la montée, la rumeur et la course des zombies proches, les bâtiments qui s'effondrent, les incendies, les lances et les largages d'eau, les chantiers et leurs engins, la pluie, les oiseaux, les rues désertes, l'ordre donné, l'alerte, le vote ouvert, le clic, la musique du menu. **Icônes** : barre d'ordres, catégories de lieux et couches de la carte. Un asset absent de la publication garde l'affichage d'avant (son générique, cercle, traits, texte). Pas encore de place dans le jeu, donc pas encore affichés : épaves, mobilier urbain, cargaison, armes portées, trains, personnages civils, textures et effets provisoires, icônes des ressources et des alertes.
 - **Navires civils** : il en faut, pour transporter les colons (navires de colons, unités simulées, [A-15](../../OPEN-PROBLEMS.md#a-15--civils-en-métropole--colonies)) et les importations.
 
 ## Ce qui n'est pas à chercher
@@ -33,7 +33,7 @@ Le jeu le génère lui-même à partir des données ou par le code :
 - **Dégâts des bâtiments** (vitres soufflées, toit arraché, façade roussie) : dessinés par le shader des façades ; **sol roussi** et **ombres portées de l'éclair** d'une explosion nucléaire : rendus d'après la fluence (2026-12-17, B-02, G-05).
 - **Symboles militaires** (APP-6) en vue stratégique : générables par code.
 - **Détails de toit** (cheminées, lucarnes, antennes) : géométrie générée par le code (B-02).
-- **Eau, traçantes, pluie et neige** : surtout des shaders et des particules. Le **feu**, la **fumée** et les **explosions** sont des planches animées rendues par le projet dans Blender (sauf l'explosion nucléaire, les nuages et la fumée des grands incendies : moteur volumétrique du client, rien à chercher), les **braises** des particules du GPU (voir *Effets*, [A-06](../../OPEN-PROBLEMS.md#a-06--feu)).
+- **Eau, traçantes, pluie et neige** : surtout des shaders et des particules. Le **feu**, la **fumée** et les **explosions** sont des planches animées rendues par le projet dans Blender (sauf l'explosion nucléaire, les nuages et la fumée des grands incendies : moteur volumétrique du client, rien à chercher), les **braises** des particules du GPU, les **jets et largages d'eau**, le **jet du lance-flammes** et la **poussière d'un effondrement** un shader (voir *Effets*, [A-06](../../OPEN-PROBLEMS.md#a-06--feu)).
 
 ## Comment lire la liste
 
@@ -64,7 +64,7 @@ Un seul squelette humain partagé par tous les personnages permet de réutiliser
 
 ### Animations
 
-Les gestes que le squelette de Quaternius n'a pas sont **calculés par le projet** (os tournés par un script, bras et jambes par cinématique inverse), sans animation source (CC-BY-SA-4.0, [E-01](../../OPEN-PROBLEMS.md#e-01--volume-de-contenu)). Le client choisit le geste d'un soldat à l'arrêt d'après son ordre, son action en cours, sa santé et ses tirs. Il compte aussi les coups de chacun, puisqu'une arme tire tout son chargeur avant d'en changer : le soldat recharge au bon moment, sans que le serveur ait à le dire. Les armes sur bipied ou servies à deux se tirent à plat ventre, sauf de près, derrière une construction ou en haut d'une tour. Un zombie arrêté contre un mur le griffe ; arrêté sur sa proie, il la frappe ou l'agrippe.
+Les gestes que le squelette de Quaternius n'a pas sont **calculés par le projet** (os tournés par un script, bras et jambes par cinématique inverse), sans animation source (CC-BY-SA-4.0, [E-01](../../OPEN-PROBLEMS.md#e-01--volume-de-contenu)). Le client choisit le geste d'un soldat à l'arrêt d'après son ordre, son action en cours, sa santé et ses tirs. Il compte aussi les coups de chacun, puisqu'une arme tire tout son chargeur avant d'en changer : le soldat recharge au bon moment, sans que le serveur ait à le dire. Les armes sur bipied ou servies à deux se tirent à plat ventre, sauf de près, derrière une construction ou en haut d'une tour ; le second se couche à côté du tireur. Un zombie arrêté contre un mur le griffe ; arrêté sur sa proie, il la frappe ou l'agrippe.
 
 | Animation | Pour qui | Priorité | Statut |
 |---|---|---|---|
@@ -73,7 +73,7 @@ Les gestes que le squelette de Quaternius n'a pas sont **calculés par le projet
 | Rechargement | Soldats | 2 | Intégré, un genou à terre (geste du projet) ; couché, le tireur ne bouge pas |
 | Lancer de grenade | Soldats | 2 | À trouver |
 | Tir au lance-roquettes, épaule | Grenadier / antichar | 2 | Intégré, un genou à terre (geste du projet) |
-| Mitrailleuse sur trépied, à deux | Mitrailleur | 2 | À trouver |
+| Mitrailleuse sur trépied, à deux | Mitrailleur | 2 | En partie : tireur et second couchés côte à côte (geste du projet) ; tenir la bande, à faire |
 | À bord d'un véhicule ouvert : passager assis, au volant, au guidon, servant d'une arme de bord | Tous les humains | 3 | Intégrée (postures du projet, [blender/tenues.py](https://github.com/labatailledefrance/beta1-assets/blob/main/blender/tenues.py)) |
 | Mort, chute ; corps au sol | Tous (les corps sont générés à l'affichage) | 1 | Mort intégrée (zombies, soldat) |
 | Course de zombie, bras tendus | Zombie | 1 | Intégrée (bras tendus ajoutés par `blender/personnages.py`) |
@@ -318,12 +318,12 @@ Planches animées (flipbooks) rendues par le projet dans Blender, depuis des sim
 | Départ du coup | tir du CAESAR (opération Roscanvel) | 1 | Intégré : la planche d'explosion, petite et brève, à la bouche du canon, fumée plus claire ; reste le recul de la pièce |
 | Écran de fumée | Grenades fumigènes, obus fumigènes (mortier, 155 mm) | 2 | À rendre |
 | Gaz lacrymogène | Grenades lacrymogènes | 3 | À rendre |
-| Obus éclairant | fusée sous parachute et sa lumière (obus de mortier et de 155 mm éclairants) | 3 | À rendre |
-| Effondrement d'un bâtiment | bouffée de poussière quand il s'affaisse (souffle d'une explosion, bombes comprises, B-02) | 2 | À rendre |
-| Feu de bâtiment | flammes aux fenêtres et au toit, fumée | 2 | À rendre |
+| Obus éclairant | fusée sous parachute et sa lumière (obus de mortier et de 155 mm éclairants) | 3 | En partie : lumière calculée par le client, voile en traits ; la fusée à rendre |
+| Effondrement d'un bâtiment | bouffée de poussière quand il s'affaisse (souffle d'une explosion, bombes comprises, B-02) | 2 | Intégré, sans planche : shader du client, des nuages à la taille du bâtiment qui roulent autour des gravats |
+| Feu de bâtiment | flammes aux fenêtres et au toit, fumée | 2 | Intégré : planches de flammes et de fumée de `blender/effets.py`, à la taille du bâtiment |
 | Explosion nucléaire | double éclair, boule de feu, champignon (ASMP-A, M51) | 2 | Pas de planche : dessinée par le client, champignon dans le moteur volumétrique des nuages ([E-01](../../OPEN-PROBLEMS.md#e-01--volume-de-contenu)) ; prototype P-27 |
-| Jet du lance-flammes | spécialiste incendiaire | 3 | À rendre |
-| Largage d'eau, de retardant ; jet d'une lance | Canadair, Dash 8, engins de pompiers | 3 | À rendre ; en attendant, dessinés en traits par le client |
+| Jet du lance-flammes | spécialiste incendiaire | 3 | Intégré, sans planche : shader du client |
+| Largage d'eau, de retardant ; jet d'une lance | Canadair, Dash 8, engins de pompiers | 3 | Intégrés, sans planche : shader du client. Un voile qui s'ouvre en tombant puis un nuage de gouttes ; un jet continu, qui balaie d'une flamme à l'autre et rejaillit où il frappe. Sur la carte, vu de loin, un largage reste en traits |
 
 ## 9. Sons
 
@@ -337,12 +337,12 @@ Planches animées (flipbooks) rendues par le projet dans Blender, depuis des sim
 | Zombies | Cris isolés, râles, rumeur de foule, course | 1 | Dix cris et râles intégrés (OpenGameArt, CC0-1.0) ; rumeur de foule et course à trouver |
 | Moteurs | Véhicule à roues, chenillé, camion, hélicoptère, avion à réaction (et postcombustion), turbopropulseur, navire | 2 | Un moteur pour tous les véhicules (OpenGameArt, CC0-1.0), rotor et réacteur synthétisés par le projet, intégrés ; chenillé, camion, postcombustion, turbopropulseur et navire à trouver |
 | Chantier | Pelle, marteau, engin, scie | 3 | À trouver |
-| Feu | Incendie, lance-flammes, lance à incendie (jet, motopompe) | 3 | À trouver |
+| Feu | Incendie, lance-flammes, lance à incendie (jet, motopompe), largage d'eau | 3 | Provisoires, joués : incendie, jet et largage synthétisés ; lance-flammes et motopompe à trouver |
 | Ambiance | Vent, pluie, ville vide, mer, oiseaux | 2 | Vent et mer intégrés (OpenGameArt, CC0-1.0) ; pluie, ville vide et oiseaux à trouver |
 | Radio | Bruits de transmission | 3 | À trouver |
 | Interface | Clic, ordre donné, alerte, vote | 2 | À trouver |
 | Effondrement d'un bâtiment | fracas, chute de gravats | 2 | À trouver |
-| Explosion nucléaire | proche et lointaine : grondement long, qui n'arrive qu'avec le choc | 2 | À trouver |
+| Explosion nucléaire | proche et lointaine : grondement long, qui n'arrive qu'avec le choc | 2 | Intégrée : synthétisée par le client selon la distance |
 | Musique | Facultatif | 3 | À trouver |
 
 ## 10. Interface
