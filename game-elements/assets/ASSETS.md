@@ -64,13 +64,13 @@ Un seul squelette humain partagé par tous les personnages permet de réutiliser
 
 ### Animations
 
-Les gestes que le squelette de Quaternius n'a pas sont **calculés par le projet** (os tournés par un script, bras et jambes par cinématique inverse), sans animation source (CC-BY-SA-4.0, [E-01](../../OPEN-PROBLEMS.md#e-01--volume-de-contenu)). Le client choisit le geste d'un soldat à l'arrêt d'après son ordre, son action en cours, sa santé et ses tirs.
+Les gestes que le squelette de Quaternius n'a pas sont **calculés par le projet** (os tournés par un script, bras et jambes par cinématique inverse), sans animation source (CC-BY-SA-4.0, [E-01](../../OPEN-PROBLEMS.md#e-01--volume-de-contenu)). Le client choisit le geste d'un soldat à l'arrêt d'après son ordre, son action en cours, sa santé et ses tirs. Il compte aussi les coups de chacun, puisqu'une arme tire tout son chargeur avant d'en changer : le soldat recharge au bon moment, sans que le serveur ait à le dire. Les armes sur bipied ou servies à deux se tirent à plat ventre, sauf de près, derrière une construction ou en haut d'une tour.
 
 | Animation | Pour qui | Priorité | Statut |
 |---|---|---|---|
 | Attente, marche, course | Tous | 1 | Intégrées (Quaternius, bras et appuis recalculés par le projet) |
-| Tir debout, un genou à terre, couché | Soldats, gendarmes, miliciens | 1 | Debout et un genou à terre intégrés (geste du projet, [blender/gestes.py](https://github.com/labatailledefrance/beta1-assets/blob/main/blender/gestes.py)) ; couché à faire |
-| Rechargement | Soldats | 2 | À trouver |
+| Tir debout, un genou à terre, couché | Soldats, gendarmes, miliciens | 1 | Intégrés (gestes du projet, [blender/gestes.py](https://github.com/labatailledefrance/beta1-assets/blob/main/blender/gestes.py)) |
+| Rechargement | Soldats | 2 | Intégré, un genou à terre (geste du projet) ; couché, le tireur ne bouge pas |
 | Lancer de grenade | Soldats | 2 | À trouver |
 | Tir au lance-roquettes, épaule | Grenadier / antichar | 2 | À trouver |
 | Mitrailleuse sur trépied, à deux | Mitrailleur | 2 | À trouver |
@@ -84,7 +84,7 @@ Les gestes que le squelette de Quaternius n'a pas sont **calculés par le projet
 | Blessé étendu | Tous les humains | 2 | Intégrée (geste du projet) |
 | Brancard à deux, porter un corps | Sanitaires, infirmiers | 2 | À faire |
 | Lance à incendie | Pompiers | 3 | Intégrée (geste du projet) |
-| Lance-flammes | Spécialiste incendiaire | 3 | À trouver |
+| Lance-flammes | Spécialiste incendiaire | 3 | Intégrée (tir à la hanche, geste du projet) |
 | Descente en parachute | Parachutistes largués (A400M, C-130), équipages éjectés | 2 | Intégrée (geste du projet) |
 
 ## 2. Armes portées
