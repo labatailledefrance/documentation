@@ -54,6 +54,7 @@ Chaque occupant est un soldat individuel, commandable une fois descendu (à bord
 ## Face aux zombies
 
 - Moment le plus dangereux du débarquement : troupes groupées, exposées, sans protection.
+- **Échoué**, l'engin n'est plus un refuge : les zombies voient de loin qu'il porte du monde, et au contact de sa coque ils mordent ses passagers **à pied**, un par zombie et par seconde. Un mordu descend sur la grève, où il se change. Ceux qui sont dans un véhicule à bord sont à l'abri, comme l'équipage de l'engin (2026-12-27, recommandation adoptée par défaut, révisable). À flot, personne ne l'atteint.
 
 ## Décisions
 
