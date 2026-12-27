@@ -10,10 +10,10 @@
 - VTT (transport de troupes).
 - EPC (poste de commandement).
 - VOA (observation d'artillerie) : il guide les frappes, comme un [JTAC](../infanterie/operateur-radio-jtac.md).
-- VSS (sanitaire).
+- VSS (sanitaire ; « SAN » dans les documents de la DGA) : quatre brancards.
 - MEPAC (mortier de 120 mm embarqué).
 - Génie.
-- Liste à vérifier et compléter.
+- Prévus aussi : NRBC, et un VTT aménagé en atelier (ELI) ; pas dans le jeu. Liste vérifiée le 2026-12-27 ([Wikipédia](https://en.wikipedia.org/wiki/VBMR_Griffon)).
 
 ## Postes
 

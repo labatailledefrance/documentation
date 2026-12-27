@@ -8,7 +8,7 @@
 ## Versions
 
 - PVP (Panhard, sur châssis civil renforcé).
-- Variantes (porte-mitrailleuse, porte-radio) : à vérifier.
+- Deux aménagements : rang (deux à trois personnes) et commandement (trois à quatre) ([ministère des Armées](https://www.defense.gouv.fr/terre/nos-materiels/nos-equipements-terre/vehicules-larmee-terre/vehicules-legers/pvp-petit-vehicule-protege)).
 - En 2030, en grande partie remplacé par le [Serval](serval.md) (à vérifier) ; ceux qui restent sont en stock.
 
 ## Postes
@@ -17,7 +17,7 @@ Chaque occupant est un soldat individuel, commandable une fois descendu (à bord
 
 - Conducteur.
 - Chef de bord.
-- Deux passagers (places à vérifier).
+- Deux passagers.
 
 ## Ordres possibles
 
@@ -25,7 +25,7 @@ Chaque occupant est un soldat individuel, commandable une fois descendu (à bord
 
 ## Armement
 
-- Mitrailleuse de 7,62×51 mm OTAN sur affût (selon la version, à vérifier).
+- Mitrailleuse de 7,62×51 mm OTAN sur affût (une 12,7×99 mm est possible aussi).
 
 ## Équipement
 
@@ -59,4 +59,4 @@ Chaque occupant est un soldat individuel, commandable une fois descendu (à bord
 
 ## Questions ouvertes
 
-- Nombre en service en 2030, armement exact (à vérifier).
+- Nombre en service en 2030 (à vérifier ; un peu plus de 1 100 commandés, les derniers en 2011).

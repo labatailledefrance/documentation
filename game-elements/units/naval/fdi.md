@@ -4,7 +4,7 @@
 
 - Catégorie : naval — Contrôle : [A]
 - Rôle : frégates de défense et d'intervention : lutte anti-sous-marine, défense aérienne, appui-feu naval.
-- Navires : Amiral Ronarc'h (livré le 17 octobre 2025), Amiral Louzeau (lancé en mai 2026), Amiral Castex, Amiral Nomy, Amiral Cabanier (livraisons de 2027 à 2032, la dernière en 2032). En 2030 : deux à quatre FDI, dates de Louzeau et Castex à vérifier.
+- Navires : Amiral Ronarc'h (livré le 17 octobre 2025), Amiral Louzeau (lancé en mai 2026, livraison en 2027), Amiral Castex (2029), Amiral Nomy (2031), Amiral Cabanier (2032). En 2030 : trois FDI, si ces dates de presse tiennent ([The Defense Post](https://thedefensepost.com/2026/05/22/france-second-fdi-frigate/), [Naval News](https://www.navalnews.com/?p=84874)).
 
 ## Versions
 

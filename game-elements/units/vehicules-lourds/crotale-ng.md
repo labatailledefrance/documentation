@@ -8,7 +8,7 @@
 ## Versions
 
 - Crotale NG (nouvelle génération), sur porteur.
-- Remplacement par le VL MICA en cours (à vérifier).
+- Remplacé peu à peu par le VL MICA, d'ici 2035 ([Army Recognition](https://www.armyrecognition.com/archives/archives-land-defense/land-defense-2024/exclusive-french-ministry-confirms-delivery-of-two-mica-vl-air-defense-systems-ahead-of-paris-olympics)).
 
 ## Postes
 
@@ -57,4 +57,4 @@ Chaque occupant est un soldat individuel, commandable une fois descendu (à bord
 
 ## Questions ouvertes
 
-- Encore en service en 2030 (à vérifier) ?
+- Aucune pour l'instant.

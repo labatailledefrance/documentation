@@ -122,7 +122,7 @@ Munitions absentes ou rares dans les stocks réels, que le joueur peut produire 
 ## Hygiène et traitement des corps
 
 - **Corps** (2026-12-02, recommandation adoptée) : corps de zombies et d'humains, ressource du catalogue comptée à la pièce ; ramassés, transportés et déchargés comme toute cargaison, puis traités en fosse commune ou par incinération ([A-16](../../OPEN-PROBLEMS.md#a-16--gestion-des-corps)).
-- **Sacs mortuaires** : évacuation des corps ([A-16](../../OPEN-PROBLEMS.md#a-16--gestion-des-corps)) ; consommés au ramassage plus tard (pas en beta 1).
+- **Sacs mortuaires** : évacuation des corps ([A-16](../../OPEN-PROBLEMS.md#a-16--gestion-des-corps)) ; un par corps ramassé, pris dans l'inventaire de qui le ramasse. Aucune usine n'en fait : ils viennent des stocks de départ et des ports d'outre-mer.
 
 ## Habillement
 

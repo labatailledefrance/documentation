@@ -7,7 +7,7 @@
 
 ## Versions
 
-- EBG VT (rénové), sur châssis d'AMX-30B2 ; fin de vie prévue vers 2030. Son successeur, l'**EGC** (engin du génie de combat, 8×8), doit remplacer l'EBG, l'EGRAP et l'EGAME ; son arrivée avant 2030 est à vérifier.
+- EBG VT (rénové), sur châssis d'AMX-30B2 ; fin de vie prévue vers 2030. Son successeur, l'**EGC** (engin du génie de combat, 8×8), doit remplacer l'EBG, l'EGRAP et l'EGAME ; aucune date de livraison n'est publiée, et le besoin de l'armée de Terre porte sur 2035 : pas dans le jeu.
 
 ## Postes
 
@@ -23,7 +23,7 @@ Chaque occupant est un soldat individuel, commandable une fois descendu (à bord
 
 ## Équipement
 
-- Lame de bulldozer, bras de manutention, treuil.
+- Lame de bulldozer de 3,55 m, treuil, bras de travail (pince à grumes, godet, brise-roche) ([ministère des Armées](https://www.defense.gouv.fr/terre/nos-materiels/nos-equipements-terre/vehicules-larmee-terre/vehicules-equipement-du-genie/ebg-engin-blinde-du)).
 
 ## Besoins logistiques
 
@@ -52,4 +52,4 @@ Chaque occupant est un soldat individuel, commandable une fois descendu (à bord
 
 ## Questions ouvertes
 
-- Caractéristiques à vérifier.
+- Aucune pour l'instant.

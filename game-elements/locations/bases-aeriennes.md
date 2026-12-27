@@ -26,14 +26,14 @@
 | BAN | Lann-Bihoué (Morbihan) |
 | BAN | Hyères (Var) |
 | BAN | Lanvéoc-Poulmic (Finistère) |
-| BA 273 | Romorantin-Pruniers (Loir-et-Cher), à vérifier : piste |
+| BA 273 | Romorantin-Pruniers (Loir-et-Cher) : piste en herbe, 950 m ([SIA](https://www.sia.aviation-civile.gouv.fr/dvd/eAIP_16_MAY_2024/Atlas-VAC/PDF_AIPparSSection/VAC/AD/AD-2.LFYR.pdf)) |
 | BA 278 | Ambérieu-en-Bugey (Ain) |
 | BA 705 | Tours (Indre-et-Loire) |
-| BA 722 | Saintes-Thénac (Charente-Maritime), à vérifier : piste |
+| BA 722 | Saintes-Thénac (Charente-Maritime) : pistes en herbe, 900 m, d'après la carte la plus récente ; une piste revêtue, réservée aux militaires, selon d'autres (à vérifier) |
 | ALAT | Phalsbourg (Moselle) |
 | ALAT | Étain (Meuse) |
 | ALAT | Pau-Uzein (Pyrénées-Atlantiques) |
-| ALAT (école) | Le Cannet-des-Maures (Var) et Dax (Landes), à vérifier |
+| ALAT (école) | Le Cannet-des-Maures (Var) et Dax (Landes) |
 | BA 181 | La Réunion (aéroport Roland-Garros) : un A400M et un NH90 au départ (2026-12-04, [G-06](../../OPEN-PROBLEMS.md#g-06--état-initial-du-monde)) |
 | BA 367 | Cayenne-Rochambeau (Guyane) |
 

@@ -26,8 +26,9 @@
 | Dassault Aviation | Cergy (Val-d'Oise), Martignas-sur-Jalle (Gironde), Anglet (Pyrénées-Atlantiques), Seclin (Nord), Poitiers (Vienne), Argonay (Haute-Savoie) | Fuselages, voilures, composites, pièces de structure, verrières et pyrotechnie, commandes de vol |
 | Airbus Helicopters | Marignane (Bouches-du-Rhône) | Hélicoptères |
 | Airbus Helicopters | Dugny (Seine-Saint-Denis) | Pales |
+| FN Herstal, Cheddite, Nobelsport | Clérieux (Drôme) | Cartouches de 5,56 et de 7,62 mm, à partir de 2029 ([DGA](https://www.defense.gouv.fr/dga/actualites/dga-attribue-marche-production-munitions-petit-calibre-france)) |
 
-Restent à recenser : Thales (optronique, radars, munitions de TDA), Safran (moteurs, dont M88), les arsenaux de l'État, et les munitions de petit calibre (aucune fabrication en France identifiée, à vérifier).
+Restent à recenser : Thales (optronique, radars, munitions de TDA), Safran (moteurs, dont M88) et les arsenaux de l'État.
 
 ## Rôle en jeu
 
@@ -36,7 +37,7 @@ Restent à recenser : Thales (optronique, radars, munitions de TDA), Safran (mot
 
 | Famille | Sites | Fabrique |
 |---|---|---|
-| Munitions | KNDS La Chapelle-Saint-Ursin et Tarbes | Laiton, cartouches (dont calibre 12), grenades, obus et mortiers explosifs |
+| Munitions | KNDS La Chapelle-Saint-Ursin et Tarbes, Clérieux | Laiton, cartouches (dont calibre 12), grenades, obus et mortiers explosifs |
 | Explosifs et poudres | Eurenco | Explosifs, poudres et propergols, charges propulsives |
 | Missiles | MBDA | Akeron MP, Mistral |
 | Véhicules légers et camions | Arquus | VT4, PVP, VBL, VPS, GBC 180, pièces détachées |
@@ -78,6 +79,8 @@ Restent à recenser : Thales (optronique, radars, munitions de TDA), Safran (mot
 - Production adaptée dans la famille de production du site (2026-11-27, recommandation adoptée par défaut, révisable).
 - Groupes électrogènes possibles dans une région éteinte (2026-11-27, recommandation adoptée par défaut, révisable).
 - Une recette à la fois, au choix des joueurs ; la garnison est le personnel de l'usine (2026-12-25), avec les colons qui y travaillent (2026-12-26, recommandations adoptées par défaut, révisables).
+
+- L'usine de cartouches de **Clérieux**, annoncée pour 2029, tourne au début de l'invasion comme les autres : elle est dans le jeu, dans la famille des munitions (2026-12-27, recommandation adoptée par défaut, révisable).
 
 ## Questions ouvertes
 

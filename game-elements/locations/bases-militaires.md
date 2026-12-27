@@ -29,14 +29,14 @@ Lorient (fusiliers marins et commandos) est une implantation de la Marine, à cl
 
 | Établissement | Sites (commune, département) |
 |---|---|
-| EPMu Champagne-Lorraine | Brienne-le-Château (Aube), Le Rozelier (Meuse), camp de Neubourg (Bas-Rhin, à vérifier) |
-| EPMu Centre-Aquitaine | Savigny-en-Septaine (Cher), Cazaux (Gironde), Sedzère (Pyrénées-Atlantiques, à vérifier) |
+| EPMu Champagne-Lorraine | Brienne-le-Château (Aube), Le Rozelier (Meuse), camp de Neubourg (Bas-Rhin) |
+| EPMu Centre-Aquitaine | Savigny-en-Septaine (Cher), Cazaux (Gironde), Sedzère (Pyrénées-Atlantiques) |
 | EPMu Bretagne | Guipavas (Finistère), camp de Coëtquidan (Morbihan) |
-| EPMu Méditerranée | Toulon (Var), Tourris (Var), Solenzara (BA 126, Ventiseri, Haute-Corse ; à vérifier) |
+| EPMu Méditerranée | Toulon (Var), Tourris (Var), Solenzara (BA 126, Ventiseri, Haute-Corse) |
 | EPMu Provence | Miramas (Bouches-du-Rhône), camp de Canjuers (Var), Fontvieille (Bouches-du-Rhône) |
 | Outre-mer | Plaine des Cafres (Le Tampon, La Réunion), Montagne des Serpents (Roura, Guyane), Pointe des Sables (Fort-de-France, Martinique) |
 
-Les communes viennent d'un résumé de la page du SIMu : à vérifier une à une.
+Liste vérifiée le 2026-12-27 d'après la page [Service interarmées des munitions](https://fr.wikipedia.org/wiki/Service_interarm%C3%A9es_des_munitions) de Wikipédia, à jour de la réorganisation de 2023 : cinq établissements et quatorze dépôts en métropole. La fermeture de Neubourg, annoncée pour 2018, a été annulée.
 
 ### Quartiers des régiments
 
@@ -46,7 +46,7 @@ Garnisons des régiments en activité en 2026, hors étranger et hors Pacifique.
 |---|---|
 | Infanterie | 1er RI : Sarrebourg ; 24e RI : Versailles ; 35e RI : Belfort ; 92e RI : Clermont-Ferrand ; 126e RI : Brive-la-Gaillarde ; 132e RIC : Suippes ; 152e RI : Colmar ; 1er RTir : Épinal ; 16e BCP : Bitche ; 1er RCP : Pamiers ; 7e BCA : Varces-Allières-et-Risset ; 13e BCA : Barby ; 27e BCA : Cran-Gevrier |
 | Troupes de marine | 1er RIMa : Angoulême ; 2e RIMa : Auvours ; 3e RIMa : Vannes ; 9e RIMa : Cayenne ; 21e RIMa : Fréjus ; 33e RIMa : Fort-de-France et Baie-Mahault ; RICM : Poitiers ; RMT : Meyenheim ; 1er RPIMa : Bayonne ; 2e RPIMa : Saint-Pierre (La Réunion) ; 3e RPIMa : Carcassonne ; 8e RPIMa : Castres ; 3e RAMa : Canjuers ; 11e RAMa : Saint-Aubin-du-Cormier |
-| Légion étrangère | 1er RE : Aubagne ; 2e REI : Nîmes ; 3e REI : Kourou (à vérifier) ; 4e RE : Castelnaudary (à vérifier) ; 5e RE : Dzaoudzi (Mayotte) ; 13e DBLE : La Cavalerie ; 2e REP : Calvi ; 1er REC : Carpiagne ; 1er REG : Laudun ; 2e REG : Saint-Christol |
+| Légion étrangère | 1er RE : Aubagne ; 2e REI : Nîmes ; 3e REI : Kourou ; 4e RE : Castelnaudary ; 5e RE : Dzaoudzi (Mayotte) ; 13e DBLE : La Cavalerie ; 2e REP : Calvi ; 1er REC : Carpiagne ; 1er REG : Laudun ; 2e REG : Saint-Christol |
 | Cavalerie | 1er RCh : Thierville-sur-Meuse ; 1er RS : Valence ; 2e RD : Fontevraud-l'Abbaye ; 2e RH : Haguenau ; 3e RH : Metz ; 4e RCh : Gap ; 5e RD : Mailly-le-Camp ; 12e RC : Olivet ; 501e RCC : Mourmelon-le-Grand ; 1er RHP : Tarbes ; 13e RDP : Martignas-sur-Jalle |
 | Artillerie | 1er RA : Bourogne ; 28e RAG : Haguenau ; 40e RA : Suippes ; 54e RA : Hyères ; 61e RA : Chaumont ; 68e RAA : camp de la Valbonne ; 93e RAM : Varces-Allières-et-Risset ; 35e RAP : Tarbes |
 | Génie | 3e RG : Charleville-Mézières ; 6e RG : Angers ; 13e RG : Valdahon ; 19e RG : Besançon ; 25e RGA : Istres ; 31e RG : Castelsarrasin ; 17e RGP : Montauban |

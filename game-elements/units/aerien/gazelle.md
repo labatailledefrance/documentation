@@ -12,7 +12,7 @@
 - SA342M HOT (antichar).
 - SA342M Viviane (HOT, viseur thermique).
 - SA342M Mistral (air-air).
-- Liste à vérifier et compléter.
+- En service jusqu'en 2039 au moins, le temps que le [Guépard](guepard.md) la remplace ; les versions qui voleront encore en 2030 sont à vérifier.
 
 ## Postes
 

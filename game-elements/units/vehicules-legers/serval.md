@@ -14,7 +14,7 @@
 - Génie.
 - NRBC.
 - Renseignement / guerre électronique.
-- Liste à vérifier et compléter.
+- Existent aussi : SA2R (surveillance, reconnaissance), relais de communications, poste de commandement ; pas dans le jeu ([Army Recognition](https://armyrecognition.com/military-products/army/armoured-personnel-carriers/wheeled-vehicles/serval-vbmr-l)).
 
 ## Postes
 

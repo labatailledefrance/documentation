@@ -7,15 +7,15 @@
 
 ## Versions
 
-- VT4 (Ford Ranger militarisé), désigné VLTP-NP (véhicule léger tactique polyvalent non protégé).
-- Variantes (porte-tourelleau, ambulance légère) : à vérifier.
+- VT4 (Ford Everest militarisé, dérivé du pick-up Ranger), désigné VLTP-NP (véhicule léger tactique polyvalent non protégé) : 4 380 livrés jusqu'en 2023, dont 3 980 à l'armée de Terre ([Janes](https://www.janes.com/defence-news/france-receives-last-batch-of-vt4-vehicles)). Le vrai est un tout-terrain fermé ; celui du jeu, un pick-up à benne ouverte, d'après son modèle.
+- Ambulance légère, livrée depuis 2025 ; pas de version dans le jeu.
 
 ## Postes
 
 Chaque occupant est un soldat individuel, commandable une fois descendu (à bord, ni vu ni commandable : [SYSTEMES](../../systemes/SYSTEMES.md#véhicules)).
 
 - Conducteur.
-- Trois passagers (places à vérifier).
+- Trois passagers (un strapontin en plus, non simulé).
 
 ## Ordres possibles
 
@@ -59,4 +59,4 @@ Chaque occupant est un soldat individuel, commandable une fois descendu (à bord
 
 ## Questions ouvertes
 
-- Places exactes et nombre en service en 2030 (à vérifier).
+- Aucune pour l'instant.

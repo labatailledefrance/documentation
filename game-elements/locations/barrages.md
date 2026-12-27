@@ -3,7 +3,7 @@
 ## Identité
 
 - Type : barrages et centrales hydroélectriques de métropole.
-- Liste : les **10 plus gros barrages** de France, classés par **volume de la retenue**. Classement du 2026-11-27, d'après la liste des lacs de barrage de Wikipédia (volume de retenue, page marquée « à achever ») ; Serre-Ponçon est confirmé en tête par le CFBR (1 270 hm³, version 2026). Grandval et L'Aigle remplacent Roselend (12e) et Pareloup (13e) de la liste précédente ; classement à vérifier :
+- Liste : les **10 plus gros barrages** de France, classés par **volume de la retenue**. Classement du 2026-11-27, d'après la liste des lacs de barrage de Wikipédia (volume de retenue, page marquée « à achever ») ; Serre-Ponçon est confirmé en tête par le CFBR (1 270 hm³, version 2026). Grandval et L'Aigle remplacent Roselend et Pareloup de la liste précédente. Bas du classement vérifié le 2026-12-27 : Sarrans (296 hm³), Grandval (271), Tignes (235), L'Aigle (220), devant Roselend (187) ([Structurae](https://structurae.net/fr/ouvrages/barrage-de-laigle), [CFBR](https://www.barrages-cfbr.eu/IMG/pdf/monobar_l_aigle.pdf), [EDF](https://www.edf.fr/hydraulique-pays-de-savoie/barrage-de-roselend-amenagement-hydroelectrique-de-roselend-la-bathie)) :
 
 | Barrage | Commune (département) |
 |---|---|
@@ -12,11 +12,11 @@
 | Vouglans | Cernon (Jura) |
 | Bort-les-Orgues | Bort-les-Orgues (Corrèze) |
 | Mont-Cenis | Val-Cenis (Savoie) |
-| Sarrans | Sainte-Geneviève-sur-Argence (Aveyron) |
+| Sarrans | Brommat et Sainte-Geneviève-sur-Argence (Aveyron) |
 | Monteynard | Monteynard (Isère) |
-| Grandval | Cantal (commune à vérifier) |
+| Grandval | Fridefont et Neuvéglise-sur-Truyère (Cantal) |
 | Tignes (lac du Chevril) | Tignes (Savoie) |
-| L'Aigle | Cantal et Corrèze (commune à vérifier) |
+| L'Aigle | Chalvignac (Cantal) et Soursac (Corrèze) |
 
 ## Rôle en jeu
 

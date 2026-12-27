@@ -48,7 +48,8 @@ L'équipage n'est pas commandable à bord.
 - Au début de la partie, tous les ports sont minés, sauf Brest, déminé avant le débarquement, et celui de la FOB Ouessant.
 - La guerre des mines est une **priorité** de la Marine réorganisée : elle forme une force à part, la force de guerre des mines ([G-06](../../../OPEN-PROBLEMS.md#g-06--état-initial-du-monde)).
 - Le **retrait des CMT** prévu d'ici 2030 est **annulé** : les CMT en service en 2026 le sont encore au début de la partie.
+- (2026-12-27, recommandation adoptée par défaut, révisable) Ils sont **sept** : Pégase, Croix du Sud, L'Aigle, Lyre, Sagittaire, Céphée et Capricorne, cinq à Brest et deux à Toulon. L'Andromède, retirée du service le 19 novembre 2026, n'en est pas ; le Persée non plus : désarmé en 2009, seule sa coque est partie à la déconstruction fin 2025 ([Wikipédia](https://fr.wikipedia.org/wiki/Classe_Tripartite), [Vos Actualités](https://www.vosactualites.com/2026/12/marine-nationale-retire-chasseur-mines-andromede/), [Theatrum Belli](https://theatrum-belli.com/au-revoir-au-persee-lancien-chasseur-de-mines-de-la-marine-nationale/)).
 
 ## Questions ouvertes
 
-- Liste des CMT en service en 2026, donc au début de la partie : à vérifier (en service en 2025-2026 : Sagittaire, Andromède, Céphée, L'Aigle notamment ; le Persée a quitté le service fin 2025).
+- Aucune pour l'instant.
