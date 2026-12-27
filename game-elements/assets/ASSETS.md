@@ -27,7 +27,7 @@ La **liste complète**, un asset par ligne avec son nom servi et son état, est 
 
 Le jeu le génère lui-même à partir des données ou par le code :
 
-- **Bâtiments** : générés au chargement depuis la BD TOPO (B-02, P-08), avec des styles régionaux ; de près, modèles bâtis par le code du client et matières de `matieres.p24m` (2026-12-23) ; de loin, façades dessinées par le shader. Seuls les **monuments** fidèles (liste écrite à la main, dans un fichier de surcharges du mod `base`) et les **bâtiments de scénario** (dans le scénario), posés avec l'éditeur de scénario après la FOB Ouessant, demanderont des modèles, plus tard. Les **textures tuilables** de murs, de toits et du sol, elles, sont à trouver (voir la liste, *Textures du monde*).
+- **Bâtiments** : générés au chargement depuis la BD TOPO (B-02, P-08), avec des styles régionaux ; de près, modèles bâtis par le code du client et matières de `matieres.p24m` (2026-12-23) ; de loin, façades dessinées par le shader. Seuls les **monuments** fidèles ont un modèle (objets `monument` du mod `base`) : la tour Eiffel, l'abbaye du Mont-Saint-Michel et le château de Chambord sont faits par le projet dans Blender (2026-12-27) ; la suite de la liste est à choisir. Les **textures tuilables** de murs, de toits et du sol, elles, sont à trouver (voir la liste, *Textures du monde*).
 - **Relief, routes, voies ferrées, cours d'eau** : tirés de l'IGN. Les routes sont des rubans générés sur le relief, leurs marquages tracés par le shader, les ponts générés depuis les tronçons que portent leurs tabliers : les grands ouvrages célèbres sont décrits en données dans le mod `base` et maillés par le client, les autres ponts remarquables restent plats ; aucun ne demande de modèle ([C-09](../../OPEN-PROBLEMS.md#c-09--routes-et-ponts-à-lécran)).
 - **Gravats** des bâtiments effondrés : un tas généré sur l'emprise, des débris bas sur les cases fermées autour.
 - **Dégâts des bâtiments** (vitres soufflées, toit arraché, façade roussie) : dessinés par le shader des façades ; **sol roussi** et **ombres portées de l'éclair** d'une explosion nucléaire : rendus d'après la fluence (2026-12-17, B-02, G-05).
@@ -151,7 +151,7 @@ Récupérés sur les routes, ou épaves (barricades, routes encombrées). Une ve
 | Moto, scooter | — | 3 | Modélisés, comme les voitures ; intégrés |
 | Gendarmerie, police | Voiture de patrouille, fourgon, blindé Centaure | 2 | Voiture et fourgon modélisés, comme les voitures ; intégrés ; Centaure modélisé, comme le VBL ; intégré |
 | Pompiers | Fourgon-pompe, camion-citerne, échelle | 3 | Modélisés, comme les voitures ; intégrés |
-| Ambulance | — | 3 | Modélisée, comme les voitures ; intégrée |
+| Ambulance | — | 3 | Modélisée, comme les voitures ; épave comprise ; intégrée |
 
 ## 4. Aéronefs
 
@@ -202,7 +202,7 @@ Navires de colons et d'importations, chargés et déchargés à la main par le j
 | Cargo | Porte-conteneurs, vraquier | 2 | Porte-conteneurs : « Low Poly Cargo Ship » de Javier_Fernandez (Sketchfab, CC BY), intégré ; vraquier modélisé, comme les FREMM ; intégré |
 | Pétrolier | — | 2 | Modélisé, comme les FREMM ; intégré |
 | Navire roulier | — | 1 | Modélisé par le projet (CC-BY-SA-4.0, [blender/roulier.py](https://github.com/labatailledefrance/beta1-assets/blob/main/blender/roulier.py), écrit par une IA, sans source tierce, 2026-12-22 ; intégré) ; gabarit des *MN Calao* et *MN Tangara*, sans nom ni marque ; formes relevées sur photos (à vérifier) ; abris de passagers sur le pont : hypothèse du catalogue |
-| Bateaux de pêche et de plaisance | Épaves dans les ports | 3 | Modélisés, comme les FREMM : chalutier et voilier, leurs épaves aussi ; intégrés |
+| Bateaux de pêche et de plaisance | Épaves dans les ports | 3 | Modélisés, comme les FREMM : chalutier et voilier, leurs épaves aussi ; intégrés ; les épaves s'échouent autour des ports |
 
 ## 6. Constructions
 
@@ -358,4 +358,4 @@ Planches animées (flipbooks) rendues par le projet dans Blender, depuis des sim
 
 ## Questions ouvertes
 
-- Monuments fidèles : où trouver les modèles ? Décidé (2026-11-30) : les **modéliser** au niveau de détail de Project Zomboid à partir des parties de bâtiments d'OpenStreetMap (Simple 3D Buildings), acceptés dans `base` sous **ODbL** ([E-01](../../OPEN-PROBLEMS.md#e-01--volume-de-contenu)), plutôt que des scans photogrammétriques, trop lourds et non éditables. Liste à écrire ([B-02](../../OPEN-PROBLEMS.md#b-02--génération-des-bâtiments)).
+- Monuments fidèles : où trouver les modèles ? Les trois premiers sont modélisés par le projet sur les emprises de la BD TOPO, sans OpenStreetMap (2026-12-27). Décidé auparavant (2026-11-30) : les **modéliser** au niveau de détail de Project Zomboid à partir des parties de bâtiments d'OpenStreetMap (Simple 3D Buildings), acceptés dans `base` sous **ODbL** ([E-01](../../OPEN-PROBLEMS.md#e-01--volume-de-contenu)), plutôt que des scans photogrammétriques, trop lourds et non éditables. Liste à écrire ([B-02](../../OPEN-PROBLEMS.md#b-02--génération-des-bâtiments)).
