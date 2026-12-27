@@ -49,12 +49,13 @@ Les règles sont dans CONTRIBUTING ; voici ce qui les fait respecter.
 | Dépendances : licence compatible AGPL, pas de vulnérabilité connue, sources autorisées | `cargo deny check` |
 | Dépendances à leur dernière version (sans délai d'attente depuis le 2026-12-02) | revue de la PR ; Dependabot chaque semaine, sans `cooldown` |
 | Actions GitHub épinglées par SHA | zizmor |
-| Déterminisme (même hash d'état à 1 et 16 threads) | `--determinism` du serveur, en CI |
+| Déterminisme (même hash d'état à 1 et 16 threads) | `--determinism` du serveur, puis son banc de référence (un combat dans Brest), en CI |
 | Même jeu d'une version à l'autre (mêmes ordres, même hash d'état) | `--rejeu` du serveur sur une partie enregistrée, à la main |
 | Le décodeur ne panique sur aucune entrée | fuzzing (`cargo fuzz`) de `beta1-common` |
+| Le client démarre et répond à toutes ses touches, ses pipelines sont acceptés | l'application entière dans un essai de `beta1-client` (menu, options, partie, partie et chantiers dans les vraies tiles de Brest, éditeur), sans fenêtre, sur le périphérique de wgpu qui vérifie tout et ne dessine rien (`NOOP`) |
 | Pas de secret dans l'historique | gitleaks |
 | Ordre des systèmes explicite (aucune ambiguïté) | détection d'ambiguïté de Bevy en erreur, au démarrage du serveur en CI |
-| Catalogue valide (champs connus, références, bornes) | `beta1-server --check` |
+| Catalogue valide (champs connus, références, bornes), partie entière montée sans être jouée (aucun système sans ordre) | `beta1-server --check` |
 | JSON Schema du catalogue à jour | régénéré en CI et comparé à la version du dépôt |
 | Architecture : fonctions et fichiers bornés, un domaine n'écrit que ses données, pas de cycle entre domaines, pas de doublon, cadence du tick jamais en dur | `analyse regles` (job `analyse`), contre l'`analyse.toml` du dépôt, hors de la dette d'`analyse-dette.toml`, qui ne peut que rétrécir |
 | Revue de l'implémentation avant chaque PR | `analyse revue <dépôt>`, résumée dans la section « Revue d'analyse » de la PR (un hook de Claude Code refuse la PR sans elle) |
@@ -121,7 +122,7 @@ app.configure_sets(FixedUpdate, (Phase::Entrees, Phase::Tiles, /* … */ Phase::
 
 | Workflow | Contrôles |
 |---|---|
-| `rust` | format, clippy, tests (`nextest`), `cargo deny`, test de déterminisme ; clippy aussi sous Windows et macOS pour le client (entrée `plateformes`) ; essais répartis sur quatre machines pour le serveur (entrée `repartis`), le contrôle exigé est alors leur bilan ; données d'essai publiées par la chaîne, vérifiées par leur SHA-256 (entrées `donnees` et `donnees-sha256`) : un essai qui en a besoin échoue si elles manquent |
+| `rust` | format, clippy, tests (`nextest`), `cargo deny`, test de déterminisme ; clippy aussi sous Windows et macOS pour le client (entrée `plateformes`) ; essais répartis sur quatre machines pour le serveur (entrée `repartis`), le contrôle exigé est alors leur bilan ; données d'essai publiées par la chaîne, vérifiées par leur SHA-256 (entrées `donnees` et `donnees-sha256`) : un essai qui en a besoin échoue si elles manquent, et le test de déterminisme les a aussi |
 | `securite` | zizmor (workflows), gitleaks (secrets, tout l'historique), Semgrep CE (SAST), hadolint et trivy (Dockerfiles, configuration) |
 | `codeql` | CodeQL (Rust, Actions) |
 | `analyse` | règles d'architecture du dépôt (`analyse regles` : index rust-analyzer, `analyse.toml`, dette) ; rapport dans le résumé du job |
@@ -140,13 +141,15 @@ Chaque dépôt appelle ceux qui le concernent, et son ruleset sur `main` les **e
 ### À la demande
 
 - **Couverture** (`couverture`, `beta1-server`) : les essais et 2 000 ticks du scénario officiel, compilés avec les compteurs de LLVM ; `analyse couverture` ramène les passages aux fonctions du graphe d'appels et dit quels modules sont peu éprouvés et quelles fonctions rien ne fait tourner. Rapport dans le résumé du job, relevé LCOV en artefact. Trop lent pour chaque PR, il n'en bloque aucune.
+- **Essai à l'écran** (`ecran`, `beta1-client`) : le client joue contre l'image du serveur publiée par `main` et prend une capture par vue, avec un rendu logiciel : à Brest, un exemplaire de chaque unité, hélicoptère et construction ; à Ouessant et en mer d'Iroise, la partie officielle telle qu'elle commence ; puis la carte, les panneaux et les options. On regarde les captures, en artefacts du job, avant une release ou après un changement qui se voit. Il montre ce qui s'affiche, pas à quelle vitesse.
 
 ### Après fusion ou sur un tag
 
 - **Images** (`image`) : construites sur une base `dhi.io` (Docker Hardened Images), publiées sur `ghcr.io/labatailledefrance/<dépôt>` (sauf `donnees`, le nginx des données, construite par `beta1-helm`) avec SBOM et provenance, scannées par trivy (les vulnérabilités critiques ou élevées corrigeables bloquent), **signées** par cosign sans clé (identité OIDC du workflow) et attestées (SLSA v1). Les PR n'en construisent pas : celles des forks n'ont pas les secrets de dhi.io.
 - **Binaire du client** (`binaire`, sur un tag `v*` de `beta1-client`) : une archive par système, Linux x86_64 (`tar.gz`), Windows x86_64 (`zip`) et macOS Apple Silicon (`.app` signée ad hoc dans un `zip`), chacune **signée** par cosign sans clé (bundle Sigstore) et attestée (SLSA), publiées dans la release GitHub ; les joueurs la vérifient avant de la lancer (`cosign verify-blob`, `gh attestation verify`). Pas de signature par le système (notarisation Apple, certificat Windows) pour l'instant ([F-04](../OPEN-PROBLEMS.md#f-04--plateformes-cibles)). Lancé à la main (`workflow_dispatch`) sur une branche, le même workflow produit des archives d'essai non signées, gardées 7 jours en artefacts. L'éditeur de scénario est dans ces archives (entrée du menu principal, `--editeur`).
-- **Jeu d'essai de Brest** (`beta1-datachain`) : les vingt-cinq vraies tiles que la CI de la chaîne calcule, leur graphe routier et leurs index, en release GitHub nommée d'après leurs empreintes ; les essais du serveur tournent dessus.
-- **Chart** (`chart`) : publié en OCI sur `ghcr.io/labatailledefrance/charts/game` et signé de la même façon.
+- **Jeu d'essai de Brest** (`beta1-datachain`) : les vraies tiles que la CI de la chaîne calcule, celles de Brest et celles où la partie officielle commence en métropole (Ouessant, le mouillage en mer d'Iroise, Roscanvel ; pas l'outre-mer), leur graphe routier, leurs lieux et leurs index, rangés comme une publication que le serveur ouvre telle quelle, en release GitHub nommée d'après leurs empreintes ; les essais du serveur et du client, le banc de référence et l'essai à l'écran tournent dessus.
+- **Banc de référence** (`beta1-server`, `examples/banc`) : deux scènes toujours identiques, un combat dans les vraies rues de Brest (forces, ordres, incendie, un zombie par habitant) et un feu de lande sur toute l'île d'Ouessant, chronométrées : durée des ticks (médiane, p99, maximum), avec et sans l'attente des tâches de fond (le banc enchaîne les ticks, sans leur laisser le temps qu'elles ont en jeu), mémoire, et débit reçu par joueur quand vingt regardent la première. Une ligne par version de `main` dans `banc.csv` et `lande.csv`, en release `banc` ; sur une PR, les chiffres sont dans le résumé du job, à côté des derniers de `main`. Les machines de GitHub ne se valent pas : le processeur est noté avec eux, et un petit écart ne prouve rien. Une mesure qui compte se refait sur une seule machine, les deux versions à la suite.
+- **Chart** (`chart`) : publié en OCI sur `ghcr.io/labatailledefrance/charts/game` et signé de la même façon ; une version publiée ne change plus, un chart modifié sans changer de version est refusé dès la PR.
 
 La signature tient lieu d'approbation : l'image a été produite par **notre** workflow, depuis **notre** dépôt. Elle est vérifiée au déploiement.
 
