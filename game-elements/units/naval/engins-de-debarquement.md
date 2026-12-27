@@ -24,6 +24,7 @@ Chaque occupant est un soldat individuel, commandable une fois descendu (à bord
 
 - **Navette** (ordre permanent, 2026-12-15) : clic droit sur le navire à vider, puis un clic sur la grève ; l'engin enchaîne chargements et débarquements jusqu'à l'avoir vidé. Elle se commande aussi **depuis le navire** (2026-12-16) : navire choisi, Navette, clic sur la grève.
 - **Rembarquement** (2026-12-26) : des unités à terre choisies, clic droit sur un navire au mouillage, puis un clic sur la grève ; ses engins viennent les y prendre et les portent à bord.
+- **Reprendre des stocks** (2026-12-26) : clic droit sur un dépôt laissé sur une grève ; ils le portent aux cales du navire qu'ils servent, ou du plus proche.
 - Rejoindre un point (une grève découverte : il s'y échoue), débarquer.
 
 ## Armement
@@ -68,4 +69,5 @@ Chaque occupant est un soldat individuel, commandable une fois descendu (à bord
 - (2026-12-26, recommandation adoptée par défaut, révisable) **Mer forte** : au-delà d'une hauteur de vagues propre à chaque engin (plus faible pour le CTM), rien ne débarque sur la grève : il garde son ordre et attend. En navette, il attend bord à bord du navire ; déjà parti, il va au bout ([A-11](../../../OPEN-PROBLEMS.md#a-11--météo-et-marées)).
 - (2026-12-26, recommandations adoptées par défaut, révisables) Les mitrailleuses de l'**EDA-R** et de l'**EDA-S** couvrent la grève sans ordre, chacune de son bord ([D-02](../../../OPEN-PROBLEMS.md#d-02--ia-des-unités-amies)). Le CTM n'en a pas.
 - (2026-12-26, recommandations adoptées par défaut, révisables) **Rembarquement** : la navette marche aussi de la grève au navire. L'engin échoué appelle des formations entières déjà arrivées, dans l'ordre de l'organigramme, tant que le navire a de la place ; les traînards attendent le suivant. Quand plus personne n'attend, il rentre au radier ([D-03](../../../OPEN-PROBLEMS.md#d-03--logistique-automatisée)).
+- (2026-12-26, recommandations adoptées par défaut, révisables) **Reprise des stocks** : échoué au plus près du dépôt, l'engin charge une part de chaque ressource, à concurrence de sa charge, et recommence jusqu'à le vider. Trop loin de la rampe, il attend que la mer monte. Palettes et conteneurs restent à terre.
 - (2026-12-26, recommandation adoptée par défaut, révisable) **Plage en pente douce** : l'engin s'échoue loin du sable sec ; on gagne la terre, ou la rampe, **à gué**, ce qui prend le temps d'y marcher. Un chenal plus creux devant la rampe l'interdit : l'engin attend alors que la mer baisse.

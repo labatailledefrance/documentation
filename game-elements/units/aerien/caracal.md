@@ -21,7 +21,7 @@
 
 - Se poser, ou se tenir au treuil au-dessus d'un bâtiment ou d'un point sans place où se poser.
 - Emporter un véhicule léger sous élingue.
-- Héliportage (ordre Navette) : déposer à terre, par rotations, les formations à pied d'un navire à pont d'envol.
+- Héliportage (ordre Navette) : déposer à terre, par rotations, les formations à pied d'un navire à pont d'envol ; dans l'autre sens, choisi avec des unités à terre, il les rapporte à bord (rembarquement).
 - Trajet par waypoints, avec point de poser.
 - Patrouille stationnaire (cercle, huit, hippodrome).
 - Ravitaillement en vol (longue distance).

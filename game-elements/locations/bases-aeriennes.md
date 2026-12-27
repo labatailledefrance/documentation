@@ -79,6 +79,7 @@
 
 - **Sans garnison**, une base refuse l'ordre « se poser » et ses stocks sont fermés. Un avion déjà parti rentre toujours à la sienne : on ne perd pas un avion parce que la garde a reculé pendant son vol (2026-12-25, recommandation adoptée par défaut, révisable).
 - **Entretien** (2026-12-26, recommandation adoptée par défaut, révisable) : toute base, tout aéroport et tout aérodrome tenus entretiennent les aéronefs posés dans leur emprise, avec les pièces de leurs dépôts. Une piste sommaire hors de tout lieu n'entretient rien.
+- **Réparation** (2026-12-27, recommandation adoptée par défaut, révisable) : un aéronef avarié par une explosion ou par le feu s'y répare de même, sans ordre et avant son entretien ; il y vient par ses propres moyens ([G-05](../../OPEN-PROBLEMS.md#g-05--effets-des-armes-nucléaires)).
 - L'aérodrome d'Ouessant a sa garnison du génie dès le départ (2026-12-25, recommandation adoptée par défaut, révisable).
 
 ## Questions ouvertes
