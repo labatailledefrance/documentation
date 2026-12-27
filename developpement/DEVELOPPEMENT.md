@@ -142,6 +142,7 @@ Chaque dépôt appelle ceux qui le concernent, et son ruleset sur `main` les **e
 
 - **Couverture** (`couverture`, `beta1-server`) : les essais et 2 000 ticks du scénario officiel, compilés avec les compteurs de LLVM ; `analyse couverture` ramène les passages aux fonctions du graphe d'appels et dit quels modules sont peu éprouvés et quelles fonctions rien ne fait tourner. Rapport dans le résumé du job, relevé LCOV en artefact. Trop lent pour chaque PR, il n'en bloque aucune.
 - **Essai à l'écran** (`ecran`, `beta1-client`) : le client joue contre l'image du serveur publiée par `main` et prend une capture par vue, avec un rendu logiciel : à Brest, un exemplaire de chaque unité, hélicoptère et construction ; à Ouessant et en mer d'Iroise, la partie officielle telle qu'elle commence ; puis la carte, les panneaux et les options. On regarde les captures, en artefacts du job, avant une release ou après un changement qui se voit. Il montre ce qui s'affiche, pas à quelle vitesse.
+- **Banc du client** (`banc`, `beta1-client`) : le combat de Brest, enregistré par la CI du serveur, rejoué par le client sur ses vraies tiles à 60 images par seconde, vu de quatre hauteurs. Durée d'une image et systèmes les plus coûteux dans le résumé du job ; `main` se mesure à la suite sur la même machine, et le résumé commence par ce qui change. Sans carte graphique : seul le travail du processeur se mesure ; en jeu, `LBDF_MESURE=1` donne aussi celui de la carte.
 
 ### Après fusion ou sur un tag
 
