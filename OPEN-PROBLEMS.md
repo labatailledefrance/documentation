@@ -840,6 +840,7 @@ Principe général proposé : **ne simuler finement que là où ça compte**, et
   - Un **emplacement ne se pose pas sur une piste**, à cheval sur elle compris : chantier refusé, scénario refusé au démarrage, et montré comme tel par le client et l'éditeur. La largeur de la piste est celle de son emprise dans la BD TOPO.
   - Un **hélicoptère** qui choisit où se poser laisse aux avions leurs pistes, en dur ou sommaires, et leurs emplacements, même libres : envoyé au milieu d'une piste, il se pose à côté.
   - Un avion s'entend **de plus loin quand il décolle ou se pose** qu'en vol ou au roulage au sol ([ZOMBIES](game-elements/zombies/ZOMBIES.md)).
+- **Décision** (2026-12-27, recommandation adoptée par défaut, révisable) : **affichage**. Toute surface revêtue d'un aérodrome se dessine, plaquée sur le relief : pistes, voies de circulation et aires, telles que la BD TOPO les donne. La piste seule porte des **marquages** (seuil, axe, rives, point de visée, zone de toucher), d'après le règlement européen des aérodromes et sur l'axe dont se sert le serveur ; sans numéro, qui se lit sur le nord magnétique, et rien sur une surface trop courte pour être une piste. Sans effet en jeu.
 - **Statut** : Décidé (emplacements en constructions ; gabarits, 2026-12-04 ; piste raccourcie par un cratère, pistes sommaires, 2026-12-25) ; Piste (données des aérodromes réels).
 
 ## C. Rendu et caméra
