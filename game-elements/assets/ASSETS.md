@@ -64,7 +64,7 @@ Un seul squelette humain partagé par tous les personnages permet de réutiliser
 
 ### Animations
 
-Les gestes que le squelette de Quaternius n'a pas sont **calculés par le projet** (os tournés par un script, bras et jambes par cinématique inverse), sans animation source (CC-BY-SA-4.0, [E-01](../../OPEN-PROBLEMS.md#e-01--volume-de-contenu)). Le client choisit le geste d'un soldat à l'arrêt d'après son ordre, son action en cours, sa santé et ses tirs. Il compte aussi les coups de chacun, puisqu'une arme tire tout son chargeur avant d'en changer : le soldat recharge au bon moment, sans que le serveur ait à le dire. Les armes sur bipied ou servies à deux se tirent à plat ventre, sauf de près, derrière une construction ou en haut d'une tour.
+Les gestes que le squelette de Quaternius n'a pas sont **calculés par le projet** (os tournés par un script, bras et jambes par cinématique inverse), sans animation source (CC-BY-SA-4.0, [E-01](../../OPEN-PROBLEMS.md#e-01--volume-de-contenu)). Le client choisit le geste d'un soldat à l'arrêt d'après son ordre, son action en cours, sa santé et ses tirs. Il compte aussi les coups de chacun, puisqu'une arme tire tout son chargeur avant d'en changer : le soldat recharge au bon moment, sans que le serveur ait à le dire. Les armes sur bipied ou servies à deux se tirent à plat ventre, sauf de près, derrière une construction ou en haut d'une tour. Un zombie arrêté contre un mur le griffe ; arrêté sur sa proie, il la frappe ou l'agrippe.
 
 | Animation | Pour qui | Priorité | Statut |
 |---|---|---|---|
@@ -72,17 +72,18 @@ Les gestes que le squelette de Quaternius n'a pas sont **calculés par le projet
 | Tir debout, un genou à terre, couché | Soldats, gendarmes, miliciens | 1 | Intégrés (gestes du projet, [blender/gestes.py](https://github.com/labatailledefrance/beta1-assets/blob/main/blender/gestes.py)) |
 | Rechargement | Soldats | 2 | Intégré, un genou à terre (geste du projet) ; couché, le tireur ne bouge pas |
 | Lancer de grenade | Soldats | 2 | À trouver |
-| Tir au lance-roquettes, épaule | Grenadier / antichar | 2 | À trouver |
+| Tir au lance-roquettes, épaule | Grenadier / antichar | 2 | Intégré, un genou à terre (geste du projet) |
 | Mitrailleuse sur trépied, à deux | Mitrailleur | 2 | À trouver |
 | À bord d'un véhicule ouvert : passager assis, au volant, au guidon, servant d'une arme de bord | Tous les humains | 3 | Intégrée (postures du projet, [blender/tenues.py](https://github.com/labatailledefrance/beta1-assets/blob/main/blender/tenues.py)) |
 | Mort, chute ; corps au sol | Tous (les corps sont générés à l'affichage) | 1 | Mort intégrée (zombies, soldat) |
 | Course de zombie, bras tendus | Zombie | 1 | Intégrée (bras tendus ajoutés par `blender/personnages.py`) |
-| Attaque, agrippement | Zombie | 1 | Attaque intégrée (coup de poing de Quaternius) ; agrippement à trouver |
-| Escalade, entassement | Zombie (franchissement d'obstacles) | 2 | À trouver |
-| Combustion (zombie qui avance en feu) | Zombie | 3 | À trouver |
+| Attaque, agrippement | Zombie | 1 | Intégrés : coup de poing de Quaternius ; agrippement, geste du projet ([blender/zombies.py](https://github.com/labatailledefrance/beta1-assets/blob/main/blender/zombies.py)) |
+| Escalade, entassement | Zombie (franchissement d'obstacles) | 2 | Intégrée : il griffe le mur, puis y monte des deux mains (geste du projet) |
+| Combustion (zombie qui avance en feu) | Zombie | 3 | Intégrée : il se débat, les bras battant l'air (geste du projet) |
 | Travail : pelle, mains à l'ouvrage un genou à terre, porter une charge | Tous les humains (bâtir, dépanner, emballer, ramasser, soigner) | 2 | Pelle et mains à l'ouvrage intégrées (gestes du projet) ; porter une charge à faire |
 | Blessé étendu | Tous les humains | 2 | Intégrée (geste du projet) |
-| Brancard à deux, porter un corps | Sanitaires, infirmiers | 2 | À faire |
+| Porter un corps | Équipe sanitaire | 2 | Intégrée : une housse sur l'épaule, en marche ou à l'arrêt (geste du projet) |
+| Brancard à deux | Sanitaires, infirmiers | 2 | À faire |
 | Lance à incendie | Pompiers | 3 | Intégrée (geste du projet) |
 | Lance-flammes | Spécialiste incendiaire | 3 | Intégrée (tir à la hanche, geste du projet) |
 | Descente en parachute | Parachutistes largués (A400M, C-130), équipages éjectés | 2 | Intégrée (geste du projet) |
