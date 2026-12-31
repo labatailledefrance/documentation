@@ -26,6 +26,7 @@
 - Trajet par waypoints.
 - Patrouille stationnaire (cercle, huit, hippodrome) pour l'appui-feu à la demande (demandé par le joueur).
 - Axe de frappe : droite de longueur arbitraire le long de laquelle les bombes sont larguées : toutes ses bombes, réparties régulièrement du premier au dernier point visé ; puis il rentre se poser d'où il est parti. Il largue chaque bombe quand son point visé est à portée de largage ; guidée, elle vole seule jusqu'au point.
+- Décoller.
 - Aller se poser : sur une piste en dur assez longue qui a un **emplacement libre** de son gabarit ; il roule ensuite jusqu'à l'emplacement libre de son gabarit le plus proche, ou bloque la piste s'il n'y en a plus ([bases aériennes](../../locations/bases-aeriennes.md#décisions)).
 - Tenir, en vol : il tourne en rond là où il est (attente) ; il ne tient pas en l'air sur place.
 - **Armer** (2026-12-18) : prendre un autre chargement ; posé, auprès d'un dépôt ou de la soute de son porte-avions ; en vol, il le prendra au prochain poser.

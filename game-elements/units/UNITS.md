@@ -18,7 +18,7 @@ Les statistiques chiffrées seront définies plus tard, dans le catalogue TOML d
 Aucune unité n'est pilotée manuellement (voir [Pas de pilotage manuel](#pas-de-pilotage-manuel)). La légende indique le type d'ordres :
 
 - **[O]** : ordres d'unité : le joueur donne une destination ou une mission ; l'unité, même seule, choisit son chemin et ses cibles.
-- **[A]** : ordres de trajectoire (aéronefs, navires) : waypoints, patrouilles, axes de frappe ; pour les hélicoptères, aller se poser (au sol ou sur un navire à pont d'envol), vol stationnaire, débarquer ; pour les avions, se poser sur une piste désignée qui a un emplacement libre de son gabarit (voir ci-dessous).
+- **[A]** : ordres de trajectoire (aéronefs, navires) : waypoints, patrouilles, axes de frappe ; pour les hélicoptères, aller se poser (au sol ou sur un navire à pont d'envol), vol stationnaire, débarquer ; pour les avions, décoller, et se poser sur une piste désignée qui a un emplacement libre de son gabarit (voir ci-dessous).
 
 ----
 

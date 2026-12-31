@@ -46,7 +46,7 @@ Des navires chargés de civils attendent au large de Brest. Le joueur les débar
 - **Pas de compte**, pour le moment : n'importe qui peut rejoindre la partie, anonymement, et l'influencer.
 - **Tout le monde commande tout** : toutes les unités, tous les lieux et tous les stocks sont communs ; le dernier ordre l'emporte. Dans la documentation, « le joueur » désigne n'importe quel joueur.
 - Les actions **irréversibles** (frappe nucléaire, destruction d'un barrage) sont soumises au **vote des joueurs**.
-- Le monde est **persistant** : il continue de tourner quand personne n'est connecté. L'administrateur du serveur peut le remettre à zéro (nouvelle saison) ; une mise à jour du serveur le garde, sauf si elle change le contenu du jeu ou la forme de ses sauvegardes.
+- Le monde est **persistant** : il continue de tourner quand personne n'est connecté. L'administrateur du serveur peut le remettre à zéro (nouvelle saison) ; une mise à jour du serveur le garde, sauf si elle change le contenu du jeu ou la forme de ses sauvegardes. La partie officielle, elle, ne se remet plus à zéro.
 - Détails : [OPEN-PROBLEMS.md, section H](OPEN-PROBLEMS.md#h-multijoueur-et-serveur).
 
 ### Boucle de reconquête
