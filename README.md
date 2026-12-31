@@ -77,7 +77,7 @@ Exigences identifiées :
 - Code Rust portable
 - Client natif (Bevy) pour Linux x86_64 et Windows x86_64, distribué en releases signées ; le navigateur (WebAssembly, WebGPU) est abandonné ([F-04](OPEN-PROBLEMS.md#f-04--plateformes-cibles))
 - Multijoueur seulement : une partie officielle, sur un serveur unique qui fait autorité (pile native Kubernetes)
-- Sans compte (pour le moment)
+- Sans compte (pour le moment) : un pseudo libre, choisi en rejoignant la partie, pour discuter et signaler des lieux sur la carte
 - Jeu 100 % open source : code sous AGPL-3.0-or-later, documentation sous CC-BY-SA-4.0, contributions sous DCO ; assets tiers du jeu officiel (mod `base`) en CC0-1.0, CC-BY-3.0, CC-BY-4.0, CC-BY-NC-4.0 ou OFL-1.1 ([F-05](OPEN-PROBLEMS.md#f-05--licence))
 - Données géographiques issues de l'IGN (BD TOPO, RGE ALTI ; Licence Ouverte Etalab), OpenStreetMap en complément (licence ODbL : attribution obligatoire)
 - Accessibilité, au jeu comme dans l'éditeur : police pour la dyslexie, daltonisme (filtre plein écran pour la protanopie, la deutéranopie ou la tritanopie, couleurs de la carte ; jamais l'information par la seule couleur), échelle de l'interface, contraste élevé, journal des alertes relisible, vitesse de la caméra bornée, mode épilepsie (fond du menu toujours sous trois éclairs par seconde, explosion nucléaire sans éclair ni éblouissement), volume par catégorie de son ; pas de lecteur d'écran ([C-08](OPEN-PROBLEMS.md#c-08--accessibilité))

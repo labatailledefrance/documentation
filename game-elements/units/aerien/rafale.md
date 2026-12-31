@@ -59,7 +59,7 @@
 - Très grand rayon d'action, ravitaillement en vol.
 - Décolle et atterrit sur une **piste en dur** assez longue (au moins sa longueur de roulage, plus une marge), **face au vent** réel ; pas de vol stationnaire.
 - **Rafale M** (2026-12-18) : il est aussi **catapulté** du pont du Charles de Gaulle (dans l'axe du navire), et y **apponte** aux brins d'arrêt, après une approche dans l'axe, derrière le navire.
-- Au sol, il stationne sur un **emplacement** rattaché à la piste et roule entre l'emplacement et la piste ; un seul avion à la fois sur une piste ; un emplacement ne change jamais de piste ([bases aériennes](../../locations/bases-aeriennes.md#décisions)).
+- Au sol, il stationne sur un **emplacement** rattaché à la piste et roule entre l'emplacement et la piste ; un seul avion à la fois roule sur une piste, un autre peut déjà être en approche ; un emplacement ne change jamais de piste ([bases aériennes](../../locations/bases-aeriennes.md#décisions)).
 
 ## Interactions
 
