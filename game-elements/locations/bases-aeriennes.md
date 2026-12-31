@@ -44,7 +44,7 @@
 ## Rôle en jeu
 
 - On peut y **transférer des aéronefs** et y établir une **logistique aérienne** (ravitaillement, [entretien](../systemes/SYSTEMES.md#véhicules), transport de fret).
-- La **longueur de piste** est déterminante : les gros avions ne se posent pas partout. L'[A400M](../units/aerien/a400m.md) et le [C-130](../units/aerien/c130.md) acceptent des pistes courtes et sommaires ; le [Rafale](../units/aerien/rafale.md) exige une piste en dur (base aérienne, aéroport ; la piste d'Ouessant lui suffit dans le jeu, à vérifier).
+- La **longueur de piste** est déterminante : les gros avions ne se posent pas partout. L'[A400M](../units/aerien/a400m.md) et le [C-130](../units/aerien/c130.md) acceptent des pistes courtes et sommaires ; le [Rafale](../units/aerien/rafale.md) exige une piste en dur (base aérienne, aéroport ; la piste d'Ouessant lui suffit dans le jeu, simplification gardée le 2026-12-27).
 - Les aéroports civils ont de longues pistes et des stocks de **Jet A-1**.
 - Un avion stationne sur un **emplacement** rattaché à une piste ; une piste sans emplacement libre ne reçoit plus d'avion sans être bloquée ([décisions](#décisions)). Là où il n'y en a pas, le joueur en [construit](../constructions/CONSTRUCTIONS.md#logistique-et-soutien).
 

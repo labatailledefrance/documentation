@@ -3,7 +3,7 @@
 ## Identité
 
 - Catégorie : véhicule léger — Contrôle : [O]
-- Rôle : véhicule blindé de commandement à roues (désignation reprise du modèle, issu d'un mod du jeu WARNO : identité exacte à vérifier).
+- Rôle : véhicule blindé de commandement à roues, affiché **« Véhicule de commandement »** ; véhicule générique du jeu, sans équivalent réel précis.
 
 ## Versions
 
@@ -51,9 +51,6 @@ Chaque occupant est un soldat individuel, commandable une fois descendu (à bord
 
 ## Décisions
 
-- Gardé parce que son modèle 3D existe ; son rôle sera précisé quand sa désignation réelle sera connue.
+- Gardé parce que son modèle 3D existait, sous la désignation « VCP » d'un mod du jeu WARNO (abandonnée, 2026-12-27).
+- (2026-12-27) Les modèles de cet auteur étant tous retirés ([F-05](../../../OPEN-PROBLEMS.md#f-05--licence)), il a un modèle **fait par le projet** et s'affiche « Véhicule de commandement », sans prétendre à un véhicule réel (nom et rôle : recommandation adoptée par défaut, révisable).
 - Beta 1 (2026-12-01) : tourelleau simulé avec une mitrailleuse de 7,62 (calibre à vérifier).
-
-## Questions ouvertes
-
-- Quel véhicule réel le modèle « VCP » représente-t-il (à vérifier) ?

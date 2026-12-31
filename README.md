@@ -42,11 +42,11 @@ Des navires chargés de civils attendent au large de Brest. Le joueur les débar
 
 ### Multijoueur
 
-- Le jeu est **multijoueur seulement** et se joue avec un **client natif** pour Linux, Windows et macOS (le navigateur est abandonné depuis le 2026-11-30). Il n'y a qu'**une partie officielle**, sur un serveur unique ; le code étant libre, d'autres peuvent héberger la leur. Le client s'ouvre sur un **menu principal** : Jouer mène à la partie officielle, Serveur personnalisé aux autres, Éditeur de scénario sert à écrire le scénario d'un mod (2026-12-12).
+- Le jeu est **multijoueur seulement** et se joue avec un **client natif** pour Linux et Windows (le navigateur est abandonné depuis le 2026-11-30, macOS depuis le 2026-12-30). Il n'y a qu'**une partie officielle**, sur un serveur unique ; le code étant libre, d'autres peuvent héberger la leur. Le client s'ouvre sur un **menu principal** : Jouer mène à la partie officielle, Serveur personnalisé aux autres, Éditeur de scénario sert à écrire le scénario d'un mod (2026-12-12).
 - **Pas de compte**, pour le moment : n'importe qui peut rejoindre la partie, anonymement, et l'influencer.
 - **Tout le monde commande tout** : toutes les unités, tous les lieux et tous les stocks sont communs ; le dernier ordre l'emporte. Dans la documentation, « le joueur » désigne n'importe quel joueur.
 - Les actions **irréversibles** (frappe nucléaire, destruction d'un barrage) sont soumises au **vote des joueurs**.
-- Le monde est **persistant** : il continue de tourner quand personne n'est connecté. L'administrateur du serveur peut le remettre à zéro (nouvelle saison) ; chaque mise à jour du serveur le remet à zéro.
+- Le monde est **persistant** : il continue de tourner quand personne n'est connecté. L'administrateur du serveur peut le remettre à zéro (nouvelle saison) ; une mise à jour du serveur le garde, sauf si elle change le contenu du jeu ou la forme de ses sauvegardes.
 - Détails : [OPEN-PROBLEMS.md, section H](OPEN-PROBLEMS.md#h-multijoueur-et-serveur).
 
 ### Boucle de reconquête
@@ -75,7 +75,7 @@ Toute règle nouvelle devrait nourrir au moins l'un de ces axes ; une unité ou 
 Exigences identifiées :
 
 - Code Rust portable
-- Client natif (Bevy) pour Linux x86_64, Windows x86_64 et macOS Apple Silicon, distribué en releases signées ; le navigateur (WebAssembly, WebGPU) est abandonné ([F-04](OPEN-PROBLEMS.md#f-04--plateformes-cibles))
+- Client natif (Bevy) pour Linux x86_64 et Windows x86_64, distribué en releases signées ; le navigateur (WebAssembly, WebGPU) est abandonné ([F-04](OPEN-PROBLEMS.md#f-04--plateformes-cibles))
 - Multijoueur seulement : une partie officielle, sur un serveur unique qui fait autorité (pile native Kubernetes)
 - Sans compte (pour le moment)
 - Jeu 100 % open source : code sous AGPL-3.0-or-later, documentation sous CC-BY-SA-4.0, contributions sous DCO ; assets tiers du jeu officiel (mod `base`) en CC0-1.0, CC-BY-3.0, CC-BY-4.0, CC-BY-NC-4.0 ou OFL-1.1 ([F-05](OPEN-PROBLEMS.md#f-05--licence))

@@ -69,7 +69,7 @@ Recommandations adoptées par défaut, révisables (2026-12-01, premier aéronef
 - **Carburant** : consommé en vol, vol stationnaire compris ; posé à portée d'un **dépôt** qui a du F-34, il fait le plein seul, sans ordre. **Panne sèche** en vol : il descend en autorotation là où il est ; sur terre, il reste au sol, à sec ; en mer, il est perdu avec ses passagers.
 - **Bruit** : en vol, son rotor attire les zombies, comme un tir ([ZOMBIES](../../zombies/ZOMBIES.md)).
 - **Équipage** : pas encore simulé en individus (survie au crash, voir *Postes*) ; il le sera avec les crashs.
-- **Scénario officiel** : un premier NH90 est posé sur l'aérodrome de la [FOB Ouessant](../../locations/fob-ouessant.md), à côté du dépôt de F-34.
+- **Scénario officiel** : une patrouille de NH90 TTH à la [FOB Ouessant](../../locations/fob-ouessant.md), d'autres sur les PHA, des NH90 NFH sur les frégates, un à La Réunion (2026-12-28).
 
 Décisions du 2026-12-15 (demande de l'utilisateur ; détail : recommandations adoptées par défaut, révisables) :
 
