@@ -21,7 +21,7 @@
 - Axe de largage : droite de longueur arbitraire le long de laquelle l'eau ou le retardant est largué, tracée comme un axe de frappe ; l'avion rentre ensuite refaire son plein.
 - Chargement : eau, retardant ou **transport** (soute vide), choisi posé ; l'eau et le retardant sont servis par un dépôt à portée.
 - Soute vide : embarquer et débarquer des passagers ; charger du fret à un dépôt et le livrer à un autre, posé.
-- Ordres communs des avions : rejoindre, patrouiller (surveillance d'une zone à risque), se poser.
+- Ordres communs des avions : rejoindre, patrouiller (surveillance d'une zone à risque), se poser, décoller.
 
 ## Armement
 

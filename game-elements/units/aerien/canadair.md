@@ -18,7 +18,7 @@
 ## Ordres possibles
 
 - Axe de largage : droite de longueur arbitraire le long de laquelle l'eau est larguée, tracée comme un axe de frappe. L'avion choisit seul son plan d'eau, écope et recommence tant que la ligne n'est pas faite ou que ça brûle à côté.
-- Ordres communs des avions : rejoindre, patrouiller, se poser.
+- Ordres communs des avions : rejoindre, patrouiller, se poser, décoller.
 
 ## Armement
 

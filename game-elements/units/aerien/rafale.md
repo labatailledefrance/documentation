@@ -26,6 +26,7 @@
 - Trajet par waypoints.
 - Patrouille stationnaire (cercle, huit, hippodrome) pour l'appui-feu à la demande (demandé par le joueur).
 - Axe de frappe : droite de longueur arbitraire le long de laquelle les bombes sont larguées : toutes ses bombes, réparties régulièrement du premier au dernier point visé ; puis il rentre se poser d'où il est parti. Il largue chaque bombe quand son point visé est à portée de largage ; guidée, elle vole seule jusqu'au point.
+- Décoller.
 - Aller se poser : sur une piste en dur assez longue qui a un **emplacement libre** de son gabarit ; il roule ensuite jusqu'à l'emplacement libre de son gabarit le plus proche, ou bloque la piste s'il n'y en a plus ([bases aériennes](../../locations/bases-aeriennes.md#décisions)).
 - Tenir, en vol : il tourne en rond là où il est (attente) ; il ne tient pas en l'air sur place.
 - **Armer** (2026-12-18) : prendre un autre chargement ; posé, auprès d'un dépôt ou de la soute de son porte-avions ; en vol, il le prendra au prochain poser.
@@ -59,7 +60,7 @@
 - Très grand rayon d'action, ravitaillement en vol.
 - Décolle et atterrit sur une **piste en dur** assez longue (au moins sa longueur de roulage, plus une marge), **face au vent** réel ; pas de vol stationnaire.
 - **Rafale M** (2026-12-18) : il est aussi **catapulté** du pont du Charles de Gaulle (dans l'axe du navire), et y **apponte** aux brins d'arrêt, après une approche dans l'axe, derrière le navire.
-- Au sol, il stationne sur un **emplacement** rattaché à la piste et roule entre l'emplacement et la piste ; un seul avion à la fois sur une piste ; un emplacement ne change jamais de piste ([bases aériennes](../../locations/bases-aeriennes.md#décisions)).
+- Au sol, il stationne sur un **emplacement** rattaché à la piste et roule entre l'emplacement et la piste ; un seul avion à la fois roule sur une piste, un autre peut déjà être en approche ; un emplacement ne change jamais de piste ([bases aériennes](../../locations/bases-aeriennes.md#décisions)).
 
 ## Interactions
 
