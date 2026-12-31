@@ -25,8 +25,20 @@ Une entrée par poche, sous la forme :
 | Mont-Saint-Michel | Le Mont-Saint-Michel (Manche) | Île fortifiée, abbaye | moyen | moyennes | Isolé par la marée ; résistance **longue** |
 | Château de Chambord | Chambord (Loir-et-Cher) | Château, domaine clos de murs | faible | faibles | Pas de remparts ; résistance **courte** |
 | Cité de Carcassonne | Carcassonne (Aude) | Cité médiévale fortifiée, château comtal | moyen | moyennes | Double enceinte ; résistance **longue** |
+| Citadelle de Lille | Lille (Nord) | Citadelle de Vauban, siège militaire en service | moyen | élevées | Armes et murs ; résistance **longue** |
+| Citadelle de Bitche | Bitche (Moselle) | Citadelle sur son rocher | moyen | moyennes | Camp militaire voisin ; résistance **longue** |
+| Château du Haut-Kœnigsbourg | Orschwiller (Bas-Rhin) | Château fort sur un éperon | faible | faibles | Un seul accès ; résistance **moyenne** |
+| Citadelle de Besançon | Besançon (Doubs) | Citadelle de Vauban, sur un mont dans la boucle du Doubs | moyen | moyennes | Résistance **longue** |
+| Monastère de la Grande Chartreuse | Saint-Pierre-de-Chartreuse (Isère) | Monastère clos, au fond d'un vallon | faible | moyennes | Autarcique ; résistance **longue** |
+| Abbaye de Lérins | Cannes, île Saint-Honorat (Alpes-Maritimes) | Île monastique | faible | moyennes | Accès par bateau seul ; vigne et potager ; résistance **longue** |
+| Citadelle de Bonifacio | Bonifacio (Corse-du-Sud) | Ville haute fortifiée, sur une falaise | moyen | moyennes | Ancienne caserne ; résistance **longue** |
+| Centre pénitentiaire de Moulins-Yzeure | Yzeure (Allier) | Prison de haute sécurité | moyen | moyennes | Détenus et personnel mêlés ; résistance **moyenne** |
+| Citadelle de Saint-Martin-de-Ré | Saint-Martin-de-Ré (Charente-Maritime) | Citadelle de Vauban, maison centrale en service | moyen | moyennes | Île reliée par un pont ; résistance **moyenne** |
+| Citadelle de Mont-Louis | Mont-Louis (Pyrénées-Orientales) | Citadelle de Vauban, en montagne | moyen | moyennes | Centre d'entraînement commando ; résistance **longue** |
+| Citadelle du Palais | Le Palais, Belle-Île-en-Mer (Morbihan) | Citadelle de Vauban, sur une île | faible | moyennes | À portée de la FOB Ouessant par la mer ; résistance **moyenne** |
+| Château de Vincennes | Vincennes (Val-de-Marne) | Donjon et enceinte, emprise militaire en service | moyen | faibles | Au contact de Paris ; résistance **courte** |
 
-Les douze autres poches restent à choisir. Effectifs, ressources et durées de résistance : recommandation adoptée par défaut, révisable ; quantités dans le scénario du mod `base`.
+Effectifs, ressources et durées de résistance : recommandation adoptée par défaut, révisable ; quantités dans le scénario du mod `base`.
 
 ## Décisions
 
@@ -38,7 +50,4 @@ Les douze autres poches restent à choisir. Effectifs, ressources et durées de 
 - (2026-12-03) Les poches se posent avec l'**éditeur de scénario** ([G-06](../../OPEN-PROBLEMS.md#g-06--état-initial-du-monde)), **après les constructions**, **sur un bâtiment** de la BD TOPO : son identifiant porte le stock de la poche.
 - (2026-12-03) Les poches sont **retirées de la chaîne de données** (qui ignore les mods) : le serveur les envoie au client au handshake, d'après le scénario, comme la FOB Ouessant ([C-02](../../OPEN-PROBLEMS.md#c-02--niveaux-de-vue)).
 - (2026-12-25, recommandations adoptées par défaut, révisables) Une poche fermée est **ignorée des zombies** et tient tant que dure son stock ; elle s'ouvre à la première unité qui atteint sa porte dans un lieu tenu, ou d'elle-même quand le stock est épuisé ou que le bâtiment brûle ([A-10](../../OPEN-PROBLEMS.md#a-10--population-civile)).
-
-## Questions ouvertes
-
-- Choisir les douze autres sites.
+- (2026-12-27, choix de l'utilisateur) Les **douze autres poches** sont celles de la liste : une par grande région, la plupart loin de la Bretagne.

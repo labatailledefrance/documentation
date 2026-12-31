@@ -75,7 +75,7 @@
 - Les ASMP-A et leurs têtes nucléaires (TNA, 300 kt) ont été transférés sur le [Charles de Gaulle](../naval/charles-de-gaulle.md) ; seul un Rafale M parti du porte-avions peut les tirer.
 - L'arme nucléaire est utilisable dans le jeu, sans dimension politique.
 - Un tir d'ASMP-A est soumis au **vote des joueurs** ([H-04](../../../OPEN-PROBLEMS.md#h-04--vote-sur-les-actions-irréversibles)).
-- (2026-12-01, demande de l'utilisateur ; **quatre** depuis le 2026-12-04) Quatre **Rafale C** sont dans le scénario officiel, à l'aérodrome de la [FOB Ouessant](../../locations/fob-ouessant.md), chacun sur son emplacement (2026-12-04), avec six AASM Hammer incendiaires (arme fictive) ; le chargement à six AASM Hammer reste au choix (2026-12-18). Leur dépôt y tient des bombes de rechange.
+- (2026-12-01, demande de l'utilisateur ; **quatre** depuis le 2026-12-04 ; deux Rafale B les rejoignent le 2026-12-28) Quatre **Rafale C** sont dans le scénario officiel, à l'aérodrome de la [FOB Ouessant](../../locations/fob-ouessant.md), chacun sur son emplacement (2026-12-04), avec six AASM Hammer incendiaires (arme fictive) ; le chargement à six AASM Hammer reste au choix (2026-12-18). Leur dépôt y tient des bombes de rechange.
 - (2026-12-01, recommandations adoptées par défaut, révisables) :
   - **Décollage** (abandonnée le 2026-12-04, remplacée par les emplacements, décision suivante) : posé, un ordre qui le fait voler le place au seuil de la piste en dur la plus proche, face au vent, et il roule jusqu'à sa vitesse de décollage ; le roulage entre le parking et la piste n'est pas simulé. Depuis : il roule de son emplacement jusqu'au seuil face au vent de la piste de son emplacement (ou de celle qu'il bloque), puis accélère.
   - **Vol** : à vitesse constante, il tourne vers son but à son taux de virage ; il monte à moyenne altitude, hors de portée de tout ce qui est au sol.
@@ -95,8 +95,8 @@
 - (2026-12-26, recommandations adoptées par défaut, révisables) Il a une **perche** : à court de carburant, il rejoint seul un ravitailleur en patrouille, fait le plein et reprend son ordre ([D-03](../../../OPEN-PROBLEMS.md#d-03--logistique-automatisée)).
 - (2026-12-26, recommandations adoptées par défaut, révisables) Le **Rafale B** est en jeu, fait en usine d'aviation ; aucun dans la force de départ. Il a les mêmes chargements que le C, et un navigateur de plus, qui s'éjecte avec le pilote.
 - (2026-12-26, recommandations adoptées par défaut, révisables) **Éjection** : en panne sèche, le pilote s'éjecte juste avant l'écrasement et descend sous voile, avec le vent. Au sol, c'est un soldat comme un autre, sans arme ni vivres ; une unité peut le ramener par la route ou par les airs. Au-dessus de la mer, il est perdu. Une alerte montre le point de chute ([D-04](../../../OPEN-PROBLEMS.md#d-04--alertes-et-information)).
+- (2026-12-27, choix de l'utilisateur) La **piste d'Ouessant** (environ 950 m, d'après la BD TOPO) suffit à un Rafale armé de six bombes : une **simplification** gardée, sans vérifier son roulage réel.
 
 ## Questions ouvertes
 
-- La **piste d'Ouessant** (environ 950 m, d'après la BD TOPO) suffit-elle à un Rafale armé de six bombes ? Pour l'instant, son roulage (catalogue du mod `base`, à vérifier) y tient : il y décolle et s'y pose.
 - La **reconnaissance** du point par la nacelle avant la frappe est-elle à simuler ? (Le roulage au sol l'est depuis le 2026-12-04.)

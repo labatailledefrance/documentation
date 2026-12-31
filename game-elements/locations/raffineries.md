@@ -48,8 +48,8 @@
 - Les dépôts pétroliers gardent un stock partiel (2026-11-27, recommandation adoptée par défaut, révisable).
 - Une raffinerie peut tourner sur groupes électrogènes dans une région éteinte (2026-11-27, recommandation adoptée par défaut, révisable).
 - Oléoducs (réseau TRAPIL, oléoduc de défense commune) : **absents de la beta 1**, à reprendre plus tard (2026-11-27, recommandation adoptée par défaut, révisable).
-
 - Sans garnison, les stocks d'un dépôt pétrolier ou d'une raffinerie sont fermés (2026-12-25, recommandation adoptée par défaut, révisable).
+- La raffinerie des **Antilles** a son propre terminal : du brut importé y arrive, comme dans un port ([G-03](../../OPEN-PROBLEMS.md#g-03--importations)), et elle tourne dès le début de la partie officielle (2026-12-28, recommandation adoptée par défaut, révisable).
 
 ## Questions ouvertes
 
