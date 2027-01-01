@@ -19,7 +19,7 @@ L'équipage n'est pas commandable à bord.
 
 ## Armement
 
-- Missiles balistiques nucléaires M51 à **têtes multiples** (MIRV) : **dix têtes** TNO de 100 kt, une cible chacune (2026-12-18).
+- Missiles balistiques nucléaires M51 à **têtes multiples** (MIRV) : **dix têtes** de 1 kt, une cible chacune (2026-12-18, 2027-01-01).
 - Torpilles F21.
 
 ## Équipement
@@ -50,7 +50,7 @@ L'équipage n'est pas commandable à bord.
 - Leurs M51 ne sont utilisables que si le joueur contrôle le [CTM de Rosnay](../../locations/ctm-rosnay.md). Pour limiter la complexité, c'est le seul centre de transmissions de la Marine en état de marche.
 - Un tir de M51 est soumis au **vote des joueurs** ([H-04](../../../OPEN-PROBLEMS.md#h-04--vote-sur-les-actions-irréversibles)) ; l'ordre n'existe qu'une fois le vote acquis.
 - Délais : transmission de l'ordre en 5 minutes, puis vol du missile en 20 minutes. Un tir ordonné part même si le CTM est perdu entre-temps. Durée de vol fixe, quelle que soit la cible ; plusieurs tirs possibles en parallèle, sur plusieurs cibles.
-- Les têtes nucléaires océaniques (TNO) des M51 ont une puissance de 100 kt. Explosion aérienne à 1 km d'altitude : boule de feu 500 m, rayonnement thermique de l'ordre de 4 km (selon la fluence), souffle de l'ordre de 9 km (selon la surpression) ([G-05](../../../OPEN-PROBLEMS.md#g-05--effets-des-armes-nucléaires)).
+- Les têtes nucléaires océaniques (TNO) des M51 ont dans le jeu une puissance de 1 kt (2027-01-01). Explosion aérienne à 220 m : boule de feu 70 m, rayonnement thermique de l'ordre de 0,7 km (selon la fluence), souffle de l'ordre de 2 km (selon la surpression) ([G-05](../../../OPEN-PROBLEMS.md#g-05--effets-des-armes-nucléaires)).
 
 - (2026-12-18, demande de l'utilisateur) **Les SNLE et leurs M51 entrent dans le jeu**. Un M51 est un **MIRV** : le joueur choisit **les dix cibles de ses dix têtes** ; elles arrivent l'une après l'autre, à quelques secondes d'écart (au catalogue), au bout du même vol.
 - (2026-12-18, recommandations adoptées par défaut, révisables) Scénario officiel : les **quatre** SNLE en patrouille, **seize** M51 chacun (à vérifier : il n'y a en vrai que trois jeux de missiles et bien moins de têtes) ; le nombre de missiles restants de chacun est montré dans le panneau Dissuasion, avec les tirs en cours (transmission, vol) et leurs cibles sur la carte.

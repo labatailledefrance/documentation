@@ -20,7 +20,7 @@ L'équipage n'est pas commandable à bord.
 
 - Missiles sol-air Aster 15 et Mistral.
 - Défense rapprochée (20 mm, 12,7×99 mm).
-- En soute : missiles nucléaires ASMP-A (têtes TNA de 300 kt), tirés par les Rafale M.
+- En soute : missiles nucléaires ASMP-A (têtes TNA de 1 kt), tirés par les Rafale M.
 
 ## Équipement
 
@@ -51,7 +51,7 @@ L'équipage n'est pas commandable à bord.
 ## Décisions
 
 - Les pétroliers-ravitailleurs sont des unités : voir [BRF](brf.md). Il y refait sa soute d'aviation sans ordre (2026-12-25).
-- Le porte-avions emporte les ASMP-A et leurs têtes TNA (300 kt) ; il est le seul point de départ possible d'une frappe nucléaire aéroportée.
+- Le porte-avions emporte les ASMP-A et leurs têtes TNA (1 kt) ; il est le seul point de départ possible d'une frappe nucléaire aéroportée.
 - (2026-12-08, opération Roscanvel) Beta 1 : d'abord une **simple présence au large**, en soutien (il navigue, sans armes ni avions) ; les **Rafale M** catapultés depuis son pont viendront plus tard. (Remplacée le 2026-12-18 : décision suivante.)
 - (2026-12-18, demande de l'utilisateur) **Groupe aérien embarqué** : des [Rafale M](../aerien/rafale.md) sur son **pont d'envol** (des spots de parking, au catalogue), catapultés, appontage aux brins d'arrêt ; ils se cliquent sur le pont. Sa **soute d'aviation** (un dépôt qui le suit) porte leur F-44, leurs bombes et les **ASMP-A** ; elle ne sert que les aéronefs de son pont. Toujours sans armes de bord ni escorte.
 - (2026-12-18, recommandation adoptée par défaut, révisable) Scénario officiel : douze Rafale M sur le pont ; soute : F-44, AASM Hammer, AASM Hammer incendiaires, et une cinquantaine d'ASMP-A (à vérifier) (abandonnée pour les ASMP-A).
