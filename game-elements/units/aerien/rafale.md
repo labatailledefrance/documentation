@@ -40,7 +40,7 @@
 - **AASM Hammer incendiaire** : arme **fictive**, propre au jeu, qui n'existe pas dans l'arsenal réel : le kit de guidage et de propulsion de l'AASM sur un corps de bombe incendiaire imaginaire. Rendement faible (équivalent TNT, au catalogue), donc souffle faible ; elle allume la végétation sur un disque autour du point d'impact ([feu](../../systemes/SYSTEMES.md#feu)).
 - Missiles air-air MICA, Meteor.
 - Missiles de croisière SCALP, antinavires Exocet.
-- Missile nucléaire ASMP-A, tête TNA de 300 kt (Rafale M, depuis le Charles de Gaulle uniquement). Explosion aérienne à 1,5 km d'altitude : boule de feu 600 m, rayonnement thermique de l'ordre de 7 km (selon la fluence), souffle de l'ordre de 13 km (selon la surpression) ([G-05](../../../OPEN-PROBLEMS.md#g-05--effets-des-armes-nucléaires)).
+- Missile nucléaire ASMP-A, tête TNA de 1 kt (Rafale M, depuis le Charles de Gaulle uniquement). Explosion aérienne à 220 m : boule de feu 70 m, rayonnement thermique de l'ordre de 0,7 km (selon la fluence), souffle de l'ordre de 2 km (selon la surpression) ([G-05](../../../OPEN-PROBLEMS.md#g-05--effets-des-armes-nucléaires)).
 
 ## Équipement
 
@@ -73,7 +73,7 @@
 
 ## Décisions
 
-- Les ASMP-A et leurs têtes nucléaires (TNA, 300 kt) ont été transférés sur le [Charles de Gaulle](../naval/charles-de-gaulle.md) ; seul un Rafale M parti du porte-avions peut les tirer.
+- Les ASMP-A et leurs têtes nucléaires (TNA, 1 kt) ont été transférés sur le [Charles de Gaulle](../naval/charles-de-gaulle.md) ; seul un Rafale M parti du porte-avions peut les tirer.
 - L'arme nucléaire est utilisable dans le jeu, sans dimension politique.
 - Un tir d'ASMP-A est soumis au **vote des joueurs** ([H-04](../../../OPEN-PROBLEMS.md#h-04--vote-sur-les-actions-irréversibles)).
 - (2026-12-01, demande de l'utilisateur ; **quatre** depuis le 2026-12-04 ; deux Rafale B les rejoignent le 2026-12-28) Quatre **Rafale C** sont dans le scénario officiel, à l'aérodrome de la [FOB Ouessant](../../locations/fob-ouessant.md), chacun sur son emplacement (2026-12-04), avec six AASM Hammer incendiaires (arme fictive) ; le chargement à six AASM Hammer reste au choix (2026-12-18). Leur dépôt y tient des bombes de rechange.
