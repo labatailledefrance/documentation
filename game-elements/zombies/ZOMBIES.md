@@ -34,7 +34,7 @@ Comportement des zombies, tel que décidé jusqu'ici. Document à compléter.
 
 ## Déplacement
 
-- Les zombies **courent** et donnent toujours tout ce qu'ils ont.
+- Les zombies **courent** et donnent toujours tout ce qu'ils ont. Un soldat valide qu'ils poursuivent court plus vite qu'eux (2027-01-01, [D-02](../../OPEN-PROBLEMS.md#d-02--ia-des-unités-amies)), mais lui se fatigue.
 - Ils **entrent dans les bâtiments** qui contiennent des humains, et seulement ceux-là, par leur porte ; ils en sortent aussitôt qu'il n'y en a plus. Un bâtiment est un contenant : l'intérieur n'est pas simulé, et un combat à l'intérieur est auto-résolu chaque seconde : les occupants tirent d'abord, puis chaque zombie déjà entré expose un humain avec une chance faible par seconde ; un humain exposé devient zombie au bout de 10 s, comme dehors, et entre aussitôt s'il reste des humains ([B-02](../../OPEN-PROBLEMS.md#b-02--génération-des-bâtiments)).
 - **Loin des humains**, là où ils ne sont pas simulés un par un, ils avancent aussi vers les bruits et les fumées, de proche en proche : une petite part d'entre eux fait un kilomètre par minute. Une source qui dure (artillerie, incinérateur, base bruyante) finit par attirer du monde de loin ; une fois le calme revenu, plus personne ne vient (2026-12-24, [A-01](../../OPEN-PROBLEMS.md#a-01--nombre-de-zombies--simulation-par-tiles)).
 - **Aucun épuisement** : ils sont en permanence à 100 % de leurs capacités. L'usure du corps (pieds usés à force de courir, etc.) n'est pas simulée.
